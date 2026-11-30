@@ -1,0 +1,1 @@
+Katagami Mono is Katagami Sans on a 0.625 em cell for code and terminals, with every confusable character drawn apart, box drawing, Braille and opt-in code ligatures. It is a variable font from Thin to Bold with an Italic, and one of the five members of the Katagami family.

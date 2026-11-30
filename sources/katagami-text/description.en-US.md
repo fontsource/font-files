@@ -1,0 +1,1 @@
+Katagami Text is a sans serif for long reading, with an x-height 0.71 of the capitals, tighter spacing, a serif I, a tailed l and figures whose 3, 6 and 9 read apart from 8, b and q. It is a variable font from Thin to Black with an Italic, and one of the five members of the Katagami family.

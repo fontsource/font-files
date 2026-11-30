@@ -1,0 +1,1 @@
+Katagami Round is Katagami Sans with its bowls squared less and every corner rounded, for softer interfaces. It is a variable font from Thin to Black with an Italic, and one of the five members of the Katagami family.
