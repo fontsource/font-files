@@ -20,4 +20,4 @@ import '@fontsource/krama-brahmi/700.css';
 
 ## Licensing
 
-SIL Open Font License 1.1 (`LICENSE`), Copyright 2026 Vatsal Tanna.
+SIL Open Font License 1.1 (`LICENSE`), Copyright 2026 The Krama Brahmi Project Authors.
