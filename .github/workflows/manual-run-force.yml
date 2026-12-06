@@ -43,6 +43,8 @@ jobs:
 
       - name: Parse API
         run: bunx gfm parse --force
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
 
       - name: Build fonts # Build all updated Google Fonts in repository
         run: bunx fontsource build --force
