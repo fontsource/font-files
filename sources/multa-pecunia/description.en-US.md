@@ -1,1 +1,1 @@
-Multa Pecunia is a sans-serif typeface.
+Multa Pecunia is a sans serif derived from Titillium and Titillium Pro Display. Its work on numerals extends to the small digits above and below the line, giving fractions, superscripts and subscripts forms drawn for those positions.
