@@ -1,1 +1,1 @@
-Smiley Sans is a sans-serif typeface.
+Smiley Sans (得意黑) is a condensed, forward-leaning Chinese sans serif. Its geometric construction is tempered by details borrowed from hand-drawn display lettering. The character set pairs Simplified Chinese with Latin, Greek, Cyrillic and Japanese kana.
