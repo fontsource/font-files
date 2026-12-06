@@ -1,0 +1,1 @@
+CMU Sans Serif Demi Condensed is part of Andrey Panov’s Unicode adaptation of Computer Modern. Its outlines were traced from the TeX METAFONT designs, bringing their distinctive letterforms to Latin, Greek and Cyrillic text.
