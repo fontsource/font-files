@@ -1,1 +1,1 @@
-Olivier Dolbeau revived the engraved lettering on the façade of the Grande Galerie de l’Évolution in Paris for Daubenton. The serif takes its name from the natural history museum’s first director.
+The letters that Olivier Dolbeau revived for Daubenton are still visible on the façade of the Grande Galerie de l’Évolution in Paris. He took a serif alphabet meant to be read as an inscription on a building and redrew it for type. Its name commemorates the natural history museum’s first director.
