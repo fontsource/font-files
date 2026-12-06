@@ -1,1 +1,1 @@
-Rosmaryn Esoteric is a symbols typeface.
+Rosmaryn Esoteric brings astrological and Yijing symbols into one typeface. The zodiac, planets and astrological aspects sit alongside the eight trigrams and sixty-four hexagrams, all drawn in light, regular and bold.
