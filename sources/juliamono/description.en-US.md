@@ -1,1 +1,1 @@
-JuliaMono is a monospace typeface.
+JuliaMono is a monospaced typeface for code that mixes ordinary text with specialist Unicode notation. Mathematical operators and technical symbols share the same character cell as the letters, so expressions line up in a plain-text editor.
