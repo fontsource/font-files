@@ -1,0 +1,33 @@
+---
+name: font-onboarding
+description: Review font requests, package custom fonts for Fontsource, write catalog descriptions, and check onboarding PRs.
+---
+
+# Font onboarding
+
+Use only the steps the request needs. For an audit, stop after step 1. For a description change, start at step 3. [CONTRIBUTING.md](../../../CONTRIBUTING.md) has the accepted licenses, directory examples and commands.
+
+## 1. Decide what to do
+
+- [ ] Check the exact family, styles and character coverage in Fontsource and on npm. Search open and closed issues and PRs, including alternate family names.
+- [ ] Check the Google Fonts catalog, then search `google/fonts` for open issues and PRs. Link what you found. A request there doesn’t mean the font is available; compare releases before deciding whether to package it here first.
+- [ ] Identify the official release, commit and download. Read the license inside that release. Note any Reserved Font Names, borrowed glyphs or edition-specific terms. Stop if you cannot establish permission to distribute the files.
+- [ ] Recommend an action: already fulfilled, update, add, coordinate with Google Fonts, or hold. For a batch, give one row per family with the catalog results, relevant tickets, release, license and next step. Report popularity only if asked; repository stars are not a condition for inclusion.
+
+## 2. Package the family
+
+- [ ] If a PR already covers the request, check its latest commit and whether you may edit the branch. Never force-push to a contributor’s branch. Companion families from one release can share a PR but need distinct IDs.
+- [ ] Add the registry source and the matching webfont package from the same release. Check which weights and styles exist: bold and italic do not necessarily mean there is a bold italic.
+- [ ] Prefer official webfonts and subsets. Document any approved fallback in the package README, check that it matches the intended file, and leave it out of the registry’s list of original faces.
+
+## 3. Describe the design
+
+Read the upstream README or specimen for **this family and edition**. Use nearby Fontsource descriptions or Google Fonts specimens as a guide to tone, not as a source of facts about a different face.
+
+Write a paragraph that connects the designer’s aim to a detail the reader can see. For example, Sixrow’s italic steps sideways because each of its six rows shifts a little farther than the row above. That explains more than “a display face with italics.” Give the story room when the source has one; don’t invent a backstory when it doesn’t. Leave installation and licensing to the package docs.
+
+## 4. Check the result
+
+- [ ] Match the source list to the files. Check internal names, versions, weights, styles, variable axes and character coverage. Compare bytes when claiming files are unchanged. For CC BY or mixed licenses, check the component credits, links and change notices in the packed npm tarball against the upstream release and registry license. Verify the public notices after publishing; don’t mark them checked before release.
+- [ ] Follow the CSS URLs, including links to Unicode-range subsets. Run the package and registry checks in the contribution guide. Report failures and anything you couldn’t run; missing CI results are not a pass.
+- [ ] Review the diff for unrelated files. Close a request only when its requested styles and coverage are published and issue cleanup was requested.
