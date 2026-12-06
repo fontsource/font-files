@@ -1,1 +1,1 @@
-Monocraft is a monospace typeface.
+Monocraft is an independent programming typeface inspired by the pixel lettering in Minecraft’s interface. Its characters were redrawn to fit a fixed-width grid, with particular attention to narrow letters such as i and l. It does not use font files from the game.
