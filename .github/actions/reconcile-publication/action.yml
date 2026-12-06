@@ -1,5 +1,9 @@
 name: Reconcile published packages
-description: Verify published versions and commit only the publication index
+description: Verify published versions and save the release indexes
+inputs:
+  save-catalog:
+    description: Save generated catalog changes after a successful publish
+    default: 'false'
 runs:
   using: composite
   steps:
@@ -8,12 +12,15 @@ runs:
       if: ${{ !cancelled() }}
       shell: bash
       run: bun run published --out metadata/published.json
-    - name: Commit publication index
+    - name: Commit release indexes
       if: ${{ !cancelled() && steps.published.outcome == 'success' }}
       shell: bash
+      env:
+        SAVE_CATALOG: ${{ inputs.save-catalog }}
       run: |
-        git add metadata/published.json
-        if ! git diff --cached --quiet -- metadata/published.json; then
-          git commit --only metadata/published.json -m "chore: update published package index"
+        paths=(metadata/published.json)
+        if [[ "$SAVE_CATALOG" == true ]]; then paths=(FONTLIST.json FONTLIST.md metadata fonts/other); fi
+        if ! git diff --quiet HEAD -- "${paths[@]}"; then
+          git commit --only -m "chore: update release indexes" -- "${paths[@]}"
           git push origin HEAD:main
         fi

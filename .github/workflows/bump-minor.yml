@@ -55,12 +55,14 @@ jobs:
           git config --global user.email "83556432+fontsource-bot@users.noreply.github.com"
           git config --global user.name "fontsource-bot"
 
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
       - name: Publish to NPM
         id: publish
-        uses: ./.github/actions/publish-fonts
-        with:
-          force: 'true'
-          bump: minor
+        run: npx --no-install fontsource-publish publish minor --force --yes --provenance
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
@@ -68,6 +70,8 @@ jobs:
       - name: Reconcile published packages
         if: ${{ !cancelled() && (steps.publish.outcome == 'success' || steps.publish.outcome == 'failure') }}
         uses: ./.github/actions/reconcile-publication
+        with:
+          save-catalog: ${{ steps.publish.outcome == 'success' }}
 
       - name: Checkout archived registry
         uses: ./.github/actions/registry-checkout
