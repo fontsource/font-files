@@ -1,1 +1,1 @@
-Agave is a monospace typeface.
+Agave is a fixed-width typeface by Type Agaric, drawn for terminals and code editors. It began as an experiment in building letters from simple geometric forms, an approach shared by its regular and bold designs.
