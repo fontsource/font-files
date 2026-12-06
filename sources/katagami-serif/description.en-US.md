@@ -1,1 +1,1 @@
-Katagami Serif is Katagami Text with wedge serifs that climb the stroke in a curved bracket, sloped lowercase heads, beaked terminals and broad-pen contrast. It is a variable font from Thin to Black with an Italic, and one of the five members of the Katagami family.
+Katagami Serif adds wedge-shaped serifs and broad-pen contrast to the proportions of Katagami Text. The serifs curve into the stems, while sloping heads and beaked endings give the lowercase a different rhythm from its sans-serif companion.

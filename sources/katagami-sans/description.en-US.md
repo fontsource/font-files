@@ -1,1 +1,1 @@
-Katagami Sans is a sans serif for interfaces and display, built from Inter by moving its outlines toward a squared geometry: superellipse bowls, level cuts on c, e, s, a and g, square dots, a serif I and a tailed l. It is a variable font from Thin to Black with an Italic, and one of the five members of the Katagami family.
+Katagami Sans takes Inter’s interface lettering in a more squared direction. Rounded bowls meet level stroke endings and square dots, while a serif on the capital I and a tail on the lowercase l help distinguish the two.
