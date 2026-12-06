@@ -1,1 +1,1 @@
-Turkelton Two is a sans-serif typeface.
+Turkelton Two is Sebastian Hauser’s sans-serif family, with upright and italic designs ranging from Air to Black. The lowercase of the heaviest weights was redrawn to sit more closely with the capitals.
