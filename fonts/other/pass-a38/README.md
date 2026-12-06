@@ -51,4 +51,3 @@ Icons from UI Kit Italia v. 3.5.0 (Creative Commons Attribution 4.0 Internationa
 Font version (provided by source): `3.000`.
 
 If you have any suggestions or ideas to improve the performance of font loading or expand the existing library, feel free to star and contribute to this repository. You can share your suggestions or ideas by creating an [issue](https://github.com/fontsource/fontsource/issues).
-The text is licensed under OFL-1.1 and the adapted UI Kit Italia icons under CC BY 4.0. Keep the attribution and modification notices from [LICENSE](./LICENSE) with redistributed font files.
