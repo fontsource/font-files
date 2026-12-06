@@ -1,1 +1,1 @@
-Saguna Mono is a rounded monospace typeface with a cursive italic.
+Saguna Mono pairs rounded stroke endings and slightly squared curves with a fixed-width grid for code. The italic is drawn like cursive handwriting rather than a tilted upright: its looped l and descending f give comments a different rhythm from the surrounding code.
