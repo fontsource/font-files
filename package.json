@@ -11,6 +11,7 @@
 		"gfm-metadata": "bun run scripts/gfm-metadata.ts",
 		"metadata": "bun run scripts/metadata.ts",
 		"test": "fontsource create-verify --all",
+		"release": "bash scripts/release.sh",
 		"published": "bun run scripts/published.ts"
 	},
 	"author": "Ayuhito <hello@ayuhito.com>",

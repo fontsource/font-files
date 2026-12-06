@@ -52,15 +52,6 @@ jobs:
       - name: Remove Duplicates
         run: bun run check-duplicates
 
-      - name: Generate fontlist
-        run: bun run fontlist
-
-      - name: Save GFM metadata
-        run: bun run gfm-metadata
-
-      - name: Save Fontsource metadata
-        run: bun run metadata
-
       - name: Setup Git Config
         run: |
           git config --global user.email "83556432+fontsource-bot@users.noreply.github.com"
@@ -72,17 +63,10 @@ jobs:
           package-manager-cache: false
 
       - name: Publish to NPM
-        id: publish
-        run: npx --no-install fontsource-publish publish patch --yes --provenance
+        run: npm run release -- patch
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
-
-      - name: Reconcile published packages
-        if: ${{ !cancelled() && (steps.publish.outcome == 'success' || steps.publish.outcome == 'failure') }}
-        uses: ./.github/actions/reconcile-publication
-        with:
-          save-catalog: ${{ steps.publish.outcome == 'success' }}
 
       - name: Checkout archived registry
         uses: ./.github/actions/registry-checkout
