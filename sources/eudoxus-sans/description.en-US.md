@@ -1,1 +1,1 @@
-Eudoxus Sans is a sans-serif typeface.
+Eudoxus Sans is Stijn de Vries’s geometric sans serif, based on Tokotype’s Plus Jakarta Sans. Named after the Greek mathematician Eudoxus of Cnidus, the family carries its simple shapes from extra light to extra bold.
