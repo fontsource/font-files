@@ -1,1 +1,1 @@
-Sixrow is a capitals-only scanline typeface designed by Matt Waite.
+Sixrow builds capital letters from a grid just six rows tall. Horizontal gaps divide the strokes into scanlines, and the italic shifts each row sideways like a staircase instead of tilting the strokes themselves.

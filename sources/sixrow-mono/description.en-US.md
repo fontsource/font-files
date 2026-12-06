@@ -1,1 +1,1 @@
-Sixrow Mono is a capitals-only scanline typeface designed by Matt Waite.
+Sixrow Mono sets Sixrow’s scanline capitals on a fixed-width grid, so letters, numbers and punctuation line up across rows. Like the proportional design, it uses stepped italics and displays lowercase text as capitals.
