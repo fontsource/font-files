@@ -1,1 +1,1 @@
-Virgil is a handwriting typeface.
+Virgil is Ellinor Rapp’s handwriting typeface for the original Excalidraw drawing tool. Its informal lettering was used for labels and notes alongside hand-drawn diagrams, before Excalidraw introduced its successor, Excalifont.
