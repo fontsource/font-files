@@ -1,1 +1,1 @@
-Optician Sans is based on historical eye charts and optotypes.
+Optician Sans extends the ten Sloan letters used on eye charts into a full typeface. The design carries the construction of those familiar test letters into the rest of the alphabet, numbers and punctuation.
