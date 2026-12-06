@@ -70,7 +70,7 @@ jobs:
 
       - name: Publish to NPM
         id: publish
-        run: npx @fontsource-utils/publish publish patch --yes --provenance
+        run: bun run fontsource-publish publish patch --yes --provenance
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NPM_TOKEN: ${{ secrets.NPM_TOKEN }}

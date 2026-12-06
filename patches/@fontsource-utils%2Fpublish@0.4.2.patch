@@ -1,0 +1,109 @@
+diff --git a/dist/cli.mjs b/dist/cli.mjs
+index 72a4368ed28b303ba93585fcfd925d8ecce2aa17..2ceb8f62627ee405e3669a73a9737e8a6ece7673 100755
+--- a/dist/cli.mjs
++++ b/dist/cli.mjs
+@@ -189,8 +189,8 @@ const getGitConfig = async () => {
+ 		throw new Error("Error reading Git config.");
+ 	}
+ };
+-const gitAdd = async () => {
+-	await execa("git", ["add", "--all"]);
++const gitAdd = async (pkgs) => {
++	await execa("git", ["add", "--", ...pkgs.map(pkg => pkg.path)]);
+ };
+ const gitCommit = async (message) => {
+ 	await execa("git", [
+@@ -239,13 +239,13 @@ let hasRun = false;
+ const doGitOperations = async ({ name, config, bumped }) => {
+ 	if (hasRun) return;
+ 	hasRun = true;
+-	await gitAdd();
++	await gitAdd(bumped);
+ 	await gitCommit(getCommitMessage(config, bumped));
+ 	await gitRemoteAdd(name);
+ 	await gitPush();
+ };
+-let errorCount = 0;
+-const packPublish = async (pkg, provenance, gitOpts) => {
++
++const packPublish = async (pkg, provenance, userconfig) => {
+ 	const npmVersion = `${pkg.name}@${pkg.bumpVersion}`;
+ 	const publishFlags = [
+ 		"--access",
+@@ -254,23 +254,16 @@ const packPublish = async (pkg, provenance, gitOpts) => {
+ 		"latest"
+ 	];
+ 	if (provenance) publishFlags.push("--provenance");
++	const manifest = path.join(pkg.path, "package.json");
++	const original = await fs.readFile(manifest);
+ 	try {
+-		const npmrc = path.join(pkg.path, ".npmrc");
+-		await fs.writeFile(npmrc, "//registry.npmjs.org/:_authToken=${NPM_TOKEN}");
+ 		await writeUpdate(pkg, { version: true });
+-		await execa("npm", ["publish", ...publishFlags], { cwd: pkg.path });
++		await execa("npm", ["publish", ...publishFlags], { cwd: pkg.path, env: { NPM_CONFIG_USERCONFIG: userconfig } });
+ 		await writeUpdate(pkg, { hash: true });
+-		await fs.remove(npmrc);
+ 	} catch (error) {
+-		consola.error(`Failed to publish ${npmVersion}!`);
+-		consola.error(error);
+-		const errorString = error.stderr;
+-		if (errorString.includes("429 Too Many Requests")) {
+-			await doGitOperations(gitOpts);
+-			throw error;
+-		}
+-		if (!errorString.includes("You cannot publish over the previously published versions")) errorCount++;
+-		return await Promise.reject(errorString);
++		await fs.writeFile(manifest, original);
++		consola.error(`Failed to publish ${npmVersion}!`, error.message);
++		throw error;
+ 	}
+ 	consola.success(`Successfully published ${colors.green(npmVersion)}!`);
+ 	return pkg;
+@@ -285,29 +278,24 @@ const publishPackages = async (version, options) => {
+ 		const yes = await confirm({ message: "Publish packages?" });
+ 		if (!yes || isCancel(yes)) throw new Error("Bump cancelled.");
+ 	}
+-	const queue = new PQueue({ concurrency: 8 });
+-	const publishArr = [];
+-	for (const pkg of bumped) if (pkg && !pkg.noPublish) {
+-		const newPkg = queue.add(() => packPublish(pkg, Boolean(options.provenance), {
+-			name,
+-			config,
+-			bumped
+-		})).catch((error) => {
+-			if (errorCount > 10) {
+-				queue.pause();
+-				queue.clear();
+-				throw error;
+-			}
+-		});
+-		publishArr.push(newPkg);
++	const candidates = bumped.filter(pkg => !pkg.noPublish && !config.exclude?.includes(pkg.name));
++	for (const pkg of bumped.filter(pkg => config.exclude?.includes(pkg.name))) consola.warn(`Skipping excluded package ${pkg.name}`);
++	if (!candidates.length) return;
++	const temporary = await fs.mkdtemp(path.join(os.tmpdir(), "fontsource-publish-"));
++	try {
++		const userconfig = path.join(temporary, ".npmrc");
++		await fs.writeFile(userconfig, "//registry.npmjs.org/:_authToken=${NPM_TOKEN}\n", { mode: 0o600 });
++		const identity = await execa("npm", ["whoami", "--registry=https://registry.npmjs.org/"], { env: { NPM_CONFIG_USERCONFIG: userconfig } });
++		consola.info(`Authenticated to npm as ${identity.stdout}`);
++		const queue = new PQueue({ concurrency: 8 });
++		const results = await Promise.allSettled(candidates.map(pkg => queue.add(() => packPublish(pkg, Boolean(options.provenance), userconfig))));
++		const published = candidates.filter((_, index) => results[index].status === "fulfilled");
++		const failed = candidates.filter((_, index) => results[index].status === "rejected");
++		if (published.length) await doGitOperations({ name, config, bumped: published });
++		if (failed.length) throw new Error(`Failed to publish ${failed.length} package(s): ${failed.map(pkg => pkg.name).join(", ")}`);
++	} finally {
++		await fs.remove(temporary);
+ 	}
+-	const errors = (await Promise.allSettled(publishArr)).filter((r) => r.status === "rejected");
+-	await doGitOperations({
+-		name,
+-		config,
+-		bumped
+-	});
+-	if (errors.length > 0) throw new Error("Failed to publish packages!");
+ };
+ //#endregion
+ //#region src/cli.ts

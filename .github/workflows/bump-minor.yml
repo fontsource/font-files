@@ -57,7 +57,7 @@ jobs:
 
       - name: Publish to NPM
         id: publish
-        run: npx @fontsource-utils/publish publish minor --force --yes --provenance
+        run: bun run fontsource-publish publish minor --force --yes --provenance
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
