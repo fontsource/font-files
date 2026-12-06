@@ -1,1 +1,1 @@
-DINDOT is a display typeface.
+DINDOT is GetDot’s rounded interpretation of the industrial lettering in DINish. Circular dots and softened corners change the character of the letters, while tabular digits keep numbers aligned in data tables.
