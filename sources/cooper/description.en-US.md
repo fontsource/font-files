@@ -1,1 +1,1 @@
-Cooper* is Owen Earl’s revival of the Cooper series designed by Oswald Cooper.
+Cooper* is Owen Earl’s revival of Oswald Cooper’s 1920s type family. It brings the lesser-known regular design back alongside Cooper Black, showing the rounded, organic shapes of the original in lighter lettering as well as heavy headlines.
