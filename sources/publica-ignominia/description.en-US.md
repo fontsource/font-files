@@ -1,1 +1,1 @@
-Publica Ignominia is a sans-serif typeface.
+Publica Ignominia is a sans serif derived from Public Sans. Alternate forms for a, g and l let the reader choose between letter shapes, while a slashed zero and specially drawn fractions expand its numeral set.
