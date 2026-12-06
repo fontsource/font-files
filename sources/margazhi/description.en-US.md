@@ -1,1 +1,1 @@
-Margazhi is a kolam-inspired display typeface with filled capitals and outline lowercase letters.
+Margazhi takes its letters from pulli kolam, the South Indian practice of drawing a continuous strand around a grid of dots. Capitals fill the enclosed spaces, while lowercase letters leave the strands and dots visible. The number row holds twelve geometric kolam designs.
