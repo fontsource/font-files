@@ -1,0 +1,1 @@
+0xProto is a monospaced typeface for reading source code at small sizes. Letters and symbols that are easy to confuse have deliberately different shapes, so a single character can be identified even without the rest of the word.
