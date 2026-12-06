@@ -1,1 +1,1 @@
-Sligoil was drawn for the interface of the game Unknown Number. Its fixed-width letters are designed to remain distinct at small interface sizes.
+Ariel Martín Pérez drew Sligoil for the interface of Unknown Number, borrowing the name from a fictional company in the game. Its fixed-width alphabet draws on two unlikely sources: signs at Irish whiskey distilleries and the keycaps of MIT’s Space Cadet keyboard. Among the alternates are letters with italic shapes that stand upright on the line.

@@ -1,1 +1,1 @@
-Lineal builds geometric letters out of repeated modules. Frank Adebiaye kept their joins and proportions deliberately uncorrected rather than smoothing them optically.
+Frank Adebiaye imagined Lineal as a Futura built from repeated modules, without the small optical adjustments that normally disguise how a geometric letter is made. Anton Moglia later redrew the capitals and introduced a lowercase and a range of weights. Even in the heavier cuts, the underlying pieces remain easy to pick out.
