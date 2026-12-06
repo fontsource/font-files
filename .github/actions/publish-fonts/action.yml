@@ -1,0 +1,36 @@
+name: Publish font packages
+description: Publish with npm provenance and save the generated catalog after a successful release
+inputs:
+  bump:
+    description: Version increment for selected packages
+    default: patch
+  force:
+    description: Publish unchanged packages as well
+    default: 'false'
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+      with:
+        node-version: '24'
+        package-manager-cache: false
+    - name: Publish verified packages
+      shell: bash
+      env:
+        BUMP: ${{ inputs.bump }}
+        FORCE: ${{ inputs.force }}
+      run: |
+        args=(publish "$BUMP" --yes --provenance)
+        if [[ "$FORCE" == true ]]; then args+=(--force); fi
+        ./node_modules/.bin/fontsource-publish "${args[@]}"
+    - name: Save generated catalog
+      shell: bash
+      run: |
+        # The publisher commits only verified packages. Keep the generated lists
+        # and removals from check-duplicates, but never stage failed package bumps.
+        git add -- FONTLIST.json FONTLIST.md metadata
+        git ls-files --deleted -z -- fonts/other | xargs -0 -r git add -u --
+        if ! git diff --cached --quiet; then
+          git commit -m 'chore: refresh generated font catalog'
+          git push origin HEAD:main
+        fi
