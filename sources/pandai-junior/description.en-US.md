@@ -1,1 +1,1 @@
-Pandai Junior is a sans-serif typeface.
+Pandai Junior was drawn by Pandai Education for Malaysian children learning to read in Rumi and Jawi. Alongside the letters, it includes the mathematical signs and science symbols children encounter on classroom worksheets.
