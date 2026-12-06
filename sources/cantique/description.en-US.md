@@ -1,1 +1,1 @@
-Cantique draws its ornate capitals and medieval character from hand-carved titles on French bookplates. Its name refers to the Song of Songs.
+Cantique takes its name from the Song of Songs, but its letterforms come from another kind of book: French bookplates with titles carved by hand. Their ornamental strokes give the capitals a medieval character. The design carries that lettering beyond French, with diacritics for Vietnamese as well as many European languages.
