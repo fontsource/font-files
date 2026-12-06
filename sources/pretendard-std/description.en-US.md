@@ -1,1 +1,1 @@
-Pretendard Std is part of the Pretendard typeface family.
+Pretendard Std is the Latin-focused edition of Pretendard. It retains the proportions and nine-weight range of the interface family for layouts that do not need the full Korean or Japanese character sets.
