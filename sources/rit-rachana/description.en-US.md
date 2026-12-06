@@ -1,1 +1,1 @@
-RIT Rachana is a serif typeface.
+RIT Rachana is a Malayalam typeface rooted in the Rachana movement’s work to preserve traditional orthography. Its character repertoire follows R. Chitrajakumar’s definitive character set, with OpenType shaping for the traditional forms and separately drawn bold and italic styles.
