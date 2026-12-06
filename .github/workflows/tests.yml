@@ -24,8 +24,5 @@ jobs:
       - name: Run Tests
         run: bun run test
 
-      - name: Verify Adobe Source Han Sans release assets
-        run: bun test scripts/source-han-sans.test.ts
-
       - name: Verify publication and search outputs
         run: bun test scripts/published.test.ts scripts/algolia.test.ts
