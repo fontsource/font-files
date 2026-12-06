@@ -1,4 +1,1 @@
-Goeist is a rounded sans-serif by Aniket Pawar, developed under Shadcn Labs and
-based on Geist Sans by Vercel. It keeps Geist's skeleton, proportions, spacing
-and OpenType features while softening exposed corners and stroke endings with
-stem-relative curves, for interfaces, body copy and display sizes.
+Goeist is Aniket Pawar’s rounded interpretation of Geist Sans for Shadcn Labs. It keeps the proportions and spacing of the original, but softens the exposed corners and stroke endings for a warmer face in interface text and headings.
