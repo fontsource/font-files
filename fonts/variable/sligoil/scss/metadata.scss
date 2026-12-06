@@ -1,0 +1,26 @@
+$id: 'sligoil';
+$family: 'Sligoil';
+$category: monospace;
+$subsets: (latin);
+$weights: (400, 500, 700);
+$styles: (normal);
+$axes: (wght: (default: 90, min: 90, max: 120, step: 1));
+$defaults: (
+	subset: latin,
+	weight: 400,
+	style: normal,
+	axis: null,
+);
+$unicode: null;
+
+$metadata: (
+  id: $id,
+  family: $family,
+  category: $category,
+  subsets: $subsets,
+  weights: $weights,
+  styles: $styles,
+  axes: $axes,
+  defaults: $defaults,
+  unicode: $unicode,
+) !default;
