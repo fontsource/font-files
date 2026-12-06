@@ -1,1 +1,1 @@
-Odra Sans is a sans-serif typeface.
+Odra Sans is a geometric sans serif named for Odra, a historical name for Odisha in India. Its nearly square curves, single-storey a and angled tail on the g give short interface labels a recognizable shape. An alternate double-storey a is available for text.
