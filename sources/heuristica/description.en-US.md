@@ -1,1 +1,1 @@
-Heuristica is a serif typeface.
+Heuristica is Andrey Panov’s text serif, based on Utopia and extended to Cyrillic. The upright regular includes small capitals, and all four styles have old-style figures with varying heights but equal widths.
