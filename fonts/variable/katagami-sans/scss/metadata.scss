@@ -1,0 +1,33 @@
+$id: 'katagami-sans';
+$family: 'Katagami Sans';
+$category: sans-serif;
+$subsets: (full);
+$weights: (100, 200, 300, 400, 500, 600, 700, 800, 900);
+$styles: (normal, italic);
+$axes: (
+  wght: (
+    default: 400,
+    min: 100,
+    max: 900,
+    step: 1,
+  ),
+);
+$defaults: (
+	subset: full,
+	weight: 400,
+	style: normal,
+	axis: wght,
+);
+$unicode: null;
+
+$metadata: (
+  id: $id,
+  family: $family,
+  category: $category,
+  subsets: $subsets,
+  weights: $weights,
+  styles: $styles,
+  axes: $axes,
+  defaults: $defaults,
+  unicode: $unicode,
+) !default;
