@@ -45,7 +45,7 @@ Icons from UI Kit Italia v. 3.5.0 (Creative Commons Attribution 4.0 Internationa
 - Copyright (c) 2019-2024 Dipartimento per la trasformazione digitale - Presidenza del Consiglio dei Ministri
 "Pass A38" font (Open Font License):
 - Additions and modifications copyright (c) 2023-2025 Michele Casanova
-[OFL-1.1](https://codeberg.org/m-casanova/PassA38/src/commit/52e8698cd1cfd5a85f5b25008cb168f1fb22ffce/AUTHORS.md)
+[OFL-1.1 AND CC-BY-4.0](https://codeberg.org/m-casanova/PassA38/src/commit/52e8698cd1cfd5a85f5b25008cb168f1fb22ffce/AUTHORS.md)
 
 ## Other Notes
 Font version (provided by source): `3.000`.
