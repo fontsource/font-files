@@ -1,0 +1,51 @@
+{
+  "name": "@fontsource/garamontio",
+  "version": "5.2.0",
+  "description": "Self-host the Garamontio font in a neatly bundled NPM package.",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "publishConfig": {"access": "public"},
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "google fonts",
+    "garamontio",
+    "Garamontio",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "sass": "./index.css",
+      "default": "./index.css"
+    },
+    "./LICENSE": "./LICENSE",
+    "./*": {"sass": "./*.css", "default": "./*.css"},
+    "./*.css": {"sass": "./*.css", "default": "./*.css"},
+    "./files/*": {"sass": "./files/*", "default": "./files/*"},
+    "./files/*.woff": {"sass": "./files/*.woff", "default": "./files/*.woff"},
+    "./files/*.woff2": {
+      "sass": "./files/*.woff2",
+      "default": "./files/*.woff2"
+    },
+    "./package.json": "./package.json",
+    "./metadata.json": "./metadata.json",
+    "./unicode.json": "./unicode.json",
+    "./scss": {"sass": "./scss/metadata.scss"}
+  },
+  "author": "\"EB Garamond\": Copyright © 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12).\n\"Garamond Math\": Copyleft © 2018, 2019 Yuansheng Zhao and Xiangdong Zeng\n\"Garamontio\": Additions and modifications © 2024-2026 Michele Casanova",
+  "license": "OFL-1.1",
+  "homepage": "https://fontsource.org/fonts/garamontio",
+  "funding": "https://github.com/sponsors/ayuhito",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fontsource/font-files.git",
+    "directory": "fonts/other/garamontio"
+  }
+}
