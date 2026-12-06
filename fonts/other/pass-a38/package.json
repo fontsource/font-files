@@ -1,67 +1,52 @@
 {
-	"name": "@fontsource/pass-a38",
-	"version": "5.2.0",
-	"description": "Self-host the Pass A38 font in a neatly bundled NPM package.",
-	"main": "index.css",
-	"types": "index.d.css.ts",
-	"publishConfig": {
-		"access": "public"
-	},
-	"keywords": [
-		"fontsource",
-		"font",
-		"font family",
-		"google fonts",
-		"pass-a38",
-		"Pass A38",
-		"css",
-		"sass",
-		"front-end",
-		"web",
-		"typeface",
-		"variable"
-	],
-	"exports": {
-		".": {
-			"types": "./index.d.css.ts",
-			"sass": "./index.css",
-			"default": "./index.css"
-		},
-		"./LICENSE": "./LICENSE",
-		"./*": {
-			"sass": "./*.css",
-			"default": "./*.css"
-		},
-		"./*.css": {
-			"sass": "./*.css",
-			"default": "./*.css"
-		},
-		"./files/*": {
-			"sass": "./files/*",
-			"default": "./files/*"
-		},
-		"./files/*.woff": {
-			"sass": "./files/*.woff",
-			"default": "./files/*.woff"
-		},
-		"./files/*.woff2": {
-			"sass": "./files/*.woff2",
-			"default": "./files/*.woff2"
-		},
-		"./package.json": "./package.json",
-		"./metadata.json": "./metadata.json",
-		"./unicode.json": "./unicode.json",
-		"./scss": {
-			"sass": "./scss/metadata.scss"
-		}
-	},
-	"author": "\"Titillium\" font (Open Font License):\n- Copyright (c) 2009-2011 Accademia di Belle Arti di Urbino and students of MA course of Visual design. Some rights reserved\nIcons from UI Kit Italia v. 3.5.0 (Creative Commons Attribution 4.0 International):\n- Copyright (c) 2018-2019 Team per la Trasformazione Digitale - Presidenza del Consiglio dei Ministri\n- Copyright (c) 2019-2024 Dipartimento per la trasformazione digitale - Presidenza del Consiglio dei Ministri\n\"Pass A38\" font (Open Font License):\n- Additions and modifications copyright (c) 2023-2025 Michele Casanova",
-	"license": "OFL-1.1 AND CC-BY-4.0",
-	"homepage": "https://fontsource.org/fonts/pass-a38",
-	"funding": "https://github.com/sponsors/ayuhito",
-	"repository": {
-		"type": "git",
-		"url": "git+https://github.com/fontsource/font-files.git",
-		"directory": "fonts/other/pass-a38"
-	}
+  "name": "@fontsource/pass-a38",
+  "version": "5.2.1",
+  "description": "Self-host the Pass A38 font in a neatly bundled NPM package.",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "publishConfig": {"access": "public"},
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "google fonts",
+    "pass-a38",
+    "Pass A38",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "sass": "./index.css",
+      "default": "./index.css"
+    },
+    "./LICENSE": "./LICENSE",
+    "./*": {"sass": "./*.css", "default": "./*.css"},
+    "./*.css": {"sass": "./*.css", "default": "./*.css"},
+    "./files/*": {"sass": "./files/*", "default": "./files/*"},
+    "./files/*.woff": {"sass": "./files/*.woff", "default": "./files/*.woff"},
+    "./files/*.woff2": {
+      "sass": "./files/*.woff2",
+      "default": "./files/*.woff2"
+    },
+    "./package.json": "./package.json",
+    "./metadata.json": "./metadata.json",
+    "./unicode.json": "./unicode.json",
+    "./scss": {"sass": "./scss/metadata.scss"}
+  },
+  "author": "\"Titillium\" font (Open Font License):\n- Copyright (c) 2009-2011 Accademia di Belle Arti di Urbino and students of MA course of Visual design. Some rights reserved\nIcons from UI Kit Italia v. 3.5.0 (Creative Commons Attribution 4.0 International):\n- Copyright (c) 2018-2019 Team per la Trasformazione Digitale - Presidenza del Consiglio dei Ministri\n- Copyright (c) 2019-2024 Dipartimento per la trasformazione digitale - Presidenza del Consiglio dei Ministri\n\"Pass A38\" font (Open Font License):\n- Additions and modifications copyright (c) 2023-2025 Michele Casanova",
+  "license": "OFL-1.1 AND CC-BY-4.0",
+  "homepage": "https://fontsource.org/fonts/pass-a38",
+  "funding": "https://github.com/sponsors/ayuhito",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fontsource/font-files.git",
+    "directory": "fonts/other/pass-a38"
+  },
+  "publishHash": "22a261b5b0ab994f"
 }

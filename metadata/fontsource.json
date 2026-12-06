@@ -1,4 +1,25 @@
 {
+  "0xproto": {
+    "id": "0xproto",
+    "family": "0xProto",
+    "subsets": ["latin"],
+    "weights": [400, 700],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-01-16",
+    "version": "2.502",
+    "category": "monospace",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/0xType/0xProto/c182d637eae222fd8fd3a17db9376274a6a956cd/LICENSE",
+      "attribution": "0xType (https://0xtype.dev/)"
+    },
+    "source": "https://github.com/0xType/0xProto",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "42dot-sans": {
     "id": "42dot-sans",
     "family": "42dot Sans",
@@ -261,6 +282,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "acari-sans": {
+    "id": "acari-sans",
+    "family": "Acari Sans",
+    "subsets": ["latin"],
+    "weights": [300, 400, 500, 600, 700, 800, 900],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-11-28",
+    "version": "Version 1.117",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/cssobral2013/acari-sans/322eb6f2fccdb2d3c630ab17b7f9eedb84b0c057/OFL.txt",
+      "attribution": "Copyright (c)2015, HK Grotesk Latin by Alfredo Marco Pradil (ammpradil@gmail.com) and HK Grotesk Cyrillic by Stefan Peev (https://localfonts.eu/). HK Grotesk is a trademark of Alfredo Marco Pradil. Copyright (c) 2018-2023 The Acari Sans Project Authors (https://github.com/cssobral2013/acari-sans)"
+    },
+    "source": "https://github.com/cssobral2013/acari-sans",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "aclonica": {
     "id": "aclonica",
     "family": "Aclonica",
@@ -518,6 +560,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "agave": {
+    "id": "agave",
+    "family": "Agave",
+    "subsets": ["latin"],
+    "weights": [400, 700],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-09-15",
+    "version": "39",
+    "category": "monospace",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/blobject/agave/8c34d424dfeab4aaa39d89204587214d576589a6/LICENSE",
+      "attribution": "Copyright 2013-2026 type agaric <agaric@pm.me>"
+    },
+    "source": "https://github.com/blobject/agave",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "agbalumo": {
     "id": "agbalumo",
     "family": "Agbalumo",
@@ -566,6 +629,32 @@
     "npmVersion": "5.3.0",
     "unicodeRange": {
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+    }
+  },
+  "agrave-pro": {
+    "id": "agrave-pro",
+    "family": "Agrave Pro",
+    "subsets": ["latin", "latin-ext"],
+    "weights": [100, 200, 300, 400, 500, 600, 700],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": {
+      "wght": {"default": "400", "min": "100", "max": "700", "step": "1"}
+    },
+    "lastModified": "2026-11-11",
+    "version": "v1",
+    "category": "handwriting",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://openfontlicense.org",
+      "attribution": "Copyright 2026 The Agràve Pro Project Authors (https://github.com/daanjobsis/agrave-pro)"
+    },
+    "source": "https://github.com/google/fonts",
+    "type": "google",
+    "npmVersion": "5.3.0",
+    "unicodeRange": {
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
@@ -1514,6 +1603,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "allo": {
+    "id": "allo",
+    "family": "Allo",
+    "subsets": ["latin"],
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-12-02",
+    "version": "v1.2.3",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/joshpuckett/allo/d3239edcb82c5d71db456b966a0959bcf6041180/OFL.txt",
+      "attribution": "Copyright 2026 Josh Puckett (https://joshpuckett.me). Portions Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)"
+    },
+    "source": "https://github.com/joshpuckett/allo",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "allura": {
     "id": "allura",
     "family": "Allura",
@@ -1900,6 +2010,27 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "amdal": {
+    "id": "amdal",
+    "family": "AMDAL",
+    "subsets": ["tifinagh"],
+    "weights": [700],
+    "styles": ["normal"],
+    "defSubset": "tifinagh",
+    "variable": false,
+    "lastModified": "2022-01-12",
+    "version": "Version 1.000;hotconv 1.0.109;makeotfexe 2.5.65596",
+    "category": "display",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://gitlab.com/velvetyne/amdal/-/blob/4896d186680c62d002702f4c17ac741038b3d905/LICENSE.txt",
+      "attribution": "2022, Walid Bouchouchi — Akakir Studio"
+    },
+    "source": "https://gitlab.com/velvetyne/amdal",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
   },
   "amethysta": {
     "id": "amethysta",
@@ -2567,6 +2698,27 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "anthony": {
+    "id": "anthony",
+    "family": "Anthony",
+    "subsets": ["latin"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2021-02-01",
+    "version": "Version 1.000;hotconv 1.0.109;makeotfexe 2.5.65596",
+    "category": "display",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://gitlab.com/velvetyne/anthony/-/blob/bf84739794cf48ff661f3ba6cee2dc38f3bc4710/LICENSE.txt",
+      "attribution": "©2020 Sun Young Oh (sunyoungoh.com)"
+    },
+    "source": "https://gitlab.com/velvetyne/anthony",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
   },
   "antic": {
     "id": "antic",
@@ -4287,6 +4439,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "backout": {
+    "id": "backout",
+    "family": "BackOut",
+    "subsets": ["latin"],
+    "weights": [500],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2022-10-04",
+    "version": "Version 2.001;Glyphs 3.1.1 (3139)",
+    "category": "display",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://gitlab.com/velvetyne/backout/-/blob/4f894ca0bf7d46e12a1e818d24a1234660e5848b/LICENSE.txt",
+      "attribution": "Created by Frank ADEBIAYE with FontForge 2.0 (http://fontforge.sf.net). Edited by Ariel Martín Pérez."
+    },
+    "source": "https://gitlab.com/velvetyne/backout",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "bad-script": {
     "id": "bad-script",
     "family": "Bad Script",
@@ -4976,6 +5149,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "baocanmou-huiting": {
+    "id": "baocanmou-huiting",
+    "family": "BaoCanMou HuiTing",
+    "subsets": ["chinese-simplified"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "chinese-simplified",
+    "variable": false,
+    "lastModified": "2026-10-03",
+    "version": "v3.0",
+    "category": "handwriting",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/baocanmou/baocanmou-huiting/0df0f3e7daf8a18cf8668276720a1b8c8e9fa651/OFL.txt",
+      "attribution": "Copyright 2025 Nanchang BaoCanMou Brand Planning Co., Ltd. (南昌包参谋品牌策划有限公司) (https://www.bcmsj.com)"
+    },
+    "source": "https://github.com/baocanmou/baocanmou-huiting",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "barlow": {
     "id": "barlow",
     "family": "Barlow",
@@ -5176,6 +5370,27 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "basteleur": {
+    "id": "basteleur",
+    "family": "Basteleur",
+    "subsets": ["latin"],
+    "weights": [300, 400],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2023-05-16",
+    "version": "Version 1.300;Glyphs 3.2 (3192)",
+    "category": "display",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://gitlab.com/velvetyne/basteleur/-/blob/f32302d63d46e9b996f329648b0f2df01c9190f5/LICENSE.txt",
+      "attribution": "None"
+    },
+    "source": "https://gitlab.com/velvetyne/basteleur",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
   },
   "battambang": {
     "id": "battambang",
@@ -8649,12 +8864,12 @@
     "styles": ["normal"],
     "defSubset": "latin",
     "variable": false,
-    "lastModified": "2023-05-15",
-    "version": "v1.38",
+    "lastModified": "2026-08-24",
+    "version": "v1.482",
     "category": "sans-serif",
     "license": {
       "type": "OFL-1.1",
-      "url": "https://github.com/steinbergmedia/bravura/blob/bravura-1.380/LICENSE.txt",
+      "url": "https://github.com/steinbergmedia/bravura/blob/37b194378b710cc40e406ab6c4b07608bb9548ae/LICENSE.txt",
       "attribution": "Steinberg Media Technologies GmbH (http://www.steinberg.net/)"
     },
     "source": "https://github.com/steinbergmedia/bravura",
@@ -9760,6 +9975,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "cantique": {
+    "id": "cantique",
+    "family": "Cantique",
+    "subsets": ["latin"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2020-03-10",
+    "version": "Version 1.000;hotconv 1.0.109;makeotfexe 2.5.65596",
+    "category": "display",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://gitlab.com/velvetyne/cantique/-/blob/ff74dccdf7af6c3c4d1af70f44732ef87d75ce61/LICENSE.txt",
+      "attribution": "Sébastien Hayez, 2018"
+    },
+    "source": "https://gitlab.com/velvetyne/cantique",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "cantora-one": {
     "id": "cantora-one",
     "family": "Cantora One",
@@ -10146,23 +10382,26 @@
     "id": "castoro",
     "family": "Castoro",
     "subsets": ["latin", "latin-ext"],
-    "weights": [400],
+    "weights": [400, 500, 600, 700],
     "styles": ["italic", "normal"],
     "defSubset": "latin",
-    "variable": false,
-    "lastModified": "2025-09-16",
-    "version": "v20",
+    "variable": {
+      "ital": {"default": "0", "min": "0", "max": "1", "step": "1"},
+      "wght": {"default": "400", "min": "400", "max": "700", "step": "1"}
+    },
+    "lastModified": "2026-10-27",
+    "version": "v23",
     "category": "serif",
     "license": {
       "type": "OFL-1.1",
       "url": "https://openfontlicense.org",
-      "attribution": "Copyright 2020 The Castoro Project Authors (https://github.com/TiroTypeworks/Castoro) Castoro-Italic.ttf: Copyright 2020 The Castoro Project Authors (https://github.com/TiroTypeworks/Castoro)"
+      "attribution": "Copyright 2020 The Castoro Project Authors (https://github.com/TiroTypeworks/Castoro) Castoro-Italic[wght].ttf: Copyright 2020 The Castoro Project Authors (https://github.com/TiroTypeworks/Castoro)"
     },
     "source": "https://github.com/google/fonts",
     "type": "google",
     "npmVersion": "5.3.0",
     "unicodeRange": {
-      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
@@ -10174,8 +10413,8 @@
     "styles": ["normal"],
     "defSubset": "latin",
     "variable": false,
-    "lastModified": "2025-09-10",
-    "version": "v10",
+    "lastModified": "2026-10-27",
+    "version": "v13",
     "category": "display",
     "license": {
       "type": "OFL-1.1",
@@ -10186,7 +10425,7 @@
     "type": "google",
     "npmVersion": "5.3.0",
     "unicodeRange": {
-      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
@@ -11764,7 +12003,7 @@
   "clear-sans": {
     "id": "clear-sans",
     "family": "Clear Sans",
-    "subsets": ["latin"],
+    "subsets": ["latin", "cyrillic"],
     "weights": [100, 300, 400, 500, 700],
     "styles": ["normal", "italic"],
     "defSubset": "latin",
@@ -11780,7 +12019,7 @@
     "source": "https://github.com/intel/clear-sans",
     "type": "other",
     "npmVersion": "5.3.0",
-    "unicodeRange": {}
+    "unicodeRange": {"cyrillic": "U+0400-045F, U+0490-0491, U+2116"}
   },
   "clicker-script": {
     "id": "clicker-script",
@@ -11833,6 +12072,195 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "cmu-bright": {
+    "id": "cmu-bright",
+    "family": "CMU Bright",
+    "subsets": ["latin"],
+    "weights": [500, 600, 700],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2009-06-18",
+    "version": "0.7.0",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://mirrors.ctan.org/fonts/cm-unicode/doc/OFL.txt",
+      "attribution": "Converted by Andrey V. Panov from TeX fonts"
+    },
+    "source": "https://ctan.org/pkg/cm-unicode",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
+  "cmu-classical-serif": {
+    "id": "cmu-classical-serif",
+    "family": "CMU Classical Serif",
+    "subsets": ["latin"],
+    "weights": [500],
+    "styles": ["italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2009-06-18",
+    "version": "0.7.0",
+    "category": "serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://mirrors.ctan.org/fonts/cm-unicode/doc/OFL.txt",
+      "attribution": "Converted by Andrey V. Panov from TeX fonts"
+    },
+    "source": "https://ctan.org/pkg/cm-unicode",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
+  "cmu-concrete": {
+    "id": "cmu-concrete",
+    "family": "CMU Concrete",
+    "subsets": ["latin"],
+    "weights": [500, 700],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2009-06-18",
+    "version": "0.7.0",
+    "category": "serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://mirrors.ctan.org/fonts/cm-unicode/doc/OFL.txt",
+      "attribution": "Converted by Andrey V. Panov from TeX fonts"
+    },
+    "source": "https://ctan.org/pkg/cm-unicode",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
+  "cmu-sans-serif": {
+    "id": "cmu-sans-serif",
+    "family": "CMU Sans Serif",
+    "subsets": ["latin"],
+    "weights": [500, 700],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2009-06-18",
+    "version": "0.7.0",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://mirrors.ctan.org/fonts/cm-unicode/doc/OFL.txt",
+      "attribution": "Converted by Andrey V. Panov from TeX fonts"
+    },
+    "source": "https://ctan.org/pkg/cm-unicode",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
+  "cmu-sans-serif-demi-condensed": {
+    "id": "cmu-sans-serif-demi-condensed",
+    "family": "CMU Sans Serif Demi Condensed",
+    "subsets": ["latin"],
+    "weights": [600],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2009-06-18",
+    "version": "0.7.0",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://mirrors.ctan.org/fonts/cm-unicode/doc/OFL.txt",
+      "attribution": "Converted by Andrey V. Panov from TeX fonts. Some glyphs are copied from Blue Sky fonts released by AMS."
+    },
+    "source": "https://ctan.org/pkg/cm-unicode",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
+  "cmu-serif": {
+    "id": "cmu-serif",
+    "family": "CMU Serif",
+    "subsets": ["latin"],
+    "weights": [500, 700],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2009-06-18",
+    "version": "0.7.0",
+    "category": "serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://mirrors.ctan.org/fonts/cm-unicode/doc/OFL.txt",
+      "attribution": "Converted by Andrey V. Panov from TeX fonts"
+    },
+    "source": "https://ctan.org/pkg/cm-unicode",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
+  "cmu-serif-upright-italic": {
+    "id": "cmu-serif-upright-italic",
+    "family": "CMU Serif Upright Italic",
+    "subsets": ["latin"],
+    "weights": [500],
+    "styles": ["italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2009-06-18",
+    "version": "0.7.0",
+    "category": "serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://mirrors.ctan.org/fonts/cm-unicode/doc/OFL.txt",
+      "attribution": "Converted by Andrey V. Panov from TeX fonts"
+    },
+    "source": "https://ctan.org/pkg/cm-unicode",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
+  "cmu-typewriter-text": {
+    "id": "cmu-typewriter-text",
+    "family": "CMU Typewriter Text",
+    "subsets": ["latin"],
+    "weights": [200, 500, 700],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2009-06-18",
+    "version": "0.7.0",
+    "category": "monospace",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://mirrors.ctan.org/fonts/cm-unicode/doc/OFL.txt",
+      "attribution": "Converted by Andrey V. Panov from TeX fonts"
+    },
+    "source": "https://ctan.org/pkg/cm-unicode",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
+  "cmu-typewriter-text-variable-width": {
+    "id": "cmu-typewriter-text-variable-width",
+    "family": "CMU Typewriter Text Variable Width",
+    "subsets": ["latin"],
+    "weights": [500],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2009-06-18",
+    "version": "0.7.0",
+    "category": "serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://mirrors.ctan.org/fonts/cm-unicode/doc/OFL.txt",
+      "attribution": "Converted by Andrey V. Panov from TeX fonts"
+    },
+    "source": "https://ctan.org/pkg/cm-unicode",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
   },
   "coda": {
     "id": "coda",
@@ -12365,6 +12793,27 @@
     "unicodeRange": {
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "cooper": {
+    "id": "cooper",
+    "family": "Cooper*",
+    "subsets": ["latin"],
+    "weights": [400, 500, 600, 700, 800, 900],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2025-05-25",
+    "version": "Version 0.001",
+    "category": "serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/indestructible-type/Cooper/062a60572254535634569ab23b993a5745bab4ac/OFL.txt",
+      "attribution": "Copyright 2024 The Cooper* Project Authors (https://github.com/indestructibletype/Cooper)"
+    },
+    "source": "https://github.com/indestructible-type/Cooper",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
   },
   "cooper-hewitt": {
     "id": "cooper-hewitt",
@@ -13451,6 +13900,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "daubenton": {
+    "id": "daubenton",
+    "family": "Daubenton",
+    "subsets": ["latin"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2017-08-18",
+    "version": "Version 1.000;PS 1.0;hotconv 1.0.88;makeotf.lib2.5.647800",
+    "category": "serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://github.com/velvetyne/Daubenton/blob/71206c4d747b9d37db7b942deff8ed5e54b2f617/LICENSE.txt",
+      "attribution": "Copyright (c) 2012 by Alivier Dolbeau All rights reserved."
+    },
+    "source": "https://github.com/velvetyne/Daubenton",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "david-libre": {
     "id": "david-libre",
     "family": "David Libre",
@@ -13936,6 +14406,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "departure-mono": {
+    "id": "departure-mono",
+    "family": "Departure Mono",
+    "subsets": ["latin"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2025-05-25",
+    "version": "v1.500",
+    "category": "monospace",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/rektdeckard/departure-mono/75152a3f1e6dacdd248a6c397c97dbf27e33eea0/public/assets/LICENSE",
+      "attribution": "Copyright 2022–2024 Helena Zhang"
+    },
+    "source": "https://github.com/rektdeckard/departure-mono",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "devonshire": {
     "id": "devonshire",
     "family": "Devonshire",
@@ -14018,6 +14509,27 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "dindot": {
+    "id": "dindot",
+    "family": "DINDOT",
+    "subsets": ["latin"],
+    "weights": [400, 500, 600, 700],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-11-12",
+    "version": "0.22.0",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://github.com/Snowboard-Software/dindot/blob/main/OFL.txt",
+      "attribution": "GetDot; The DINish Project Authors; original D-DIN by Charles Nix / Monotype for Datto"
+    },
+    "source": "https://github.com/Snowboard-Software/dindot",
+    "type": "other",
+    "npmVersion": "5.3.0",
+    "unicodeRange": {}
   },
   "diphylleia": {
     "id": "diphylleia",
@@ -16529,6 +17041,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "eudoxus-sans": {
+    "id": "eudoxus-sans",
+    "family": "Eudoxus Sans",
+    "subsets": ["latin"],
+    "weights": [200, 300, 400, 500, 700, 800],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2021-01-07",
+    "version": "1",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/stijndevries/Eudoxus-Sans/cd5e8b557f5e32c5bec8a9de4d7d26327e98ab44/LICENSE.md",
+      "attribution": "Copyright 2021 Stijn de Vries & The Plus Jakarta Sans Project Authors (https://github.com/tokotype/PlusJakartaSans)"
+    },
+    "source": "https://github.com/stijndevries/Eudoxus-Sans",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "euphoria-script": {
     "id": "euphoria-script",
     "family": "Euphoria Script",
@@ -17477,6 +18010,34 @@
     "type": "other",
     "npmVersion": "5.3.0",
     "unicodeRange": {}
+  },
+  "firjar": {
+    "id": "firjar",
+    "family": "Firjar",
+    "subsets": ["arabic", "latin", "latin-ext"],
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": {
+      "wdth": {"default": "100", "min": "75", "max": "125", "step": "0.1"},
+      "wght": {"default": "400", "min": "100", "max": "800", "step": "1"}
+    },
+    "lastModified": "2026-11-11",
+    "version": "v1",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://openfontlicense.org",
+      "attribution": "Copyright 2025 The Firjar Project Authors (https://github.com/Mestaratype/Firjar)"
+    },
+    "source": "https://github.com/google/fonts",
+    "type": "google",
+    "npmVersion": "5.3.0",
+    "unicodeRange": {
+      "arabic": "U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC7,U+10EC9-10EEE,U+10EF0-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1",
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+    }
   },
   "fjalla-one": {
     "id": "fjalla-one",
@@ -19279,6 +19840,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "garamontio": {
+    "id": "garamontio",
+    "family": "Garamontio",
+    "subsets": ["latin"],
+    "weights": [400, 450, 500, 600, 700, 800],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-11-27",
+    "version": "v1.337",
+    "category": "serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://codeberg.org/m-casanova/Garamontio/raw/commit/fed1133aa485feb8bfdf48a466735382a84c5200/OFL.txt",
+      "attribution": "\"EB Garamond\": Copyright © 2017 The EB Garamond Project Authors (https://github.com/octaviopardo/EBGaramond12).\n\"Garamond Math\": Copyleft © 2018, 2019 Yuansheng Zhao and Xiangdong Zeng\n\"Garamontio\": Additions and modifications © 2024-2026 Michele Casanova"
+    },
+    "source": "https://codeberg.org/m-casanova/Garamontio",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "gasoek-one": {
     "id": "gasoek-one",
     "family": "Gasoek One",
@@ -19530,6 +20112,27 @@
     "source": "https://github.com/vercel/geist-sans-font/tree/main/packages/next/dist/fonts/geist-sans",
     "type": "other",
     "npmVersion": "5.3.0",
+    "unicodeRange": {}
+  },
+  "geist-serif": {
+    "id": "geist-serif",
+    "family": "Geist Serif",
+    "subsets": ["latin"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-11-06",
+    "version": "v1.9.2",
+    "category": "serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/vercel/geist-font/ef2597cfc42f4797676df105517ccc0a1cfa6569/LICENSE.txt",
+      "attribution": "Copyright 2026 The Geist Project Authors (https://github.com/vercel/geist-font)"
+    },
+    "source": "https://github.com/vercel/geist-font",
+    "type": "other",
+    "npmVersion": "5.2.0",
     "unicodeRange": {}
   },
   "gelasio": {
@@ -20351,6 +20954,48 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "goeist": {
+    "id": "goeist",
+    "family": "Goeist",
+    "subsets": ["latin"],
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-11-15",
+    "version": "v0.1.0",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/shadcn-labs/goeist-font/1f37550b36452df06a1cdbf210f5a6a2737e4b5a/OFL.txt",
+      "attribution": "Copyright 2026 Aniket Pawar (Goeist modifications and rounded outlines); Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font)"
+    },
+    "source": "https://github.com/shadcn-labs/goeist-font",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
+  "goeist-mono": {
+    "id": "goeist-mono",
+    "family": "Goeist Mono",
+    "subsets": ["latin"],
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-11-15",
+    "version": "v0.1.0",
+    "category": "monospace",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/shadcn-labs/goeist-font/1f37550b36452df06a1cdbf210f5a6a2737e4b5a/OFL.txt",
+      "attribution": "Copyright 2026 Aniket Pawar (Goeist Mono modifications and rounded outlines); Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font.git)"
+    },
+    "source": "https://github.com/shadcn-labs/goeist-font",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "goldman": {
     "id": "goldman",
     "family": "Goldman",
@@ -20408,6 +21053,7 @@
     "id": "google-sans",
     "family": "Google Sans",
     "subsets": [
+      "arabic",
       "armenian",
       "bengali",
       "canadian-aboriginal",
@@ -20421,6 +21067,7 @@
       "gujarati",
       "gurmukhi",
       "hebrew",
+      "kannada",
       "khmer",
       "lao",
       "latin",
@@ -20443,18 +21090,19 @@
       "wght": {"default": "400", "min": "400", "max": "700", "step": "1"},
       "GRAD": {"default": "0", "min": "-50", "max": "200", "step": "1"}
     },
-    "lastModified": "2026-10-01",
-    "version": "v71",
+    "lastModified": "2026-10-29",
+    "version": "v76",
     "category": "sans-serif",
     "license": {
       "type": "OFL-1.1",
       "url": "https://openfontlicense.org",
-      "attribution": "Copyright 2017 Google, Inc. All Rights Reserved. GoogleSans-Italic[GRAD,opsz,wght].ttf: Copyright 2017 Google, Inc. All Rights Reserved."
+      "attribution": "Copyright 2025 The Google Sans Project Authors (github.com/googlefonts/googlesans) GoogleSans-Italic[GRAD,opsz,wght].ttf: Copyright 2025 The Google Sans Project Authors (github.com/googlefonts/googlesans)"
     },
     "source": "https://github.com/google/fonts",
     "type": "google",
     "npmVersion": "5.3.2",
     "unicodeRange": {
+      "arabic": "U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC7,U+10EC9-10EEE,U+10EF0-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1",
       "armenian": "U+0308,U+0530-058F,U+2010,U+2024,U+25CC,U+FB13-FB17",
       "bengali": "U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0,U+1CD2,U+1CD5-1CD6,U+1CD8,U+1CE1,U+1CEA,U+1CED,U+1CF2,U+1CF5-1CF7,U+200C-200D,U+20B9,U+25CC,U+A8F1,U+11DF0-11DF1",
       "canadian-aboriginal": "U+02C7,U+02D8-02D9,U+02DB,U+0307,U+1400-167F,U+18B0-18F5,U+25CC,U+11AB0-11ABF",
@@ -20468,6 +21116,7 @@
       "gujarati": "U+0951-0952,U+0964-0965,U+0A80-0AFF,U+200C-200D,U+20B9,U+25CC,U+A830-A839",
       "gurmukhi": "U+0951-0952,U+0964-0965,U+0A01-0A76,U+200C-200D,U+20B9,U+25CC,U+262C,U+A830-A839",
       "hebrew": "U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F",
+      "kannada": "U+0951-0952,U+0964-0965,U+0B83,U+0C80-0CF3,U+1CD0,U+1CD2-1CD3,U+1CDA,U+1CF2,U+1CF4,U+200C-200D,U+20B9,U+25CC,U+A830-A835",
       "khmer": "U+1780-17FF,U+19E0-19FF,U+200C-200D,U+25CC",
       "lao": "U+0E81-0EDF,U+200C-200D,U+25CC",
       "malayalam": "U+0307,U+0323,U+0951-0952,U+0964-0965,U+0B83,U+0D00-0D7F,U+1CDA,U+1CF2,U+200C-200D,U+20B9,U+25CC,U+A830-A832",
@@ -20556,8 +21205,8 @@
       "wght": {"default": "400", "min": "1", "max": "1000", "step": "1"},
       "ROND": {"default": "0", "min": "0", "max": "100", "step": "1"}
     },
-    "lastModified": "2026-10-20",
-    "version": "v26",
+    "lastModified": "2026-12-02",
+    "version": "v28",
     "category": "sans-serif",
     "license": {
       "type": "OFL-1.1",
@@ -20566,7 +21215,7 @@
     },
     "source": "https://github.com/google/fonts",
     "type": "google",
-    "npmVersion": "5.3.2",
+    "npmVersion": "5.3.3",
     "unicodeRange": {
       "canadian-aboriginal": "U+02C7,U+02D8-02D9,U+02DB,U+0307,U+1400-167F,U+18B0-18F5,U+25CC,U+11AB0-11ABF",
       "cherokee": "U+0300-0302,U+0304,U+030B-030C,U+0323-0324,U+0330-0331,U+13A0-13FF,U+AB70-ABBF",
@@ -21415,6 +22064,29 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "grotesk": {
+    "id": "grotesk",
+    "family": "Grotesk",
+    "subsets": ["latin"],
+    "weights": [120, 310, 500, 600],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": {
+      "wght": {"default": "120", "min": "120", "max": "600", "step": "1"}
+    },
+    "lastModified": "2023-01-13",
+    "version": "Version 3.000;Glyphs 3.1.2 (3150)",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://gitlab.com/velvetyne/grotesk/-/blob/ac79fbc0f818fba94b61fb7f302e44ebc7a107bf/LICENSE.txt",
+      "attribution": "Copyright © 2010-2023 by Frank Adebiaye. Certains droits réservés"
+    },
+    "source": "https://gitlab.com/velvetyne/grotesk",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "gruppo": {
     "id": "gruppo",
     "family": "Gruppo",
@@ -21571,6 +22243,27 @@
       "[119]": "U+20-22,U+27-2a,U+2c-38,U+3a-3b,U+3f,U+41-47,U+4a-4c,U+4f-5d,U+61-7b,U+7d,U+a1,U+ab,U+ae,U+b7,U+bb,U+bf,U+2013-2014,U+201c-201d,U+2122,U+ac00,U+ace0,U+ae30,U+b2e4,U+b85c,U+b9ac,U+c0ac,U+c2a4,U+c2dc,U+c774,U+c778,U+c9c0,U+d558",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "gulax": {
+    "id": "gulax",
+    "family": "Gulax",
+    "subsets": ["latin"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2021-03-29",
+    "version": "Version 1.001;hotconv 1.0.109;makeotfexe 2.5.65596",
+    "category": "display",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://gitlab.com/velvetyne/Gulax/-/blob/25ad92e48c142ad0f50c70f4fbaed3a44d93e37a/LICENSE.txt",
+      "attribution": "Copyright Morgan Gilbert"
+    },
+    "source": "https://gitlab.com/velvetyne/Gulax",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
   },
   "gulzar": {
     "id": "gulzar",
@@ -22445,6 +23138,27 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "heuristica": {
+    "id": "heuristica",
+    "family": "Heuristica",
+    "subsets": ["latin"],
+    "weights": [400, 700],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2024-01-30",
+    "version": "1.093",
+    "category": "serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://mirrors.ctan.org/fonts/heuristica/doc/OFL.txt",
+      "attribution": "Copyright (c) 1989, 1991 Adobe Systems Incorporated.  All Rights Reserved. Utopia is either a registered trademark or trademark of Adobe Systems Incorporated in the United States and/or other countries. Used under license. The Utopia fonts are freely available; see http://tug.org/fonts/utopia.\n\nCopyright (c) 2008-2012 Andrey V. Panov (panov@canopus.iacp.dvo.ru).\n"
+    },
+    "source": "https://ctan.org/pkg/heuristica",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
   },
   "hi-melody": {
     "id": "hi-melody",
@@ -23449,13 +24163,20 @@
   "ibm-plex-mono": {
     "id": "ibm-plex-mono",
     "family": "IBM Plex Mono",
-    "subsets": ["cyrillic", "cyrillic-ext", "latin", "latin-ext", "vietnamese"],
+    "subsets": [
+      "cyrillic",
+      "cyrillic-ext",
+      "latin",
+      "latin-ext",
+      "symbols2",
+      "vietnamese"
+    ],
     "weights": [100, 200, 300, 400, 500, 600, 700],
     "styles": ["italic", "normal"],
     "defSubset": "latin",
     "variable": false,
-    "lastModified": "2025-09-16",
-    "version": "v20",
+    "lastModified": "2026-11-11",
+    "version": "v23",
     "category": "monospace",
     "license": {
       "type": "OFL-1.1",
@@ -23468,8 +24189,9 @@
     "unicodeRange": {
       "cyrillic-ext": "U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F",
       "cyrillic": "U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116",
+      "symbols2": "U+2000-2001,U+2004-2008,U+200A,U+23B8-23BD,U+2500-259F",
       "vietnamese": "U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB",
-      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
@@ -24256,6 +24978,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "imago-mundi-mei": {
+    "id": "imago-mundi-mei",
+    "family": "Imago Mundi Mei",
+    "subsets": ["latin"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2020-03-06",
+    "version": "Version 1.000;hotconv 1.0.109;makeotfexe 2.5.65596",
+    "category": "display",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://gitlab.com/velvetyne/imago-mundi-mei/-/blob/bde2ee5bc138f2dc31662c373e25595e98f18a2d/LICENSE.txt",
+      "attribution": "SIL"
+    },
+    "source": "https://gitlab.com/velvetyne/imago-mundi-mei",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "imbue": {
     "id": "imbue",
     "family": "Imbue",
@@ -24745,6 +25488,27 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "interlope": {
+    "id": "interlope",
+    "family": "Interlope",
+    "subsets": ["latin"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2025-10-01",
+    "version": "Version 1.000;FEAKit 1.0",
+    "category": "handwriting",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://gitlab.com/velvetyne/interlope/-/blob/1b7c0ef818ae62620c749de80ac35a05b04ba9bc/LICENSE.txt",
+      "attribution": "Copyright (c) 2025, Gabriel Dubourg (www.gabriel.dubourg.fr|gje.dubourg@gmail.com),"
+    },
+    "source": "https://gitlab.com/velvetyne/interlope",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
   },
   "iosevka": {
     "id": "iosevka",
@@ -26056,6 +26820,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "juliamono": {
+    "id": "juliamono",
+    "family": "JuliaMono",
+    "subsets": ["latin"],
+    "weights": [300, 400, 500, 600, 700, 800, 900],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-07-18",
+    "version": "v0.63.2",
+    "category": "monospace",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/cormullion/juliamono/0dfc749503778730d6af79183a17fcde668ae626/LICENSE",
+      "attribution": "Copyright 2020 - 2026 The JuliaMono Project Authors (https://github.com/cormullion/juliamono)"
+    },
+    "source": "https://github.com/cormullion/juliamono",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "julius-sans-one": {
     "id": "julius-sans-one",
     "family": "Julius Sans One",
@@ -27289,6 +28074,121 @@
     "npmVersion": "5.3.0",
     "unicodeRange": {}
   },
+  "katagami-mono": {
+    "id": "katagami-mono",
+    "family": "Katagami Mono",
+    "subsets": ["full"],
+    "weights": [100, 200, 300, 400, 500, 600, 700],
+    "styles": ["normal", "italic"],
+    "defSubset": "full",
+    "variable": {
+      "wght": {"min": "100", "max": "700", "default": "400", "step": "1"}
+    },
+    "lastModified": "2026-11-29",
+    "version": "v1.9.1",
+    "category": "monospace",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/Kevin-Liu-01/Katagami/6a009ed9468391012316d78b5135a06f0140d938/OFL.txt",
+      "attribution": "Copyright 2026 The Katagami Project Authors (https://github.com/Kevin-Liu-01/Katagami); derived from Inter by Rasmus Andersson"
+    },
+    "source": "https://github.com/Kevin-Liu-01/Katagami",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
+  "katagami-round": {
+    "id": "katagami-round",
+    "family": "Katagami Round",
+    "subsets": ["full"],
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "styles": ["normal", "italic"],
+    "defSubset": "full",
+    "variable": {
+      "wght": {"min": "100", "max": "900", "default": "400", "step": "1"}
+    },
+    "lastModified": "2026-11-29",
+    "version": "v1.9.1",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/Kevin-Liu-01/Katagami/6a009ed9468391012316d78b5135a06f0140d938/OFL.txt",
+      "attribution": "Copyright 2026 The Katagami Project Authors (https://github.com/Kevin-Liu-01/Katagami); derived from Inter by Rasmus Andersson; scripts beyond Latin, Greek and Cyrillic from Noto (The Noto Project Authors)"
+    },
+    "source": "https://github.com/Kevin-Liu-01/Katagami",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
+  "katagami-sans": {
+    "id": "katagami-sans",
+    "family": "Katagami Sans",
+    "subsets": ["full"],
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "styles": ["normal", "italic"],
+    "defSubset": "full",
+    "variable": {
+      "wght": {"min": "100", "max": "900", "default": "400", "step": "1"}
+    },
+    "lastModified": "2026-11-29",
+    "version": "v1.9.1",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/Kevin-Liu-01/Katagami/6a009ed9468391012316d78b5135a06f0140d938/OFL.txt",
+      "attribution": "Copyright 2026 The Katagami Project Authors (https://github.com/Kevin-Liu-01/Katagami); derived from Inter by Rasmus Andersson; scripts beyond Latin, Greek and Cyrillic from Noto (The Noto Project Authors)"
+    },
+    "source": "https://github.com/Kevin-Liu-01/Katagami",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
+  "katagami-serif": {
+    "id": "katagami-serif",
+    "family": "Katagami Serif",
+    "subsets": ["full"],
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "styles": ["normal", "italic"],
+    "defSubset": "full",
+    "variable": {
+      "wght": {"min": "100", "max": "900", "default": "400", "step": "1"}
+    },
+    "lastModified": "2026-11-29",
+    "version": "v1.9.1",
+    "category": "serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/Kevin-Liu-01/Katagami/6a009ed9468391012316d78b5135a06f0140d938/OFL.txt",
+      "attribution": "Copyright 2026 The Katagami Project Authors (https://github.com/Kevin-Liu-01/Katagami); derived from Inter by Rasmus Andersson; scripts beyond Latin, Greek and Cyrillic from Noto (The Noto Project Authors)"
+    },
+    "source": "https://github.com/Kevin-Liu-01/Katagami",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
+  "katagami-text": {
+    "id": "katagami-text",
+    "family": "Katagami Text",
+    "subsets": ["full"],
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "styles": ["normal", "italic"],
+    "defSubset": "full",
+    "variable": {
+      "wght": {"min": "100", "max": "900", "default": "400", "step": "1"}
+    },
+    "lastModified": "2026-11-29",
+    "version": "v1.9.1",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/Kevin-Liu-01/Katagami/6a009ed9468391012316d78b5135a06f0140d938/OFL.txt",
+      "attribution": "Copyright 2026 The Katagami Project Authors (https://github.com/Kevin-Liu-01/Katagami); derived from Inter by Rasmus Andersson; scripts beyond Latin, Greek and Cyrillic from Noto (The Noto Project Authors)"
+    },
+    "source": "https://github.com/Kevin-Liu-01/Katagami",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "katibeh": {
     "id": "katibeh",
     "family": "Katibeh",
@@ -28119,10 +29019,12 @@
     "styles": ["normal"],
     "defSubset": "latin",
     "variable": {
-      "wght": {"default": "400", "min": "400", "max": "700", "step": "1"}
+      "wdth": {"default": "100", "min": "75", "max": "125", "step": "0.1"},
+      "wght": {"default": "400", "min": "400", "max": "700", "step": "1"},
+      "ROND": {"default": "0", "min": "0", "max": "100", "step": "1"}
     },
-    "lastModified": "2025-09-10",
-    "version": "v4",
+    "lastModified": "2026-10-27",
+    "version": "v5",
     "category": "monospace",
     "license": {
       "type": "OFL-1.1",
@@ -28133,7 +29035,7 @@
     "type": "google",
     "npmVersion": "5.3.0",
     "unicodeRange": {
-      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
@@ -28570,6 +29472,27 @@
       "khmer": "U+1780-17FF,U+19E0-19FF,U+200C-200D,U+25CC",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "krama-brahmi": {
+    "id": "krama-brahmi",
+    "family": "Krama Brahmi",
+    "subsets": ["brahmi"],
+    "weights": [300, 400, 700],
+    "styles": ["normal"],
+    "defSubset": "brahmi",
+    "variable": false,
+    "lastModified": "2026-12-05",
+    "version": "1.0.0",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/vrtrhn/kramabrahmi-font/main/OFL.txt",
+      "attribution": "Copyright 2026 The Krama Brahmi Project Authors"
+    },
+    "source": "https://github.com/vrtrhn/kramabrahmi-font",
+    "type": "other",
+    "npmVersion": "1.0.0",
+    "unicodeRange": {"brahmi": "U+11000-1107F,U+0020,U+00A0,U+200C-200D,U+25CC"}
   },
   "kranky": {
     "id": "kranky",
@@ -29053,6 +29976,27 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "landui-pro": {
+    "id": "landui-pro",
+    "family": "LandUI Pro",
+    "subsets": ["latin"],
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-11-15",
+    "version": "Version 1.000",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/multiporttm/landui-pro-repo/6a29e65f5c1aaa5569fc22b4dc72593a72e970c0/OFL.txt",
+      "attribution": "Copyright 2026 Multiport MLTM (LandUI Pro). Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)"
+    },
+    "source": "https://github.com/multiporttm/landui-pro-repo",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
   },
   "langar": {
     "id": "langar",
@@ -30117,6 +31061,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "libron": {
+    "id": "libron",
+    "family": "Libron",
+    "subsets": ["latin"],
+    "weights": [400, 700],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-12-05",
+    "version": "v0.33",
+    "category": "serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/nicoverbruggen/libron/840ea9f6e8bcfeb4bf945b8b190cb88df68d6f21/LICENSE",
+      "attribution": "Newsreader (c) 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader)\nReaderly (c) 2026 Nico Verbruggen (https://github.com/nicoverbruggen/readerly)\nLibron (c) 2026 Nico Verbruggen (https://github.com/nicoverbruggen/libron)\nwith Reserved Font Name Libron.\n\nLibron is a modified version of Readerly with reduced serifs."
+    },
+    "source": "https://github.com/nicoverbruggen/libron",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "licorice": {
     "id": "licorice",
     "family": "Licorice",
@@ -30448,6 +31413,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "lineal": {
+    "id": "lineal",
+    "family": "Lineal",
+    "subsets": ["latin"],
+    "weights": [200, 300, 400, 600, 700, 800, 900],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2023-12-15",
+    "version": "Version 2.000;Glyphs 3.2 (3227)",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://gitlab.com/velvetyne/lineal/-/blob/8dfea6601fdb5022ec38fc6d83de3cc44cb1bffa/LICENSE.txt",
+      "attribution": "© Frank Adebiaye, 2010 - 2023\nLicence OFL 1.1"
+    },
+    "source": "https://gitlab.com/velvetyne/lineal",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "linefont": {
     "id": "linefont",
     "family": "Linefont",
@@ -30459,8 +31445,8 @@
       "wdth": {"default": "100", "min": "25", "max": "200", "step": "0.1"},
       "wght": {"default": "400", "min": "4", "max": "1000", "step": "1"}
     },
-    "lastModified": "2026-10-01",
-    "version": "v11",
+    "lastModified": "2026-10-27",
+    "version": "v12",
     "category": "display",
     "license": {
       "type": "OFL-1.1",
@@ -33157,13 +34143,13 @@
     "variable": {
       "wght": {"default": "400", "min": "200", "max": "800", "step": "1"}
     },
-    "lastModified": "2025-09-05",
-    "version": "v20",
+    "lastModified": "2026-10-27",
+    "version": "v23",
     "category": "sans-serif",
     "license": {
       "type": "OFL-1.1",
       "url": "https://openfontlicense.org",
-      "attribution": "Copyright 2019 The Manrope Project Authors (https://github.com/sharanda/manrope)"
+      "attribution": "Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)"
     },
     "source": "https://github.com/google/fonts",
     "type": "google",
@@ -33173,7 +34159,7 @@
       "cyrillic": "U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116",
       "greek": "U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF",
       "vietnamese": "U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB",
-      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
@@ -33372,6 +34358,27 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "margazhi": {
+    "id": "margazhi",
+    "family": "Margazhi",
+    "subsets": ["latin"],
+    "weights": [400, 700],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-11-30",
+    "version": "v2.000",
+    "category": "display",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/aalok-thakkar/margazhi/bcdd65edbc5c881cd238c8d32b875abbcbd5ee2f/OFL.txt",
+      "attribution": "Copyright 2026 Aalok Thakkar"
+    },
+    "source": "https://github.com/aalok-thakkar/margazhi",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
   },
   "marhey": {
     "id": "marhey",
@@ -33802,8 +34809,8 @@
     "styles": ["normal"],
     "defSubset": "latin",
     "variable": false,
-    "lastModified": "2026-10-21",
-    "version": "v107",
+    "lastModified": "2026-12-03",
+    "version": "v116",
     "category": "monospace",
     "license": {
       "type": "OFL-1.1",
@@ -33812,7 +34819,7 @@
     },
     "source": "https://github.com/google/fonts",
     "type": "google",
-    "npmVersion": "5.3.9",
+    "npmVersion": "5.3.10",
     "unicodeRange": {
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
@@ -33830,8 +34837,8 @@
       "GRAD": {"min": "-25", "max": "200", "default": "0", "step": "1"},
       "opsz": {"default": "48", "min": "30", "max": "48", "step": "0.1"}
     },
-    "lastModified": "2026-10-21",
-    "version": "v380",
+    "lastModified": "2026-12-03",
+    "version": "v389",
     "category": "icons",
     "license": {
       "type": "OFL-1.1",
@@ -33840,7 +34847,7 @@
     },
     "source": "https://github.com/google/fonts",
     "type": "google",
-    "npmVersion": "5.3.9",
+    "npmVersion": "5.3.10",
     "unicodeRange": {
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
@@ -33858,8 +34865,8 @@
       "GRAD": {"min": "-25", "max": "200", "default": "0", "step": "1"},
       "opsz": {"default": "48", "min": "30", "max": "48", "step": "0.1"}
     },
-    "lastModified": "2026-10-21",
-    "version": "v381",
+    "lastModified": "2026-12-03",
+    "version": "v390",
     "category": "icons",
     "license": {
       "type": "OFL-1.1",
@@ -33868,7 +34875,7 @@
     },
     "source": "https://github.com/google/fonts",
     "type": "google",
-    "npmVersion": "5.3.9",
+    "npmVersion": "5.3.10",
     "unicodeRange": {
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
@@ -33886,8 +34893,8 @@
       "GRAD": {"min": "-25", "max": "200", "default": "0", "step": "1"},
       "opsz": {"default": "48", "min": "30", "max": "48", "step": "0.1"}
     },
-    "lastModified": "2026-10-21",
-    "version": "v377",
+    "lastModified": "2026-12-03",
+    "version": "v386",
     "category": "icons",
     "license": {
       "type": "OFL-1.1",
@@ -33896,7 +34903,7 @@
     },
     "source": "https://github.com/google/fonts",
     "type": "google",
-    "npmVersion": "5.3.9",
+    "npmVersion": "5.3.10",
     "unicodeRange": {
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
@@ -34284,6 +35291,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "mess": {
+    "id": "mess",
+    "family": "Mess",
+    "subsets": ["latin"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2020-09-29",
+    "version": "Version 0.000;PS 0.0;hotconv 16.6.54;makeotf.lib2.5.65590 DEVELOPMENT",
+    "category": "display",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://gitlab.com/velvetyne/Mess/-/blob/c0ec947a54d664c2b08bd5e9a7b7baf877a73423/licence.txt",
+      "attribution": "Tezzo Suzuki"
+    },
+    "source": "https://gitlab.com/velvetyne/Mess",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "metal": {
     "id": "metal",
     "family": "Metal",
@@ -34597,6 +35625,27 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "minipax": {
+    "id": "minipax",
+    "family": "Minipax",
+    "subsets": ["latin"],
+    "weights": [400, 500, 600, 700],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2024-08-27",
+    "version": "Version 1.000;hotconv 1.0.109;makeotfexe 2.5.65596",
+    "category": "serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://github.com/ronotypo/Minipax/blob/5d03c3b8171e760b21e399ae24af64f0d937f4ec/LICENSE.txt",
+      "attribution": "Copyright © 2019 by Raphaël Ronot. All rights reserved."
+    },
+    "source": "https://github.com/ronotypo/Minipax",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
   },
   "miniver": {
     "id": "miniver",
@@ -35560,6 +36609,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "monocraft": {
+    "id": "monocraft",
+    "family": "Monocraft",
+    "subsets": ["latin"],
+    "weights": [200, 300, 400, 600, 700, 900],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2025-12-06",
+    "version": "v4.2.1",
+    "category": "monospace",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/IdreesInc/Monocraft/04d8a6f3c0fcddf9ab0ec6c21aefcf6302392464/LICENSE",
+      "attribution": "Idrees Hassan, https://github.com/IdreesInc/Monocraft"
+    },
+    "source": "https://github.com/IdreesInc/Monocraft",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "monofett": {
     "id": "monofett",
     "family": "Monofett",
@@ -35703,6 +36773,27 @@
       "attribution": "Matthias Tellen matthias.tellen@googlemail.com"
     },
     "source": "https://github.com/madmalik/mononoki",
+    "type": "other",
+    "npmVersion": "5.3.0",
+    "unicodeRange": {}
+  },
+  "monostain": {
+    "id": "monostain",
+    "family": "Monostain",
+    "subsets": ["latin"],
+    "weights": [400, 700],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-11-07",
+    "version": "v1.000",
+    "category": "monospace",
+    "license": {
+      "type": "CC0-1.0",
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "attribution": "Planet Renox"
+    },
+    "source": "https://github.com/PlanetRenox/MonostainFont",
     "type": "other",
     "npmVersion": "5.3.0",
     "unicodeRange": {}
@@ -36134,6 +37225,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "mourier": {
+    "id": "mourier",
+    "family": "Mourier",
+    "subsets": ["latin"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2020-11-05",
+    "version": "Version 2.000;hotconv 1.0.109;makeotfexe 2.5.65596",
+    "category": "display",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://gitlab.com/velvetyne/mourier/-/blob/02c6e2d3aa23b3b8b625f50b7a912baa02e055f5/LICENSE.txt",
+      "attribution": "Created by Eric Mourier in 1973. Digitalized in Nov. 2011 by Sebastien Hayez. Contributed by Alexander Kondratenko and Ariel Martín Pérez in 2020."
+    },
+    "source": "https://gitlab.com/velvetyne/mourier",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "mouse-memoirs": {
     "id": "mouse-memoirs",
     "family": "Mouse Memoirs",
@@ -36486,6 +37598,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "multa-pecunia": {
+    "id": "multa-pecunia",
+    "family": "Multa Pecunia",
+    "subsets": ["latin"],
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900, 950],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2025-12-28",
+    "version": "Version 1.545",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://codeberg.org/m-casanova/MultaPecunia/raw/commit/de32d30be1a986ca00a4d0741ddcd19b0faa0fd1/OFL.txt",
+      "attribution": "Titillium/Titillium Pro: Copyright (c) 2009-2024 Accademia di Belle Arti di Urbino, others and Chialab. All rights reserved.\n\nTitillium Pro Display: Copyright (c) 2024 PagoPA, Alessio D'Ellena. All rights reserved.\n\nMulta Pecunia: Additions and modifications copyright (c) 2024-2025 Michele Casanova."
+    },
+    "source": "https://codeberg.org/m-casanova/MultaPecunia",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "murecho": {
     "id": "murecho",
     "family": "Murecho",
@@ -36778,20 +37911,20 @@
     "styles": ["normal"],
     "defSubset": "latin",
     "variable": false,
-    "lastModified": "2025-05-30",
-    "version": "v2",
+    "lastModified": "2026-10-27",
+    "version": "v3",
     "category": "serif",
     "license": {
       "type": "OFL-1.1",
       "url": "https://openfontlicense.org",
-      "attribution": "Copyright (c) 2002-2022, SIL International (http://www.sil.org/),\nwith Reserved Font Names \"Namdhinggo\" and \"SIL\". Namdhinggo-Medium.ttf: Copyright (c) 2002-2022, SIL International (http://www.sil.org/),\nwith Reserved Font Names \"Namdhinggo\" and \"SIL\". Namdhinggo-SemiBold.ttf: Copyright (c) 2002-2022, SIL International (http://www.sil.org/),\nwith Reserved Font Names \"Namdhinggo\" and \"SIL\". Namdhinggo-Bold.ttf: Copyright (c) 2002-2022, SIL International (http://www.sil.org/),\nwith Reserved Font Names \"Namdhinggo\" and \"SIL\". Namdhinggo-ExtraBold.ttf: Copyright (c) 2002-2022, SIL International (http://www.sil.org/),\nwith Reserved Font Names \"Namdhinggo\" and \"SIL\"."
+      "attribution": "Copyright (c) 2002-2026, SIL Global (https://www.sil.org/) Namdhinggo-Medium.ttf: Copyright (c) 2002-2026, SIL Global (https://www.sil.org/) Namdhinggo-SemiBold.ttf: Copyright (c) 2002-2026, SIL Global (https://www.sil.org/) Namdhinggo-Bold.ttf: Copyright (c) 2002-2026, SIL Global (https://www.sil.org/) Namdhinggo-ExtraBold.ttf: Copyright (c) 2002-2026, SIL Global (https://www.sil.org/)"
     },
     "source": "https://github.com/google/fonts",
     "type": "google",
     "npmVersion": "5.3.0",
     "unicodeRange": {
       "limbu": "U+0964-0965,U+1900-194F,U+200C-200D,U+25CC",
-      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
@@ -38095,8 +39228,8 @@
     "styles": ["normal"],
     "defSubset": "emoji",
     "variable": false,
-    "lastModified": "2026-09-16",
-    "version": "v47",
+    "lastModified": "2026-10-29",
+    "version": "v50",
     "category": "sans-serif",
     "license": {
       "type": "OFL-1.1",
@@ -38213,8 +39346,8 @@
     "styles": ["normal"],
     "defSubset": "latin",
     "variable": false,
-    "lastModified": "2025-09-05",
-    "version": "v21",
+    "lastModified": "2026-10-28",
+    "version": "v22",
     "category": "sans-serif",
     "license": {
       "type": "OFL-1.1",
@@ -38225,8 +39358,8 @@
     "type": "google",
     "npmVersion": "5.3.0",
     "unicodeRange": {
-      "music": "U+25CC,U+2669-266F,U+1D000-1D0F5,U+1D100-1D126,U+1D129-1D1EA,U+1D200-1D245",
-      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "music": "U+25CC,U+2669-266F,U+1D000-1D0F5,U+1D100-1D245",
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
@@ -39076,8 +40209,8 @@
       "wdth": {"default": "100", "min": "62.5", "max": "100", "step": "0.1"},
       "wght": {"default": "400", "min": "100", "max": "900", "step": "1"}
     },
-    "lastModified": "2025-09-05",
-    "version": "v30",
+    "lastModified": "2026-10-27",
+    "version": "v33",
     "category": "sans-serif",
     "license": {
       "type": "OFL-1.1",
@@ -39088,8 +40221,8 @@
     "type": "google",
     "npmVersion": "5.3.0",
     "unicodeRange": {
-      "devanagari": "U+0900-097F,U+1CD0-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B09",
-      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "devanagari": "U+0900-097F,U+1CD0-1CF4,U+1CF7-1CF9,U+200C-200D,U+20A8,U+20B9,U+20F0,U+25CC,U+A830-A839,U+A8E0-A8FF,U+11B00-11B0A",
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
@@ -39281,8 +40414,8 @@
       "wdth": {"default": "100", "min": "62.5", "max": "100", "step": "0.1"},
       "wght": {"default": "400", "min": "100", "max": "900", "step": "1"}
     },
-    "lastModified": "2025-09-05",
-    "version": "v48",
+    "lastModified": "2026-10-27",
+    "version": "v49",
     "category": "sans-serif",
     "license": {
       "type": "OFL-1.1",
@@ -39296,9 +40429,9 @@
       "cyrillic-ext": "U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F",
       "georgian": "U+0589,U+10A0-10FF,U+1C90-1CBA,U+1CBD-1CBF,U+205A,U+2D00-2D2F,U+2E31",
       "greek-ext": "U+1F00-1FFF",
-      "math": "U+0302-0303,U+0305,U+0307-0308,U+0310,U+0312,U+0315,U+031A,U+0326-0327,U+032C,U+032F-0330,U+0332-0333,U+0338,U+033A,U+0346,U+034D,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+03D1,U+03D5-03D6,U+03F0-03F1,U+03F4-03F5,U+2016-2017,U+2034-2038,U+203C,U+2040,U+2043,U+2047,U+2050,U+2057,U+205F,U+2070-2071,U+2074-208E,U+2090-209C,U+20D0-20DC,U+20E1,U+20E5-20EF,U+2100-2112,U+2114-2115,U+2117-2121,U+2123-214F,U+2190,U+2192,U+2194-21AE,U+21B0-21E5,U+21F1-21F2,U+21F4-2211,U+2213-2214,U+2216-22FF,U+2308-230B,U+2310,U+2319,U+231C-2321,U+2336-237A,U+237C,U+2395,U+239B-23B7,U+23D0,U+23DC-23E1,U+2474-2475,U+25AF,U+25B3,U+25B7,U+25BD,U+25C1,U+25CA,U+25CC,U+25FB,U+266D-266F,U+27C0-27FF,U+2900-2AFF,U+2B0E-2B11,U+2B30-2B4C,U+2BFE,U+3030,U+FF5B,U+FF5D,U+1D400-1D7FF,U+1EE00-1EEFF",
-      "symbols": "U+0001-000C,U+000E-001F,U+007F-009F,U+20DD-20E0,U+20E2-20E4,U+2150-218F,U+2190,U+2192,U+2194-2199,U+21AF,U+21E6-21F0,U+21F3,U+2218-2219,U+2299,U+22C4-22C6,U+2300-243F,U+2440-244A,U+2460-24FF,U+25A0-27BF,U+2800-28FF,U+2921-2922,U+2981,U+29BF,U+29EB,U+2B00-2BFF,U+4DC0-4DFF,U+FFF9-FFFB,U+10140-1018E,U+10190-1019C,U+101A0,U+101D0-101FD,U+102E0-102FB,U+10E60-10E7E,U+1D2C0-1D2D3,U+1D2E0-1D37F,U+1F000-1F0FF,U+1F100-1F1AD,U+1F1E6-1F1FF,U+1F30D-1F30F,U+1F315,U+1F31C,U+1F31E,U+1F320-1F32C,U+1F336,U+1F378,U+1F37D,U+1F382,U+1F393-1F39F,U+1F3A7-1F3A8,U+1F3AC-1F3AF,U+1F3C2,U+1F3C4-1F3C6,U+1F3CA-1F3CE,U+1F3D4-1F3E0,U+1F3ED,U+1F3F1-1F3F3,U+1F3F5-1F3F7,U+1F408,U+1F415,U+1F41F,U+1F426,U+1F43F,U+1F441-1F442,U+1F444,U+1F446-1F449,U+1F44C-1F44E,U+1F453,U+1F46A,U+1F47D,U+1F4A3,U+1F4B0,U+1F4B3,U+1F4B9,U+1F4BB,U+1F4BF,U+1F4C8-1F4CB,U+1F4D6,U+1F4DA,U+1F4DF,U+1F4E3-1F4E6,U+1F4EA-1F4ED,U+1F4F7,U+1F4F9-1F4FB,U+1F4FD-1F4FE,U+1F503,U+1F507-1F50B,U+1F50D,U+1F512-1F513,U+1F53E-1F54A,U+1F54F-1F5FA,U+1F610,U+1F650-1F67F,U+1F687,U+1F68D,U+1F691,U+1F694,U+1F698,U+1F6AD,U+1F6B2,U+1F6B9-1F6BA,U+1F6BC,U+1F6C6-1F6CF,U+1F6D3-1F6D7,U+1F6E0-1F6EA,U+1F6F0-1F6F3,U+1F6F7-1F6FC,U+1F700-1F7FF,U+1F800-1F80B,U+1F810-1F847,U+1F850-1F859,U+1F860-1F887,U+1F890-1F8AD,U+1F8B0-1F8BB,U+1F8C0-1F8C1,U+1F900-1F90B,U+1F93B,U+1F946,U+1F984,U+1F996,U+1F9E9,U+1FA00-1FA6F,U+1FA70-1FA7C,U+1FA80-1FA89,U+1FA8F-1FAC6,U+1FACE-1FADC,U+1FADF-1FAE9,U+1FAF0-1FAF8,U+1FB00-1FBFF",
-      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "math": "U+0302-0303,U+0305,U+0307-0308,U+0310,U+0312,U+0315,U+031A,U+0326-0327,U+032C,U+032F-0330,U+0332-0333,U+0338,U+033A,U+0346,U+034D,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+03D1,U+03D5-03D6,U+03F0-03F1,U+03F4-03F5,U+2016-2017,U+2034-2038,U+203C,U+2040,U+2043,U+2047,U+2050,U+2057,U+205F,U+2070-2071,U+2074-209F,U+20D0-20DC,U+20E1,U+20E5-20EF,U+2100-2112,U+2114-2115,U+2117-2121,U+2123-214F,U+2190,U+2192,U+2194-21AE,U+21B0-21E5,U+21F1-21F2,U+21F4-2211,U+2213-2214,U+2216-22FF,U+2308-230B,U+2310,U+2319,U+231C-2321,U+2336-237A,U+237C,U+2395,U+239B-23B7,U+23D0,U+23DC-23E1,U+2474-2475,U+25AF,U+25B3,U+25B7,U+25BD,U+25C1,U+25CA,U+25CC,U+25FB,U+266D-266F,U+27C0-27FF,U+2900-2AFF,U+2B0E-2B11,U+2B30-2B4C,U+2BFE,U+3030,U+FF5B,U+FF5D,U+1D400-1D7FF,U+1EE00-1EEFF",
+      "symbols": "U+0001-000C,U+000E-001F,U+007F-009F,U+20DD-20E0,U+20E2-20E4,U+2150-218F,U+2190,U+2192,U+2194-2199,U+21AF,U+21E6-21F0,U+21F3,U+2218-2219,U+2299,U+22C4-22C6,U+2300-243F,U+2440-244A,U+2460-24FF,U+25A0-27BF,U+2800-28FF,U+2921-2922,U+2981,U+29BF,U+29EB,U+2B00-2BFF,U+4DC0-4DFF,U+FFF9-FFFB,U+10140-1018E,U+10190-1019C,U+101A0,U+101D0-101FD,U+102E0-102FB,U+10E60-10E7E,U+1D2C0-1D2D3,U+1D2E0-1D37F,U+1F000-1F0FF,U+1F100-1F1AE,U+1F1E6-1F1FF,U+1F30D-1F30F,U+1F315,U+1F31C,U+1F31E,U+1F320-1F32C,U+1F336,U+1F378,U+1F37D,U+1F382,U+1F393-1F39F,U+1F3A7-1F3A8,U+1F3AC-1F3AF,U+1F3C2,U+1F3C4-1F3C6,U+1F3CA-1F3CE,U+1F3D4-1F3E0,U+1F3ED,U+1F3F1-1F3F3,U+1F3F5-1F3F7,U+1F408,U+1F415,U+1F41F,U+1F426,U+1F43F,U+1F441-1F442,U+1F444,U+1F446-1F449,U+1F44C-1F44E,U+1F453,U+1F46A,U+1F47D,U+1F4A3,U+1F4B0,U+1F4B3,U+1F4B9,U+1F4BB,U+1F4BF,U+1F4C8-1F4CB,U+1F4D6,U+1F4DA,U+1F4DF,U+1F4E3-1F4E6,U+1F4EA-1F4ED,U+1F4F7,U+1F4F9-1F4FB,U+1F4FD-1F4FE,U+1F503,U+1F507-1F50B,U+1F50D,U+1F512-1F513,U+1F53E-1F54A,U+1F54F-1F5FA,U+1F610,U+1F650-1F67F,U+1F687,U+1F68D,U+1F691,U+1F694,U+1F698,U+1F6AD,U+1F6B2,U+1F6B9-1F6BA,U+1F6BC,U+1F6C6-1F6CF,U+1F6D3-1F6D7,U+1F6E0-1F6EA,U+1F6F0-1F6F3,U+1F6F7-1F6FC,U+1F700-1F80B,U+1F810-1F847,U+1F850-1F859,U+1F860-1F887,U+1F890-1F8AD,U+1F8B0-1F8BB,U+1F8C0-1F8C1,U+1F8D0-1F8D8,U+1F900-1F90B,U+1F93B,U+1F946,U+1F984,U+1F996,U+1F9E9,U+1FA00-1FA6F,U+1FA70-1FA7C,U+1FA80-1FAC6,U+1FAC8,U+1FACC-1FADD,U+1FADF-1FAEB,U+1FAEF-1FAFA,U+1FB00-1FBFF",
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
@@ -40953,8 +42086,8 @@
     "styles": ["normal"],
     "defSubset": "latin",
     "variable": false,
-    "lastModified": "2025-09-16",
-    "version": "v23",
+    "lastModified": "2026-11-11",
+    "version": "v24",
     "category": "sans-serif",
     "license": {
       "type": "OFL-1.1",
@@ -40988,10 +42121,10 @@
       "[117]": "U+4e,U+201c-201d,U+3010-3011,U+4e07,U+4e1c,U+4e24,U+4e3e,U+4e48,U+4e50,U+4e5f,U+4e8b-4e8c,U+4ea4,U+4eab-4eac,U+4ecb,U+4ece,U+4ed6,U+4ee3,U+4ef6-4ef7,U+4efb,U+4f20,U+4f55,U+4f7f,U+4fdd,U+505a,U+5143,U+5149,U+514d,U+5171,U+5177,U+518c,U+51fb,U+521b,U+5229,U+522b,U+52a9,U+5305,U+5317,U+534e,U+5355,U+5357,U+535a,U+5373,U+539f,U+53bb,U+53ca,U+53cd,U+53d6,U+53e3,U+53f0,U+5458,U+5546,U+56db,U+573a,U+578b,U+57ce,U+58f0,U+590d,U+5934,U+5973,U+5b57,U+5b8c,U+5b98,U+5bb9,U+5bfc,U+5c06,U+5c11,U+5c31,U+5c55,U+5df2,U+5e03,U+5e38,U+5e76,U+5e94,U+5efa,U+5f71,U+5f97,U+5feb,U+6001,U+603b,U+60f3,U+611f,U+6216,U+624d,U+6253,U+6295,U+6301,U+6392,U+641c,U+652f,U+653e,U+6559,U+6599,U+661f,U+671f,U+672f,U+6761,U+67e5,U+6807,U+6837,U+683c,U+6848,U+6b22,U+6b64,U+6bd4,U+6c14,U+6c34,U+6c42,U+6ca1,U+6d41,U+6d77,U+6d88,U+6e05,U+6e38,U+6e90,U+7136,U+7231,U+7531,U+767e,U+76ee,U+76f4,U+771f,U+7801,U+793a,U+79cd,U+7a0b,U+7a7a,U+7acb,U+7ae0,U+7b2c,U+7b80,U+7ba1,U+7cbe,U+7d22,U+7ea7,U+7ed3,U+7ed9,U+7edf,U+7f16,U+7f6e,U+8001,U+800c,U+8272,U+8282,U+82b1,U+8350,U+88ab,U+88c5,U+897f,U+89c1,U+89c4,U+89e3,U+8a00,U+8ba1,U+8ba4,U+8bae-8bb0,U+8bbe,U+8bc1,U+8bc4,U+8bfb,U+8d28,U+8d39,U+8d77,U+8d85,U+8def,U+8eab,U+8f66,U+8f6c,U+8f7d,U+8fd0,U+9009,U+90ae,U+90fd,U+91cc-91cd,U+91cf,U+95fb,U+9650,U+96c6,U+9891,U+98ce,U+ff1f",
       "[118]": "U+d,U+3e,U+5f,U+7c,U+a0,U+a9,U+4e09-4e0b,U+4e0d-4e0e,U+4e13,U+4e1a,U+4e2a,U+4e3a-4e3b,U+4e4b,U+4e86,U+4e8e,U+4ea7,U+4eba,U+4ee4-4ee5,U+4eec,U+4f1a,U+4f4d,U+4f53,U+4f5c,U+4f60,U+4fe1,U+5165,U+5168,U+516c,U+5173,U+5176,U+5185,U+51fa,U+5206,U+5230,U+5236,U+524d,U+529b,U+52a0-52a1,U+52a8,U+5316,U+533a,U+53cb,U+53d1,U+53ef,U+53f7-53f8,U+5408,U+540c-540e,U+544a,U+548c,U+54c1,U+56de,U+56fd-56fe,U+5728,U+5730,U+5907,U+5916,U+591a,U+5927,U+5929,U+597d,U+5982,U+5b50,U+5b66,U+5b89,U+5b9a,U+5b9e,U+5ba2,U+5bb6,U+5bf9,U+5c0f,U+5de5,U+5e02,U+5e73-5e74,U+5e7f,U+5ea6,U+5f00,U+5f0f,U+5f53,U+5f55,U+5fae,U+5fc3,U+6027,U+606f,U+60a8,U+60c5,U+610f,U+6210-6211,U+6237,U+6240,U+624b,U+6280,U+62a5,U+63a5,U+63a8,U+63d0,U+6536,U+6570,U+6587,U+65b9,U+65e0,U+65f6,U+660e,U+662d,U+662f,U+66f4,U+6700,U+670d,U+672c,U+673a,U+6743,U+6765,U+679c,U+682a,U+6b21,U+6b63,U+6cbb,U+6cd5,U+6ce8,U+6d3b,U+70ed,U+7247-7248,U+7269,U+7279,U+73b0,U+7406,U+751f,U+7528,U+7535,U+767b,U+76f8,U+770b,U+77e5,U+793e,U+79d1,U+7ad9,U+7b49,U+7c7b,U+7cfb,U+7ebf,U+7ecf,U+7f8e,U+8005,U+8054,U+80fd,U+81ea,U+85cf,U+884c,U+8868,U+8981,U+89c6,U+8bba,U+8bdd,U+8bf4,U+8bf7,U+8d44,U+8fc7,U+8fd8-8fd9,U+8fdb,U+901a,U+9053,U+90e8,U+91d1,U+957f,U+95e8,U+95ee,U+95f4,U+9762,U+9875,U+9898,U+9996,U+9ad8,U+ff01,U+ff08-ff09",
       "[119]": "U+20-22,U+27-2a,U+2c-3b,U+3f,U+41-4d,U+4f-5d,U+61-7b,U+7d,U+ab,U+ae,U+b2,U+b7,U+bb,U+df-e5,U+e7-ea,U+ec-ed,U+f1-f4,U+f6,U+f9-fa,U+fc,U+101,U+103,U+113,U+12b,U+148,U+14d,U+16b,U+1ce,U+1d0,U+300-301,U+1ebf,U+1ec7,U+2013-2014,U+2022,U+2027,U+2039-203a,U+2122,U+3001-3002,U+3042,U+3044,U+3046,U+3048,U+304a-3055,U+3057,U+3059-305b,U+305d,U+305f-3061,U+3063-306b,U+306d-3073,U+3075-3076,U+3078-3079,U+307b,U+307e-307f,U+3081-308d,U+308f,U+3092-3093,U+30a1-30a4,U+30a6-30bb,U+30bd,U+30bf-30c1,U+30c3-30c4,U+30c6-30cb,U+30cd-30d7,U+30d9-30e1,U+30e3-30e7,U+30e9-30ed,U+30ef,U+30f3,U+30fb-30fc,U+3127,U+4e00,U+4e2d,U+65b0,U+65e5,U+6708-6709,U+70b9,U+7684,U+7f51,U+ff0c,U+ff0e,U+ff1a",
-      "math": "U+0302-0303,U+0305,U+0307-0308,U+0310,U+0312,U+0315,U+031A,U+0326-0327,U+032C,U+032F-0330,U+0332-0333,U+0338,U+033A,U+0346,U+034D,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+03D1,U+03D5-03D6,U+03F0-03F1,U+03F4-03F5,U+2016-2017,U+2034-2038,U+203C,U+2040,U+2043,U+2047,U+2050,U+2057,U+205F,U+2070-2071,U+2074-208E,U+2090-209C,U+20D0-20DC,U+20E1,U+20E5-20EF,U+2100-2112,U+2114-2115,U+2117-2121,U+2123-214F,U+2190,U+2192,U+2194-21AE,U+21B0-21E5,U+21F1-21F2,U+21F4-2211,U+2213-2214,U+2216-22FF,U+2308-230B,U+2310,U+2319,U+231C-2321,U+2336-237A,U+237C,U+2395,U+239B-23B7,U+23D0,U+23DC-23E1,U+2474-2475,U+25AF,U+25B3,U+25B7,U+25BD,U+25C1,U+25CA,U+25CC,U+25FB,U+266D-266F,U+27C0-27FF,U+2900-2AFF,U+2B0E-2B11,U+2B30-2B4C,U+2BFE,U+3030,U+FF5B,U+FF5D,U+1D400-1D7FF,U+1EE00-1EEFF",
+      "math": "U+0302-0303,U+0305,U+0307-0308,U+0310,U+0312,U+0315,U+031A,U+0326-0327,U+032C,U+032F-0330,U+0332-0333,U+0338,U+033A,U+0346,U+034D,U+0391-03A1,U+03A3-03A9,U+03B1-03C9,U+03D1,U+03D5-03D6,U+03F0-03F1,U+03F4-03F5,U+2016-2017,U+2034-2038,U+203C,U+2040,U+2043,U+2047,U+2050,U+2057,U+205F,U+2070-2071,U+2074-209F,U+20D0-20DC,U+20E1,U+20E5-20EF,U+2100-2112,U+2114-2115,U+2117-2121,U+2123-214F,U+2190,U+2192,U+2194-21AE,U+21B0-21E5,U+21F1-21F2,U+21F4-2211,U+2213-2214,U+2216-22FF,U+2308-230B,U+2310,U+2319,U+231C-2321,U+2336-237A,U+237C,U+2395,U+239B-23B7,U+23D0,U+23DC-23E1,U+2474-2475,U+25AF,U+25B3,U+25B7,U+25BD,U+25C1,U+25CA,U+25CC,U+25FB,U+266D-266F,U+27C0-27FF,U+2900-2AFF,U+2B0E-2B11,U+2B30-2B4C,U+2BFE,U+3030,U+FF5B,U+FF5D,U+1D400-1D7FF,U+1EE00-1EEFF",
       "mongolian": "U+1800-18AF,U+200C-200D,U+202F,U+2048-2049,U+2460-2473,U+25CC,U+3001-3002,U+3008-300F,U+FE3D-FE3E,U+FE41-FE44,U+11660-1166C",
-      "symbols": "U+0001-000C,U+000E-001F,U+007F-009F,U+20DD-20E0,U+20E2-20E4,U+2150-218F,U+2190,U+2192,U+2194-2199,U+21AF,U+21E6-21F0,U+21F3,U+2218-2219,U+2299,U+22C4-22C6,U+2300-243F,U+2440-244A,U+2460-24FF,U+25A0-27BF,U+2800-28FF,U+2921-2922,U+2981,U+29BF,U+29EB,U+2B00-2BFF,U+4DC0-4DFF,U+FFF9-FFFB,U+10140-1018E,U+10190-1019C,U+101A0,U+101D0-101FD,U+102E0-102FB,U+10E60-10E7E,U+1D2C0-1D2D3,U+1D2E0-1D37F,U+1F000-1F0FF,U+1F100-1F1AD,U+1F1E6-1F1FF,U+1F30D-1F30F,U+1F315,U+1F31C,U+1F31E,U+1F320-1F32C,U+1F336,U+1F378,U+1F37D,U+1F382,U+1F393-1F39F,U+1F3A7-1F3A8,U+1F3AC-1F3AF,U+1F3C2,U+1F3C4-1F3C6,U+1F3CA-1F3CE,U+1F3D4-1F3E0,U+1F3ED,U+1F3F1-1F3F3,U+1F3F5-1F3F7,U+1F408,U+1F415,U+1F41F,U+1F426,U+1F43F,U+1F441-1F442,U+1F444,U+1F446-1F449,U+1F44C-1F44E,U+1F453,U+1F46A,U+1F47D,U+1F4A3,U+1F4B0,U+1F4B3,U+1F4B9,U+1F4BB,U+1F4BF,U+1F4C8-1F4CB,U+1F4D6,U+1F4DA,U+1F4DF,U+1F4E3-1F4E6,U+1F4EA-1F4ED,U+1F4F7,U+1F4F9-1F4FB,U+1F4FD-1F4FE,U+1F503,U+1F507-1F50B,U+1F50D,U+1F512-1F513,U+1F53E-1F54A,U+1F54F-1F5FA,U+1F610,U+1F650-1F67F,U+1F687,U+1F68D,U+1F691,U+1F694,U+1F698,U+1F6AD,U+1F6B2,U+1F6B9-1F6BA,U+1F6BC,U+1F6C6-1F6CF,U+1F6D3-1F6D7,U+1F6E0-1F6EA,U+1F6F0-1F6F3,U+1F6F7-1F6FC,U+1F700-1F7FF,U+1F800-1F80B,U+1F810-1F847,U+1F850-1F859,U+1F860-1F887,U+1F890-1F8AD,U+1F8B0-1F8BB,U+1F8C0-1F8C1,U+1F900-1F90B,U+1F93B,U+1F946,U+1F984,U+1F996,U+1F9E9,U+1FA00-1FA6F,U+1FA70-1FA7C,U+1FA80-1FA89,U+1FA8F-1FAC6,U+1FACE-1FADC,U+1FADF-1FAE9,U+1FAF0-1FAF8,U+1FB00-1FBFF",
-      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "symbols": "U+0001-000C,U+000E-001F,U+007F-009F,U+20DD-20E0,U+20E2-20E4,U+2150-218F,U+2190,U+2192,U+2194-2199,U+21AF,U+21E6-21F0,U+21F3,U+2218-2219,U+2299,U+22C4-22C6,U+2300-243F,U+2440-244A,U+2460-24FF,U+25A0-27BF,U+2800-28FF,U+2921-2922,U+2981,U+29BF,U+29EB,U+2B00-2BFF,U+4DC0-4DFF,U+FFF9-FFFB,U+10140-1018E,U+10190-1019C,U+101A0,U+101D0-101FD,U+102E0-102FB,U+10E60-10E7E,U+1D2C0-1D2D3,U+1D2E0-1D37F,U+1F000-1F0FF,U+1F100-1F1AE,U+1F1E6-1F1FF,U+1F30D-1F30F,U+1F315,U+1F31C,U+1F31E,U+1F320-1F32C,U+1F336,U+1F378,U+1F37D,U+1F382,U+1F393-1F39F,U+1F3A7-1F3A8,U+1F3AC-1F3AF,U+1F3C2,U+1F3C4-1F3C6,U+1F3CA-1F3CE,U+1F3D4-1F3E0,U+1F3ED,U+1F3F1-1F3F3,U+1F3F5-1F3F7,U+1F408,U+1F415,U+1F41F,U+1F426,U+1F43F,U+1F441-1F442,U+1F444,U+1F446-1F449,U+1F44C-1F44E,U+1F453,U+1F46A,U+1F47D,U+1F4A3,U+1F4B0,U+1F4B3,U+1F4B9,U+1F4BB,U+1F4BF,U+1F4C8-1F4CB,U+1F4D6,U+1F4DA,U+1F4DF,U+1F4E3-1F4E6,U+1F4EA-1F4ED,U+1F4F7,U+1F4F9-1F4FB,U+1F4FD-1F4FE,U+1F503,U+1F507-1F50B,U+1F50D,U+1F512-1F513,U+1F53E-1F54A,U+1F54F-1F5FA,U+1F610,U+1F650-1F67F,U+1F687,U+1F68D,U+1F691,U+1F694,U+1F698,U+1F6AD,U+1F6B2,U+1F6B9-1F6BA,U+1F6BC,U+1F6C6-1F6CF,U+1F6D3-1F6D7,U+1F6E0-1F6EA,U+1F6F0-1F6F3,U+1F6F7-1F6FC,U+1F700-1F80B,U+1F810-1F847,U+1F850-1F859,U+1F860-1F887,U+1F890-1F8AD,U+1F8B0-1F8BB,U+1F8C0-1F8C1,U+1F8D0-1F8D8,U+1F900-1F90B,U+1F93B,U+1F946,U+1F984,U+1F996,U+1F9E9,U+1FA00-1FA6F,U+1FA70-1FA7C,U+1FA80-1FAC6,U+1FAC8,U+1FACC-1FADD,U+1FADF-1FAEB,U+1FAEF-1FAFA,U+1FB00-1FBFF",
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
@@ -43496,8 +44629,8 @@
       "wdth": {"default": "100", "min": "62.5", "max": "100", "step": "0.1"},
       "wght": {"default": "400", "min": "100", "max": "900", "step": "1"}
     },
-    "lastModified": "2025-09-10",
-    "version": "v29",
+    "lastModified": "2026-10-27",
+    "version": "v30",
     "category": "serif",
     "license": {
       "type": "OFL-1.1",
@@ -43509,7 +44642,7 @@
     "npmVersion": "5.3.0",
     "unicodeRange": {
       "georgian": "U+0589,U+10A0-10FF,U+1C90-1CBA,U+1CBD-1CBF,U+205A,U+2D00-2D2F,U+2E31",
-      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
@@ -45365,6 +46498,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "odra-sans": {
+    "id": "odra-sans",
+    "family": "Odra Sans",
+    "subsets": ["latin"],
+    "weights": [300, 400, 500, 600, 700, 800, 900],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-10-30",
+    "version": "v1.202",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/abhilashsahoo/odra-sans/4d78e7fd10f3eda968d0744ace5c02da67aaaf6e/OFL.txt",
+      "attribution": "Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree); Copyright 2026 The Odra Sans Project Authors"
+    },
+    "source": "https://github.com/abhilashsahoo/odra-sans",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "offside": {
     "id": "offside",
     "family": "Offside",
@@ -45795,6 +46949,27 @@
     "source": "https://github.com/antijingoist/opendyslexic",
     "type": "other",
     "npmVersion": "5.3.0",
+    "unicodeRange": {}
+  },
+  "optician-sans": {
+    "id": "optician-sans",
+    "family": "Optician Sans",
+    "subsets": ["latin"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2021-12-19",
+    "version": "Version 1.002",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/anewtypeofinterference/Optician-Sans/ee97eda23fc3bbcf67a2e5a290789b06d4ad60f9/LICENSE.md",
+      "attribution": "This Font Software is licensed under the SIL Open Font License, Version 1.1."
+    },
+    "source": "https://github.com/anewtypeofinterference/Optician-Sans",
+    "type": "other",
+    "npmVersion": "5.2.0",
     "unicodeRange": {}
   },
   "oranienbaum": {
@@ -46536,6 +47711,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "pandai-junior": {
+    "id": "pandai-junior",
+    "family": "Pandai Junior",
+    "subsets": ["latin"],
+    "weights": [300, 400, 500, 600, 700],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-12-02",
+    "version": "v1.001",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://github.com/p-n-ai/font-pandai-junior/blob/main/OFL.txt",
+      "attribution": "Pandai Education"
+    },
+    "source": "https://github.com/p-n-ai/font-pandai-junior",
+    "type": "other",
+    "npmVersion": "5.3.0",
+    "unicodeRange": {}
+  },
   "pangolin": {
     "id": "pangolin",
     "family": "Pangolin",
@@ -46664,6 +47860,27 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "pass-a38": {
+    "id": "pass-a38",
+    "family": "Pass A38",
+    "subsets": ["latin"],
+    "weights": [100, 200, 300, 400, 500, 600, 700],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2025-12-28",
+    "version": "3.000",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1 AND CC-BY-4.0",
+      "url": "https://codeberg.org/m-casanova/PassA38/src/commit/52e8698cd1cfd5a85f5b25008cb168f1fb22ffce/AUTHORS.md",
+      "attribution": "\"Titillium\" font (Open Font License):\n- Copyright (c) 2009-2011 Accademia di Belle Arti di Urbino and students of MA course of Visual design. Some rights reserved\nIcons from UI Kit Italia v. 3.5.0 (Creative Commons Attribution 4.0 International):\n- Copyright (c) 2018-2019 Team per la Trasformazione Digitale - Presidenza del Consiglio dei Ministri\n- Copyright (c) 2019-2024 Dipartimento per la trasformazione digitale - Presidenza del Consiglio dei Ministri\n\"Pass A38\" font (Open Font License):\n- Additions and modifications copyright (c) 2023-2025 Michele Casanova"
+    },
+    "source": "https://codeberg.org/m-casanova/PassA38",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
   },
   "passero-one": {
     "id": "passero-one",
@@ -47413,6 +48630,27 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "planetaire-mono-text": {
+    "id": "planetaire-mono-text",
+    "family": "Planetaire Mono Text",
+    "subsets": ["latin"],
+    "weights": [400, 500, 600, 700, 800],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-09-08",
+    "version": "v0.2.0",
+    "category": "monospace",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/jlevy/planetaire/28589deb5e7df5c5f77ed23d83b784a85ef8484b/LICENSE",
+      "attribution": "Copyright 2026 Joshua Levy (https://github.com/jlevy/planetaire). Portions copyright 2012 The B612 Project Authors (https://github.com/polarsys/b612). Portions copyright 2018 Source Foundry Authors / 2003 Bitstream, Inc. (https://github.com/source-foundry/Hack). Portions copyright 2014 Ryan L McIntyre (https://github.com/ryanoasis/nerd-fonts)."
+    },
+    "source": "https://github.com/jlevy/planetaire",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
   },
   "plaster": {
     "id": "plaster",
@@ -50402,6 +51640,90 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "pocketgull": {
+    "id": "pocketgull",
+    "family": "PocketGull",
+    "subsets": ["latin"],
+    "weights": [400, 700, 900],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-11-10",
+    "version": "v4.0.0",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/pocketgull-app/pocketgull-font/6ecf410fb1823ee682f8374a6313434283861e9c/OFL.txt",
+      "attribution": "Copyright 2026 The PocketGull Project Authors (https://github.com/pocketgull-app/pocketgull-font)"
+    },
+    "source": "https://github.com/pocketgull-app/pocketgull-font",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
+  "pocketgull-inline": {
+    "id": "pocketgull-inline",
+    "family": "PocketGull Inline",
+    "subsets": ["latin"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-11-10",
+    "version": "v4.0.0",
+    "category": "display",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/pocketgull-app/pocketgull-font/6ecf410fb1823ee682f8374a6313434283861e9c/OFL.txt",
+      "attribution": "Copyright 2026 The PocketGull Project Authors (https://github.com/pocketgull-app/pocketgull-font)"
+    },
+    "source": "https://github.com/pocketgull-app/pocketgull-font",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
+  "pocketgull-mono": {
+    "id": "pocketgull-mono",
+    "family": "PocketGull Mono",
+    "subsets": ["latin"],
+    "weights": [400, 700],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-11-10",
+    "version": "v4.0.0",
+    "category": "monospace",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/pocketgull-app/pocketgull-font/6ecf410fb1823ee682f8374a6313434283861e9c/OFL.txt",
+      "attribution": "Copyright 2026 The PocketGull Project Authors (https://github.com/pocketgull-app/pocketgull-font)"
+    },
+    "source": "https://github.com/pocketgull-app/pocketgull-font",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
+  "pocketgull-slab": {
+    "id": "pocketgull-slab",
+    "family": "PocketGull Slab",
+    "subsets": ["latin"],
+    "weights": [400, 700],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-11-10",
+    "version": "v4.0.0",
+    "category": "slab-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/pocketgull-app/pocketgull-font/6ecf410fb1823ee682f8374a6313434283861e9c/OFL.txt",
+      "attribution": "Copyright 2026 The PocketGull Project Authors (https://github.com/pocketgull-app/pocketgull-font)"
+    },
+    "source": "https://github.com/pocketgull-app/pocketgull-font",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "podkova": {
     "id": "podkova",
     "family": "Podkova",
@@ -51122,6 +52444,69 @@
     "npmVersion": "5.3.0",
     "unicodeRange": {}
   },
+  "pretendard-gov": {
+    "id": "pretendard-gov",
+    "family": "Pretendard GOV",
+    "subsets": ["latin", "latin-glyph"],
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-04-22",
+    "version": "v1.3.9",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://github.com/orioncactus/pretendard/blob/main/LICENSE",
+      "attribution": "2021 Kil Hyung-jin, 2014-2021 Adobe, 2016 The Inter Project Authors, 2021 The M+ FONTS Project Authors"
+    },
+    "source": "https://github.com/orioncactus/pretendard",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
+  "pretendard-jp": {
+    "id": "pretendard-jp",
+    "family": "Pretendard JP",
+    "subsets": ["latin"],
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-04-22",
+    "version": "v1.3.9",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://github.com/orioncactus/pretendard/blob/main/LICENSE",
+      "attribution": "2021 Kil Hyung-jin, 2014-2021 Adobe, 2016 The Inter Project Authors, 2021 The M+ FONTS Project Authors"
+    },
+    "source": "https://github.com/orioncactus/pretendard",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
+  "pretendard-std": {
+    "id": "pretendard-std",
+    "family": "Pretendard Std",
+    "subsets": ["latin"],
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-04-22",
+    "version": "v1.3.9",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://github.com/orioncactus/pretendard/blob/main/LICENSE",
+      "attribution": "2021 Kil Hyung-jin, 2014-2021 Adobe, 2016 The Inter Project Authors, 2021 The M+ FONTS Project Authors"
+    },
+    "source": "https://github.com/orioncactus/pretendard",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "pridi": {
     "id": "pridi",
     "family": "Pridi",
@@ -51194,6 +52579,48 @@
     "unicodeRange": {
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "profontiix": {
+    "id": "profontiix",
+    "family": "ProFontIIx",
+    "subsets": ["latin"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2008-04-02",
+    "version": "2.2",
+    "category": "monospace",
+    "license": {
+      "type": "MIT",
+      "url": "https://tobiasjung.name/downloadfile.php?file=profontiix.zip",
+      "attribution": "ProFont Distribution 2.2 \u0014 Generated by Fontographer 4.1.5, edited by FontForge. Experimental Version IIx."
+    },
+    "source": "https://tobiasjung.name/profont/",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
+  "profontwindows": {
+    "id": "profontwindows",
+    "family": "ProFontWindows",
+    "subsets": ["latin"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2004-01-04",
+    "version": "2.3",
+    "category": "monospace",
+    "license": {
+      "type": "MIT",
+      "url": "https://tobiasjung.name/downloadfile.php?file=ProFontWinTweaked.zip",
+      "attribution": "Copyright (c) 2014 Carl Osterwald, Stephen C. Gilardi, Andrew Welch"
+    },
+    "source": "https://tobiasjung.name/profont/",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
   },
   "prompt": {
     "id": "prompt",
@@ -51561,6 +52988,27 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "publica-ignominia": {
+    "id": "publica-ignominia",
+    "family": "Publica Ignominia",
+    "subsets": ["latin"],
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2025-12-28",
+    "version": "Version 1.168",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://codeberg.org/m-casanova/PublicaIgnominia/raw/commit/9abd94175c495bc97d6cdf4081e854c01b83acdb/OFL.txt",
+      "attribution": "Copyright 2015 The Public Sans Project Authors (https://github.com/uswds/public-sans).\nAdditions and modifications copyright 2024 Michele Casanova."
+    },
+    "source": "https://codeberg.org/m-casanova/PublicaIgnominia",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
   },
   "puppies-play": {
     "id": "puppies-play",
@@ -52501,6 +53949,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "raveo": {
+    "id": "raveo",
+    "family": "Raveo",
+    "subsets": ["latin"],
+    "weights": [300, 400, 500, 600, 700, 800, 900],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-11-13",
+    "version": "v2.0",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/jakubfoglar/raveo/d6258ae5035c6510eb27ded11c15dda114c7d61e/releases/Raveo-2.0/OFL.txt",
+      "attribution": "Copyright 2024-2026 Jakub Foglar (https://jakubfoglar.com). Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)"
+    },
+    "source": "https://github.com/jakubfoglar/raveo",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "ravi-prakash": {
     "id": "ravi-prakash",
     "family": "Ravi Prakash",
@@ -52745,149 +54214,170 @@
   "redaction": {
     "id": "redaction",
     "family": "Redaction",
-    "subsets": ["latin"],
+    "subsets": ["latin", "latin-ext"],
     "weights": [400, 700],
-    "styles": ["normal", "italic"],
+    "styles": ["italic", "normal"],
     "defSubset": "latin",
     "variable": false,
-    "lastModified": "2024-04-06",
-    "version": "v1.0",
+    "lastModified": "2026-10-28",
+    "version": "v1",
     "category": "serif",
     "license": {
       "type": "OFL-1.1",
-      "url": "https://www.redaction.us/",
-      "attribution": "Jeremy Mickel"
+      "url": "https://openfontlicense.org",
+      "attribution": "Copyright 2019 The Redaction Project Authors (https://github.com/jeremymickel/Redaction) Redaction-Italic.ttf: Copyright 2019 The Redaction Project Authors (https://github.com/jeremymickel/Redaction) Redaction-Bold.ttf: Copyright 2019 The Redaction Project Authors (https://github.com/jeremymickel/Redaction)"
     },
-    "source": "https://www.redaction.us/static/redaction.zip",
-    "type": "other",
+    "source": "https://github.com/google/fonts",
+    "type": "google",
     "npmVersion": "5.3.0",
-    "unicodeRange": {}
+    "unicodeRange": {
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+    }
   },
   "redaction-10": {
     "id": "redaction-10",
     "family": "Redaction 10",
-    "subsets": ["latin"],
+    "subsets": ["latin", "latin-ext"],
     "weights": [400, 700],
-    "styles": ["normal", "italic"],
+    "styles": ["italic", "normal"],
     "defSubset": "latin",
     "variable": false,
-    "lastModified": "2024-04-06",
-    "version": "v1.0",
+    "lastModified": "2026-10-28",
+    "version": "v1",
     "category": "serif",
     "license": {
       "type": "OFL-1.1",
-      "url": "https://www.redaction.us/",
-      "attribution": "Jeremy Mickel"
+      "url": "https://openfontlicense.org",
+      "attribution": "Copyright 2019 The Redaction Project Authors (https://github.com/jeremymickel/Redaction) Redaction10-Italic.ttf: Copyright 2019 The Redaction Project Authors (https://github.com/jeremymickel/Redaction) Redaction10-Bold.ttf: Copyright 2019 The Redaction Project Authors (https://github.com/jeremymickel/Redaction)"
     },
-    "source": "https://www.redaction.us/static/redaction.zip",
-    "type": "other",
+    "source": "https://github.com/google/fonts",
+    "type": "google",
     "npmVersion": "5.3.0",
-    "unicodeRange": {}
+    "unicodeRange": {
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+    }
   },
   "redaction-100": {
     "id": "redaction-100",
     "family": "Redaction 100",
-    "subsets": ["latin"],
+    "subsets": ["latin", "latin-ext"],
     "weights": [400, 700],
-    "styles": ["normal", "italic"],
+    "styles": ["italic", "normal"],
     "defSubset": "latin",
     "variable": false,
-    "lastModified": "2024-04-07",
-    "version": "v1.0",
-    "category": "serif",
+    "lastModified": "2026-10-28",
+    "version": "v1",
+    "category": "display",
     "license": {
       "type": "OFL-1.1",
-      "url": "https://www.redaction.us/",
-      "attribution": "Jeremy Mickel"
+      "url": "https://openfontlicense.org",
+      "attribution": "Copyright 2019 The Redaction Project Authors (https://github.com/jeremymickel/Redaction) Redaction100-Italic.ttf: Copyright 2019 The Redaction Project Authors (https://github.com/jeremymickel/Redaction) Redaction100-Bold.ttf: Copyright 2019 The Redaction Project Authors (https://github.com/jeremymickel/Redaction)"
     },
-    "source": "https://www.redaction.us/static/redaction.zip",
-    "type": "other",
+    "source": "https://github.com/google/fonts",
+    "type": "google",
     "npmVersion": "5.3.0",
-    "unicodeRange": {}
+    "unicodeRange": {
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+    }
   },
   "redaction-20": {
     "id": "redaction-20",
     "family": "Redaction 20",
-    "subsets": ["latin"],
+    "subsets": ["latin", "latin-ext"],
     "weights": [400, 700],
-    "styles": ["normal", "italic"],
+    "styles": ["italic", "normal"],
     "defSubset": "latin",
     "variable": false,
-    "lastModified": "2024-04-07",
-    "version": "v1.0",
+    "lastModified": "2026-10-28",
+    "version": "v1",
     "category": "serif",
     "license": {
       "type": "OFL-1.1",
-      "url": "https://www.redaction.us/",
-      "attribution": "Jeremy Mickel"
+      "url": "https://openfontlicense.org",
+      "attribution": "Copyright 2019 The Redaction Project Authors (https://github.com/jeremymickel/Redaction) Redaction20-Italic.ttf: Copyright 2019 The Redaction Project Authors (https://github.com/jeremymickel/Redaction) Redaction20-Bold.ttf: Copyright 2019 The Redaction Project Authors (https://github.com/jeremymickel/Redaction)"
     },
-    "source": "https://www.redaction.us/static/redaction.zip",
-    "type": "other",
+    "source": "https://github.com/google/fonts",
+    "type": "google",
     "npmVersion": "5.3.0",
-    "unicodeRange": {}
+    "unicodeRange": {
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+    }
   },
   "redaction-35": {
     "id": "redaction-35",
     "family": "Redaction 35",
-    "subsets": ["latin"],
+    "subsets": ["latin", "latin-ext"],
     "weights": [400, 700],
-    "styles": ["normal", "italic"],
+    "styles": ["italic", "normal"],
     "defSubset": "latin",
     "variable": false,
-    "lastModified": "2024-04-07",
-    "version": "v1.0",
-    "category": "serif",
+    "lastModified": "2026-10-28",
+    "version": "v1",
+    "category": "display",
     "license": {
       "type": "OFL-1.1",
-      "url": "https://www.redaction.us/",
-      "attribution": "Jeremy Mickel"
+      "url": "https://openfontlicense.org",
+      "attribution": "Copyright 2019 The Redaction Project Authors (https://github.com/jeremymickel/Redaction) Redaction35-Italic.ttf: Copyright 2019 The Redaction Project Authors (https://github.com/jeremymickel/Redaction) Redaction35-Bold.ttf: Copyright 2019 The Redaction Project Authors (https://github.com/jeremymickel/Redaction)"
     },
-    "source": "https://www.redaction.us/static/redaction.zip",
-    "type": "other",
+    "source": "https://github.com/google/fonts",
+    "type": "google",
     "npmVersion": "5.3.0",
-    "unicodeRange": {}
+    "unicodeRange": {
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+    }
   },
   "redaction-50": {
     "id": "redaction-50",
     "family": "Redaction 50",
-    "subsets": ["latin"],
+    "subsets": ["latin", "latin-ext"],
     "weights": [400, 700],
-    "styles": ["normal", "italic"],
+    "styles": ["italic", "normal"],
     "defSubset": "latin",
     "variable": false,
-    "lastModified": "2024-04-07",
-    "version": "v1.0",
-    "category": "serif",
+    "lastModified": "2026-10-28",
+    "version": "v1",
+    "category": "display",
     "license": {
       "type": "OFL-1.1",
-      "url": "https://www.redaction.us/",
-      "attribution": "Jeremy Mickel"
+      "url": "https://openfontlicense.org",
+      "attribution": "Copyright 2019 The Redaction Project Authors (https://github.com/jeremymickel/Redaction) Redaction50-Italic.ttf: Copyright 2019 The Redaction Project Authors (https://github.com/jeremymickel/Redaction) Redaction50-Bold.ttf: Copyright 2019 The Redaction Project Authors (https://github.com/jeremymickel/Redaction)"
     },
-    "source": "https://www.redaction.us/static/redaction.zip",
-    "type": "other",
+    "source": "https://github.com/google/fonts",
+    "type": "google",
     "npmVersion": "5.3.0",
-    "unicodeRange": {}
+    "unicodeRange": {
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+    }
   },
   "redaction-70": {
     "id": "redaction-70",
     "family": "Redaction 70",
-    "subsets": ["latin"],
+    "subsets": ["latin", "latin-ext"],
     "weights": [400, 700],
-    "styles": ["normal", "italic"],
+    "styles": ["italic", "normal"],
     "defSubset": "latin",
     "variable": false,
-    "lastModified": "2024-04-07",
-    "version": "v1.0",
-    "category": "serif",
+    "lastModified": "2026-10-28",
+    "version": "v1",
+    "category": "display",
     "license": {
       "type": "OFL-1.1",
-      "url": "https://www.redaction.us/",
-      "attribution": "Jeremy Mickel"
+      "url": "https://openfontlicense.org",
+      "attribution": "Copyright 2019 The Redaction Project Authors (https://github.com/jeremymickel/Redaction) Redaction70-Italic.ttf: Copyright 2019 The Redaction Project Authors (https://github.com/jeremymickel/Redaction) Redaction70-Bold.ttf: Copyright 2019 The Redaction Project Authors (https://github.com/jeremymickel/Redaction)"
     },
-    "source": "https://www.redaction.us/static/redaction.zip",
-    "type": "other",
+    "source": "https://github.com/google/fonts",
+    "type": "google",
     "npmVersion": "5.3.0",
-    "unicodeRange": {}
+    "unicodeRange": {
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+    }
   },
   "reddit-mono": {
     "id": "reddit-mono",
@@ -53445,6 +54935,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "rit-rachana": {
+    "id": "rit-rachana",
+    "family": "RIT Rachana",
+    "subsets": ["latin"],
+    "weights": [400, 700],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2025-01-12",
+    "version": "1.5.2",
+    "category": "serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://gitlab.com/rit-fonts/RIT-Rachana/-/blob/1.5.2/LICENSE.txt",
+      "attribution": "Digitized data copyright (c) 2019-2024 Chitrajakumar R, Hussain KH, Rajeesh KV, Rachana Institute of Typography (http://rachana.org.in)"
+    },
+    "source": "https://gitlab.com/rit-fonts/RIT-Rachana",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "road-rage": {
     "id": "road-rage",
     "family": "Road Rage",
@@ -53584,8 +55095,8 @@
       "YTLC": {"default": "514", "min": "416", "max": "570", "step": "1"},
       "YTUC": {"default": "712", "min": "528", "max": "760", "step": "1"}
     },
-    "lastModified": "2025-09-05",
-    "version": "v30",
+    "lastModified": "2026-11-05",
+    "version": "v31",
     "category": "sans-serif",
     "license": {
       "type": "OFL-1.1",
@@ -53600,7 +55111,7 @@
       "cyrillic": "U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116",
       "greek": "U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF",
       "vietnamese": "U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB",
-      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
@@ -54077,6 +55588,27 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "rosmaryn-esoteric": {
+    "id": "rosmaryn-esoteric",
+    "family": "Rosmaryn Esoteric",
+    "subsets": ["latin"],
+    "weights": [300, 400, 700],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-11-25",
+    "version": "v0.100",
+    "category": "other",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://github.com/Rosmaryn-Dev/rosmaryn-esoteric-font/blob/main/OFL.txt",
+      "attribution": "Rosmaryn (https://rosmaryn.app/)"
+    },
+    "source": "https://github.com/Rosmaryn-Dev/rosmaryn-esoteric-font",
+    "type": "other",
+    "npmVersion": "5.0.0",
+    "unicodeRange": {}
   },
   "rouge-script": {
     "id": "rouge-script",
@@ -55282,6 +56814,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "saguna-mono": {
+    "id": "saguna-mono",
+    "family": "Saguna Mono",
+    "subsets": ["latin"],
+    "weights": [300, 400, 500, 700],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-11-03",
+    "version": "v1.000",
+    "category": "monospace",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/pravin/font-saguna-mono/134424d5b8001ddaba1535f0fc6090190de2ecdf/OFL.txt",
+      "attribution": "Copyright 2026 The Saguna Mono Project Authors (https://github.com/pravin/font-saguna-mono)"
+    },
+    "source": "https://github.com/pravin/font-saguna-mono",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "sahitya": {
     "id": "sahitya",
     "family": "Sahitya",
@@ -55711,6 +57264,48 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "sarasa-gothic-j": {
+    "id": "sarasa-gothic-j",
+    "family": "Sarasa Gothic J",
+    "subsets": ["japanese"],
+    "weights": [200, 300, 400, 600, 700],
+    "styles": ["normal", "italic"],
+    "defSubset": "japanese",
+    "variable": false,
+    "lastModified": "2026-11-26",
+    "version": "1.0.44",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://github.com/be5invis/Sarasa-Gothic/blob/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+      "attribution": "Copyright (c) 2015-2025, Renzhi Li (aka. Belleve Invis, belleve@typeof.net). Portions Copyright (c) 2016 The Inter Project Authors. Portions Copyright (c) 2014-2021 Adobe Systems Incorporated (http://www.adobe.com/). Portions Copyright (c) 2012 Google Inc."
+    },
+    "source": "https://github.com/be5invis/Sarasa-Gothic",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
+  "sarasa-gothic-sc": {
+    "id": "sarasa-gothic-sc",
+    "family": "Sarasa Gothic SC",
+    "subsets": ["chinese-simplified"],
+    "weights": [200, 300, 400, 600, 700],
+    "styles": ["normal", "italic"],
+    "defSubset": "chinese-simplified",
+    "variable": false,
+    "lastModified": "2026-11-26",
+    "version": "1.0.44",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://github.com/be5invis/Sarasa-Gothic/blob/7e4d1074d586870d64d8a8486b65d31bcb6b3b3d/LICENSE",
+      "attribution": "Copyright (c) 2015-2025, Renzhi Li (aka. Belleve Invis, belleve@typeof.net). Portions Copyright (c) 2016 The Inter Project Authors. Portions Copyright (c) 2014-2021 Adobe Systems Incorporated (http://www.adobe.com/). Portions Copyright (c) 2012 Google Inc."
+    },
+    "source": "https://github.com/be5invis/Sarasa-Gothic",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
   },
   "sarina": {
     "id": "sarina",
@@ -56287,8 +57882,8 @@
       "ital": {"default": "0", "min": "0", "max": "1", "step": "1"},
       "wght": {"default": "400", "min": "200", "max": "800", "step": "1"}
     },
-    "lastModified": "2026-08-25",
-    "version": "v1",
+    "lastModified": "2026-10-27",
+    "version": "v2",
     "category": "sans-serif",
     "license": {
       "type": "OFL-1.1",
@@ -56300,7 +57895,7 @@
     "npmVersion": "5.3.1",
     "unicodeRange": {
       "vietnamese": "U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB",
-      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
@@ -57874,6 +59469,48 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "sixrow": {
+    "id": "sixrow",
+    "family": "Sixrow",
+    "subsets": ["latin"],
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-11-06",
+    "version": "v1.000",
+    "category": "display",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://github.com/excellent-so/sixrow/blob/v1.000/OFL.txt",
+      "attribution": "Matt Waite, Excellent (https://www.excellent.so/type)"
+    },
+    "source": "https://github.com/excellent-so/sixrow",
+    "type": "other",
+    "npmVersion": "5.3.0",
+    "unicodeRange": {}
+  },
+  "sixrow-mono": {
+    "id": "sixrow-mono",
+    "family": "Sixrow Mono",
+    "subsets": ["latin"],
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-11-06",
+    "version": "v1.000",
+    "category": "monospace",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://github.com/excellent-so/sixrow/blob/v1.000/OFL.txt",
+      "attribution": "Matt Waite, Excellent (https://www.excellent.so/type)"
+    },
+    "source": "https://github.com/excellent-so/sixrow",
+    "type": "other",
+    "npmVersion": "5.3.0",
+    "unicodeRange": {}
+  },
   "sixtyfour": {
     "id": "sixtyfour",
     "family": "Sixtyfour",
@@ -58104,6 +59741,48 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "sligoil": {
+    "id": "sligoil",
+    "family": "Sligoil",
+    "subsets": ["latin"],
+    "weights": [400, 500, 700],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-06-10",
+    "version": "Version 1.000;Glyphs 3.5 (3526)",
+    "category": "monospace",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://gitlab.com/velvetyne/sligoil/-/blob/d6d999088dff79d3fab81c5661e52f2caa2c479d/LICENSE.txt",
+      "attribution": "©2025 Ariel Martín Pérez"
+    },
+    "source": "https://gitlab.com/velvetyne/sligoil",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
+  "smiley-sans": {
+    "id": "smiley-sans",
+    "family": "Smiley Sans",
+    "subsets": ["chinese-simplified"],
+    "weights": [400],
+    "styles": ["italic"],
+    "defSubset": "chinese-simplified",
+    "variable": false,
+    "lastModified": "2024-02-07",
+    "version": "v2.0.1",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/atelier-anchor/smiley-sans/67e3821f4b06cbd7155fa6fa69daff4b6f311b76/LICENSE",
+      "attribution": "Copyright © 2022–2024 atelierAnchor. All rights reserved."
+    },
+    "source": "https://github.com/atelier-anchor/smiley-sans",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
   },
   "smokum": {
     "id": "smokum",
@@ -58827,6 +60506,29 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "source-han-sans-vf": {
+    "id": "source-han-sans-vf",
+    "family": "Source Han Sans VF",
+    "subsets": ["japanese"],
+    "weights": [250, 300, 350, 400, 500, 700, 900],
+    "styles": ["normal"],
+    "defSubset": "japanese",
+    "variable": {
+      "wght": {"default": "250", "min": "250", "max": "900", "step": "1"}
+    },
+    "lastModified": "2025-06-18",
+    "version": "2.005R",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://github.com/adobe-fonts/source-han-sans/blob/6c709ca72d3d7c46ab42ebecc1a26e7d69595a37/LICENSE.txt",
+      "attribution": "© 2014-2025 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'."
+    },
+    "source": "https://github.com/adobe-fonts/source-han-sans",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "source-sans-3": {
     "id": "source-sans-3",
     "family": "Source Sans 3",
@@ -59331,6 +61033,27 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "sporting-grotesque": {
+    "id": "sporting-grotesque",
+    "family": "Sporting Grotesque",
+    "subsets": ["latin"],
+    "weights": [400, 700],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2021-03-05",
+    "version": "Version 2.002;PS 2.2;hotconv 1.0.88;makeotf.lib2.5.647800",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://gitlab.com/velvetyne/Sporting-Grotesque/-/blob/cf0a5a6350d61f9d299ca1c82f42f4c92dc2ff8c/LICENSE.txt",
+      "attribution": "Copyright (c) 2016 by Lucas LE BIHAN. All rights reserved. Greek characters added by George Triantafyllakos (atypical.gr | backpacker.gr)\nPolish diacritics added by Maciej Połczyński"
+    },
+    "source": "https://gitlab.com/velvetyne/Sporting-Grotesque",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
   },
   "squada-one": {
     "id": "squada-one",
@@ -61504,27 +63227,92 @@
   "tiny5": {
     "id": "tiny5",
     "family": "Tiny5",
-    "subsets": ["cyrillic", "cyrillic-ext", "greek", "latin", "latin-ext"],
-    "weights": [400],
-    "styles": ["normal"],
+    "subsets": [
+      "armenian",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ],
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "styles": ["italic", "normal"],
     "defSubset": "latin",
-    "variable": false,
-    "lastModified": "2025-05-30",
-    "version": "v3",
-    "category": "sans-serif",
+    "variable": {
+      "ital": {"default": "0", "min": "0", "max": "1", "step": "1"},
+      "wdth": {"default": "100", "min": "50", "max": "200", "step": "0.1"},
+      "wght": {"default": "400", "min": "100", "max": "900", "step": "1"},
+      "BLED": {"default": "0", "min": "0", "max": "100", "step": "1"},
+      "JITT": {"default": "0", "min": "0", "max": "100", "step": "1"},
+      "ROND": {"default": "0", "min": "0", "max": "100", "step": "1"}
+    },
+    "lastModified": "2026-10-28",
+    "version": "v4",
+    "category": "display",
     "license": {
       "type": "OFL-1.1",
       "url": "https://openfontlicense.org",
-      "attribution": "Copyright 2022-2024 The Tiny5 Project Authors (https://github.com/Gissio/font_tiny5)"
+      "attribution": "Copyright 2026 The Tiny5 Project Authors (https://github.com/Gissio/font_tiny5) Tiny5-Italic[BLED,JITT,ROND,wdth,wght].ttf: Copyright 2026 The Tiny5 Project Authors (https://github.com/Gissio/font_tiny5)"
     },
     "source": "https://github.com/google/fonts",
     "type": "google",
     "npmVersion": "5.3.0",
     "unicodeRange": {
+      "armenian": "U+0308,U+0530-058F,U+2010,U+2024,U+25CC,U+FB13-FB17",
       "cyrillic-ext": "U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F",
       "cyrillic": "U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116",
+      "greek-ext": "U+1F00-1FFF",
       "greek": "U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF",
-      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "vietnamese": "U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB",
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+    }
+  },
+  "tiny5-duo": {
+    "id": "tiny5-duo",
+    "family": "Tiny5 Duo",
+    "subsets": [
+      "armenian",
+      "cyrillic",
+      "cyrillic-ext",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ],
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "styles": ["italic", "normal"],
+    "defSubset": "latin",
+    "variable": {
+      "ital": {"default": "0", "min": "0", "max": "1", "step": "1"},
+      "wdth": {"default": "100", "min": "50", "max": "200", "step": "0.1"},
+      "wght": {"default": "400", "min": "100", "max": "900", "step": "1"},
+      "BLED": {"default": "0", "min": "0", "max": "100", "step": "1"},
+      "JITT": {"default": "0", "min": "0", "max": "100", "step": "1"},
+      "ROND": {"default": "0", "min": "0", "max": "100", "step": "1"}
+    },
+    "lastModified": "2026-10-28",
+    "version": "v1",
+    "category": "display",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://openfontlicense.org",
+      "attribution": "Copyright 2026 The Tiny5 Project Authors (https://github.com/Gissio/font_tiny5) Tiny5Duo-Italic[BLED,JITT,ROND,wdth,wght].ttf: Copyright 2026 The Tiny5 Project Authors (https://github.com/Gissio/font_tiny5)"
+    },
+    "source": "https://github.com/google/fonts",
+    "type": "google",
+    "npmVersion": "5.3.0",
+    "unicodeRange": {
+      "armenian": "U+0308,U+0530-058F,U+2010,U+2024,U+25CC,U+FB13-FB17",
+      "cyrillic-ext": "U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F",
+      "cyrillic": "U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116",
+      "greek-ext": "U+1F00-1FFF",
+      "greek": "U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF",
+      "vietnamese": "U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB",
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
@@ -62019,6 +63807,69 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "traveller-screen": {
+    "id": "traveller-screen",
+    "family": "Traveller Screen",
+    "subsets": ["latin"],
+    "weights": [400, 500, 600, 700],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-11-06",
+    "version": "v1.1.0",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/uningeniero/opentransitinformation-fonts/972468d665e0fb334c2aefefeebcd71eaff8e04d/fonts/travellerscreen/OFL.txt",
+      "attribution": "Copyright 2026 The Traveller Screen Project Authors (https://github.com/uningeniero/opentransitinformation-fonts). Digitized data copyright 2012-2018, The Mozilla Foundation and Telefonica S.A., bBox Type GmbH and Carrois Corporate GbR, with Reserved Font Name \"Fira\" Copyright (c) 2011-2015 by tyPoland Lukasz Dziedzic (http://www.typoland.com/) with Reserved Font Name \"Lato\". Licensed under the SIL Open Font License, Version 1.1 (http://scripts.sil.org/OFL)."
+    },
+    "source": "https://github.com/uningeniero/opentransitinformation-fonts",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
+  "traveller-sign": {
+    "id": "traveller-sign",
+    "family": "Traveller Sign",
+    "subsets": ["latin"],
+    "weights": [400, 500, 600, 700],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-11-06",
+    "version": "v1.1.0",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/uningeniero/opentransitinformation-fonts/972468d665e0fb334c2aefefeebcd71eaff8e04d/fonts/travellersign/OFL.txt",
+      "attribution": "Copyright 2026 The Traveller Sign Project Authors (https://github.com/uningeniero/opentransitinformation-fonts). Copyright 2018 The Cabin Project Authors (https://github.com/impallari/Cabin) Digitized data copyright 2012-2018, The Mozilla Foundation and Telefonica S.A., bBox Type GmbH and Carrois Corporate GbR, with Reserved Font Name \"Fira\""
+    },
+    "source": "https://github.com/uningeniero/opentransitinformation-fonts",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
+  "trickster": {
+    "id": "trickster",
+    "family": "Trickster",
+    "subsets": ["latin"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2020-02-07",
+    "version": "Version 2.000;PS 2.0;hotconv 1.0.88;makeotf.lib2.5.647800",
+    "category": "display",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://gitlab.com/velvetyne/Trickster/-/blob/751b1fa5fd5293614d0eb4df4962ec195fa243ab/LICENSE.txt",
+      "attribution": "(c) Jean-Baptiste Morizot. OFL licence"
+    },
+    "source": "https://gitlab.com/velvetyne/Trickster",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "triodion": {
     "id": "triodion",
     "family": "Triodion",
@@ -62317,6 +64168,27 @@
     "unicodeRange": {
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "turkelton-two": {
+    "id": "turkelton-two",
+    "family": "Turkelton Two",
+    "subsets": ["latin"],
+    "weights": [100, 200, 300, 400, 500, 600, 700, 900],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2025-03-01",
+    "version": "Version 1.200",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/edding-3000/turkeltonTwo/58f7c0da3058050cdab6cb571d69a86934fc6cf9/LICENSE.txt",
+      "attribution": "Copyright (c) 2023, Sebastian Hauser (www.hausersebastian.de | kontakt@hausersebastian.de),"
+    },
+    "source": "https://github.com/edding-3000/turkeltonTwo",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
   },
   "turret-road": {
     "id": "turret-road",
@@ -62669,6 +64541,27 @@
     "source": "https://github.com/kaspernordkvist/uncut_sans",
     "type": "other",
     "npmVersion": "5.3.0",
+    "unicodeRange": {}
+  },
+  "undefined-medium": {
+    "id": "undefined-medium",
+    "family": "Undefined Medium",
+    "subsets": ["latin"],
+    "weights": [500],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2024-04-30",
+    "version": "v1.3",
+    "category": "monospace",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/andirueckel/undefined-medium/59a1adaf15627b9fa7fb8ced8049ade22990357c/OFL.txt",
+      "attribution": "Copyright (c), Andi Rueckel (https://undefined-medium.com), with Reserved Font Name undefined medium."
+    },
+    "source": "https://github.com/andirueckel/undefined-medium",
+    "type": "other",
+    "npmVersion": "5.2.0",
     "unicodeRange": {}
   },
   "underdog": {
@@ -63264,6 +65157,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "vermiglione": {
+    "id": "vermiglione",
+    "family": "Vermiglione",
+    "subsets": ["latin"],
+    "weights": [400, 450, 500, 600, 700],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2025-12-28",
+    "version": "Version 1.507",
+    "category": "serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://codeberg.org/m-casanova/Vermiglione/raw/commit/bb5afe78c0c0b67db1273a92db4a7f60fe9d85e3/OFL.txt",
+      "attribution": "Copyright (c) 2010, Sebastian Kosch (sebastian@aldusleaf.org),\nwith Reserved Font Name Crimson.\nAdditions and modifications copyright (c) 2015--23, Michael Sharpe (msharpe@ucsd.edu)\nAdditions and modifications copyright (c) 2023, Michele Casanova\n\nThis Font Software is licensed under the SIL Open Font License, Version 1.1.\nThis license is available with a FAQ at: http://scripts.sil.org/OFL"
+    },
+    "source": "https://codeberg.org/m-casanova/Vermiglione",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "vesper-libre": {
     "id": "vesper-libre",
     "family": "Vesper Libre",
@@ -63448,6 +65362,48 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "vigil": {
+    "id": "vigil",
+    "family": "Vigil",
+    "subsets": ["latin"],
+    "weights": [200, 300, 400, 500, 600, 700, 800, 900],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-11-18",
+    "version": "Version 1.005",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/vigilantkeno/vigilfont/d055e8e14e20166d6f83a2a7ed756fa222dc8d66/OFL.txt",
+      "attribution": "Copyright 2026 Joaquin Keno Vigil. Derived from Figtree, Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)."
+    },
+    "source": "https://github.com/vigilantkeno/vigilfont",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
+  "vigil-serif": {
+    "id": "vigil-serif",
+    "family": "Vigil Serif",
+    "subsets": ["latin"],
+    "weights": [200, 300, 400, 500, 600, 700, 800, 900],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-11-18",
+    "version": "Version 1.300",
+    "category": "serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/vigilantkeno/vigilfont/d055e8e14e20166d6f83a2a7ed756fa222dc8d66/downloads/src/serif/OFL.txt",
+      "attribution": "Copyright 2026 The Vigil Serif Project Authors (https://github.com/vigilantkeno/vigil-serif). Derived from Vollkorn, Copyright 2017 The Vollkorn Project Authors (https://github.com/FAlthausen/Vollkorn-Typeface)."
+    },
+    "source": "https://github.com/vigilantkeno/vigilfont",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
+  },
   "vina-sans": {
     "id": "vina-sans",
     "family": "Vina Sans",
@@ -63472,6 +65428,27 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "virgil": {
+    "id": "virgil",
+    "family": "Virgil",
+    "subsets": ["latin"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2024-09-20",
+    "version": "Version 001.001",
+    "category": "handwriting",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/excalidraw/virgil/3d4c829dc85b455d4646631ac52bc1517df04217/LICENSE.md",
+      "attribution": "Copyright (c) 2011 by Your Own Font Foundry. All rights reserved."
+    },
+    "source": "https://github.com/excalidraw/virgil",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
   },
   "voces": {
     "id": "voces",
@@ -63634,6 +65611,27 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "vtf-victorianna": {
+    "id": "vtf-victorianna",
+    "family": "VTF Victorianna",
+    "subsets": ["latin"],
+    "weights": [200],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2017-08-21",
+    "version": "Version 2.000",
+    "category": "display",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://github.com/velvetyne/Victorianna/blob/4f23f75a6de0e8a6389e6d48fd642eed24c871ed/LICENSE.txt",
+      "attribution": "VTF Victorianna\nDesigned by Sebastien Hayez\nProgrammed by Jeremy Landes-Nones\nDistributed by velvetyne.fr\nCreated with FontForge 2.0 (http://fontforge.sf.net)"
+    },
+    "source": "https://github.com/velvetyne/Victorianna",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
   },
   "vujahday-script": {
     "id": "vujahday-script",
@@ -63816,8 +65814,8 @@
       "ROND": {"default": "100", "min": "0", "max": "100", "step": "1"},
       "YELA": {"default": "-100", "min": "-100", "max": "100", "step": "1"}
     },
-    "lastModified": "2026-10-01",
-    "version": "v20",
+    "lastModified": "2026-10-27",
+    "version": "v21",
     "category": "display",
     "license": {
       "type": "OFL-1.1",
@@ -64603,6 +66601,36 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "xmind": {
+    "id": "xmind",
+    "family": "Xmind",
+    "subsets": ["cyrillic", "cyrillic-ext", "greek", "latin", "latin-ext"],
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "styles": ["italic", "normal"],
+    "defSubset": "latin",
+    "variable": {
+      "ital": {"default": "0", "min": "0", "max": "1", "step": "1"},
+      "wght": {"default": "400", "min": "100", "max": "900", "step": "1"}
+    },
+    "lastModified": "2026-10-27",
+    "version": "v1",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://openfontlicense.org",
+      "attribution": "Copyright 2025 The Xmind Project Authors (https://github.com/lamzhonghang/xmind) Xmind-Italic[wght].ttf: Copyright 2025 The Xmind Project Authors (https://github.com/lamzhonghang/xmind)"
+    },
+    "source": "https://github.com/google/fonts",
+    "type": "google",
+    "npmVersion": "5.3.0",
+    "unicodeRange": {
+      "cyrillic-ext": "U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F",
+      "cyrillic": "U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116",
+      "greek": "U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF",
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
+    }
+  },
   "yakuhanjp": {
     "id": "yakuhanjp",
     "family": "YakuHanJP",
@@ -64794,6 +66822,27 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "yantar": {
+    "id": "yantar",
+    "family": "Yantar",
+    "subsets": ["latin"],
+    "weights": [300, 400, 700],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-09-30",
+    "version": "v1.000",
+    "category": "display",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/Goryuchnick/yantar/ac5f9a9f30f974342df4320f6df9143993188778/OFL.txt",
+      "attribution": "Copyright 2026 The Yantar Project Authors (https://github.com/Goryuchnick/yantar)"
+    },
+    "source": "https://github.com/Goryuchnick/yantar",
+    "type": "other",
+    "npmVersion": "5.2.0",
+    "unicodeRange": {}
   },
   "yantramanav": {
     "id": "yantramanav",
@@ -65143,8 +67192,8 @@
     "styles": ["normal"],
     "defSubset": "latin",
     "variable": false,
-    "lastModified": "2025-09-16",
-    "version": "v13",
+    "lastModified": "2026-10-27",
+    "version": "v27",
     "category": "handwriting",
     "license": {
       "type": "OFL-1.1",
@@ -65276,7 +67325,7 @@
       "[119]": "U+20,U+2027,U+3001-3002,U+3041-307f,U+3081-308f,U+3091-3093,U+3099-309a,U+309d-309e,U+30a1-30e1,U+30e3-30ed,U+30ef-30f0,U+30f2-30f4,U+30fb-30fe,U+ff0c,U+ff0e",
       "cyrillic": "U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116",
       "vietnamese": "U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB",
-      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },

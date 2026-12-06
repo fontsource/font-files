@@ -38,15 +38,10 @@ body {
 ## Licensing
 Always make sure to read the license for each font you use. Most of the fonts in the collection use the SIL Open Font License, v1.1. Some fonts use the Apache 2 license. The Ubuntu fonts use the Ubuntu Font License v1.0.
 
-Copyright (c) 2002-2022, SIL International (http://www.sil.org/),
-with Reserved Font Names "Namdhinggo" and "SIL". Namdhinggo-Medium.ttf: Copyright (c) 2002-2022, SIL International (http://www.sil.org/),
-with Reserved Font Names "Namdhinggo" and "SIL". Namdhinggo-SemiBold.ttf: Copyright (c) 2002-2022, SIL International (http://www.sil.org/),
-with Reserved Font Names "Namdhinggo" and "SIL". Namdhinggo-Bold.ttf: Copyright (c) 2002-2022, SIL International (http://www.sil.org/),
-with Reserved Font Names "Namdhinggo" and "SIL". Namdhinggo-ExtraBold.ttf: Copyright (c) 2002-2022, SIL International (http://www.sil.org/),
-with Reserved Font Names "Namdhinggo" and "SIL".
+Copyright (c) 2002-2026, SIL Global (https://www.sil.org/) Namdhinggo-Medium.ttf: Copyright (c) 2002-2026, SIL Global (https://www.sil.org/) Namdhinggo-SemiBold.ttf: Copyright (c) 2002-2026, SIL Global (https://www.sil.org/) Namdhinggo-Bold.ttf: Copyright (c) 2002-2026, SIL Global (https://www.sil.org/) Namdhinggo-ExtraBold.ttf: Copyright (c) 2002-2026, SIL Global (https://www.sil.org/)
 [OFL-1.1](https://openfontlicense.org)
 
 ## Other Notes
-Font version (provided by source): `v2`.
+Font version (provided by source): `v3`.
 
 If you have any suggestions or ideas to improve the performance of font loading or expand the existing library, feel free to star and contribute to this repository. You can share your suggestions or ideas by creating an [issue](https://github.com/fontsource/fontsource/issues).

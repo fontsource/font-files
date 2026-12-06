@@ -23,7 +23,7 @@ import "@fontsource/ibm-plex-mono/400-italic.css"; // Specify weight and style
 Supported variables:
 - Weights: `[100,200,300,400,500,600,700]`
 - Styles: `[italic,normal]`
-- Subsets: `[cyrillic,cyrillic-ext,latin,latin-ext,vietnamese]`
+- Subsets: `[cyrillic,cyrillic-ext,latin,latin-ext,symbols2,vietnamese]`
 
 > Note: `italic` may not be supported by all fonts. To learn more about what weights and styles are supported, please visit the [Fontsource website](https://fontsource.org/fonts/ibm-plex-mono).
 
@@ -42,6 +42,6 @@ Copyright 2017 IBM Corp. All rights reserved. IBMPlexMono-ThinItalic.ttf: Copyri
 [OFL-1.1](https://openfontlicense.org)
 
 ## Other Notes
-Font version (provided by source): `v20`.
+Font version (provided by source): `v23`.
 
 If you have any suggestions or ideas to improve the performance of font loading or expand the existing library, feel free to star and contribute to this repository. You can share your suggestions or ideas by creating an [issue](https://github.com/fontsource/fontsource/issues).

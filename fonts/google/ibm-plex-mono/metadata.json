@@ -1,13 +1,20 @@
 {
   "id": "ibm-plex-mono",
   "family": "IBM Plex Mono",
-  "subsets": ["cyrillic", "cyrillic-ext", "latin", "latin-ext", "vietnamese"],
+  "subsets": [
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "symbols2",
+    "vietnamese"
+  ],
   "weights": [100, 200, 300, 400, 500, 600, 700],
   "styles": ["italic", "normal"],
   "defSubset": "latin",
   "variable": false,
-  "lastModified": "2025-09-16",
-  "version": "v20",
+  "lastModified": "2026-11-11",
+  "version": "v23",
   "category": "monospace",
   "license": {
     "type": "OFL-1.1",

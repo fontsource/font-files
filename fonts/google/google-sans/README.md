@@ -23,7 +23,7 @@ import "@fontsource/google-sans/400-italic.css"; // Specify weight and style
 Supported variables:
 - Weights: `[400,500,600,700]`
 - Styles: `[italic,normal]`
-- Subsets: `[armenian,bengali,canadian-aboriginal,cyrillic,cyrillic-ext,devanagari,ethiopic,georgian,greek,greek-ext,gujarati,gurmukhi,hebrew,khmer,lao,latin,latin-ext,malayalam,oriya,sinhala,symbols,tamil,telugu,thai,vietnamese]`
+- Subsets: `[arabic,armenian,bengali,canadian-aboriginal,cyrillic,cyrillic-ext,devanagari,ethiopic,georgian,greek,greek-ext,gujarati,gurmukhi,hebrew,kannada,khmer,lao,latin,latin-ext,malayalam,oriya,sinhala,symbols,tamil,telugu,thai,vietnamese]`
 
 > Note: `italic` may not be supported by all fonts. To learn more about what weights and styles are supported, please visit the [Fontsource website](https://fontsource.org/fonts/google-sans).
 
@@ -38,10 +38,10 @@ body {
 ## Licensing
 Always make sure to read the license for each font you use. Most of the fonts in the collection use the SIL Open Font License, v1.1. Some fonts use the Apache 2 license. The Ubuntu fonts use the Ubuntu Font License v1.0.
 
-Copyright 2017 Google, Inc. All Rights Reserved. GoogleSans-Italic[GRAD,opsz,wght].ttf: Copyright 2017 Google, Inc. All Rights Reserved.
+Copyright 2025 The Google Sans Project Authors (github.com/googlefonts/googlesans) GoogleSans-Italic[GRAD,opsz,wght].ttf: Copyright 2025 The Google Sans Project Authors (github.com/googlefonts/googlesans)
 [OFL-1.1](https://openfontlicense.org)
 
 ## Other Notes
-Font version (provided by source): `v71`.
+Font version (provided by source): `v76`.
 
 If you have any suggestions or ideas to improve the performance of font loading or expand the existing library, feel free to star and contribute to this repository. You can share your suggestions or ideas by creating an [issue](https://github.com/fontsource/fontsource/issues).

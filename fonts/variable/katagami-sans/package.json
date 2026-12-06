@@ -1,67 +1,52 @@
 {
-	"name": "@fontsource-variable/katagami-sans",
-	"version": "5.2.0",
-	"description": "Self-host the Katagami Sans font in a neatly bundled NPM package.",
-	"main": "index.css",
-	"publishConfig": {
-		"access": "public"
-	},
-	"keywords": [
-		"fontsource",
-		"font",
-		"font family",
-		"google fonts",
-		"katagami-sans",
-		"Katagami Sans",
-		"css",
-		"sass",
-		"front-end",
-		"web",
-		"typeface",
-		"variable"
-	],
-	"exports": {
-		".": {
-			"sass": "./index.css",
-			"default": "./index.css",
-			"types": "./index.d.css.ts"
-		},
-		"./LICENSE": "./LICENSE",
-		"./*": {
-			"sass": "./*.css",
-			"default": "./*.css"
-		},
-		"./*.css": {
-			"sass": "./*.css",
-			"default": "./*.css"
-		},
-		"./files/*": {
-			"sass": "./files/*",
-			"default": "./files/*"
-		},
-		"./files/*.woff": {
-			"sass": "./files/*.woff",
-			"default": "./files/*.woff"
-		},
-		"./files/*.woff2": {
-			"sass": "./files/*.woff2",
-			"default": "./files/*.woff2"
-		},
-		"./package.json": "./package.json",
-		"./metadata.json": "./metadata.json",
-		"./unicode.json": "./unicode.json",
-		"./scss": {
-			"sass": "./scss/metadata.scss"
-		}
-	},
-	"author": "Kevin Liu",
-	"license": "OFL-1.1",
-	"homepage": "https://fontsource.org/fonts/katagami-sans",
-	"funding": "https://github.com/sponsors/ayuhito",
-	"repository": {
-		"type": "git",
-		"url": "git+https://github.com/fontsource/font-files.git",
-		"directory": "fonts/variable/katagami-sans"
-	},
-	"types": "index.d.css.ts"
+  "name": "@fontsource-variable/katagami-sans",
+  "version": "5.2.1",
+  "description": "Self-host the Katagami Sans font in a neatly bundled NPM package.",
+  "main": "index.css",
+  "publishConfig": {"access": "public"},
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "google fonts",
+    "katagami-sans",
+    "Katagami Sans",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "exports": {
+    ".": {
+      "sass": "./index.css",
+      "default": "./index.css",
+      "types": "./index.d.css.ts"
+    },
+    "./LICENSE": "./LICENSE",
+    "./*": {"sass": "./*.css", "default": "./*.css"},
+    "./*.css": {"sass": "./*.css", "default": "./*.css"},
+    "./files/*": {"sass": "./files/*", "default": "./files/*"},
+    "./files/*.woff": {"sass": "./files/*.woff", "default": "./files/*.woff"},
+    "./files/*.woff2": {
+      "sass": "./files/*.woff2",
+      "default": "./files/*.woff2"
+    },
+    "./package.json": "./package.json",
+    "./metadata.json": "./metadata.json",
+    "./unicode.json": "./unicode.json",
+    "./scss": {"sass": "./scss/metadata.scss"}
+  },
+  "author": "Kevin Liu",
+  "license": "OFL-1.1",
+  "homepage": "https://fontsource.org/fonts/katagami-sans",
+  "funding": "https://github.com/sponsors/ayuhito",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fontsource/font-files.git",
+    "directory": "fonts/variable/katagami-sans"
+  },
+  "types": "index.d.css.ts",
+  "publishHash": "9f3de373c25f413d"
 }
