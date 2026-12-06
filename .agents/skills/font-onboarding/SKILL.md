@@ -28,6 +28,6 @@ Write a paragraph that connects the designer’s aim to a detail the reader can 
 
 ## 4. Check the result
 
-- [ ] Match the source list to the files. Check internal names, versions, weights, styles, variable axes and character coverage. Compare bytes when claiming files are unchanged. Check both copies of the license.
+- [ ] Match the source list to the files. Check internal names, versions, weights, styles, variable axes and character coverage. Compare bytes when claiming files are unchanged. For CC BY or mixed licenses, check the component credits, links and change notices in the packed npm tarball against the upstream release and registry license. Verify the public notices after publishing; don’t mark them checked before release.
 - [ ] Follow the CSS URLs, including links to Unicode-range subsets. Run the package and registry checks in the contribution guide. Report failures and anything you couldn’t run; missing CI results are not a pass.
 - [ ] Review the diff for unrelated files. Close a request only when its requested styles and coverage are published and issue cleanup was requested.

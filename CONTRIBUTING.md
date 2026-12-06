@@ -6,9 +6,11 @@ A new custom font needs two things in the same PR: the original font files for t
 
 1. **Check whether the request is already covered.** Search the [Fontsource catalog](https://fontsource.org/fonts), [Google Fonts](https://fonts.google.com/) and this repository’s [issues and PRs](https://github.com/fontsource/font-files/issues?q=). Check the requested styles and characters, not just the family name. If Google Fonts already ships the font, check the import before adding a custom package. An [open request](https://github.com/google/fonts/issues) is not a published font.
 2. **Choose the release.** Use the designer’s latest stable release, not a download mirror. Record the tag, commit and exact download. If there is no tagged release, use a specific commit and explain why. Use the same version for the registry and the webfont package.
-3. **Read the license that comes with the files.** Fontsource accepts SIL Open Font License 1.1, Apache 2.0, Ubuntu Font License 1.0 and MIT. Keep the copyright and attribution notices, including those for borrowed letters or icons. Ask a maintainer before packaging anything with unclear, mixed or unlisted terms, including CC0.
+3. **Read the license that comes with the files.** Fontsource accepts SIL Open Font License 1.1, Apache 2.0, Ubuntu Font License 1.0, MIT and [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). This does not extend to other Creative Commons licenses. Keep the copyright and attribution notices, including those for borrowed letters or icons. Ask a maintainer before packaging anything with unclear, mixed or unlisted terms, including CC0.
 
 An OFL **Reserved Font Name** does not stop you distributing the original font. Look for names reserved in the copyright notice. Before changing the font, converting it or removing characters, check whether you may keep its name. Prefer the designer’s own webfonts and subsets when available.
+
+For CC BY 4.0 material, identify the covered font or glyphs, credit the creators and other attribution parties as requested, retain supplied notices and disclaimers, and link the source and license. Preserve notices of earlier changes and say what Fontsource changed (for example, conversion or subsetting). For mixed material, check each component and whether its terms permit distributing the combined binary. One accepted license does not clear the whole font.
 
 ## Where the files go
 
@@ -53,5 +55,7 @@ Open the webfonts too. Check their version, characters and styles, and make sure
 pnpm install --frozen-lockfile
 pnpm --filter '@fontsource-utils/registry' check:font-files /absolute/path/to/font-files
 ```
+
+For CC BY or mixed-license packages, run `npm pack --ignore-scripts` in the package directory and inspect `package/LICENSE` inside the resulting tarball. Compare it with the release notices and registry `license.txt`; a `package.json` license field alone is not attribution. Remove the test tarball before committing. After publication, check the actual npm or CDN license file and the family’s **About → License** page for the same credits, source links and modification notices.
 
 Open your PR against `fontsource/font-files:main`. Link the request, release and license, and explain any fallback or omitted style. Check `build` and `registry / check` on the latest commit. Contributors agree to the [Code of Conduct](https://github.com/fontsource/fontsource/blob/main/CODE_OF_CONDUCT.md).
