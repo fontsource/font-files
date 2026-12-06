@@ -1,1 +1,1 @@
-Allo is a rounded typeface with adjustable weight, roundness and slant.
+Allo is a rounded sans serif drawn for screens. Its optical size adjusts the drawing for small interface text or larger headings, while a separate roundness axis lets the same letters take on softer corners without changing their weight.
