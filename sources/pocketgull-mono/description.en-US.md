@@ -1,1 +1,1 @@
-PocketGull Mono is a monospace typeface.
+PocketGull Mono is the fixed-width companion to PocketGull, intended for telemetry and other displays of changing data. Letters, digits and symbols occupy equal space, keeping successive readings aligned in columns.

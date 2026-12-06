@@ -1,1 +1,1 @@
-PocketGull is a sans-serif typeface.
+PocketGull is the proportional sans serif in Phil Gear’s type family for clinical displays. Its letterforms distinguish easily confused characters such as 1, l and I, a practical detail when a short label mixes letters and numbers.
