@@ -1,1 +1,1 @@
-Vermiglione is a variable serif derived from Cochineal, itself based on Crimson. Its text weights include a News cut between Regular and Medium, with corresponding italics across the range.
+Vermiglione began as an experiment in making a variable version of Cochineal, Michael Sharpe’s reworking of Sebastian Kosch’s Crimson. It keeps that text-serif lineage in both its upright and italic drawings. The progression of weights includes a News cut between Regular and Medium, offering a smaller change in the darkness of a paragraph than jumping directly from one to the other.
