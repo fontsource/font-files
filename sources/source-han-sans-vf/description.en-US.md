@@ -1,0 +1,1 @@
+Source Han Sans VF is Adobe’s pan-CJK sans serif with a continuous weight axis. The default Japanese glyph forms share a design with the Chinese and Korean forms selected through OpenType language settings.
