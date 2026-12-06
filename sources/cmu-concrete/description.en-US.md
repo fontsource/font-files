@@ -1,1 +1,1 @@
-CMU Concrete is part of Andrey Panov’s Unicode adaptation of Computer Modern. Its outlines were traced from the TeX METAFONT designs, bringing their distinctive letterforms to Latin, Greek and Cyrillic text.
+CMU Concrete carries the Concrete Roman design into the Computer Modern Unicode collection. The release pairs its upright text faces with true italics in both regular and bold.

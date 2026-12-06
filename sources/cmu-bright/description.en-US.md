@@ -1,1 +1,1 @@
-CMU Bright is part of Andrey Panov’s Unicode adaptation of Computer Modern. Its outlines were traced from the TeX METAFONT designs, bringing their distinctive letterforms to Latin, Greek and Cyrillic text.
+CMU Bright is the sans-serif Bright branch of Computer Modern Unicode. Its upright and oblique faces include a semibold between the roman and bold weights.

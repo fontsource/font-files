@@ -1,1 +1,1 @@
-CMU Typewriter Text Variable Width is part of Andrey Panov’s Unicode adaptation of Computer Modern. Its outlines were traced from the TeX METAFONT designs, bringing their distinctive letterforms to Latin, Greek and Cyrillic text.
+CMU Typewriter Text Variable Width gives typewriter-style letters proportional spacing rather than a fixed cell. The release contains two separate fonts, Medium and Italic; it is not an OpenType variable font.

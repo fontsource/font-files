@@ -1,1 +1,1 @@
-CMU Serif is part of Andrey Panov’s Unicode adaptation of Computer Modern. Its outlines were traced from the TeX METAFONT designs, bringing their distinctive letterforms to Latin, Greek and Cyrillic text.
+CMU Serif brings the Computer Modern roman, italic, bold and bold italic text faces to OpenType. Andrey Panov traced their outlines from the METAFONT sources and extended the family beyond the original TeX encodings.

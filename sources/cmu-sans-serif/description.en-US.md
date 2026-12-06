@@ -1,1 +1,1 @@
-CMU Sans Serif is part of Andrey Panov’s Unicode adaptation of Computer Modern. Its outlines were traced from the TeX METAFONT designs, bringing their distinctive letterforms to Latin, Greek and Cyrillic text.
+CMU Sans Serif is the sans-serif text family in Computer Modern Unicode. The Medium and Bold uprights each have an oblique counterpart in the original release.

@@ -1,1 +1,1 @@
-CMU Typewriter Text is part of Andrey Panov’s Unicode adaptation of Computer Modern. Its outlines were traced from the TeX METAFONT designs, bringing their distinctive letterforms to Latin, Greek and Cyrillic text.
+CMU Typewriter Text is the fixed-width typewriter branch of Computer Modern Unicode. It includes a lighter cut as well as regular and bold, with sloped companions for each weight.

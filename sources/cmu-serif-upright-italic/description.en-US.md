@@ -1,1 +1,1 @@
-CMU Serif Upright Italic is part of Andrey Panov’s Unicode adaptation of Computer Modern. Its outlines were traced from the TeX METAFONT designs, bringing their distinctive letterforms to Latin, Greek and Cyrillic text.
+CMU Serif Upright Italic uses italic letterforms without the usual forward slant. It is a separate single-face design in the Computer Modern Unicode collection, not a synthesized italic of CMU Serif.
