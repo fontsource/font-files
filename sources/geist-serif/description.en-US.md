@@ -1,1 +1,1 @@
-Geist Serif is a high-contrast display serif. The variable font includes alternate terminal shapes.
+Geist Serif is the display serif in Vercel’s Geist family. Fine, saw-toothed serifs contrast with heavier strokes; alternate square, triangular and heart-shaped details give the same lettering several distinct finishes.
