@@ -1,1 +1,1 @@
-Tezzo Suzuki designed Mess as a playful response to the polished surface of digital typography. The project imagines the glyphs inside a font conspiring against the people using them.
+Tezzo Suzuki’s premise for Mess is that the glyphs inside a digital font might be holding a meeting and plotting against their users. The joke comes from a contrast with metal type: a printer could pick up a letter and inspect it, while the workings of a font file are usually hidden from the person setting the text.

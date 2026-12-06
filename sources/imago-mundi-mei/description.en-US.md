@@ -1,1 +1,1 @@
-Drawn collaboratively for a Velvetyne workshop, Imago Mundi Mei uses square characters as tiles. Set edge to edge, the tiles form continuous imaginary landscapes.
+Imago Mundi Mei grew out of a workshop where participants drew imaginary landscapes one square character at a time. The glyphs work like tiles: changing a character changes one piece of the scene. Setting the line height equal to the type size lets the landscape continue into the next row without a white seam.
