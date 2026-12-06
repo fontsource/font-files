@@ -1,1 +1,1 @@
-LandUI Pro is an Inter derivative with curated alternate forms enabled by default. The static webfonts use the upstream default optical size.
+LandUI Pro is Multiport’s interface sans serif based on Inter. It makes several of Inter’s alternate forms the default, including a single-storey a, a tailed lowercase l, a serifed capital I and a slashed zero.
