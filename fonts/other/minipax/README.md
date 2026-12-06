@@ -39,7 +39,7 @@ body {
 Always make sure to read the license for each font you use. Most of the fonts in the collection use the SIL Open Font License, v1.1. Some fonts use the Apache 2 license. The Ubuntu fonts use the Ubuntu Font License v1.0.
 
 Copyright © 2019 by Raphaël Ronot. All rights reserved.
-[OFL-1.1](git@github.com:ronotypo/Minipax/blob/5d03c3b8171e760b21e399ae24af64f0d937f4ec/LICENSE.txt)
+[OFL-1.1](https://github.com/ronotypo/Minipax/blob/5d03c3b8171e760b21e399ae24af64f0d937f4ec/LICENSE.txt)
 
 ## Other Notes
 Font version (provided by source): `Version 1.000;hotconv 1.0.109;makeotfexe 2.5.65596`.
