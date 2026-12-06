@@ -1,1 +1,1 @@
-Vigil Serif is a serif typeface.
+Vigil Serif adapts Vollkorn to sit alongside Vigil. The lowercase is narrower and taller than in its source, and the capitals and line spacing match the sans serif. Lining figures are the default, with old-style figures available for running text.

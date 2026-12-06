@@ -1,1 +1,1 @@
-Vigil is a sans-serif typeface.
+Vigil is Keno Vigil’s softened geometric sans serif. Rounded edges temper its geometric construction, and its capitals, lowercase height and line spacing are shared with Vigil Serif so the two can be set together.
