@@ -1,1 +1,1 @@
-Krama Brahmi is a sans-serif typeface.
+Krama Brahmi reconstructs historical Brahmi letters from stone inscriptions and early manuscripts, including Mauryan edicts and Tamil-Brahmi cave inscriptions. Its even strokes extend across three weights, with shaping for stacked consonants and attached vowel marks.
