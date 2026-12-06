@@ -1,1 +1,1 @@
-Libron is a serif typeface.
+Libron is a text serif adapted from Readerly, itself a descendant of Newsreader. Designed with e-readers in mind, it tones down some of Readerly’s more expressive serifs and capitals so they draw less attention in a continuous passage.
