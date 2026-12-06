@@ -39,9 +39,9 @@ body {
 Always make sure to read the license for each font you use. Most of the fonts in the collection use the SIL Open Font License, v1.1. Some fonts use the Apache 2 license. The Ubuntu fonts use the Ubuntu Font License v1.0.
 
 Steinberg Media Technologies GmbH (http://www.steinberg.net/)
-[OFL-1.1](https://github.com/steinbergmedia/bravura/blob/bravura-1.380/LICENSE.txt)
+[OFL-1.1](https://github.com/steinbergmedia/bravura/blob/37b194378b710cc40e406ab6c4b07608bb9548ae/LICENSE.txt)
 
 ## Other Notes
-Font version (provided by source): `v1.38`.
+Font version (provided by source): `v1.482`.
 
 If you have any suggestions or ideas to improve the performance of font loading or expand the existing library, feel free to star and contribute to this repository. You can share your suggestions or ideas by creating an [issue](https://github.com/fontsource/fontsource/issues).
