@@ -1,1 +1,1 @@
-Raveo is a sans-serif typeface.
+Raveo is a grotesque sans serif that began as a fork of Inter. A tail on the a, a curled leg on the capital R and sharper stroke endings distinguish it from its source. Width and optical size can be adjusted separately from weight.
