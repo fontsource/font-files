@@ -1,1 +1,1 @@
-Sarasa Gothic J pairs the Latin shapes of Inter with East Asian glyphs drawn from Source Han Sans. This regional edition selects Japanese character forms and includes five weights with matching italics.
+Sarasa Gothic J pairs the Latin letters of Inter with Japanese forms from Source Han Sans. In mixed text, Latin letters keep their proportional spacing rather than fitting the fixed cells of Sarasa Mono. The J edition matters even for characters shared with Chinese: their unmarked default is the Japanese drawing.
