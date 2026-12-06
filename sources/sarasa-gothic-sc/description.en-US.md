@@ -1,0 +1,1 @@
+Sarasa Gothic SC pairs the Latin shapes of Inter with East Asian glyphs drawn from Source Han Sans. This regional edition selects simplified Chinese character forms and includes five weights with matching italics.
