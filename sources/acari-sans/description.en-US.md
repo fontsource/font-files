@@ -1,1 +1,1 @@
-Acari Sans is a sans-serif typeface.
+Acari Sans grew out of a version of Hanken Grotesk that included Cyrillic. One of its earliest changes was to the tabular numerals: the digits keep their width across weights, so a column of figures stays aligned when a value is set in bold.
