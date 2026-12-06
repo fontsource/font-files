@@ -46,3 +46,6 @@ Kil Hyung-jin, Adobe, The Inter Project Authors, The M+ FONTS Project Authors
 Font version (provided by source): `v1.3.9`.
 
 If you have any suggestions or ideas to improve the performance of font loading or expand the existing library, feel free to star and contribute to this repository. You can share your suggestions or ideas by creating an [issue](https://github.com/fontsource/fontsource/issues).
+## On-demand character ranges
+
+Import `@fontsource-variable/pretendard-jp/dynamic-subset.css` instead of the default stylesheet to load the official v1.3.9 WOFF2 subsets by Unicode range. The font binaries are unmodified.
