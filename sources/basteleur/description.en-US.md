@@ -1,1 +1,1 @@
-Basteleur takes its cue from the Tarot de Marseille. Its Moonlight and Bold cuts give the same ornamental letterforms different densities.
+Keussel drew Basteleur with the Tarot de Marseille in mind. Its letters bring the medieval character of the cards together with the soft, rounded weight of Cooper Black. The lighter Moonlight cut and the much denser Bold offer two ways to set the same title without losing that family resemblance.
