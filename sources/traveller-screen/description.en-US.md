@@ -1,1 +1,1 @@
-Traveller Screen is a sans-serif typeface.
+Traveller Screen is the screen companion to Traveller Sign in the Open Transit Information family. Each of its four weights has a drawn italic, and an alternate numeral set gives transport displays a second choice of figures.

@@ -1,1 +1,1 @@
-Traveller Sign is a sans-serif typeface.
+Traveller Sign is the upright signage face in Open Transit Information’s transport family. Its numbers are proportional by default, with an equal-width option for aligning times and other figures in columns.
