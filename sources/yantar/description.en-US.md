@@ -1,1 +1,1 @@
-Yantar is a dot-matrix display face. The static package uses the Dot design; the variable source includes other element shapes.
+Yantar is a dot-matrix display typeface drawn first for Cyrillic. Its name means amber in Russian, a reference to early computer monitors. The elements that make up each letter can change from squares to dots or dashes, independently of their weight.
