@@ -1,1 +1,1 @@
-Departure Mono is a monospaced pixel typeface.
+Departure Mono is a monospaced pixel typeface inspired by early command lines, graphical interfaces and the tiny screen lettering of the late 1990s and early 2000s. Its blocky shapes also draw on the imagined computer displays of science-fiction film and television.
