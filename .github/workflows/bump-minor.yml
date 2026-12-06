@@ -41,30 +41,21 @@ jobs:
       - name: Build fonts # Build all updated Google Fonts in repository
         run: bunx fontsource build --force
 
-      - name: Generate fontlist
-        run: bun run fontlist
-
-      - name: Save GFM metadata
-        run: bun run gfm-metadata
-
-      - name: Save Fontsource metadata
-        run: bun run metadata
-
       - name: Setup Git Config
         run: |
           git config --global user.email "83556432+fontsource-bot@users.noreply.github.com"
           git config --global user.name "fontsource-bot"
 
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
       - name: Publish to NPM
-        id: publish
-        run: npx @fontsource-utils/publish publish minor --force --yes --provenance
+        run: npm run release -- minor --force
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
-
-      - name: Reconcile published packages
-        if: ${{ !cancelled() && (steps.publish.outcome == 'success' || steps.publish.outcome == 'failure') }}
-        uses: ./.github/actions/reconcile-publication
 
       - name: Checkout archived registry
         uses: ./.github/actions/registry-checkout

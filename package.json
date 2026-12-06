@@ -11,13 +11,14 @@
 		"gfm-metadata": "bun run scripts/gfm-metadata.ts",
 		"metadata": "bun run scripts/metadata.ts",
 		"test": "fontsource create-verify --all",
+		"release": "bash scripts/release.sh",
 		"published": "bun run scripts/published.ts"
 	},
 	"author": "Ayuhito <hello@ayuhito.com>",
 	"license": "MIT",
 	"dependencies": {
 		"@fontsource-utils/cli": "0.7.3",
-		"@fontsource-utils/publish": "^0.4.2",
+		"@fontsource-utils/publish": "0.6.0",
 		"@types/node": "^26.1.1",
 		"algoliasearch": "5.56.0",
 		"consola": "^3.4.2",
