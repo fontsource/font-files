@@ -49,6 +49,16 @@ bun run fontsource create-verify --ci --cwd fonts/other -i 0xproto
 
 Open the webfonts too. Check their version, characters and styles, and make sure each CSS URL loads the right file. For variable fonts, check the axis ranges; for subsets, check the Unicode ranges. CI runs `bun run test` and `bun test scripts/published.test.ts scripts/algolia.test.ts`. A sparse checkout only verifies packages present locally.
 
+**Measure the npm tarball** for every new or updated webfont package. From each static and variable package directory, run:
+
+```sh
+out=$(mktemp -d)
+npm pack --ignore-scripts --pack-destination "$out"
+wc -c "$out"/*.tgz
+```
+
+Record the package name and compressed byte count in the PR. At **100 MB (100,000,000 bytes) or more**, pause for size review before merging. This is a conservative Fontsource review threshold, not a guarantee that npm accepts smaller uploads or a claim about npm’s exact limit. npm [rejected both Sarasa packages with HTTP 413](https://github.com/fontsource/font-files/actions/runs/47636701973/job/146041449880) at 210.7 MB and 226.9 MB. For a large collection, pack one representative edition before building the rest. Splitting webfonts into smaller files can help browsers, but if they all ship in one npm package, measure that whole tarball again.
+
 **Check the registry** separately. The [registry check](https://github.com/fontsource/fontsource/blob/main/.github/workflows/registry-check.yml) needs a `font-files` checkout with full history and all source changes committed. To run it locally, use a checkout of **`fontsource/fontsource`** with its toolchain installed:
 
 ```sh
@@ -56,6 +66,6 @@ pnpm install --frozen-lockfile
 pnpm --filter '@fontsource-utils/registry' check:font-files /absolute/path/to/font-files
 ```
 
-For CC BY or mixed-license packages, run `npm pack --ignore-scripts` in the package directory and inspect `package/LICENSE` inside the resulting tarball. Compare it with the release notices and registry `license.txt`; a `package.json` license field alone is not attribution. Remove the test tarball before committing. After publication, check the actual npm or CDN license file and the family’s **About → License** page for the same credits, source links and modification notices.
+For CC BY or mixed-license packages, inspect `package/LICENSE` inside the same tarball (`tar -xzOf "$out"/*.tgz package/LICENSE`). Compare it with the release notices and registry `license.txt`; a `package.json` license field alone is not attribution. Keep test tarballs outside the checkout. After publication, check the actual npm or CDN license file and the family’s **About → License** page for the same credits, source links and modification notices.
 
 Open your PR against `fontsource/font-files:main`. Link the request, release and license, and explain any fallback or omitted style. Check `build` and `registry / check` on the latest commit. Contributors agree to the [Code of Conduct](https://github.com/fontsource/fontsource/blob/main/CODE_OF_CONDUCT.md).
