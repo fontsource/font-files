@@ -1,1 +1,1 @@
-Undefined Medium is a monospace typeface.
+Undefined Medium is a pixel-grid monospace inspired by 5-by-7 designs, particularly MonteCarlo. Most characters fit one cell, but long arrows and some fractions span two, giving them room to remain recognizable on the grid.
