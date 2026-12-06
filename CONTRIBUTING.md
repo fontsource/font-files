@@ -2,6 +2,8 @@
 
 Thanks for helping bring a font to Fontsource. If you’d like to request one, [open an issue](https://github.com/fontsource/font-files/issues/new/choose) with the family name, the styles you want, and links to the designer’s download and license. You don’t need to package it yourself.
 
+If you use a coding agent, ask it to use this repository’s [font-onboarding skill](.agents/skills/font-onboarding/SKILL.md). For example: “Help me package this font using the font-onboarding skill,” followed by the designer’s release link.
+
 ## Before you start
 
 Search [Fontsource](https://fontsource.org/fonts) and the [open requests](https://github.com/fontsource/font-files/issues). If the family is already there, check whether it’s missing a particular style or language. If [Google Fonts](https://fonts.google.com/) already distributes it, let us know what’s missing rather than adding a second copy here.
@@ -47,4 +49,4 @@ wc -c "$out"/*.tgz
 
 Include each package’s name and byte count in the PR. **At 100 MB (100,000,000 bytes) or more, ask for a size review.** For a large collection, try one edition first. For CC BY or mixed licenses, check that `package/LICENSE` inside the archive has the same notices as the catalog copy.
 
-Open your PR against `main`. Link the request, release, and license, mention any missing styles, and wait for the package and registry checks. The [onboarding checklist](.agents/skills/font-onboarding/SKILL.md) has more detail for unusual cases. Please follow our [Code of Conduct](https://github.com/fontsource/fontsource/blob/main/CODE_OF_CONDUCT.md).
+Open your PR against `main`. Link the request, release, and license, mention any missing styles, and wait for the package and registry checks. Please follow our [Code of Conduct](https://github.com/fontsource/fontsource/blob/main/CODE_OF_CONDUCT.md).
