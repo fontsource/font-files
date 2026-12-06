@@ -4,6 +4,8 @@
 
 The CSS and web font files to easily self-host the “PocketGull Mono” font. Please visit the main [Fontsource website](https://fontsource.org/fonts/pocketgull-mono) to view more details on this package.
 
+**Italic fallback:** This package serves the upright 700 face for 700 italic because upstream does not supply that italic. It is a byte-for-byte copy, not a slanted design.
+
 ## Quick Installation
 
 Fontsource offers multiple methods to import the CSS, including using a bundler like Vite or using SASS. You can find full documentation [here](https://fontsource.org/docs/getting-started/introduction).

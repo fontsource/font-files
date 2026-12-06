@@ -1,7 +1,17 @@
+/* pocketgull-mono-latin-400-italic */
 @font-face {
   font-family: 'PocketGull Mono';
   font-style: italic;
   font-display: swap;
   font-weight: 400;
-  src: url(./files/pocketgull-mono-latin-400-italic.woff2) format(woff2), url(./files/pocketgull-mono-latin-400-italic.woff) format(woff);
+  src: url(./files/pocketgull-mono-latin-400-italic.woff2) format('woff2'), url(./files/pocketgull-mono-latin-400-italic.woff) format('woff');
+}
+
+/* pocketgull-mono-latin-700-italic */
+@font-face {
+  font-family: 'PocketGull Mono';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url(./files/pocketgull-mono-latin-700-italic.woff2) format('woff2'), url(./files/pocketgull-mono-latin-700-italic.woff) format('woff');
 }
