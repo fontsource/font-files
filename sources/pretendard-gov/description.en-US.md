@@ -1,0 +1,1 @@
+Pretendard GOV is the edition of Pretendard designed for South Korean public services. It brings Hangul and Latin lettering into the same interface family, with nine weights for everything from labels to headings.

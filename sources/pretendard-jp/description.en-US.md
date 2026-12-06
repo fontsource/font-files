@@ -1,0 +1,1 @@
+Pretendard JP adapts the Pretendard sans-serif family for Japanese text. It uses Japanese character forms by default and includes an option for Korean Hanja when the same design is used in a Korean context.
