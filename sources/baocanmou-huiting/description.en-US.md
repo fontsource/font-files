@@ -1,1 +1,1 @@
-BaoCanMou HuiTing is a Chinese brush-handwriting display typeface.
+BaoCanMou HuiTing (包参谋慧庭手写体) is a Chinese display face written with a brush by Yi Huiting. Most characters were written individually; some less common ones were assembled from handwritten components. It includes vertical punctuation for setting titles as well as horizontal text.
