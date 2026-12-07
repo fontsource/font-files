@@ -38,10 +38,10 @@ body {
 ## Licensing
 Always make sure to read the license for each font you use. Most of the fonts in the collection use the SIL Open Font License, v1.1. Some fonts use the Apache 2 license. The Ubuntu fonts use the Ubuntu Font License v1.0.
 
-Planet Renox
-[CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+Copyright 2026 The Monostain Project Authors (https://github.com/PlanetRenox/MonostainFont)
+[OFL-1.1](https://raw.githubusercontent.com/PlanetRenox/MonostainFont/e2a44068578c2549a32c1f1f7691f0fec3216175/OFL.txt)
 
 ## Other Notes
-Font version (provided by source): `v1.000`.
+Font version (provided by source): `v1.100`.
 
 If you have any suggestions or ideas to improve the performance of font loading or expand the existing library, feel free to star and contribute to this repository. You can share your suggestions or ideas by creating an [issue](https://github.com/fontsource/fontsource/issues).
