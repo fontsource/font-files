@@ -11,15 +11,18 @@ local package names -> npm latest -> exact CDN/API verification -> published.jso
 Local package directories supply candidate names, not proof of publication. V5
 checks the exact CDN package identity. V6 asks the package-output API to validate
 the exact manifest and packaged metadata. Only successful checks advance the
-index. Failures retain the previous version and are reconsidered on the next run.
+index. Failed checks leave the last verified version in place.
 
 ## Running reconciliation
 
-- `bun run published` audits every package against npm and writes a candidate to the system temporary directory.
-- `bun run published --pending` checks only scopes whose local version is missing from or differs from the verified index. Successful releases use this mode so deferred checks are retried without querying unchanged packages. Failed releases use the full audit because npm may have accepted a version that was not committed locally. The full audit also discovers releases made outside this repository.
-- `bun run published --out metadata/published.json` updates the committed index.
+- `bun run published --pending` checks only local versions missing from or
+  different from the index. Successful releases use this mode.
+- `bun run published` audits every package. Failed releases use this mode
+  because npm may have accepted a version that Git did not record. If that
+  check also fails, repeat the full audit to discover the unrecorded version.
 
-Neither command publishes fonts. The committed index must already exist and be
+Both commands write to a temporary file unless you pass
+`--out metadata/published.json`. Neither publishes fonts. The committed index must already exist and be
 nonempty; restore it from Git if it is missing. New packages returning npm 404
 are omitted, while previously verified entries remain available.
 
