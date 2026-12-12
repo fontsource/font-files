@@ -1,6 +1,6 @@
 import * as fs from 'fs';
 import stringify from 'json-stringify-pretty-compact';
-import { FontsourceTypes, getDirectories } from './utils';
+import { FONTSOURCE_TYPES, FontsourceTypes, getDirectories } from './utils';
 
 interface AxesData {
 	[axis: string]: {
@@ -66,18 +66,17 @@ const createMetadata = (type: FontsourceTypes) => {
 	}
 };
 
-createMetadata('google');
-createMetadata('icons');
-createMetadata('variable');
-createMetadata('variable-icons');
-createMetadata('other');
+for (const type of FONTSOURCE_TYPES) createMetadata(type);
 
 // Sort keys alphabetically
 const orderedMetadata: Record<string, FontsourceMetadata> = {};
+const fontlist: Record<string, string> = {};
 const orderedKeys = Object.keys(fontsourceMetadata).sort();
 
 for (const key of orderedKeys) {
 	orderedMetadata[key] = fontsourceMetadata[key];
+	fontlist[key] = fontsourceMetadata[key].lastModified;
 }
 
 fs.writeFileSync('metadata/fontsource.json', stringify(orderedMetadata));
+fs.writeFileSync('FONTLIST.json', stringify(fontlist));
