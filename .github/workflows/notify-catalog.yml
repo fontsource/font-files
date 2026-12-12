@@ -1,0 +1,57 @@
+name: Notify Catalog
+
+on:
+  push:
+    branches: [main]
+
+  # GITHUB_TOKEN pushes don't trigger workflows. Even failed releases can update the index.
+  workflow_run:
+    workflows: [Font Release]
+    branches: [main]
+    types: [completed]
+
+permissions: {}
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      # GitHub path filters stop at 300 files. Compare trees without downloading fonts.
+      - name: Select update
+        if: github.event_name == 'push'
+        id: changes
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          git init -q
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git fetch --depth=1 --filter=tree:0 origin "$BEFORE" "$GITHUB_SHA"
+
+          changed=$(git diff --no-renames --name-only "$BEFORE" "$GITHUB_SHA" -- \
+            sources/ metadata/fontsource.json metadata/published.json)
+
+          if [[ "$changed" == *sources/* ]]; then
+            echo 'update=font-files' >> "$GITHUB_OUTPUT"
+          elif [[ -n "$changed" ]]; then
+            echo 'update=search' >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Create catalog dispatch token
+        if: &notify github.event_name == 'workflow_run' || steps.changes.outputs.update
+        id: app-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ secrets.RELEASE_APP_CLIENT_ID }}
+          private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
+          owner: fontsource
+          repositories: fontsource
+          permission-actions: write
+
+      - name: Request catalog update
+        if: *notify
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          UPDATE: ${{ steps.changes.outputs.update || 'search' }}
+        run: |
+          gh workflow run catalog.yml --repo fontsource/fontsource \
+            --ref main -f update="$UPDATE"
