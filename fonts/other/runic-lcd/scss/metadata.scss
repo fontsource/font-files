@@ -1,0 +1,26 @@
+$id: 'runic-lcd';
+$family: 'Runic LCD';
+$category: monospace;
+$subsets: (latin, runic);
+$weights: (400, 700);
+$styles: (normal, italic);
+$axes: null;
+$defaults: (
+	subset: runic,
+	weight: 400,
+	style: normal,
+	axis: null,
+);
+$unicode: null;
+
+$metadata: (
+  id: $id,
+  family: $family,
+  category: $category,
+  subsets: $subsets,
+  weights: $weights,
+  styles: $styles,
+  axes: $axes,
+  defaults: $defaults,
+  unicode: $unicode,
+) !default;
