@@ -36,10 +36,21 @@ jobs:
             echo 'update=search' >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Create catalog dispatch token
+        if: &notify github.event_name == 'workflow_run' || steps.changes.outputs.update
+        id: app-token
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ secrets.RELEASE_APP_CLIENT_ID }}
+          private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
+          owner: fontsource
+          repositories: fontsource
+          permission-actions: write
+
       - name: Request catalog update
-        if: github.event_name == 'workflow_run' || steps.changes.outputs.update
+        if: *notify
         env:
-          GH_TOKEN: ${{ secrets.CATALOG_DISPATCH_TOKEN }}
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
           UPDATE: ${{ steps.changes.outputs.update || 'search' }}
         run: |
           gh workflow run catalog.yml --repo fontsource/fontsource \
