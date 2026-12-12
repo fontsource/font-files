@@ -1,0 +1,33 @@
+$id: 'source-han-serif-vf';
+$family: 'Source Han Serif VF';
+$category: serif;
+$subsets: (japanese);
+$weights: (250, 300, 400, 500, 600, 700, 900);
+$styles: (normal);
+$axes: (
+  wght: (
+    default: 250,
+    min: 250,
+    max: 900,
+    step: 1,
+  ),
+);
+$defaults: (
+	subset: japanese,
+	weight: 400,
+	style: normal,
+	axis: wght,
+);
+$unicode: null;
+
+$metadata: (
+  id: $id,
+  family: $family,
+  category: $category,
+  subsets: $subsets,
+  weights: $weights,
+  styles: $styles,
+  axes: $axes,
+  defaults: $defaults,
+  unicode: $unicode,
+) !default;
