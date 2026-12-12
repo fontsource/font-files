@@ -101,21 +101,23 @@ function previewLanguage(family: Family, languages: Registry["languages"]) {
 	}
 	if (!primaryScript || primaryScript === "Latn") return;
 
-	const hasSample = (id: string) =>
-		languages[id]?.script === primaryScript && languages[id].sampleText;
+	const hasScriptSample = (id: string) => {
+		const language = languages[id];
+		return language?.script === primaryScript && Boolean(language.sampleText);
+	};
 	if (family.languages.length) {
-		return family.languages.filter(hasSample).sort()[0];
+		return family.languages.filter(hasScriptSample).sort()[0];
 	}
 	// Without membership, only an unambiguous sample is safe.
-	const candidates = Object.keys(languages).filter(hasSample);
+	const candidates = Object.keys(languages).filter(hasScriptSample);
 	return candidates.length === 1 ? candidates[0] : undefined;
 }
 
 function catalogPreview(family: Family, languages: Registry["languages"]) {
 	const { sampleText, previewSubset, previewContext } = family;
-	const primaryLanguage = sampleText || previewSubset
-		? undefined
-		: previewLanguage(family, languages);
+	// A curated sample or subset takes precedence over a language recommendation.
+	const primaryLanguage =
+		sampleText || previewSubset ? undefined : previewLanguage(family, languages);
 	if (!sampleText && !previewSubset && !previewContext && !primaryLanguage) return;
 	return {
 		sampleText: sampleText && { short: sampleText.short },
