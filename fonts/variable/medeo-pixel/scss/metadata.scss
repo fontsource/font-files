@@ -1,0 +1,33 @@
+$id: 'medeo-pixel';
+$family: 'Medeo Pixel';
+$category: display;
+$subsets: (latin);
+$weights: (400);
+$styles: (normal);
+$axes: (
+  ELSH: (
+    default: 0,
+    min: 0,
+    max: 100,
+    step: 0.1,
+  ),
+);
+$defaults: (
+	subset: latin,
+	weight: 400,
+	style: normal,
+	axis: ELSH,
+);
+$unicode: null;
+
+$metadata: (
+  id: $id,
+  family: $family,
+  category: $category,
+  subsets: $subsets,
+  weights: $weights,
+  styles: $styles,
+  axes: $axes,
+  defaults: $defaults,
+  unicode: $unicode,
+) !default;
