@@ -7,10 +7,9 @@ fontsource-publish publish "$@" --yes --provenance || status=$?
 bun run published --out metadata/published.json
 paths=(metadata/published.json)
 if (( status == 0 )); then
-  bun run fontlist
   bun run gfm-metadata
   bun run metadata
-  paths=(FONTLIST.json FONTLIST.md metadata fonts/other)
+  paths=(FONTLIST.json metadata fonts/other)
 fi
 
 if ! git diff --quiet HEAD -- "${paths[@]}"; then

@@ -7,7 +7,7 @@
 	"scripts": {
 		"algolia": "bun run scripts/algolia.ts",
 		"check-duplicates": "bun run scripts/check-duplicates.ts",
-		"fontlist": "bun run scripts/fontlist.ts",
+		"fontlist": "bun run scripts/metadata.ts",
 		"gfm-metadata": "bun run scripts/gfm-metadata.ts",
 		"metadata": "bun run scripts/metadata.ts",
 		"test": "fontsource create-verify --all",

@@ -49,9 +49,6 @@ jobs:
       - name: Build fonts # Build all updated Google Fonts in repository
         run: bunx fontsource build --force
 
-      - name: Generate fontlist
-        run: bun run fontlist
-
       - name: Save GFM metadata
         run: bun run gfm-metadata
 
