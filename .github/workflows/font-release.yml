@@ -1,6 +1,15 @@
-name: Build and Release [Manual]
+name: Font Release
 
-on: [workflow_dispatch]
+on:
+  schedule:
+    - cron: "0 0 * * 0"
+  workflow_dispatch:
+    inputs:
+      release:
+        description: Packages to release
+        type: choice
+        default: changed
+        options: [changed, force-patch, force-minor]
 
 concurrency:
   group: font-files-publication
@@ -12,6 +21,9 @@ permissions:
 
 jobs:
   build:
+    if: github.ref == 'refs/heads/main'
+    env:
+      FORCE: ${{ startsWith(inputs.release, 'force-') && '--force' || '' }}
     runs-on: ubuntu-24.04
 
     steps:
@@ -31,25 +43,26 @@ jobs:
           bun-version: latest
 
       - name: Install
-        run: bun install
+        run: bun install --frozen-lockfile
 
       - name: Playwright Setup
         run: bunx playwright install --with-deps chromium
 
       - name: Fetch API # Calls Google Font Metadata to fetch the latest data from Google's Developer API
-        run: bunx gfm generate $GOOGLE_API_KEY
+        run: bunx gfm generate "$GOOGLE_API_KEY"
         env:
           GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
 
       - name: Parse API
-        run: bunx gfm parse
+        run: bunx gfm parse ${{ env.FORCE }}
         env:
           GITHUB_TOKEN: ${{ github.token }}
 
       - name: Build fonts # Build all updated Google Fonts in repository
-        run: bunx fontsource build
+        run: bunx fontsource build ${{ env.FORCE }}
 
       - name: Remove Duplicates
+        if: env.FORCE == ''
         run: bun run check-duplicates
 
       - name: Setup Git Config
@@ -63,15 +76,8 @@ jobs:
           package-manager-cache: false
 
       - name: Publish to NPM
-        run: npm run release -- patch
+        run: npm run release -- "$BUMP" ${{ env.FORCE }}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BUMP: ${{ inputs.release == 'force-minor' && 'minor' || 'patch' }}
           NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
-
-      - name: Checkout archived registry
-        uses: ./.github/actions/registry-checkout
-
-      - name: Update Algolia Index
-        run: bun run algolia
-        env:
-          ALGOLIA_ADMIN_KEY: ${{ secrets.ALGOLIA_ADMIN_KEY }}

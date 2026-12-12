@@ -1,0 +1,38 @@
+name: Notify Catalog
+
+on:
+  push:
+    branches: [main]
+  # Release commits use GITHUB_TOKEN, which doesn't trigger push workflows.
+  # A failed release can still commit verified packages.
+  workflow_run:
+    workflows: [Font Release]
+    branches: [main]
+    types: [completed]
+
+permissions: {}
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      # Push path filters only consider the first 300 files. Compare Git trees
+      # without checking out font binaries, even for large onboarding batches.
+      - name: Check catalog inputs
+        if: github.event_name == 'push'
+        id: changes
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          git init -q
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          git fetch --depth=1 --filter=tree:0 origin "$BEFORE" "$GITHUB_SHA"
+          if ! git diff --quiet "$BEFORE" "$GITHUB_SHA" -- sources metadata/{fontsource,published}.json; then
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Request a catalog update from main
+        if: github.event_name == 'workflow_run' || steps.changes.outputs.changed
+        env:
+          GH_TOKEN: ${{ secrets.CATALOG_DISPATCH_TOKEN }}
+          UPDATE: ${{ github.event_name == 'workflow_run' && 'search' || 'font-files' }}
+        run: gh workflow run catalog.yml --repo fontsource/fontsource --ref main -f update="$UPDATE"

@@ -31,22 +31,14 @@ and commit only the index. No-deploy builds do not reconcile publication state.
 The build workflows share one non-cancelling concurrency group so their Git
 updates cannot overlap.
 
-## Rollout
+## Catalog updates
 
-1. Merge the initial index before deploying API consumers that require it.
-2. Deploy `/v1/packages/:id/:kind/:version` before publishing V6 fonts. Verification
-   reads exact package output independently of the index it will update.
-3. Refresh search from the verified index before deploying the website consumers.
+[Notify Catalog](../.github/workflows/notify-catalog.yml) requests a
+[Catalog Update](https://github.com/fontsource/fontsource/actions/workflows/catalog.yml)
+after source or index changes on main and after Font Release finishes. Release
+commits use `GITHUB_TOKEN`, so they don't trigger push workflows. A failed
+release can still advance the verified index.
 
-This change does not upgrade the font builder or publish V6 fonts.
-
-## Search projection
-
-`bun run algolia --dry-run` prints the complete proposed search records without
-uploading them. Review membership and facets before the first live refresh.
-
-Search combines available static and variable outputs into one family record.
-V6 facets come from manifests; V5 facets retain the legacy metadata projection.
-These are search filters, not a list of valid style/weight/file combinations.
-The live command replaces the complete Algolia record set while preserving its
-settings, rules, and synonyms, so stale records do not remain searchable.
+Set `CATALOG_DISPATCH_TOKEN` with Actions write access to
+`fontsource/fontsource` only. If notification fails, retry it or run Catalog
+Update with `font-files`. Neither operation republishes packages.

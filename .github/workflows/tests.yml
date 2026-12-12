@@ -25,4 +25,4 @@ jobs:
         run: bun run test
 
       - name: Verify publication and search outputs
-        run: bun test scripts/published.test.ts scripts/algolia.test.ts
+        run: bun test scripts/published.test.ts
