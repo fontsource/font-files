@@ -1,0 +1,39 @@
+$id: 'medeo-sans';
+$family: 'Medeo Sans';
+$category: sans-serif;
+$subsets: (latin);
+$weights: (100, 200, 300, 400, 500, 600, 700, 800, 900);
+$styles: (normal, italic);
+$axes: (
+  wght: (
+    default: 400,
+    min: 100,
+    max: 900,
+    step: 1,
+  ),
+  opsz: (
+    default: 14,
+    min: 14,
+    max: 32,
+    step: 0.1,
+  ),
+);
+$defaults: (
+	subset: latin,
+	weight: 400,
+	style: normal,
+	axis: wght,
+);
+$unicode: null;
+
+$metadata: (
+  id: $id,
+  family: $family,
+  category: $category,
+  subsets: $subsets,
+  weights: $weights,
+  styles: $styles,
+  axes: $axes,
+  defaults: $defaults,
+  unicode: $unicode,
+) !default;
