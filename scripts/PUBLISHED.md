@@ -35,7 +35,8 @@ updates cannot overlap.
 
 [Notify Catalog](../.github/workflows/notify-catalog.yml) requests a
 [Catalog Update](https://github.com/fontsource/fontsource/actions/workflows/catalog.yml)
-after source or index changes on main and after Font Release finishes. Release
+after changes on main. Source changes request `font-files`; index-only changes
+and completed releases request `search` without fetching source history. Release
 commits use `GITHUB_TOKEN`, so they don't trigger push workflows. A failed
 release can still advance the verified index.
 
