@@ -36,6 +36,11 @@ interface Family {
 	classifications: string[];
 	tags: string[];
 	languages: string[];
+	primaryLanguage?: string;
+	primaryScript?: string;
+	previewSubset?: string;
+	sampleText?: { short: string };
+	previewContext?: { fallbackFamilies: string[] };
 }
 interface Taxonomy {
 	classifications: Record<string, { label: string }>;
@@ -43,6 +48,7 @@ interface Taxonomy {
 }
 interface Registry {
 	families: Map<string, Family>;
+	languages: Record<string, { script: string; sampleText?: { short: string } }>;
 	languageIndexVersion: string;
 	taxonomy: Taxonomy;
 	curatedTags: Record<string, string[]>;
@@ -76,6 +82,7 @@ async function readRegistry(): Promise<Registry> {
 	if (!families.size) throw new Error("Registry contains no families");
 	return {
 		families,
+		languages: JSON.parse(await readFile(join(directory, "languages.json"), "utf8")),
 		languageIndexVersion: languageIndexVersion(families),
 		taxonomy: JSON.parse(
 			await readFile(join(directory, "taxonomy.json"), "utf8"),
@@ -83,6 +90,38 @@ async function readRegistry(): Promise<Registry> {
 		curatedTags: JSON.parse(
 			await readFile(join(directory, "family-tags.json"), "utf8"),
 		),
+	};
+}
+
+// Match the catalog's language order, not the provider's membership order.
+function previewLanguage(family: Family, languages: Registry["languages"]) {
+	const { primaryLanguage, primaryScript } = family;
+	if (primaryLanguage && languages[primaryLanguage]?.sampleText) {
+		return primaryLanguage;
+	}
+	if (!primaryScript || primaryScript === "Latn") return;
+
+	const hasSample = (id: string) =>
+		languages[id]?.script === primaryScript && languages[id].sampleText;
+	if (family.languages.length) {
+		return family.languages.filter(hasSample).sort()[0];
+	}
+	// Without membership, only an unambiguous sample is safe.
+	const candidates = Object.keys(languages).filter(hasSample);
+	return candidates.length === 1 ? candidates[0] : undefined;
+}
+
+function catalogPreview(family: Family, languages: Registry["languages"]) {
+	const { sampleText, previewSubset, previewContext } = family;
+	const primaryLanguage = sampleText || previewSubset
+		? undefined
+		: previewLanguage(family, languages);
+	if (!sampleText && !previewSubset && !previewContext && !primaryLanguage) return;
+	return {
+		sampleText: sampleText && { short: sampleText.short },
+		previewSubset,
+		previewContext,
+		primaryLanguage,
 	};
 }
 
@@ -95,6 +134,7 @@ export function projectRecord(
 ) {
 	const family = registry.families.get(id);
 	const classifications = family?.classifications ?? [];
+	const preview = family && catalogPreview(family, registry.languages);
 	const tags = family
 		? [
 				...new Set([
@@ -107,6 +147,7 @@ export function projectRecord(
 		: [];
 	return {
 		objectID: id,
+		...(preview && { preview }),
 		family: metadata.family,
 		subsets: metadata.subsets,
 		weights: metadata.weights,

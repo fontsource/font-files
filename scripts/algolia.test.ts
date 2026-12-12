@@ -7,6 +7,7 @@ import {
 } from "./algolia";
 
 const registry = {
+	languages: {},
 	languageIndexVersion:
 		"a014ea07a0e77dcf1e38f4ce8063f7ab9ac42b92fb517794e6b520073161f23f",
 	families: new Map([
@@ -53,6 +54,33 @@ test("adds registry facets and curated tags without changing legacy fields", () 
 	expect(record.tagLabels).toEqual(["Easy Reading", "Geometric"]);
 	expect(record.classificationLabels).toEqual(["Sans Serif"]);
 	expect(record.languageIds).toEqual(["ja_Jpan", "ja_Hira", "zh_Hant"]);
+});
+
+test("selects one sampled language without changing refinement membership", () => {
+	const family = {
+		...registry.families.get("roboto")!,
+		primaryScript: "Jpan",
+		languages: ["zz_Jpan", "ja_Jpan"],
+	};
+	const languages = {
+		zz_Jpan: { script: "Jpan", sampleText: { short: "Z" } },
+		ja_Jpan: { script: "Jpan", sampleText: { short: "日本語" } },
+	};
+	const project = (overrides: Partial<typeof family & {
+		primaryLanguage: string;
+		sampleText: { short: string; long: string };
+	}> = {}) => projectRecord("roboto", metadata.roboto, {
+		...registry, languages, families: new Map([["roboto", { ...family, ...overrides }]]),
+	}, 0, 0);
+
+	expect(project()).toMatchObject({
+		preview: { primaryLanguage: "ja_Jpan" },
+		languageIds: ["zz_Jpan", "ja_Jpan"],
+	});
+	expect(project({ primaryLanguage: "zz_Jpan" }).preview?.primaryLanguage).toBe("zz_Jpan");
+	expect(project({ languages: [] }).preview).toBeUndefined();
+	expect(project({ sampleText: { short: "Aa", long: "Longer" } }).preview?.sampleText)
+		.toEqual({ short: "Aa" });
 });
 
 test("retains legacy families missing from registry with empty facets", () => {
