@@ -1,45 +1,42 @@
 # Published packages
 
-`metadata/published.json` records verified npm versions independently for each
-scope. Registry membership describes source availability; it does not prove a
-package has been published.
+`metadata/published.json` lists verified npm versions for each static and
+variable package. A source directory or registry entry alone is not proof of
+publication.
 
-```text
-local package names -> npm latest -> exact CDN/API verification -> published.json
-```
+## Verify versions
 
-Local package directories supply candidate names, not proof of publication. V5
-checks the exact CDN package identity. V6 asks the package-output API to validate
-the exact manifest and packaged metadata. Only successful checks advance the
-index. Failed checks leave the last verified version in place.
+[Font Release](../.github/workflows/font-release.yml) checks npm's latest
+version against the exact CDN package (V5) or the package-output API (V6).
 
-## Running reconciliation
-
-- `bun run published --pending` checks only local versions missing from or
-  different from the index. Successful releases use this mode.
-- `bun run published` audits every package. Failed releases use this mode
-  because npm may have accepted a version that Git did not record. If that
-  check also fails, repeat the full audit to discover the unrecorded version.
+| Command | When to use it |
+| --- | --- |
+| `bun run published --pending` | After a successful release. Check only missing or changed versions. |
+| `bun run published` | After a failed release. Check every package because npm may have accepted versions Git didn't record. |
 
 Both commands write to a temporary file unless you pass
-`--out metadata/published.json`. Neither publishes fonts. The committed index must already exist and be
-nonempty; restore it from Git if it is missing. New packages returning npm 404
-are omitted, while previously verified entries remain available.
+`--out metadata/published.json`. Neither publishes fonts. Restore the committed
+index from Git if it's missing or empty.
 
-Publishing workflows reconcile after npm publication, including partial failures,
-and commit only the index. No-deploy builds do not reconcile publication state.
-The build workflows share one non-cancelling concurrency group so their Git
-updates cannot overlap.
+Failed checks keep the last verified version. New packages that return 404
+stay out of the index. If a full audit reports deferred checks, rerun
+`bun run published` without `--pending`, even if the command succeeded.
 
-## Catalog updates
+Font Release commits verified changes even after a partial failure. The
+no-deploy build shares the release queue but never updates this index.
 
-[Notify Catalog](../.github/workflows/notify-catalog.yml) requests a
+## Update the catalog
+
+[Notify Catalog](../.github/workflows/notify-catalog.yml) starts
 [Catalog Update](https://github.com/fontsource/fontsource/actions/workflows/catalog.yml)
-after changes on main. Source changes request `font-files`; index-only changes
-and completed releases request `search` without fetching source history. Release
-commits use `GITHUB_TOKEN`, so they don't trigger push workflows. A failed
-release can still advance the verified index.
+on `main`:
 
-Set `CATALOG_DISPATCH_TOKEN` with Actions write access to
-`fontsource/fontsource` only. If notification fails, retry it or run Catalog
-Update with `font-files`. Neither operation republishes packages.
+- `font-files` for source changes, including pushes that also change the indexes.
+- `search` for index-only changes and completed releases, including partial failures.
+
+Release commits use `GITHUB_TOKEN`, so they don't trigger push workflows.
+The completion event covers those commits.
+
+Set `CATALOG_DISPATCH_TOKEN` with Actions write access to `fontsource/fontsource`
+only. If notification fails, retry it or run the matching update manually.
+Neither option republishes packages.
