@@ -15,7 +15,8 @@ index. Failures retain the previous version and are reconsidered on the next run
 
 ## Running reconciliation
 
-- `bun run published` writes a candidate to the system temporary directory.
+- `bun run published` audits every package against npm and writes a candidate to the system temporary directory.
+- `bun run published --pending` checks only scopes whose local version is missing from or differs from the verified index. Successful releases use this mode so deferred checks are retried without querying unchanged packages. Failed releases use the full audit because npm may have accepted a version that was not committed locally. The full audit also discovers releases made outside this repository.
 - `bun run published --out metadata/published.json` updates the committed index.
 
 Neither command publishes fonts. The committed index must already exist and be

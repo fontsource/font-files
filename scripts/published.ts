@@ -13,20 +13,23 @@ async function json(url: string) {
 }
 
 export async function reconcilePublished(
-	names: string[],
+	packages: Map<string, string>,
 	previous: PublishedPackages,
+	pendingOnly = false,
 ) {
 	// Failed checks leave the last verified version in place; this is not a rebuild.
 	const published = { ...previous };
 	const failures: string[] = [];
-	const pending = names.values();
+	const pending = packages.entries();
 	// Workers share one iterator, limiting concurrent upstream checks to eight.
 	await Promise.all(
 		Array.from({ length: 8 }, async () => {
-			for (const name of pending) {
+			for (const [name, versionOnDisk] of pending) {
 				try {
 					const [scope, id] = name.split("/");
 					const kind = scope === "@fontsource-variable" ? "variable" : "static";
+					// A local version can skip a redundant check, never prove publication.
+					if (pendingOnly && previous[id]?.[kind] === versionOnDisk) continue;
 					const response = await fetch(
 						`https://registry.npmjs.org/${name}/latest`,
 						{
@@ -83,10 +86,11 @@ async function main() {
 	const { values } = parseArgs({
 		options: {
 			out: { type: "string" },
+			pending: { type: "boolean" },
 		},
 	});
 	const config = JSON.parse(await readFile("font-publish.json", "utf8"));
-	const names: string[] = [];
+	const packages = new Map<string, string>();
 	for (const directory of config.packages as string[]) {
 		for (const entry of await readdir(directory, { withFileTypes: true })) {
 			if (!entry.isDirectory()) continue;
@@ -98,7 +102,7 @@ async function main() {
 				!pkg.name.startsWith("@fontsource-variable/")
 			)
 				throw new Error(`Unexpected package scope: ${pkg.name}`);
-			names.push(pkg.name);
+			packages.set(pkg.name, pkg.version);
 		}
 	}
 	const previous: PublishedPackages = JSON.parse(
@@ -107,8 +111,9 @@ async function main() {
 	if (!Object.keys(previous).length)
 		throw new Error("Expected a nonempty publication baseline");
 	const { published, failures } = await reconcilePublished(
-		[...new Set(names)],
+		packages,
 		previous,
+		values.pending,
 	);
 	for (const failure of failures)
 		console.warn(`Retained previous publication: ${failure}`);
