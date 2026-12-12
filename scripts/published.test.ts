@@ -4,6 +4,39 @@ import { reconcilePublished } from "./published";
 let request: ReturnType<typeof spyOn>;
 afterEach(() => request?.mockRestore());
 
+test("release checks only missing or stale scopes and retries deferred versions", async () => {
+	const packages = new Map([
+		["@fontsource/font", "5.2.1"],
+		["@fontsource-variable/font", "5.2.1"],
+		["@fontsource/new", "5.2.1"],
+	]);
+	const previous = { font: { static: "5.2.1", variable: "5.2.0" } };
+	request = spyOn(globalThis, "fetch").mockResolvedValue(
+		new Response(null, { status: 429 }),
+	);
+	const first = await reconcilePublished(packages, previous, true);
+	expect(first.published).toEqual(previous);
+	expect(request).toHaveBeenCalledTimes(2);
+	request.mockImplementation(async (input) => {
+		const name = [...packages.keys()].find((key) => String(input).includes(key));
+		return Response.json({
+			name,
+			version: name === "@fontsource/font" ? "5.2.2" : "5.2.1",
+		});
+	});
+	const retry = await reconcilePublished(packages, first.published, true);
+	expect(retry.published).toEqual({
+		font: { static: "5.2.1", variable: "5.2.1" },
+		new: { static: "5.2.1" },
+	});
+	request.mockClear();
+	await reconcilePublished(packages, retry.published, true);
+	expect(request).not.toHaveBeenCalled();
+	const audit = await reconcilePublished(packages, retry.published);
+	expect(audit.failures).toEqual([]);
+	expect(audit.published.font.static).toBe("5.2.2");
+});
+
 test("promotes independently verified packages and retains failures", async () => {
 	request = spyOn(globalThis, "fetch").mockImplementation(async (input) => {
 		const url = String(input);
@@ -33,13 +66,13 @@ test("promotes independently verified packages and retains failures", async () =
 		});
 	});
 	const result = await reconcilePublished(
-		[
-			"@fontsource/font",
-			"@fontsource-variable/font",
-			"@fontsource/broken",
-			"@fontsource/missing-manifest",
-			"@fontsource/unpublished",
-		],
+		new Map([
+			["@fontsource/font", "5.2.0"],
+			["@fontsource-variable/font", "6.0.0"],
+			["@fontsource/broken", "6.0.0"],
+			["@fontsource/missing-manifest", "6.0.0"],
+			["@fontsource/unpublished", "5.2.0"],
+		]),
 		{ broken: { static: "5.1.0" }, removed: { variable: "5.0.0" } },
 	);
 	expect(result).toMatchInlineSnapshot(`
