@@ -3735,6 +3735,29 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "aspekta": {
+    "id": "aspekta",
+    "family": "Aspekta",
+    "subsets": ["latin"],
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": {
+      "wght": {"default": "400", "min": "100", "max": "900", "step": "1"}
+    },
+    "lastModified": "2025-05-09",
+    "version": "2.100",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/ivodolenc/aspekta/cd08efde1a0484c3626818ac59a6933e59f71531/LICENSE.txt",
+      "attribution": "Ivo Dolenc"
+    },
+    "source": "https://github.com/ivodolenc/aspekta",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
+  },
   "asset": {
     "id": "asset",
     "family": "Asset",
@@ -8936,8 +8959,8 @@
       "wdth": {"default": "100", "min": "75", "max": "100", "step": "0.1"},
       "wght": {"default": "400", "min": "200", "max": "800", "step": "1"}
     },
-    "lastModified": "2025-09-11",
-    "version": "v9",
+    "lastModified": "2026-12-08",
+    "version": "v10",
     "category": "sans-serif",
     "license": {
       "type": "OFL-1.1",
@@ -8946,10 +8969,10 @@
     },
     "source": "https://github.com/google/fonts",
     "type": "google",
-    "npmVersion": "5.3.1",
+    "npmVersion": "5.3.2",
     "unicodeRange": {
       "vietnamese": "U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB",
-      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
@@ -10715,6 +10738,27 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "charis": {
+    "id": "charis",
+    "family": "Charis",
+    "subsets": ["latin"],
+    "weights": [400, 500, 600, 700],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2025-06-02",
+    "version": "7.000",
+    "category": "serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/silnrsi/font-charis/5382abf45c42bc51d338ac8e9c30d080bc46831a/OFL.txt",
+      "attribution": "SIL Global"
+    },
+    "source": "https://github.com/silnrsi/font-charis",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
   },
   "charis-sil": {
     "id": "charis-sil",
@@ -15432,6 +15476,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "doulos-sil": {
+    "id": "doulos-sil",
+    "family": "Doulos SIL",
+    "subsets": ["latin"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2025-06-02",
+    "version": "7.000",
+    "category": "serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/silnrsi/font-doulos/ff34c7cc08754c07552f0ae4e5806e71330f7652/OFL.txt",
+      "attribution": "SIL Global"
+    },
+    "source": "https://github.com/silnrsi/font-doulos",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
+  },
   "dr-sugiyama": {
     "id": "dr-sugiyama",
     "family": "Dr Sugiyama",
@@ -17323,6 +17388,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "fantasque-sans-mono": {
+    "id": "fantasque-sans-mono",
+    "family": "Fantasque Sans Mono",
+    "subsets": ["latin"],
+    "weights": [400, 700],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2019-11-16",
+    "version": "1.8.0",
+    "category": "monospace",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/belluzj/fantasque-sans/f26bc2f418c79727cca162b7bc246ee0ffafa031/LICENSE.txt",
+      "attribution": "Jany Belluz"
+    },
+    "source": "https://github.com/belluzj/fantasque-sans",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
+  },
   "fanwood-text": {
     "id": "fanwood-text",
     "family": "Fanwood Text",
@@ -18432,8 +18518,8 @@
       "SOFT": {"default": "0", "min": "0", "max": "100", "step": "0.1"},
       "WONK": {"default": "0", "min": "0", "max": "1", "step": "1"}
     },
-    "lastModified": "2025-09-10",
-    "version": "v38",
+    "lastModified": "2026-12-11",
+    "version": "v40",
     "category": "serif",
     "license": {
       "type": "OFL-1.1",
@@ -18442,10 +18528,10 @@
     },
     "source": "https://github.com/google/fonts",
     "type": "google",
-    "npmVersion": "5.3.1",
+    "npmVersion": "5.3.2",
     "unicodeRange": {
       "vietnamese": "U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB",
-      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
@@ -19698,6 +19784,153 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "galmuri-mono11": {
+    "id": "galmuri-mono11",
+    "family": "GalmuriMono11",
+    "subsets": ["korean"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "korean",
+    "variable": false,
+    "lastModified": "2026-07-12",
+    "version": "2.40.4",
+    "category": "monospace",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/quiple/galmuri/bdb86ae89466a361eb8df861222736b81ff975ef/ofl.md",
+      "attribution": "Lee Minseo"
+    },
+    "source": "https://github.com/quiple/galmuri",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
+  },
+  "galmuri-mono7": {
+    "id": "galmuri-mono7",
+    "family": "GalmuriMono7",
+    "subsets": ["korean"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "korean",
+    "variable": false,
+    "lastModified": "2026-07-12",
+    "version": "2.40.4",
+    "category": "monospace",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/quiple/galmuri/bdb86ae89466a361eb8df861222736b81ff975ef/ofl.md",
+      "attribution": "Lee Minseo"
+    },
+    "source": "https://github.com/quiple/galmuri",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
+  },
+  "galmuri-mono9": {
+    "id": "galmuri-mono9",
+    "family": "GalmuriMono9",
+    "subsets": ["korean"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "korean",
+    "variable": false,
+    "lastModified": "2026-07-12",
+    "version": "2.40.4",
+    "category": "monospace",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/quiple/galmuri/bdb86ae89466a361eb8df861222736b81ff975ef/ofl.md",
+      "attribution": "Lee Minseo"
+    },
+    "source": "https://github.com/quiple/galmuri",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
+  },
+  "galmuri11": {
+    "id": "galmuri11",
+    "family": "Galmuri11",
+    "subsets": ["korean"],
+    "weights": [400, 700],
+    "styles": ["normal"],
+    "defSubset": "korean",
+    "variable": false,
+    "lastModified": "2026-07-12",
+    "version": "2.40.4",
+    "category": "display",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/quiple/galmuri/bdb86ae89466a361eb8df861222736b81ff975ef/ofl.md",
+      "attribution": "Lee Minseo"
+    },
+    "source": "https://github.com/quiple/galmuri",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
+  },
+  "galmuri14": {
+    "id": "galmuri14",
+    "family": "Galmuri14",
+    "subsets": ["korean"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "korean",
+    "variable": false,
+    "lastModified": "2026-07-12",
+    "version": "2.40.4",
+    "category": "display",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/quiple/galmuri/bdb86ae89466a361eb8df861222736b81ff975ef/ofl.md",
+      "attribution": "Lee Minseo"
+    },
+    "source": "https://github.com/quiple/galmuri",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
+  },
+  "galmuri7": {
+    "id": "galmuri7",
+    "family": "Galmuri7",
+    "subsets": ["korean"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "korean",
+    "variable": false,
+    "lastModified": "2026-07-12",
+    "version": "2.40.4",
+    "category": "display",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/quiple/galmuri/bdb86ae89466a361eb8df861222736b81ff975ef/ofl.md",
+      "attribution": "Lee Minseo"
+    },
+    "source": "https://github.com/quiple/galmuri",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
+  },
+  "galmuri9": {
+    "id": "galmuri9",
+    "family": "Galmuri9",
+    "subsets": ["korean"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "korean",
+    "variable": false,
+    "lastModified": "2026-07-12",
+    "version": "2.40.4",
+    "category": "display",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/quiple/galmuri/bdb86ae89466a361eb8df861222736b81ff975ef/ofl.md",
+      "attribution": "Lee Minseo"
+    },
+    "source": "https://github.com/quiple/galmuri",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
+  },
   "gamja-flower": {
     "id": "gamja-flower",
     "family": "Gamja Flower",
@@ -20239,6 +20472,48 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "gentium": {
+    "id": "gentium",
+    "family": "Gentium",
+    "subsets": ["latin"],
+    "weights": [400, 500, 600, 700, 800],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2025-06-02",
+    "version": "7.000",
+    "category": "serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/silnrsi/font-gentium/75fb5e07fcc24e51dc82799d739655ec2de67c54/OFL.txt",
+      "attribution": "SIL Global"
+    },
+    "source": "https://github.com/silnrsi/font-gentium",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
+  },
+  "gentium-book": {
+    "id": "gentium-book",
+    "family": "Gentium Book",
+    "subsets": ["latin"],
+    "weights": [400, 500, 600, 700],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2025-06-02",
+    "version": "7.000",
+    "category": "serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/silnrsi/font-gentium/75fb5e07fcc24e51dc82799d739655ec2de67c54/OFL.txt",
+      "attribution": "SIL Global"
+    },
+    "source": "https://github.com/silnrsi/font-gentium",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
   },
   "gentium-book-basic": {
     "id": "gentium-book-basic",
@@ -21090,8 +21365,8 @@
       "wght": {"default": "400", "min": "400", "max": "700", "step": "1"},
       "GRAD": {"default": "0", "min": "-50", "max": "200", "step": "1"}
     },
-    "lastModified": "2026-10-29",
-    "version": "v76",
+    "lastModified": "2026-12-08",
+    "version": "v77",
     "category": "sans-serif",
     "license": {
       "type": "OFL-1.1",
@@ -21100,7 +21375,7 @@
     },
     "source": "https://github.com/google/fonts",
     "type": "google",
-    "npmVersion": "5.3.4",
+    "npmVersion": "5.3.5",
     "unicodeRange": {
       "arabic": "U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC,U+102E0-102FB,U+10E60-10E7E,U+10EC2-10EC7,U+10EC9-10EEE,U+10EF0-10EFF,U+1EE00-1EE03,U+1EE05-1EE1F,U+1EE21-1EE22,U+1EE24,U+1EE27,U+1EE29-1EE32,U+1EE34-1EE37,U+1EE39,U+1EE3B,U+1EE42,U+1EE47,U+1EE49,U+1EE4B,U+1EE4D-1EE4F,U+1EE51-1EE52,U+1EE54,U+1EE57,U+1EE59,U+1EE5B,U+1EE5D,U+1EE5F,U+1EE61-1EE62,U+1EE64,U+1EE67-1EE6A,U+1EE6C-1EE72,U+1EE74-1EE77,U+1EE79-1EE7C,U+1EE7E,U+1EE80-1EE89,U+1EE8B-1EE9B,U+1EEA1-1EEA3,U+1EEA5-1EEA9,U+1EEAB-1EEBB,U+1EEF0-1EEF1",
       "armenian": "U+0308,U+0530-058F,U+2010,U+2024,U+25CC,U+FB13-FB17",
@@ -22936,6 +23211,27 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "hasklig": {
+    "id": "hasklig",
+    "family": "Hasklig",
+    "subsets": ["latin"],
+    "weights": [200, 300, 400, 500, 600, 700, 900],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2020-12-22",
+    "version": "1.2",
+    "category": "monospace",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/i-tu/Hasklig/a947db2f338fee488e0cc9f61a38fafd62640756/LICENSE.md",
+      "attribution": "Ian Tuomi, Adobe"
+    },
+    "source": "https://github.com/i-tu/Hasklig",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
   },
   "hauora-sans": {
     "id": "hauora-sans",
@@ -25428,8 +25724,8 @@
       "opsz": {"default": "14", "min": "14", "max": "32", "step": "0.1"},
       "wght": {"default": "400", "min": "100", "max": "900", "step": "1"}
     },
-    "lastModified": "2025-09-10",
-    "version": "v20",
+    "lastModified": "2026-12-08",
+    "version": "v21",
     "category": "sans-serif",
     "license": {
       "type": "OFL-1.1",
@@ -25438,14 +25734,14 @@
     },
     "source": "https://github.com/google/fonts",
     "type": "google",
-    "npmVersion": "5.3.1",
+    "npmVersion": "5.3.2",
     "unicodeRange": {
       "cyrillic-ext": "U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F",
       "cyrillic": "U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116",
       "greek-ext": "U+1F00-1FFF",
       "greek": "U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF",
       "vietnamese": "U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB",
-      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
@@ -25707,6 +26003,27 @@
     "source": "https://github.com/be5invis/Iosevka",
     "type": "other",
     "npmVersion": "5.3.1",
+    "unicodeRange": {}
+  },
+  "ioskeley-mono": {
+    "id": "ioskeley-mono",
+    "family": "Ioskeley Mono",
+    "subsets": ["latin"],
+    "weights": [100, 200, 300, 350, 400, 500, 600, 700, 800, 900],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2026-10-21",
+    "version": "2.2.0",
+    "category": "monospace",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/ahatem/IoskeleyMono/d674587a32439ec04f8a70076466a24b8be6d4d7/LICENSE",
+      "attribution": "Ahmed Hatem, Renzhi Li and Iosevka contributors"
+    },
+    "source": "https://github.com/ahatem/IoskeleyMono",
+    "type": "other",
+    "npmVersion": "5.2.1",
     "unicodeRange": {}
   },
   "irish-grover": {
@@ -31413,6 +31730,90 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "line-seed-sans": {
+    "id": "line-seed-sans",
+    "family": "LINE Seed Sans",
+    "subsets": ["latin"],
+    "weights": [250, 400, 700, 800, 900],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2023-09-07",
+    "version": "1.003",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://seed.line.me/",
+      "attribution": "LY Corporation"
+    },
+    "source": "https://seed.line.me/src/images/fonts/LINE_Seed_Sans_EN.zip",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
+  },
+  "line-seed-sans-kr": {
+    "id": "line-seed-sans-kr",
+    "family": "LINE Seed Sans KR",
+    "subsets": ["korean"],
+    "weights": [250, 400, 700],
+    "styles": ["normal"],
+    "defSubset": "korean",
+    "variable": false,
+    "lastModified": "2023-08-23",
+    "version": "1.000",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://seed.line.me/",
+      "attribution": "LY Corporation"
+    },
+    "source": "https://seed.line.me/src/images/fonts/LINE_Seed_Sans_KR.zip",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
+  },
+  "line-seed-sans-th": {
+    "id": "line-seed-sans-th",
+    "family": "LINE Seed Sans TH",
+    "subsets": ["thai"],
+    "weights": [250, 400, 700, 800, 900],
+    "styles": ["normal"],
+    "defSubset": "thai",
+    "variable": false,
+    "lastModified": "2023-09-10",
+    "version": "1.003",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://seed.line.me/",
+      "attribution": "LY Corporation"
+    },
+    "source": "https://seed.line.me/src/images/fonts/LINE_Seed_Sans_TH.zip",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
+  },
+  "line-seed-tw": {
+    "id": "line-seed-tw",
+    "family": "LINE Seed TW",
+    "subsets": ["chinese-traditional"],
+    "weights": [250, 400, 700, 800],
+    "styles": ["normal"],
+    "defSubset": "chinese-traditional",
+    "variable": false,
+    "lastModified": "2025-04-08",
+    "version": "1.400",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://seed.line.me/index_tw.html",
+      "attribution": "LY Corporation"
+    },
+    "source": "https://seed.line.me/src/images/fonts/LINE_Seed_TW.zip",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
+  },
   "lineal": {
     "id": "lineal",
     "family": "Lineal",
@@ -34809,8 +35210,8 @@
     "styles": ["normal"],
     "defSubset": "latin",
     "variable": false,
-    "lastModified": "2026-12-03",
-    "version": "v116",
+    "lastModified": "2026-12-10",
+    "version": "v118",
     "category": "monospace",
     "license": {
       "type": "OFL-1.1",
@@ -34819,7 +35220,7 @@
     },
     "source": "https://github.com/google/fonts",
     "type": "google",
-    "npmVersion": "5.3.12",
+    "npmVersion": "5.3.13",
     "unicodeRange": {
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
@@ -34837,8 +35238,8 @@
       "GRAD": {"min": "-25", "max": "200", "default": "0", "step": "1"},
       "opsz": {"default": "48", "min": "30", "max": "48", "step": "0.1"}
     },
-    "lastModified": "2026-12-03",
-    "version": "v389",
+    "lastModified": "2026-12-10",
+    "version": "v391",
     "category": "icons",
     "license": {
       "type": "OFL-1.1",
@@ -34847,7 +35248,7 @@
     },
     "source": "https://github.com/google/fonts",
     "type": "google",
-    "npmVersion": "5.3.12",
+    "npmVersion": "5.3.13",
     "unicodeRange": {
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
@@ -34865,8 +35266,8 @@
       "GRAD": {"min": "-25", "max": "200", "default": "0", "step": "1"},
       "opsz": {"default": "48", "min": "30", "max": "48", "step": "0.1"}
     },
-    "lastModified": "2026-12-03",
-    "version": "v390",
+    "lastModified": "2026-12-10",
+    "version": "v392",
     "category": "icons",
     "license": {
       "type": "OFL-1.1",
@@ -34875,7 +35276,7 @@
     },
     "source": "https://github.com/google/fonts",
     "type": "google",
-    "npmVersion": "5.3.12",
+    "npmVersion": "5.3.13",
     "unicodeRange": {
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
@@ -34893,8 +35294,8 @@
       "GRAD": {"min": "-25", "max": "200", "default": "0", "step": "1"},
       "opsz": {"default": "48", "min": "30", "max": "48", "step": "0.1"}
     },
-    "lastModified": "2026-12-03",
-    "version": "v386",
+    "lastModified": "2026-12-10",
+    "version": "v388",
     "category": "icons",
     "license": {
       "type": "OFL-1.1",
@@ -34903,7 +35304,7 @@
     },
     "source": "https://github.com/google/fonts",
     "type": "google",
-    "npmVersion": "5.3.12",
+    "npmVersion": "5.3.13",
     "unicodeRange": {
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
@@ -35669,6 +36070,27 @@
     "unicodeRange": {
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "miracode": {
+    "id": "miracode",
+    "family": "Miracode",
+    "subsets": ["latin"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2024-02-09",
+    "version": "1.0",
+    "category": "monospace",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/IdreesInc/Miracode/3bfb7f89fec51115a491d4e6420a7d81d0da5856/LICENSE",
+      "attribution": "Idrees Hassan"
+    },
+    "source": "https://github.com/IdreesInc/Miracode",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
   },
   "miranda-sans": {
     "id": "miranda-sans",
@@ -36785,17 +37207,17 @@
     "styles": ["normal", "italic"],
     "defSubset": "latin",
     "variable": false,
-    "lastModified": "2026-11-07",
-    "version": "v1.000",
+    "lastModified": "2026-12-07",
+    "version": "v1.100",
     "category": "monospace",
     "license": {
-      "type": "CC0-1.0",
-      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-      "attribution": "Planet Renox"
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/PlanetRenox/MonostainFont/e2a44068578c2549a32c1f1f7691f0fec3216175/OFL.txt",
+      "attribution": "Copyright 2026 The Monostain Project Authors (https://github.com/PlanetRenox/MonostainFont)"
     },
     "source": "https://github.com/PlanetRenox/MonostainFont",
     "type": "other",
-    "npmVersion": "5.3.2",
+    "npmVersion": "5.3.3",
     "unicodeRange": {}
   },
   "monoton": {
@@ -47441,6 +47863,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "overused-grotesk": {
+    "id": "overused-grotesk",
+    "family": "Overused Grotesk",
+    "subsets": ["latin"],
+    "weights": [300, 350, 400, 500, 600, 700, 800, 900],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2023-09-28",
+    "version": "0.4",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/RandomMaerks/Overused-Grotesk/6af007f0d85cce4e9cce045fa26b82f0d7ea0153/LICENSE.txt",
+      "attribution": "Bao Nguyen"
+    },
+    "source": "https://github.com/RandomMaerks/Overused-Grotesk",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
+  },
   "ovo": {
     "id": "ovo",
     "family": "Ovo",
@@ -55167,8 +55610,8 @@
       "wght": {"default": "400", "min": "100", "max": "900", "step": "1"},
       "GRAD": {"default": "0", "min": "-50", "max": "100", "step": "1"}
     },
-    "lastModified": "2026-04-14",
-    "version": "v17",
+    "lastModified": "2026-12-08",
+    "version": "v18",
     "category": "serif",
     "license": {
       "type": "OFL-1.1",
@@ -55177,12 +55620,12 @@
     },
     "source": "https://github.com/google/fonts",
     "type": "google",
-    "npmVersion": "5.3.1",
+    "npmVersion": "5.3.2",
     "unicodeRange": {
       "cyrillic-ext": "U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F",
       "cyrillic": "U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116",
       "vietnamese": "U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB",
-      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
+      "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
@@ -56664,6 +57107,27 @@
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
   },
+  "runic-lcd": {
+    "id": "runic-lcd",
+    "family": "Runic LCD",
+    "subsets": ["latin", "runic"],
+    "weights": [400, 700],
+    "styles": ["normal", "italic"],
+    "defSubset": "runic",
+    "variable": false,
+    "lastModified": "2026-12-11",
+    "version": "1.000",
+    "category": "monospace",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/GorySWE/runic-lcd/eb25d6a387a12e4816f71099c30ab439b14831ba/OFL.txt",
+      "attribution": "Göran Lindqvist"
+    },
+    "source": "https://github.com/GorySWE/runic-lcd",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
+  },
   "ruslan-display": {
     "id": "ruslan-display",
     "family": "Ruslan Display",
@@ -58078,6 +58542,27 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "server-mono": {
+    "id": "server-mono",
+    "family": "Server Mono",
+    "subsets": ["latin"],
+    "weights": [400],
+    "styles": ["normal", "italic"],
+    "defSubset": "latin",
+    "variable": false,
+    "lastModified": "2025-07-13",
+    "version": "0.1.0",
+    "category": "monospace",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/internet-development/www-server-mono/befed0b6c1462e7fe877f0c57c2a85a020f1a761/LICENSE.md",
+      "attribution": "Tim Vanhille and Matthieu Salvaggio"
+    },
+    "source": "https://github.com/internet-development/www-server-mono",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
   },
   "sevillana": {
     "id": "sevillana",
@@ -60487,6 +60972,29 @@
     "npmVersion": "5.2.2",
     "unicodeRange": {}
   },
+  "source-han-serif-vf": {
+    "id": "source-han-serif-vf",
+    "family": "Source Han Serif VF",
+    "subsets": ["japanese"],
+    "weights": [250, 300, 400, 500, 600, 700, 900],
+    "styles": ["normal"],
+    "defSubset": "japanese",
+    "variable": {
+      "wght": {"default": "250", "min": "250", "max": "900", "step": "1"}
+    },
+    "lastModified": "2024-07-30",
+    "version": "2.003R",
+    "category": "serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/adobe-fonts/source-han-serif/7889f11bf31170b5d092a083b357c8c8130f89e0/LICENSE.txt",
+      "attribution": "Adobe"
+    },
+    "source": "https://github.com/adobe-fonts/source-han-serif",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
+  },
   "source-sans-3": {
     "id": "source-sans-3",
     "family": "Source Sans 3",
@@ -61874,6 +62382,29 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "suit": {
+    "id": "suit",
+    "family": "SUIT",
+    "subsets": ["korean"],
+    "weights": [100, 200, 300, 400, 500, 600, 700, 800, 900],
+    "styles": ["normal"],
+    "defSubset": "korean",
+    "variable": {
+      "wght": {"default": "100", "min": "100", "max": "900", "step": "1"}
+    },
+    "lastModified": "2024-07-24",
+    "version": "2.0.5",
+    "category": "sans-serif",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/sun-typeface/SUIT/55118d981336d8fce005eb62888c12c0568ef7b0/LICENSE",
+      "attribution": "SUNN, Adobe"
+    },
+    "source": "https://github.com/sun-typeface/SUIT",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
   },
   "sulphur-point": {
     "id": "sulphur-point",
@@ -66558,6 +67089,48 @@
       "latin-ext": "U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF",
       "latin": "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD"
     }
+  },
+  "xiaolai": {
+    "id": "xiaolai",
+    "family": "Xiaolai",
+    "subsets": ["chinese-simplified"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "chinese-simplified",
+    "variable": false,
+    "lastModified": "2025-09-10",
+    "version": "3.126",
+    "category": "handwriting",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/lxgw/kose-font/58beef8eceeab3ed51d5da173e016842dd5681fd/OFL.txt",
+      "attribution": "LXGW, Nozomi Seto"
+    },
+    "source": "https://github.com/lxgw/kose-font",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
+  },
+  "xiaolai-mono": {
+    "id": "xiaolai-mono",
+    "family": "Xiaolai Mono",
+    "subsets": ["chinese-simplified"],
+    "weights": [400],
+    "styles": ["normal"],
+    "defSubset": "chinese-simplified",
+    "variable": false,
+    "lastModified": "2025-09-10",
+    "version": "3.126",
+    "category": "monospace",
+    "license": {
+      "type": "OFL-1.1",
+      "url": "https://raw.githubusercontent.com/lxgw/kose-font/58beef8eceeab3ed51d5da173e016842dd5681fd/OFL.txt",
+      "attribution": "LXGW, Nozomi Seto"
+    },
+    "source": "https://github.com/lxgw/kose-font",
+    "type": "other",
+    "npmVersion": "5.2.1",
+    "unicodeRange": {}
   },
   "xmind": {
     "id": "xmind",
