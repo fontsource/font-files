@@ -1,0 +1,1 @@
+Luciole was designed for readers with low vision. Laurent Bourcellier and Jonathan Perez paid particular attention to the space between letters and to the small details that distinguish numerals, punctuation and mathematical signs in running text.
