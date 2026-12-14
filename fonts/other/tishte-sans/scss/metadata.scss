@@ -1,0 +1,26 @@
+$id: 'tishte-sans';
+$family: 'Tishte Sans';
+$category: sans-serif;
+$subsets: (cyrillic);
+$weights: (400, 500, 600, 700, 800);
+$styles: (normal, italic);
+$axes: null;
+$defaults: (
+	subset: cyrillic,
+	weight: 400,
+	style: normal,
+	axis: null,
+);
+$unicode: null;
+
+$metadata: (
+  id: $id,
+  family: $family,
+  category: $category,
+  subsets: $subsets,
+  weights: $weights,
+  styles: $styles,
+  axes: $axes,
+  defaults: $defaults,
+  unicode: $unicode,
+) !default;
