@@ -11,9 +11,12 @@ test("release checks only missing or stale scopes and retries deferred versions"
 		["@fontsource/new", "5.2.1"],
 	]);
 	const previous = { font: { static: "5.2.1", variable: "5.2.0" } };
-	request = spyOn(globalThis, "fetch").mockResolvedValue(
-		new Response(null, { status: 429 }),
-	);
+	request = spyOn(globalThis, "fetch").mockImplementation(async (input) => {
+		// npm and the CDN can both serve a placeholder before the first release is visible.
+		if (String(input).includes("@fontsource/new"))
+			return Response.json({ name: "@fontsource/new", version: "0.0.0-stage" });
+		return new Response(null, { status: 429 });
+	});
 	const first = await reconcilePublished(packages, previous, true);
 	expect(first.published).toEqual(previous);
 	expect(request).toHaveBeenCalledTimes(2);

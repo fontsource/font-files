@@ -40,9 +40,13 @@ export async function reconcilePublished(
 					if (response.status === 404) continue;
 					if (!response.ok) throw new Error(`npm returned ${response.status}`);
 					const pkg = await response.json();
-					if (pkg.name !== name || typeof pkg.version !== "string")
-						throw new Error("Invalid npm package identity");
 					const version = pkg.version;
+					if (
+						pkg.name !== name ||
+						typeof version !== "string" ||
+						!/^\d+\.\d+\.\d+$/.test(version)
+					)
+						throw new Error("Invalid npm package identity");
 					if (previous[id]?.[kind] === version) continue;
 					if (Number(version.split(".")[0]) >= 6) {
 						// The API owns validation of the versioned manifest and metadata contracts.
