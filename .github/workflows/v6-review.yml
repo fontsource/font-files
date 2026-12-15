@@ -1,0 +1,44 @@
+name: V6 package review (no publication)
+on:
+  workflow_dispatch:
+    inputs:
+      tooling:
+        description: Reviewed fontsource/fontsource commit (full SHA)
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Require a pinned toolchain
+        env:
+          REVISION: ${{ inputs.tooling }}
+        run: '[[ "$REVISION" =~ ^[a-f0-9]{40}$ ]]'
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: fontsource/fontsource
+          ref: ${{ inputs.tooling }}
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          path: .font-files
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /font-publish.json
+            /fonts/*/*/package.json
+      - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
+      - name: Render the catalog and verify package text
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm build:packages
+          node packages/cli/dist/cli.mjs build --without-fonts --all --out "$RUNNER_TEMP/candidate"
+          node packages/publish/src/package-tree.ts --font-files .font-files \
+            --from "$RUNNER_TEMP/candidate" --out "$RUNNER_TEMP/review"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: v6-review
+          path: ${{ runner.temp }}/review/
+          if-no-files-found: error
