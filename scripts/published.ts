@@ -16,60 +16,78 @@ export async function reconcilePublished(
 	packages: Map<string, string>,
 	previous: PublishedPackages,
 	pendingOnly = false,
+	expected: ReadonlySet<string> = new Set(),
+	retryDelays: readonly number[] = [],
 ) {
 	// Failed checks leave the last verified version in place; this is not a rebuild.
 	const published = { ...previous };
 	const failures: string[] = [];
-	const pending = packages.entries();
-	// Workers share one iterator, limiting concurrent upstream checks to eight.
-	await Promise.all(
-		Array.from({ length: 8 }, async () => {
-			for (const [name, versionOnDisk] of pending) {
-				try {
-					const [scope, id] = name.split("/");
-					const kind = scope === "@fontsource-variable" ? "variable" : "static";
-					// A local version can skip a redundant check, never prove publication.
-					if (pendingOnly && previous[id]?.[kind] === versionOnDisk) continue;
-					const response = await fetch(
-						`https://registry.npmjs.org/${name}/latest`,
-						{
-							signal: AbortSignal.timeout(30_000),
-						},
-					);
-					// New local packages need not have been published yet.
-					if (response.status === 404) continue;
-					if (!response.ok) throw new Error(`npm returned ${response.status}`);
-					const pkg = await response.json();
-					const version = pkg.version;
-					if (
-						pkg.name !== name ||
-						typeof version !== "string" ||
-						!/^\d+\.\d+\.\d+$/.test(version)
-					)
-						throw new Error("Invalid npm package identity");
-					if (previous[id]?.[kind] === version) continue;
-					if (Number(version.split(".")[0]) >= 6) {
-						// The API owns validation of the versioned manifest and metadata contracts.
-						await json(
-							`https://api.fontsource.org/v1/packages/${id}/${kind}/${version}`,
-						);
-					} else {
-						const output = await json(
-							`https://cdn.jsdelivr.net/npm/${name}@${version}/package.json`,
-						);
-						if (output.name !== name || output.version !== version)
-							throw new Error("Invalid CDN package identity");
+	async function checkPackage(name: string, versionOnDisk: string) {
+		const [scope, id] = name.split("/");
+		const kind = scope === "@fontsource-variable" ? "variable" : "static";
+		// A local version can skip a redundant check, never prove publication.
+		if (pendingOnly && previous[id]?.[kind] === versionOnDisk) return;
+		const response = await fetch(`https://registry.npmjs.org/${name}/latest`, {
+			signal: AbortSignal.timeout(30_000),
+		});
+		// New local packages need not have been published yet.
+		if (response.status === 404 && !expected.has(name)) return;
+		if (!response.ok) throw new Error(`npm returned ${response.status}`);
+		const pkg = await response.json();
+		const version = pkg.version;
+		if (
+			pkg.name !== name ||
+			typeof version !== "string" ||
+			!/^\d+\.\d+\.\d+$/.test(version)
+		)
+			throw new Error("Invalid npm package identity");
+		if (expected.has(name) && versionOnDisk !== version)
+			throw new Error(`npm latest is ${version}, waiting for ${versionOnDisk}`);
+		if (previous[id]?.[kind] === version) return;
+		if (Number(version.split(".")[0]) >= 6) {
+			// The API owns validation of the versioned manifest and metadata contracts.
+			await json(
+				`https://api.fontsource.org/v1/packages/${id}/${kind}/${version}`,
+			);
+		} else {
+			const output = await json(
+				`https://cdn.jsdelivr.net/npm/${name}@${version}/package.json`,
+			);
+			if (output.name !== name || output.version !== version)
+				throw new Error("Invalid CDN package identity");
+		}
+		// Updating one scope must preserve the other scope's independent version.
+		published[id] = { ...published[id], [kind]: version };
+	}
+
+	let batch = packages;
+	for (const [attempt, delay] of [0, ...retryDelays].entries()) {
+		if (!batch.size) break;
+		if (delay) {
+			console.log(`Retrying ${batch.size} release checks in ${delay / 1000}s`);
+			await Bun.sleep(delay);
+		}
+		// Workers share one iterator, limiting concurrent upstream checks to eight.
+		const pending = batch.entries();
+		const retry = new Map<string, string>();
+		await Promise.all(
+			Array.from({ length: 8 }, async () => {
+				for (const [name, versionOnDisk] of pending) {
+					try {
+						await checkPackage(name, versionOnDisk);
+					} catch (error) {
+						if (expected.has(name) && attempt < retryDelays.length)
+							retry.set(name, versionOnDisk);
+						else
+							failures.push(
+								`${name}: ${error instanceof Error ? error.message : error}`,
+							);
 					}
-					// Updating one scope must preserve the other scope's independent version.
-					published[id] = { ...published[id], [kind]: version };
-				} catch (error) {
-					failures.push(
-						`${name}: ${error instanceof Error ? error.message : error}`,
-					);
 				}
-			}
-		}),
-	);
+			}),
+		);
+		batch = retry;
+	}
 	return {
 		published: Object.fromEntries(
 			Object.entries(published)
@@ -91,6 +109,7 @@ async function main() {
 		options: {
 			out: { type: "string" },
 			pending: { type: "boolean" },
+			report: { type: "string" },
 		},
 	});
 	const config = JSON.parse(await readFile("font-publish.json", "utf8"));
@@ -114,10 +133,23 @@ async function main() {
 	);
 	if (!Object.keys(previous).length)
 		throw new Error("Expected a nonempty publication baseline");
+	// The pinned publisher reports accepted uploads before npm and the CDN converge.
+	const expected = new Set<string>();
+	if (values.report) {
+		const report = JSON.parse(await readFile(values.report, "utf8"));
+		for (const { name, bumpVersion } of report.published) {
+			if (!packages.has(name) || packages.get(name) !== bumpVersion)
+				throw new Error(`Publication report does not match checkout: ${name}`);
+			expected.add(name);
+		}
+	}
 	const { published, failures } = await reconcilePublished(
 		packages,
 		previous,
 		values.pending,
+		expected,
+		// Allow npm staging to finish, then outlast jsDelivr's ten-minute negative cache.
+		[60_000, 240_000, 660_000],
 	);
 	for (const failure of failures)
 		console.warn(`Retained previous publication: ${failure}`);
