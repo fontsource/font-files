@@ -5,7 +5,6 @@
 	"type": "module",
 	"private": true,
 	"scripts": {
-		"algolia": "bun run scripts/algolia.ts",
 		"check-duplicates": "bun run scripts/check-duplicates.ts",
 		"fontlist": "bun run scripts/metadata.ts",
 		"gfm-metadata": "bun run scripts/gfm-metadata.ts",
@@ -20,7 +19,6 @@
 		"@fontsource-utils/cli": "0.7.3",
 		"@fontsource-utils/publish": "0.6.1",
 		"@types/node": "^26.1.1",
-		"algoliasearch": "5.56.0",
 		"consola": "^3.4.2",
 		"google-font-metadata": "^6.0.8",
 		"json-stringify-pretty-compact": "^4.0.0",

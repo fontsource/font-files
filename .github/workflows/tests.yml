@@ -52,4 +52,4 @@ jobs:
           FONTSOURCE_TOOLING: ${{ github.workspace }}/.fontsource/tooling
         run: |
           bun run test
-          bun test scripts/published.test.ts scripts/verify.test.ts scripts/algolia.test.ts
+          bun test scripts/published.test.ts scripts/verify.test.ts
