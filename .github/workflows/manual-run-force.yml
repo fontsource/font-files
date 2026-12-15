@@ -7,16 +7,17 @@ concurrency:
   cancel-in-progress: false
 
 permissions:
-  id-token: write
   contents: write
 
 jobs:
   build:
+    if: github.ref == 'refs/heads/main' && vars.FONTSOURCE_V6_FREEZE != 'true'
     runs-on: ubuntu-24.04
 
     steps:
-      - name: checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Configure Git for large repositories
         run: |
@@ -30,14 +31,17 @@ jobs:
         with:
           bun-version: latest
 
+      - name: Refuse a v6 checkout
+        run: bun run scripts/verify.ts --require-v5
+
       - name: Install
-        run: bun install
+        run: bun install --frozen-lockfile
 
       - name: Playwright Setup
         run: bunx playwright install --with-deps chromium
 
       - name: Fetch API # Calls Google Font Metadata to fetch the latest data from Google's Developer API
-        run: bunx gfm generate $GOOGLE_API_KEY
+        run: bunx gfm generate "$GOOGLE_API_KEY"
         env:
           GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
 
@@ -62,4 +66,3 @@ jobs:
           commit_user_email: "83556432+fontsource-bot@users.noreply.github.com"
           commit_author: "fontsource-bot <83556432+fontsource-bot@users.noreply.github.com>"
           commit_message: "chore(build): update packages [Manual] [Force]"
-        continue-on-error: true

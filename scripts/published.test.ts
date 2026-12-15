@@ -92,27 +92,19 @@ test("stops waiting and preserves the prior scope when a reported release stays 
 	expect(request).toHaveBeenCalledTimes(3);
 });
 
-test("promotes independently verified packages and retains failures", async () => {
+test("keeps the verified v5 index across missing packages and a partial v6 cutover", async () => {
 	request = spyOn(globalThis, "fetch").mockImplementation(async (input) => {
 		const url = String(input);
 		if (url.includes("/unpublished/"))
 			return new Response(null, { status: 404 });
-		if (url.includes("/broken/") || url.includes("/missing-manifest/")) {
-			if (url.endsWith("/latest"))
-				return Response.json({
-					name: `@fontsource/${url.includes("/broken/") ? "broken" : "missing-manifest"}`,
-					version: "6.0.0",
-				});
-			return new Response(null, { status: 502 });
-		}
-		if (url.includes("/v1/packages/"))
-			return Response.json({
-				id: "font",
-				kind: "variable",
-				version: "6.0.0",
-				manifest: {},
-				metadata: {},
-			});
+		if (url.includes("/broken"))
+			return url.endsWith("/latest")
+				? Response.json({ name: "@fontsource/broken", version: "5.2.0" })
+				: new Response(null, { status: 502 });
+		if (url.includes("/migrated/"))
+			return Response.json({ name: "@fontsource/migrated", version: "5.2.0" });
+		if (url.includes("/preview/"))
+			return Response.json({ name: "@fontsource/preview", version: "5.3.0-rc.0" });
 		return Response.json({
 			name: url.includes("@fontsource-variable")
 				? "@fontsource-variable/font"
@@ -124,17 +116,24 @@ test("promotes independently verified packages and retains failures", async () =
 		new Map([
 			["@fontsource/font", "5.2.0"],
 			["@fontsource-variable/font", "6.0.0"],
-			["@fontsource/broken", "6.0.0"],
-			["@fontsource/missing-manifest", "6.0.0"],
+			["@fontsource/broken", "5.2.0"],
+			["@fontsource/migrated", "6.0.0"],
+			["@fontsource/preview", "5.2.0"],
 			["@fontsource/unpublished", "5.2.0"],
 		]),
-		{ broken: { static: "5.1.0" }, removed: { variable: "5.0.0" } },
+		{
+			broken: { static: "5.1.0" },
+			migrated: { static: "6.0.0" },
+			removed: { variable: "5.0.0" },
+		},
 	);
 	expect(result).toMatchInlineSnapshot(`
 {
   "failures": [
-    "@fontsource/broken: 502: https://api.fontsource.org/v1/packages/broken/static/6.0.0",
-    "@fontsource/missing-manifest: 502: https://api.fontsource.org/v1/packages/missing-manifest/static/6.0.0",
+    "@fontsource-variable/font: V6 requires an approved release plan",
+    "@fontsource/broken: 502: https://cdn.jsdelivr.net/npm/@fontsource/broken@5.2.0/package.json",
+    "@fontsource/migrated: V6 requires an approved release plan",
+    "@fontsource/preview: Invalid npm package identity",
   ],
   "published": {
     "broken": {
@@ -142,7 +141,9 @@ test("promotes independently verified packages and retains failures", async () =
     },
     "font": {
       "static": "5.2.0",
-      "variable": "6.0.0",
+    },
+    "migrated": {
+      "static": "6.0.0",
     },
     "removed": {
       "variable": "5.0.0",

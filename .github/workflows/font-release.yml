@@ -1,0 +1,99 @@
+name: Font Release
+
+on:
+  schedule:
+    - cron: "0 0 * * 0"
+  workflow_dispatch:
+    inputs:
+      release:
+        description: Packages to release
+        type: choice
+        default: changed
+        options: [changed, force-patch, force-minor]
+
+concurrency:
+  group: font-files-publication
+  cancel-in-progress: false
+
+permissions:
+  id-token: write
+  contents: write
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main' && vars.FONTSOURCE_V6_FREEZE != 'true'
+    runs-on: ubuntu-24.04
+    env:
+      BUMP: ${{ inputs.release == 'force-minor' && 'minor' || 'patch' }}
+      FORCE: ${{ startsWith(inputs.release, 'force-') && '--force' || '' }}
+
+    steps:
+      # The publisher can commit successful scopes before failing on a sibling.
+      - name: Prevent a second forced bump on retry
+        if: github.run_attempt > 1 && env.FORCE != ''
+        run: |
+          echo '::error::Review the previous publication before starting a new release. Rerunning a forced bump would bump successful packages again.'
+          exit 1
+
+      # A queued run may have been requested before the last release committed.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Configure Git
+        run: |
+          git config diff.renameLimit 999999
+          git config merge.renameLimit 999999
+          git config core.preloadindex true
+          git config core.fscache true
+          git config gc.auto 0
+
+          # The publisher reads ~/.gitconfig directly.
+          git config --global user.name "fontsource-bot"
+          git config --global user.email "83556432+fontsource-bot@users.noreply.github.com"
+
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: latest
+
+      - name: Refuse a v6 checkout
+        run: bun run scripts/verify.ts --require-v5
+
+      - run: bun install --frozen-lockfile
+      - run: bunx playwright install --with-deps chromium
+
+      - name: Fetch Google Fonts metadata
+        run: bunx gfm generate "$GOOGLE_API_KEY"
+        env:
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+
+      - name: Parse font metadata
+        run: bunx gfm parse ${{ env.FORCE }}
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Build fonts
+        run: bunx fontsource build ${{ env.FORCE }}
+
+      - name: Remove duplicates
+        if: env.FORCE == ''
+        run: bun run check-duplicates
+
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+
+      - name: Refuse a stale build before publishing
+        run: |
+          main=$(git ls-remote --exit-code origin refs/heads/main | cut -f1)
+          if [[ "$(git rev-parse HEAD)" != "$main" ]]; then
+            echo '::error::main changed during the build. Restart the release.'
+            exit 1
+          fi
+
+      - name: Publish to npm
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: npm run release -- "$BUMP" ${{ env.FORCE }}
