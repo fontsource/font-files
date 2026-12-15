@@ -21,7 +21,7 @@ permissions:
 
 jobs:
   build:
-    if: github.ref == 'refs/heads/main' && vars.FONTSOURCE_V6_FREEZE != 'true'
+    if: github.ref == 'refs/heads/main' && vars.FONTSOURCE_V6_FREEZE == 'false'
     runs-on: ubuntu-24.04
     env:
       BUMP: ${{ inputs.release == 'force-minor' && 'minor' || 'patch' }}

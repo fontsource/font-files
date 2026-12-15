@@ -17,6 +17,10 @@ permissions: {}
 
 jobs:
   notify:
+    if: >-
+      github.event_name == 'push' || github.event.workflow_run.conclusion == 'failure' ||
+      (github.event.workflow_run.name == 'Font Release' && vars.FONTSOURCE_V6_FREEZE == 'false') ||
+      (github.event.workflow_run.name != 'Font Release' && vars.FONTSOURCE_V6_FREEZE != 'true')
     runs-on: ubuntu-latest
     steps:
       # GitHub path filters stop at 300 files. Compare trees without downloading fonts.
@@ -28,13 +32,16 @@ jobs:
         run: |
           git init -q
           git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
-          git fetch --depth=1 --filter=tree:0 origin "$BEFORE" "$GITHUB_SHA"
+          git fetch --depth=1 --filter=blob:none origin "$BEFORE" "$GITHUB_SHA"
 
           changed=$(git diff --no-renames --name-only "$BEFORE" "$GITHUB_SHA" -- \
             sources/ metadata/fontsource.json metadata/published.json)
 
           if [[ "$changed" == *sources/* ]]; then
             echo 'update=font-files' >> "$GITHUB_OUTPUT"
+            fonts=$(git diff --no-renames --diff-filter=A --name-only "$BEFORE" "$GITHUB_SHA" -- \
+              ':(glob)sources/*/metadata.json' | cut -d/ -f2 | paste -sd, -)
+            echo "fonts=$fonts" >> "$GITHUB_OUTPUT"
           elif [[ -n "$changed" ]]; then
             echo 'update=search' >> "$GITHUB_OUTPUT"
           fi
@@ -44,7 +51,7 @@ jobs:
         id: app-token
         uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         with:
-          client-id: ${{ vars.RELEASE_APP_CLIENT_ID }}
+          client-id: ${{ secrets.RELEASE_APP_CLIENT_ID }}
           private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
           owner: fontsource
           repositories: fontsource
@@ -55,6 +62,10 @@ jobs:
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
           UPDATE: ${{ steps.changes.outputs.update || 'search' }}
+          FONTS: ${{ steps.changes.outputs.fonts }}
         run: |
-          gh workflow run catalog.yml --repo fontsource/fontsource \
-            --ref main -f update="$UPDATE"
+          args=(-f update="$UPDATE")
+          if [[ -n "$FONTS" ]]; then
+            args+=(-f packages=stable -f package_fonts="$FONTS")
+          fi
+          gh workflow run catalog.yml --repo fontsource/fontsource --ref main "${args[@]}"
