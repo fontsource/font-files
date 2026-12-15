@@ -1,0 +1,51 @@
+{
+  "name": "@fontsource-variable/giphurs-sc",
+  "version": "5.2.0",
+  "description": "Self-host the Giphurs SC font in a neatly bundled NPM package.",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "publishConfig": {"access": "public"},
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "google fonts",
+    "giphurs-sc",
+    "Giphurs SC",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "sass": "./index.css",
+      "default": "./index.css"
+    },
+    "./LICENSE": "./LICENSE",
+    "./*": {"sass": "./*.css", "default": "./*.css"},
+    "./*.css": {"sass": "./*.css", "default": "./*.css"},
+    "./files/*": {"sass": "./files/*", "default": "./files/*"},
+    "./files/*.woff": {"sass": "./files/*.woff", "default": "./files/*.woff"},
+    "./files/*.woff2": {
+      "sass": "./files/*.woff2",
+      "default": "./files/*.woff2"
+    },
+    "./package.json": "./package.json",
+    "./metadata.json": "./metadata.json",
+    "./unicode.json": "./unicode.json",
+    "./scss": {"sass": "./scss/metadata.scss"}
+  },
+  "author": "Fraktur glyphs U+210C, U+2111, U+211C, U+2128 and U+212D from Noto Sans Math. Copyright 2022 The Noto Project Authors (https://github.com/notofonts/math); Copyright 2026 The Giphurs Project Authors (https://github.com/Corne2Plum3/Giphurs)",
+  "license": "OFL-1.1",
+  "homepage": "https://fontsource.org/fonts/giphurs-sc",
+  "funding": "https://github.com/sponsors/ayuhito",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fontsource/font-files.git",
+    "directory": "fonts/variable/giphurs-sc"
+  }
+}
