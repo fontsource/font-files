@@ -16,7 +16,12 @@ index. Failed checks leave the last verified version in place.
 ## Running reconciliation
 
 - `bun run published --pending` checks only local versions missing from or
-  different from the index. Successful releases use this mode.
+  different from the index. Releases (including partial failures with a report) pass the publisher’s
+  `--report` to retry only the uploads from that run, after 1, 4 and 11 minutes
+  of additional waiting. This allows npm staging and cached CDN 404s to clear.
+  The report never proves publication: npm latest must match the reported
+  version and its exact output must be readable. If checks are still deferred,
+  rerun `bun run published --pending` and review the diff, not another publish.
 - `bun run published` audits every package. Failed releases use this mode
   because npm may have accepted a version that Git did not record. If that
   check also fails, repeat the full audit to discover the unrecorded version.

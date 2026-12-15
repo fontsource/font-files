@@ -21,7 +21,9 @@ test("release checks only missing or stale scopes and retries deferred versions"
 	expect(first.published).toEqual(previous);
 	expect(request).toHaveBeenCalledTimes(2);
 	request.mockImplementation(async (input) => {
-		const name = [...packages.keys()].find((key) => String(input).includes(key));
+		const name = [...packages.keys()].find((key) =>
+			String(input).includes(key),
+		);
 		return Response.json({
 			name,
 			version: name === "@fontsource/font" ? "5.2.2" : "5.2.1",
@@ -38,6 +40,56 @@ test("release checks only missing or stale scopes and retries deferred versions"
 	const audit = await reconcilePublished(packages, retry.published);
 	expect(audit.failures).toEqual([]);
 	expect(audit.published.font.static).toBe("5.2.2");
+});
+
+test("waits for this release's npm tag and CDN without rechecking verified scopes", async () => {
+	const name = "@fontsource/font";
+	const sibling = "@fontsource-variable/font";
+	const packages = new Map([
+		[name, "5.2.1"],
+		[sibling, "5.2.1"],
+	]);
+	const versions = ["0.0.0-stage", "5.2.0", "5.2.1", "5.2.1"];
+	request = spyOn(globalThis, "fetch").mockImplementation(async (input) => {
+		const url = String(input);
+		if (url.includes(sibling))
+			return Response.json({ name: sibling, version: "5.2.1" });
+		if (url.endsWith("/latest"))
+			return Response.json({ name, version: versions.shift() });
+		if (versions.length) return new Response(null, { status: 404 });
+		return Response.json({ name, version: "5.2.1" });
+	});
+	const result = await reconcilePublished(
+		packages,
+		{ font: { static: "5.2.0" } },
+		true,
+		new Set(packages.keys()),
+		[0, 0, 0],
+	);
+	expect(result.published.font).toEqual({ static: "5.2.1", variable: "5.2.1" });
+	expect(result.failures).toEqual([]);
+	expect(request).toHaveBeenCalledTimes(8);
+});
+
+test("stops waiting and preserves the prior scope when a reported release stays unavailable", async () => {
+	const packages = new Map([
+		["@fontsource/font", "5.2.1"],
+		["@fontsource/unpublished", "5.2.0"],
+	]);
+	const previous = { font: { static: "5.2.0" } };
+	request = spyOn(globalThis, "fetch").mockImplementation(
+		async () => new Response(null, { status: 404 }),
+	);
+	const result = await reconcilePublished(
+		packages,
+		previous,
+		true,
+		new Set(["@fontsource/font"]),
+		[0],
+	);
+	expect(result.published).toEqual(previous);
+	expect(result.failures).toEqual(["@fontsource/font: npm returned 404"]);
+	expect(request).toHaveBeenCalledTimes(3);
 });
 
 test("promotes independently verified packages and retains failures", async () => {
