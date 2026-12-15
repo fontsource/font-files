@@ -1,25 +1,16 @@
 name: V6 package review (no publication)
 on:
   workflow_dispatch:
-    inputs:
-      tooling:
-        description: Reviewed fontsource/fontsource commit (full SHA)
-        required: true
-        type: string
 permissions:
   contents: read
 jobs:
   review:
     runs-on: ubuntu-latest
     steps:
-      - name: Require a pinned toolchain
-        env:
-          REVISION: ${{ inputs.tooling }}
-        run: '[[ "$REVISION" =~ ^[a-f0-9]{40}$ ]]'
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: fontsource/fontsource
-          ref: ${{ inputs.tooling }}
+          ref: cc132ed2dbb48c8d0b25a68281fdf058591e8b4b
           persist-credentials: false
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
