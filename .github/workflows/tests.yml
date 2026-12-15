@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
 
+permissions:
+  contents: read
+
 jobs:
   registry:
     uses: fontsource/fontsource/.github/workflows/registry-check.yml@main
@@ -11,8 +14,10 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: checkout
-        uses: actions/checkout@v4
+      - name: Check out font-files
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - uses: oven-sh/setup-bun@v2
         with:
@@ -21,8 +26,30 @@ jobs:
       - name: Install
         run: bun install --frozen-lockfile
 
-      - name: Run Tests
-        run: bun run test
+      - name: Check out the reviewed v6 verifier
+        if: &mixed hashFiles('metadata/artifacts/**/*.json') != ''
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: fontsource/fontsource
+          ref: f20d35d5484d6b5a81337f12fb318b05feeedb66
+          path: .fontsource/tooling
+          persist-credentials: false
 
-      - name: Verify publication and search outputs
-        run: bun test scripts/published.test.ts scripts/algolia.test.ts
+      - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
+        if: *mixed
+        with:
+          working_directory: .fontsource/tooling
+
+      - name: Build v6 tooling separately from the pinned legacy CLI
+        if: *mixed
+        working-directory: .fontsource/tooling
+        run: |
+          pnpm --filter '@fontsource-utils/publish...' --filter api install --frozen-lockfile
+          pnpm --filter '@fontsource-utils/core' build
+
+      - name: Verify packages and publication checks
+        env:
+          FONTSOURCE_TOOLING: ${{ github.workspace }}/.fontsource/tooling
+        run: |
+          bun run test
+          bun test scripts/published.test.ts scripts/verify.test.ts scripts/algolia.test.ts

@@ -10,7 +10,7 @@
 		"fontlist": "bun run scripts/metadata.ts",
 		"gfm-metadata": "bun run scripts/gfm-metadata.ts",
 		"metadata": "bun run scripts/metadata.ts",
-		"test": "fontsource create-verify --all",
+		"test": "bun scripts/verify.ts",
 		"release": "bash scripts/release.sh",
 		"published": "bun run scripts/published.ts"
 	},

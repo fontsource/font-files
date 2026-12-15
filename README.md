@@ -2,6 +2,8 @@
 
 This repository hosts all the font files for the Fontsource project. For more information, see the [Fontsource README.md](https://github.com/fontsource/fontsource).
 
+For package review and mixed-package checks, see [the v6 migration guide](V6.md).
+
 ## Contributing
 
 This repository only accepts font submissions.
