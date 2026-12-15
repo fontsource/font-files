@@ -1,3 +1,4 @@
+import { existsSync } from "node:fs";
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -43,19 +44,19 @@ export async function reconcilePublished(
 			throw new Error("Invalid npm package identity");
 		if (expected.has(name) && versionOnDisk !== version)
 			throw new Error(`npm latest is ${version}, waiting for ${versionOnDisk}`);
-		if (previous[id]?.[kind] === version) return;
-		if (Number(version.split(".")[0]) >= 6) {
-			// The API owns validation of the versioned manifest and metadata contracts.
-			await json(
-				`https://api.fontsource.org/v1/packages/${id}/${kind}/${version}`,
-			);
-		} else {
-			const output = await json(
-				`https://cdn.jsdelivr.net/npm/${name}@${version}/package.json`,
-			);
-			if (output.name !== name || output.version !== version)
-				throw new Error("Invalid CDN package identity");
-		}
+		const verified = previous[id]?.[kind];
+		if (verified === version) return;
+		// Only the approved package tree can advance (or roll back) a v6 scope.
+		if (
+			Number.parseInt(version, 10) >= 6 ||
+			(verified && Number.parseInt(verified, 10) >= 6)
+		)
+			throw new Error("V6 requires an approved release plan");
+		const output = await json(
+			`https://cdn.jsdelivr.net/npm/${name}@${version}/package.json`,
+		);
+		if (output.name !== name || output.version !== version)
+			throw new Error("Invalid CDN package identity");
 		// Updating one scope must preserve the other scope's independent version.
 		published[id] = { ...published[id], [kind]: version };
 	}
@@ -105,6 +106,8 @@ export async function reconcilePublished(
 }
 
 async function main() {
+	if (existsSync("metadata/artifacts"))
+		throw new Error("V6 requires an approved release plan");
 	const { values } = parseArgs({
 		options: {
 			out: { type: "string" },
@@ -143,6 +146,19 @@ async function main() {
 			expected.add(name);
 		}
 	}
+	// Validate the report first: an accepted upload can lack catalog metadata
+	// after a partial failure. Defer that scope without blocking its siblings.
+	const catalog = JSON.parse(
+		await readFile("metadata/fontsource.json", "utf8"),
+	);
+	let missingMetadata = 0;
+	for (const name of packages.keys()) {
+		if (!Object.hasOwn(catalog, name.split("/")[1])) {
+			console.warn(`Deferred ${name}: missing legacy catalog metadata`);
+			packages.delete(name);
+			missingMetadata++;
+		}
+	}
 	const { published, failures } = await reconcilePublished(
 		packages,
 		previous,
@@ -156,7 +172,7 @@ async function main() {
 	const output = values.out ?? join(tmpdir(), "fontsource-published.json");
 	await writeFile(output, `${JSON.stringify(published, null, 2)}\n`);
 	console.log(
-		`${Object.keys(published).length} families written to ${output}; ${failures.length} checks deferred`,
+		`${Object.keys(published).length} families written to ${output}; ${failures.length + missingMetadata} checks deferred`,
 	);
 }
 
