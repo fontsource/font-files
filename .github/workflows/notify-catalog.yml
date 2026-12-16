@@ -7,7 +7,7 @@ on:
   # The legacy rebuild commits with GITHUB_TOKEN, so its push does not trigger workflows.
   workflow_run:
     workflows:
-      - 'Build and Release [Force Rebuild No Deploy] [Manual]'
+      - Rebuild v5 fonts without publishing
     branches: [main]
     types: [completed]
 
