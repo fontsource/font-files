@@ -22,14 +22,31 @@ export async function selectPackages(repository: string) {
 	}
 	const legacy: string[] = [];
 	const remaining = new Set(expected);
-	for (const root of config.packages as string[]) {
+	const seen = new Set<string>();
+	const nested = new Map<string, (typeof kinds)[number]>();
+	if (config.providerLayout) {
+		for (const provider of ["google", "google-icons", "fontsource"]) {
+			for (const kind of kinds) nested.set(join("fonts", provider, kind), kind);
+		}
+	}
+	for (const root of [...config.packages, ...nested.keys()]) {
+		if (config.providerLayout && !existsSync(join(repository, root))) continue;
 		for (const entry of await readdir(join(repository, root), { withFileTypes: true })) {
 			if (!entry.isDirectory()) continue;
 			const id = entry.name;
+			if (nested.has(join(root, id))) {
+				if (existsSync(join(repository, root, id, "package.json")))
+					throw new Error(`Reserved package directory: ${root}/${id}`);
+				continue;
+			}
 			const { name, version } = await json(join(root, id, "package.json"));
 			const kind = name === `@fontsource-variable/${id}` ? "variable" : "static";
 			if (kind === "static" && name !== `@fontsource/${id}`)
 				throw new Error(`Unexpected package: ${name}`);
+			if (seen.has(name)) throw new Error(`Duplicate package: ${name}`);
+			seen.add(name);
+			if (nested.has(root) && (nested.get(root) !== kind || !v6(version)))
+				throw new Error(`Unexpected provider package: ${name}`);
 			if (v6(version)) {
 				if (published[id]?.[kind] !== version || !remaining.delete(join(kind, `${id}.json`)))
 					throw new Error(`Unconfirmed package: ${name}@${version}`);

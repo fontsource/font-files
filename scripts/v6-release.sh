@@ -51,7 +51,10 @@ jq -er '.scopes[] | select(.status == "ready") | .destination' "$manifest" > "$R
 while read -r target; do
   test -f "$out/$target/package.json" || { echo "Still waiting for $target" >&2; exit 1; }
 done < "$RUNNER_TEMP/targets"
-git rm -qr --sparse --ignore-unmatch --pathspec-from-file="$RUNNER_TEMP/targets"
+node "$tooling/replaced-paths.ts" "$manifest" > "$RUNNER_TEMP/replaced"
+if [[ -s "$RUNNER_TEMP/replaced" ]]; then
+  git rm -qr --sparse --pathspec-from-file="$RUNNER_TEMP/replaced"
+fi
 cp -R "$out/"* .
 jq -r '.scopes[] | select(.status == "ready") | "metadata/artifacts/\(.kind)/\(.id).json"' "$manifest" >> "$RUNNER_TEMP/targets"
 git add --sparse -f --pathspec-from-file="$RUNNER_TEMP/targets"
