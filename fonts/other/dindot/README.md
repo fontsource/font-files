@@ -49,4 +49,4 @@ If you have any suggestions or ideas to improve the performance of font loading 
 
 [Interactive specimen and project homepage](https://www.getdot.ai/dindot/).
 
-Derived from DINish, with modifications by GetDot. See `AUTHORS.txt` and `LICENSE` for the upstream credits and license notices. The default `latin` bundle contains the full release character set (949 encoded characters per face), including Latin, Greek and Cyrillic coverage. WOFF2 files are unchanged from DINDOT 0.22.0; WOFF files are lossless repackaging of the corresponding released TTF files.
+GetDot adapted DINDOT from DINish, which derives from Altinn-DIN and D-DIN. See `LICENSE` for copyright and license notices. The default `latin` bundle contains the full release character set (949 encoded characters per face), including Latin, Greek and Cyrillic coverage. WOFF2 files are unchanged from DINDOT 0.22.0; WOFF files are lossless repackaging of the corresponding released TTF files.
