@@ -5,24 +5,14 @@
 	"type": "module",
 	"private": true,
 	"scripts": {
-		"check-duplicates": "bun run scripts/check-duplicates.ts",
-		"fontlist": "bun run scripts/metadata.ts",
-		"gfm-metadata": "bun run scripts/gfm-metadata.ts",
-		"metadata": "bun run scripts/metadata.ts",
 		"test": "bun scripts/verify.ts",
-		"release": "bash scripts/release.sh",
 		"published": "bun run scripts/published.ts"
 	},
 	"author": "Ayuhito <hello@ayuhito.com>",
 	"license": "MIT",
 	"dependencies": {
 		"@fontsource-utils/cli": "0.7.3",
-		"@fontsource-utils/publish": "0.6.1",
-		"@types/node": "^26.1.1",
-		"consola": "^3.4.2",
-		"google-font-metadata": "^6.0.8",
-		"json-stringify-pretty-compact": "^4.0.0",
-		"pathe": "2.0.3"
+		"@types/node": "^26.1.1"
 	},
 	"homepage": "https://fontsource.org",
 	"repository": {

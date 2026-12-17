@@ -17,8 +17,8 @@ Use only the steps the request needs. For an audit, stop after step 1. For a des
 ## 2. Package the family
 
 - [ ] If a PR already covers the request, check its latest commit and whether you may edit the branch. Never force-push to a contributor’s branch. Companion families from one release can share a PR but need distinct IDs.
-- [ ] Add the registry source and the matching webfont package from the same release. Check which weights and styles exist: bold and italic do not necessarily mean there is a bold italic.
-- [ ] Prefer official webfonts and subsets. Document any approved fallback in the package README, check that it matches the intended file, and leave it out of the registry’s list of original faces.
+- [ ] Commit only the family under `sources/<id>/`. Build its static and variable packages outside the checkout with the CLI in the contribution guide. Keep the original license and notices intact.
+- [ ] Record only the faces present in the originals. Report any differences from the designer’s webfonts in the PR.
 
 ## 3. Describe the design
 

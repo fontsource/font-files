@@ -8,7 +8,7 @@ If you use a coding agent, ask it to use this repository’s [font-onboarding sk
 
 Search [Fontsource](https://fontsource.org/fonts) and the [open requests](https://github.com/fontsource/font-files/issues). If the family is already there, check whether it’s missing a particular style or language. If [Google Fonts](https://fonts.google.com/) already distributes it, let us know what’s missing rather than adding a second copy here.
 
-Use the designer’s latest stable release. Keep a link to the exact download and commit so someone else can find the same files later. Prefer the designer’s own webfonts when available.
+Use the designer’s latest stable release. Keep a link to the exact download and commit so someone else can find the same files later.
 
 ## Check the license
 
@@ -19,27 +19,26 @@ We accept OFL 1.1, Apache 2.0, Ubuntu Font License 1.0, MIT, and CC BY 4.0. Read
 
 ## Add the files
 
-A new family needs both its original fonts for the catalog and webfonts people can install from npm. Use the same release and lowercase, hyphenated ID for both. [0xProto](sources/0xproto/) is a small example.
-
-| Location | What to add |
-| --- | --- |
-| `sources/<id>/` | Original TTF or OTF files in `files/`, `metadata.json`, `license.txt`, and `description.en-US.md` |
-| `fonts/other/<id>/` | Static webfonts, CSS, and `LICENSE` ([example](fonts/other/0xproto/)) |
-| `fonts/variable/<id>/` | Variable webfonts, CSS, and `LICENSE` if the family has a variable edition ([example](fonts/variable/pretendard-jp/)) |
+Submit the originals under `sources/<id>/` using a lowercase, hyphenated ID.
+Follow [0xProto](sources/0xproto/): put the TTF or OTF originals in `files/`
+alongside `metadata.json`, `license.txt` and `description.en-US.md` in the family directory.
+Don't commit generated webfonts, CSS, packages or index changes. Catalog Update
+prepares new families for review after merge; it does not publish them.
 
 In the catalog entry, list only the weights and styles the designer released. In the description, tell readers what distinguishes the font: a detail from the designer’s notes or specimen is more useful than a list of weights.
 
-To start a static package, run `bun install --frozen-lockfile` and `bun run fontsource create` from the repository root. Follow the prompts, add the webfonts, and move the package to `fonts/other/<id>/`. For a variable package, follow the example above. Leave generated indexes and package READMEs to the build tools.
-
 ## Check and submit
 
-Try the font in a browser. Make sure the CSS loads the right files and the styles and characters you’re adding actually render. For a static package, also run this from the repository root with your family’s ID:
+Use Node.js 24.24 or later and the [v6-compatible CLI](https://github.com/fontsource/fontsource/tree/main/packages/cli#working-from-the-repository), not the older verifier installed in this repository. Replace `0xproto` with your ID. Use a new output directory outside the checkout:
 
 ```sh
-bun run fontsource create-verify --ci --cwd fonts/other -i 0xproto
+out=$(mktemp -d)
+fontsource verify ./sources/0xproto
+fontsource build ./sources/0xproto --out "$out/preview"
+fontsource verify "$out/preview"
 ```
 
-From each new or updated npm package directory, pack it and measure the compressed file:
+Try the generated CSS in a browser. Check the styles, languages and any ligatures you are adding. From each generated package directory (`$out/preview/static/<id>` or `$out/preview/variable/<id>`), pack it and measure the compressed file:
 
 ```sh
 out=$(mktemp -d)

@@ -19,7 +19,7 @@ jobs:
       - name: Install
         run: bun install --frozen-lockfile
 
-      - name: Update dependencies except the pinned v5 toolchain
+      - name: Update dependencies except the pinned v5 verifier
         run: bun update --latest '!@fontsource-utils/*'
 
       - name: Create Pull Request
@@ -28,7 +28,7 @@ jobs:
           commit-message: "chore: update dependencies"
           title: Update Fontsource Dependencies 🎉
           body: |
-            This PR updates dependencies except the pinned v5 CLI and publisher.
+            This PR updates dependencies except the pinned v5 verifier.
             It was created automatically by a GitHub Action.
           branch: update-fontsource-deps
           delete-branch: true
