@@ -11,9 +11,9 @@ test("checks both directions of the mixed index without skipping a legacy siblin
 		await writeFile(join(root, path), JSON.stringify(value));
 	}
 	try {
-		await write("font-publish.json", { packages: ["./fonts/other/", "./fonts/variable/"] });
+		await write("font-publish.json", { providerLayout: true, packages: ["./fonts/other/", "./fonts/variable/"] });
 		await write("fonts/other/font/package.json", { name: "@fontsource/font", version: "5.2.0" });
-		await write("fonts/variable/font/package.json", {
+		await write("fonts/fontsource/variable/font/package.json", {
 			name: "@fontsource-variable/font",
 			version: "6.0.0",
 		});
@@ -50,8 +50,11 @@ test("finds migrated packages alongside flat siblings even after a legacy root e
 		await write("fonts/google/variable/abel/package.json", descriptor);
 		await write("metadata/artifacts/variable/abel.json", {});
 		expect(await selectPackages(root)).toEqual({ legacy: [], mixed: true });
-		await write("fonts/variable/abel/package.json", descriptor);
+		await write("fonts/fontsource/variable/abel/package.json", descriptor);
 		await expect(selectPackages(root)).rejects.toThrow("Duplicate package");
+		await rm(join(root, "fonts/fontsource"), { recursive: true });
+		await write("fonts/variable/abel/package.json", descriptor);
+		await expect(selectPackages(root)).rejects.toThrow("Unexpected provider package");
 	} finally {
 		await rm(root, { recursive: true, force: true });
 	}

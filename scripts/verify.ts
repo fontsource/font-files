@@ -24,13 +24,12 @@ export async function selectPackages(repository: string) {
 	const remaining = new Set(expected);
 	const seen = new Set<string>();
 	const nested = new Map<string, (typeof kinds)[number]>();
-	if (config.providerLayout) {
-		for (const provider of ["google", "google-icons", "fontsource"]) {
-			for (const kind of kinds) nested.set(join("fonts", provider, kind), kind);
-		}
+	if (config.providerLayout !== true) throw new Error("Expected provider layout");
+	for (const provider of ["google", "google-icons", "fontsource"]) {
+		for (const kind of kinds) nested.set(join("fonts", provider, kind), kind);
 	}
 	for (const root of [...config.packages, ...nested.keys()]) {
-		if (config.providerLayout && !existsSync(join(repository, root))) continue;
+		if (!existsSync(join(repository, root))) continue;
 		for (const entry of await readdir(join(repository, root), { withFileTypes: true })) {
 			if (!entry.isDirectory()) continue;
 			const id = entry.name;
@@ -45,7 +44,7 @@ export async function selectPackages(repository: string) {
 				throw new Error(`Unexpected package: ${name}`);
 			if (seen.has(name)) throw new Error(`Duplicate package: ${name}`);
 			seen.add(name);
-			if (nested.has(root) && (nested.get(root) !== kind || !v6(version)))
+			if (nested.get(root) !== (v6(version) ? kind : undefined))
 				throw new Error(`Unexpected provider package: ${name}`);
 			if (v6(version)) {
 				if (published[id]?.[kind] !== version || !remaining.delete(join(kind, `${id}.json`)))
@@ -70,10 +69,7 @@ export async function selectPackages(repository: string) {
 
 async function verifyPackages() {
 	const { legacy, mixed } = await selectPackages(process.cwd());
-	if (process.argv[2] === "--require-v5") {
-		if (mixed) throw new Error("V6 review checkout: legacy publication is disabled.");
-		return;
-	}
+	if (process.argv.length > 2) throw new Error("Usage: bun scripts/verify.ts");
 	const { verify } = await import("@fontsource-utils/cli");
 	const errors: unknown[] = [];
 	for (const font of legacy) {

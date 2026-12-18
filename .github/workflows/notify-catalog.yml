@@ -4,13 +4,6 @@ on:
   push:
     branches: [main]
 
-  # The legacy rebuild commits with GITHUB_TOKEN, so its push does not trigger workflows.
-  workflow_run:
-    workflows:
-      - Rebuild v5 fonts without publishing
-    branches: [main]
-    types: [completed]
-
 permissions: {}
 
 jobs:
@@ -19,7 +12,6 @@ jobs:
     steps:
       # GitHub path filters stop at 300 files. Compare trees without downloading fonts.
       - name: Select update
-        if: github.event_name == 'push'
         id: changes
         env:
           BEFORE: ${{ github.event.before }}
@@ -41,7 +33,7 @@ jobs:
           fi
 
       - name: Create catalog dispatch token
-        if: &notify github.event_name == 'workflow_run' || steps.changes.outputs.update
+        if: &notify steps.changes.outputs.update
         id: app-token
         uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         with:
@@ -55,7 +47,7 @@ jobs:
         if: *notify
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
-          UPDATE: ${{ steps.changes.outputs.update || 'search' }}
+          UPDATE: ${{ steps.changes.outputs.update }}
           FONTS: ${{ steps.changes.outputs.fonts }}
         run: |
           args=(-f update="$UPDATE")
