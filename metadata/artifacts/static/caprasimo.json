@@ -1,0 +1,120 @@
+{
+  "artifact": "6d78a6992b7d177aa56f9ba4a6c5c615141623282c6718de43961c3be836d173",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "caprasimo",
+    "family": "Caprasimo",
+    "provider": "google",
+    "attribution": "Copyright 2023 The Caprasimo Project Authors (https://github.com/docrepair-fonts/caprasimo-fonts).",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Caprasimo",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+160-161, U+178, U+192, U+2C7, U+2C9, U+2DD, U+300-301, U+303, U+308, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "caprasimo-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-B6, U+B8-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "caprasimo-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+30A, U+327, U+3C0, U+2021, U+2030, U+2126, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+F001-F002",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "caprasimo-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/caprasimo-extra-400-normal.woff2": {
+      "sha256": "769697389dbd0b0fc4a7130ef918b2a5296d21584efc384cb9b5fc027cb4f760",
+      "size": 2532
+    },
+    "files/caprasimo-latin-400-normal.woff2": {
+      "sha256": "6133327dfaa70b37879e42b0c4aa9aa5578088a2fa6c38d9f027dd0541c5f83b",
+      "size": 20392
+    },
+    "files/caprasimo-latin-ext-400-normal.woff2": {
+      "sha256": "c6025aeef683b400d0e352ddb3f466d7ef9738f19c8f7f5ab8f6f34e6bb23a99",
+      "size": 1904
+    }
+  }
+}

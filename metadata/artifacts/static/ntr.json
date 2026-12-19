@@ -1,0 +1,120 @@
+{
+  "artifact": "ea405f0c8c6781d1a4091f331078536a949410defc2bc0372c3f18b22d50968a",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "ntr",
+    "family": "NTR",
+    "provider": "google",
+    "attribution": "Copyright (c) 2012 Silicon Andhra (fonts.siliconandhra.org). Copyright (c) 2011, Joe Prince, Admix Designs (http://www.admixdesigns.com/) with Reserved Font Name Varela Round.",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "telugu"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "NTR",
+    "sourceModified": "2026-11-18",
+    "faces": [
+      {
+        "subset": "telugu",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+951-952, U+964-965, U+C01-C03, U+C05-C0C, U+C0E-C10, U+C12-C28, U+C2A-C39, U+C3D-C44, U+C46-C48, U+C4A-C4D, U+C55-C56, U+C58-C59, U+C60-C63, U+C66-C6F, U+C78-C7F, U+200C-200D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ntr-telugu-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+A9, U+AE, U+BC-BE, U+F7, U+2018-2019, U+201C-201D, U+2022, U+2122, U+2191, U+2193",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ntr-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+93C, U+950, U+953, U+20B9, U+2190, U+2192",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ntr-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "telugu.css": [
+        0
+      ],
+      "telugu-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/ntr-extra-400-normal.woff2": {
+      "sha256": "7c70ae480affa04352fc86b2e1064ebb39afe1b65a641e30e9afac364e3a9141",
+      "size": 3168
+    },
+    "files/ntr-latin-400-normal.woff2": {
+      "sha256": "56e0a0363342ddad834c02b849e706e87d2b7ebfc192dd8d4e6b5770877ae934",
+      "size": 11560
+    },
+    "files/ntr-telugu-400-normal.woff2": {
+      "sha256": "201488b1ba7108f9e2663a78aca9112c123274e0eed96dcb4a8d97e6e1067ecf",
+      "size": 91028
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "artifact": "91f290ce8aaa5164cea494534e95abb0cc891d5e7e9da4c27a8e36026b80fa91",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "indiction",
+    "family": "Indiction",
+    "provider": "fontsource",
+    "attribution": "Copyright 2025 The Indiction Project Authors (https://github.com/slavonic/Indiction); Copyright 2025 The Indiction Project Authors (https://github.com/slavonic/Indiction.git)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "cyrillic"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Indiction",
+    "sourceModified": "2026-12-15",
+    "faces": [
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "indiction-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0, U+A4, U+A6-A7, U+A9, U+AB-AE, U+B0-B1, U+B4, U+B6-B7, U+BB, U+300-301, U+308",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "indiction-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+7F, U+306-307, U+30F, U+311, U+33E, U+34F, U+460-489, U+4C1-4C2, U+4D0-4D1, U+1C82, U+200C-200D, U+202F, U+A64A-A64D, U+A656-A657, U+E000-E004, U+E901",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "indiction-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "cyrillic.css": [
+        0
+      ],
+      "cyrillic-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/indiction-cyrillic-400-normal.woff2": {
+      "sha256": "1cf265eb5365e0e23f20fffc2297b3ebd358ba189fbb2420f3ea2bd5410c7560",
+      "size": 80632
+    },
+    "files/indiction-extra-400-normal.woff2": {
+      "sha256": "262506d9df676f1d83151be78728e99358959b9ae324f53c8603a675ffa8a234",
+      "size": 52984
+    },
+    "files/indiction-latin-400-normal.woff2": {
+      "sha256": "a58d47e85541a23815f573e2059e8cc6a3568ee5b96d69f3f13c7f2f705e37ec",
+      "size": 16216
+    }
+  }
+}

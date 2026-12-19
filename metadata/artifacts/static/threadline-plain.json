@@ -1,0 +1,92 @@
+{
+  "artifact": "7dce7234fd13c4eb14057a7c5c97e56a7255f88afce42327d7252bc66a4fc308",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "threadline-plain",
+    "family": "Threadline Plain",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 The Threadline Project Authors (https://github.com/chaosmos-studio/threadline)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Threadline Plain",
+    "sourceModified": "2026-12-15",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "threadline-plain-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+134-13E, U+141-148, U+14C-151, U+154-165, U+168-17E, U+218-21B, U+237, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+302, U+306-307, U+30A-30C, U+326-328, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2028-2029, U+20B9, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "threadline-plain-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/threadline-plain-extra-400-normal.woff2": {
+      "sha256": "466b43ffa0a760f9c0698929778e34b932ab00152bbf2211fff19651824fdb3e",
+      "size": 7136
+    },
+    "files/threadline-plain-latin-400-normal.woff2": {
+      "sha256": "1834148b582cca5e57b5defb345ae7fa59a202316524a75228ef428ca15351cb",
+      "size": 10968
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "artifact": "f4c6c46469f91f259996945b86fe457640108be100f228fcb4483f1a764d1e51",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "carrois-gothic-sc",
+    "family": "Carrois Gothic SC",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 by Ralph du Carrois, with Reserved Font Name 'Carrois'",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Carrois Gothic SC",
+    "sourceModified": "2026-11-04",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2039-203A, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "carrois-gothic-sc-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+1-9, U+10-19, U+127-129, U+132-135, U+137-138, U+13F-144, U+154, U+156-159, U+237, U+2C7, U+307, U+F6C3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "carrois-gothic-sc-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/carrois-gothic-sc-extra-400-normal.woff2": {
+      "sha256": "f66a05c82f6d25bf0217f5e460b4fc8b4d77cbc07a91f1479c194a59e7555a2f",
+      "size": 2664
+    },
+    "files/carrois-gothic-sc-latin-400-normal.woff2": {
+      "sha256": "730759a93d3e32bbf53188ebae37c94d7147b376f1ecf4b4e07cfec9039700cf",
+      "size": 14120
+    }
+  }
+}

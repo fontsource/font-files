@@ -1,0 +1,92 @@
+{
+  "artifact": "77b11e8a3751219c0ae1c2b8ba2ade60bdef9a77c058a397221b205078168fa8",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "digital-numbers",
+    "family": "Digital Numbers",
+    "provider": "google",
+    "attribution": "Copyright (c) 2015, Stephan Ahlf (https://github.com/s-a/digital-numbers-font stephan.ahlf@googlemail.com)",
+    "category": "monospace",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Digital Numbers",
+    "sourceModified": "2026-09-03",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "digital-numbers-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+1-C, U+E-1F, U+7F-9F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "digital-numbers-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/digital-numbers-extra-400-normal.woff2": {
+      "sha256": "fc5cc599dac5a2b140b37ab26549814786d4b1900e50bdf51bacccd16f2f4535",
+      "size": 512
+    },
+    "files/digital-numbers-latin-400-normal.woff2": {
+      "sha256": "3981dc46d480426965b45cb3ed07103fcd8a5e86cbff2a3bddf25d3ff6d9b6da",
+      "size": 4660
+    }
+  }
+}

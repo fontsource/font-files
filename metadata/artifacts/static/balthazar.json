@@ -1,0 +1,120 @@
+{
+  "artifact": "4cfd4bb5b511532f8aaa9e21628e29fab8f8156c3f349648c298ac158a665412",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "balthazar",
+    "family": "Balthazar",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Dario Manuel Muhafara (http://www.tipo.net.ar dario@tipo.net.ar), with Reserved Font Name \"Balthazar\".",
+    "category": "serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Balthazar",
+    "sourceModified": "2026-09-04",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+141-142, U+160-161, U+178, U+17D-17E, U+192, U+2C7, U+2DD, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "balthazar-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "balthazar-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+1E, U+2D8-2D9, U+2DB, U+3C0, U+2021, U+2030, U+2126, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "balthazar-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/balthazar-extra-400-normal.woff2": {
+      "sha256": "36d600a0ca3110eef8bd31842ea5410429f761e100005bd8f62884157574c6f0",
+      "size": 2080
+    },
+    "files/balthazar-latin-400-normal.woff2": {
+      "sha256": "f4a349d5fd2580ba43b953fd83562b3866550ac59b9b801d80b5713873c70ca0",
+      "size": 8972
+    },
+    "files/balthazar-latin-ext-400-normal.woff2": {
+      "sha256": "ec680d128d3197c3f1e4c586a1a57807ae6010f016d5e713a5ed54c942b75084",
+      "size": 1384
+    }
+  }
+}

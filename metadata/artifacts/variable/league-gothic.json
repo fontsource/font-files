@@ -1,0 +1,166 @@
+{
+  "artifact": "9a9c2ea8be1f8580742d051620eeb2ff4d6e66d525930375ea6f42feee4f0b9d",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "league-gothic",
+    "family": "League Gothic",
+    "provider": "google",
+    "attribution": "Copyright 2020 The League Gothic Project Authors (https://github.com/theleagueof/league-gothic)",
+    "category": "display",
+    "variable": true,
+    "weights": [
+      "400"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "League Gothic",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-12B, U+12E-130, U+132-133, U+136-137, U+139-13F, U+141-148, U+14A-14D, U+150-151, U+154-15B, U+15E-16B, U+16E-17F, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+218-21B, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "league-gothic-latin-ext-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "league-gothic-vietnamese-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "league-gothic-latin-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+93-94, U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+31B, U+326-328, U+201F, U+2074, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "league-gothic-extra-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wdth.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "standard.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/league-gothic-extra-wdth-normal.woff2": {
+      "sha256": "0cbe7e321e2f84f7f308bd1d0760073e61535b7eedb601c6e19717e37226b82b",
+      "size": 2824
+    },
+    "files/league-gothic-latin-ext-wdth-normal.woff2": {
+      "sha256": "84c384092ba68dad408ce27a5a5f670299915ed6bae80e73e790da474c64d91a",
+      "size": 9992
+    },
+    "files/league-gothic-latin-wdth-normal.woff2": {
+      "sha256": "553d1c6e8a8f6d88746e28c5ddc42b246a8e385a758d1a6004e6efc95b94a5a2",
+      "size": 17684
+    },
+    "files/league-gothic-vietnamese-wdth-normal.woff2": {
+      "sha256": "a05315b3a83308c4a1cddc5f995be9dee08ac09aa3bc0dee7703f17630cf3c28",
+      "size": 5584
+    }
+  }
+}

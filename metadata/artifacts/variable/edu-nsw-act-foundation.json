@@ -1,0 +1,98 @@
+{
+  "artifact": "97ba4814b5bd917722ee75ca7b12ea87e73c6fde9a1f8625d0a11b9c01ec258b",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "edu-nsw-act-foundation",
+    "family": "Edu NSW ACT Foundation",
+    "provider": "google",
+    "attribution": "Copyright 2022 The AU School Handwriting Fonts Project Authors (https://github.com/MezMerrit/AU-School-Handwriting-Fonts)",
+    "category": "handwriting",
+    "variable": true,
+    "weights": [
+      "400 700"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Edu NSW ACT Foundation",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5-A6, U+A9, U+AE, U+B0-B1, U+B7, U+BF, U+D7, U+F7, U+2DC, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "edu-nsw-act-foundation-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+221E, U+2248, U+2260, U+2264-2265",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "edu-nsw-act-foundation-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/edu-nsw-act-foundation-extra-wght-normal.woff2": {
+      "sha256": "6278fdb2b0bf6e7c6c71d77e2f4b038f355eb6c04a4d4ac2a40f29a9fbec0991",
+      "size": 1896
+    },
+    "files/edu-nsw-act-foundation-latin-wght-normal.woff2": {
+      "sha256": "304fe8e79294c393463d38b478fc09f5ce17afcd74481148515885063c87b6e3",
+      "size": 18952
+    }
+  }
+}

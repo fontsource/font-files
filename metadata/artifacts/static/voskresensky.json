@@ -1,0 +1,120 @@
+{
+  "artifact": "87035067d05f1bbf95c5ccaae8865d054594d582a1e1bbb0ca37d59015f3d1b1",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "voskresensky",
+    "family": "Voskresensky",
+    "provider": "fontsource",
+    "attribution": "Copyright 2025 Voskresensky Project Authors (https://github.com/slavonic/Voskresensky); Copyright 2025 The Voskresensky Project Authors (https://github.com/slavonic/Voskresensky)",
+    "category": "serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "cyrillic"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Voskresensky",
+    "sourceModified": "2026-12-15",
+    "faces": [
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-407, U+409-457, U+459-45F, U+490-491, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "voskresensky-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0, U+A4, U+A6-A7, U+AC, U+AF-B0, U+B6-B7, U+300-301, U+303, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2026, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "voskresensky-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+1F, U+306-307, U+30B, U+30F, U+311, U+33E, U+34F, U+360-361, U+460-487, U+4A4-4A5, U+10FB, U+1C82-1C83, U+1C88, U+200C-200D, U+2028-2029, U+202F, U+203B, U+2056, U+2058-2059, U+205D, U+2208, U+220B, U+2213-2214, U+223B-223D, U+2282-2283, U+25CC, U+261E, U+2626-2627, U+2713, U+2795, U+2DE0-2DFF, U+2E0F, U+2E2A-2E2D, U+2E2F, U+2E43, U+2E49, U+A640-A65F, U+A66F, U+A673, U+A67C-A67F, U+E001, U+E003, U+E005, U+E013-E015, U+E01F, U+E2F1, U+E38F, U+E464-E465, U+E473-E474, U+E500-E501, U+E925, U+EA1B, U+EA57, U+EA80, U+EA99, U+EA9C, U+EA9F, U+EAC5, U+EAFA, U+EAFD, U+EB01, U+EB0D, U+EB51-EB57, U+EB5F, U+EC22, U+EE50-EE5E, U+EE70-EEA8, U+EEAA-EEBF, U+F4E0-F4F4, U+F4F6-F4F7, U+F4FA-F4FB, U+F4FD, U+F680-F688, U+1CF30-1CF46, U+1CF50-1CFC3, U+F0149, U+F014E",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "voskresensky-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "cyrillic.css": [
+        0
+      ],
+      "cyrillic-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/voskresensky-cyrillic-400-normal.woff2": {
+      "sha256": "b1031aaf138d6b5efc8095709de9e561a0fd421e58b70e93a48039c654693210",
+      "size": 34796
+    },
+    "files/voskresensky-extra-400-normal.woff2": {
+      "sha256": "b185f1021cdfd865a63e940775010b6e1377ed1f0f36c52b1c20d1663bc63b0f",
+      "size": 69740
+    },
+    "files/voskresensky-latin-400-normal.woff2": {
+      "sha256": "6a23a77d169eafbc4b704ef25d32e93c6929bb7fd40d91e9306d693ce49bdbed",
+      "size": 13992
+    }
+  }
+}

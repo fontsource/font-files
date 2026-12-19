@@ -1,0 +1,61 @@
+{
+  "name": "@fontsource-variable/baskervville-sc",
+  "version": "6.0.0",
+  "description": "Self-host the Baskervville SC font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "google fonts",
+    "baskervville-sc",
+    "Baskervville SC",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/baskervville-sc",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/google/variable/baskervville-sc"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "c2b51c5965c1dc6c18724808af9bce19b592de52bba53ef982a4583d0339e055",
+  "publishHash": "36c8504b9b18b4aabb1cca5abfb7049cf9b38cc7f84ecb78334af116980a81a4",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

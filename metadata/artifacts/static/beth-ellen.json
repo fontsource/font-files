@@ -1,0 +1,92 @@
+{
+  "artifact": "3cd99d30ec893124c557241cc4c8f3c46955feed5ed4e519ae8f2ae64c97c4ad",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "beth-ellen",
+    "family": "Beth Ellen",
+    "provider": "google",
+    "attribution": "Copyright 2019 The Beth Ellen Project Authors (https://github.com/googlefonts/BethEllen)",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Beth Ellen",
+    "sourceModified": "2026-11-20",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "beth-ellen-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+A, U+2074, U+F001, U+F003-F004, U+F006, U+F009, U+F00B, U+F00F-F010, U+F013-F016, U+F01A, U+F01E, U+F020, U+F023-F025, U+F027-F028, U+F02A-F02B, U+F032-F035",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "beth-ellen-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/beth-ellen-extra-400-normal.woff2": {
+      "sha256": "857e59edc0642c83efa0736158c09993815bdd372510827c818b221d03526e6d",
+      "size": 24488
+    },
+    "files/beth-ellen-latin-400-normal.woff2": {
+      "sha256": "ac395a7655336cdddef3b1e3359df76b53b440888ae2d553340f984f094367a8",
+      "size": 40272
+    }
+  }
+}

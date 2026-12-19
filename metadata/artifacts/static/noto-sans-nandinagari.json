@@ -1,0 +1,148 @@
+{
+  "artifact": "41d7a69296309e6227f8d7110ef1ea621f504020fd82bd9e27a6327c75370093",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "noto-sans-nandinagari",
+    "family": "Noto Sans Nandinagari",
+    "provider": "google",
+    "attribution": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/nandinagari)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext",
+      "nandinagari"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Noto Sans Nandinagari",
+    "sourceModified": "2026-03-12",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+136-137, U+139-13E, U+141-148, U+150-151, U+154-155, U+158-15B, U+15E-161, U+164-165, U+16A-16B, U+16E-17E, U+218-21B, U+237, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-nandinagari-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "nandinagari",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+964-965, U+CE6-CEF, U+1CE9, U+1CF2, U+1CFA, U+A830-A835, U+119A0-119A7, U+119AA-119D7, U+119DA-119E4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-nandinagari-nandinagari-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-nandinagari-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+200C-200D, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-nandinagari-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "nandinagari.css": [
+        1
+      ],
+      "nandinagari-400.css": [
+        1
+      ],
+      "latin.css": [
+        2
+      ],
+      "latin-400.css": [
+        2
+      ],
+      "extra.css": [
+        3
+      ],
+      "extra-400.css": [
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/noto-sans-nandinagari-extra-400-normal.woff2": {
+      "sha256": "de19157f11e53ee9da15147a686874346e7eb9edf9873de5f1a55da3ecf5974a",
+      "size": 3700
+    },
+    "files/noto-sans-nandinagari-latin-400-normal.woff2": {
+      "sha256": "1c297383a3ac9cb59ce971b79e8dd1134b49eeefc8fd68024081d4c80a57223d",
+      "size": 15308
+    },
+    "files/noto-sans-nandinagari-latin-ext-400-normal.woff2": {
+      "sha256": "21e8d12ee8c5ec30088aa50a6210bb391f8eddedfae656badab69b69cd1e5728",
+      "size": 9188
+    },
+    "files/noto-sans-nandinagari-nandinagari-400-normal.woff2": {
+      "sha256": "686a9c15424fa51d6ff05212d8232bd4cf25c0aa67e697de23bccbbe3afad8c2",
+      "size": 47048
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "artifact": "eb71a7fbdc7fcea56bcbb00e0422bbba294e529c18e96e7a18d5d10d17a20fb5",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "miniver",
+    "family": "Miniver",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 by Open Window (dathanboardman@gmail.com) with Reseved Font Name \"Miniver\"",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Miniver",
+    "sourceModified": "2026-11-04",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-B0, U+B2-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "miniver-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+141-142, U+160-161, U+178, U+17D-17E, U+192, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+2030, U+2202, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "miniver-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/miniver-extra-400-normal.woff2": {
+      "sha256": "7860127c01a888952f6347f5f4d6f66de3e0fc4e8b2a5334e19a54d4a96299b4",
+      "size": 3860
+    },
+    "files/miniver-latin-400-normal.woff2": {
+      "sha256": "14c29ce60f05e6e710996a7d65eed8b06768e1f5184b0fd758adeb870cc0a40d",
+      "size": 22476
+    }
+  }
+}

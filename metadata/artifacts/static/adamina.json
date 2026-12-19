@@ -1,0 +1,92 @@
+{
+  "artifact": "822c63001d429fa479e2585ef3dcdd3459e8d40906a01b2fff078862e98c474c",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "adamina",
+    "family": "Adamina",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Cyreal (www.cyreal.org) with Reserved Font Name 'Adamina'",
+    "category": "serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Adamina",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2039-203A, U+2044, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "adamina-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2C7, U+3BC, U+2074",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "adamina-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/adamina-extra-400-normal.woff2": {
+      "sha256": "25aa24e4dd76ddfcb36179eadf5b97d3967f6113bb277b28a8615286bcf374bb",
+      "size": 1560
+    },
+    "files/adamina-latin-400-normal.woff2": {
+      "sha256": "212650e35424aef492c6a3feeedc0efef5eea6469553e510a75727da4eecb5ff",
+      "size": 28608
+    }
+  }
+}

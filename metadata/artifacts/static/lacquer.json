@@ -1,0 +1,92 @@
+{
+  "artifact": "144a91674c1f513ea8fda32ce697a34b6de5103a6f2ddb0548d36f977363e1a3",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "lacquer",
+    "family": "Lacquer",
+    "provider": "google",
+    "attribution": "Copyright 2019 The Lacquer Project Authors (https://github.com/Lacquer-Font/Lacquer)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Lacquer",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lacquer-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+174-178, U+237, U+302, U+307, U+30A, U+327, U+1E80-1E85, U+1EF2-1EF3, U+2074, U+2264-2265, U+E0FF, U+EFFD, U+F000",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lacquer-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/lacquer-extra-400-normal.woff2": {
+      "sha256": "98dd066ee7d876e0182bab44e358f15ac4a718e670bd622370f2e5d62497902e",
+      "size": 6068
+    },
+    "files/lacquer-latin-400-normal.woff2": {
+      "sha256": "a7167be29bf5936e590d494d895516f95b6270ad5f1d73e42c5a14b2e89719b8",
+      "size": 75020
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "artifact": "43d2fe152d119ccce8c11eb2e5dc9c22b1b8dc128c99a7d5d438ddca40a8e6cc",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "bonbon",
+    "family": "Bonbon",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Cyreal (www.cyreal.org) with Reserved Font Name \"Bonbon\".  This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Bonbon",
+    "sourceModified": "2026-03-03",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2039-203A, U+2044, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bonbon-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2C7, U+2074, U+20B6",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bonbon-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/bonbon-extra-400-normal.woff2": {
+      "sha256": "abbc9b3e0cabbb46b41c8f39663b1dffb65bd3a26fa6af79a46b095743ac2589",
+      "size": 3360
+    },
+    "files/bonbon-latin-400-normal.woff2": {
+      "sha256": "8c36d22cfd4c133c4a80ddd1d2d1e98e02c57f002c96b9f94997a02ca642b68c",
+      "size": 29676
+    }
+  }
+}

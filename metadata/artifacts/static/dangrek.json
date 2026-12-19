@@ -1,0 +1,92 @@
+{
+  "artifact": "4cdf842bd9506343696ab5552464fd35763db501c729821914820ccc8bbe7024",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "dangrek",
+    "family": "Dangrek",
+    "provider": "google",
+    "attribution": "Copyright 2020 The Dangrek Project Authors (https://github.com/danhhong/Dangrek)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "khmer",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Dangrek",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "khmer",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-5F, U+61-7E, U+A0, U+AB, U+BB, U+1780-17DD, U+17E0-17E9, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "dangrek-khmer-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+AB, U+BB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "dangrek-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "khmer.css": [
+        0
+      ],
+      "khmer-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/dangrek-khmer-400-normal.woff2": {
+      "sha256": "0d544cecde4c453d37c88bf16e2f908c397781b378cf3c2c31758a6acf7a6fbd",
+      "size": 24960
+    },
+    "files/dangrek-latin-400-normal.woff2": {
+      "sha256": "aaf729f03dce07b8763c69f9555dc8ce5caa19bbbd6e217e1c824bbcdf06040a",
+      "size": 13108
+    }
+  }
+}

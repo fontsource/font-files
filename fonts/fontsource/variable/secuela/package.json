@@ -1,0 +1,68 @@
+{
+  "name": "@fontsource-variable/secuela",
+  "version": "6.0.0",
+  "description": "Self-host the Secuela font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "secuela",
+    "Secuela",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/secuela",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/fontsource/variable/secuela"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "2625a32913d16f64d3ced770b03956db2cd640959887c37b8fac5dade68bd114",
+  "publishHash": "86b9e965e791ca81cdf25b64b48ae37d46044661668400901217d3483a4b40c8",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght-italic.css"
+    },
+    "./wght-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./wght-italic.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

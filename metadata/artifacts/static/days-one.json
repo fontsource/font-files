@@ -1,0 +1,120 @@
+{
+  "artifact": "7e59f9f10c69132dcc017beda67a704ea02e17f2bd5653f56ac7c381660786e9",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "days-one",
+    "family": "Days One",
+    "provider": "google",
+    "attribution": "Copyright (c) 2009 by Alexander Kalachev, Alexey Maslov, Jovanny Lemonad (lemonad@jovanny.ru). All rights reserved.",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Days One",
+    "sourceModified": "2026-09-04",
+    "faces": [
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "days-one-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AE, U+B0-FF, U+131, U+152-153, U+2C6, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "days-one-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+10C-10F, U+11A-11B, U+127-129, U+133-135, U+137-13A, U+13D-13E, U+140-144, U+147-148, U+154-159, U+160-161, U+164-165, U+16E-16F, U+178, U+17D-17E, U+192, U+2C7, U+2020-2021, U+2030, U+E000",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "days-one-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "cyrillic.css": [
+        0
+      ],
+      "cyrillic-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/days-one-cyrillic-400-normal.woff2": {
+      "sha256": "0f7af2b21602d33994786842c8c0fb3545573946d591112bf3d217392d5f24bc",
+      "size": 5820
+    },
+    "files/days-one-extra-400-normal.woff2": {
+      "sha256": "572d15901cef5f652f638b1d3ce77c54df916912acdf03250797f4e32f53eb90",
+      "size": 3768
+    },
+    "files/days-one-latin-400-normal.woff2": {
+      "sha256": "e9fd25c4252c515f10ea410c46ce28ca416fd218270fb558f914fa2b2d16f3a6",
+      "size": 11760
+    }
+  }
+}

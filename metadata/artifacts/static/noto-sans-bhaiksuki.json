@@ -1,0 +1,148 @@
+{
+  "artifact": "feab280362b9edb1ed9a089d3ca1638fa4e5d323d8e50b9530b963a496b396b6",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "noto-sans-bhaiksuki",
+    "family": "Noto Sans Bhaiksuki",
+    "provider": "google",
+    "attribution": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/bhaiksuki)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "bhaiksuki",
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Noto Sans Bhaiksuki",
+    "sourceModified": "2026-03-12",
+    "faces": [
+      {
+        "subset": "bhaiksuki",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+200B, U+25CC, U+11C00-11C08, U+11C0A-11C36, U+11C38-11C45, U+11C50-11C6C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-bhaiksuki-bhaiksuki-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-15B, U+15E-161, U+164-165, U+16A-17E, U+1CD-1CE, U+218-21B, U+237, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-bhaiksuki-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-bhaiksuki-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+326-328",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-bhaiksuki-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "bhaiksuki.css": [
+        0
+      ],
+      "bhaiksuki-400.css": [
+        0
+      ],
+      "latin-ext.css": [
+        1
+      ],
+      "latin-ext-400.css": [
+        1
+      ],
+      "latin.css": [
+        2
+      ],
+      "latin-400.css": [
+        2
+      ],
+      "extra.css": [
+        3
+      ],
+      "extra-400.css": [
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/noto-sans-bhaiksuki-bhaiksuki-400-normal.woff2": {
+      "sha256": "38ce53d06f0c410cb39aef2cc815eaf761dec19b24dcecfc485348bcefae7776",
+      "size": 94736
+    },
+    "files/noto-sans-bhaiksuki-extra-400-normal.woff2": {
+      "sha256": "291811aa675a69e44e962a8abf71897c8edb3b544f6b0376c08ab9c2591ccedb",
+      "size": 3316
+    },
+    "files/noto-sans-bhaiksuki-latin-400-normal.woff2": {
+      "sha256": "0f98f4cce3bfde937e335ce8b72dd35c00274d86419da311dce3e7028ec6f036",
+      "size": 14824
+    },
+    "files/noto-sans-bhaiksuki-latin-ext-400-normal.woff2": {
+      "sha256": "3a7949342a426ed403190acc0db4f38e65b7ec4becba9cd870eed8bfbb2281ac",
+      "size": 9364
+    }
+  }
+}

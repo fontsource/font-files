@@ -1,0 +1,92 @@
+{
+  "artifact": "973002b0c48df1b5119a73ef37653c9608417196ae9b2272e43b6e0839d0236b",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "bagnard",
+    "family": "Bagnard",
+    "provider": "fontsource",
+    "attribution": "Sébastien Sanfilippo",
+    "category": "serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Bagnard",
+    "sourceModified": "2026-07-27",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-21, U+24, U+26, U+28-29, U+2C-3B, U+3F-5A, U+60-7A, U+A8, U+AB, U+B4, U+B8, U+BB, U+C0-CF, U+D1-D6, U+D9-DD, U+E0-EF, U+F1-F6, U+F9-FD, U+FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2018-2019, U+201C-201D, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bagnard-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+178",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bagnard-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/bagnard-extra-400-normal.woff2": {
+      "sha256": "892d11e51be47bfb044183197e51ed926d7f9a81235114ef87740dbe9e5d6f72",
+      "size": 636
+    },
+    "files/bagnard-latin-400-normal.woff2": {
+      "sha256": "4fc4d7de39dd597222997dafef5f67986f624df3f41b91085532aeed670911de",
+      "size": 9764
+    }
+  }
+}

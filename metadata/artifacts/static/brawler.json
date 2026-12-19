@@ -1,0 +1,143 @@
+{
+  "artifact": "b79c62f568830a0c54c5cc9612584c8b3e72debf66b96067f6e3ed4b7ac16ad5",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "brawler",
+    "family": "Brawler",
+    "provider": "google",
+    "attribution": "Copyright 2011 The Brawler Project Authors (https://github.com/cyrealtype/Brawler)",
+    "category": "serif",
+    "variable": false,
+    "weights": [
+      400,
+      700
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Brawler",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "brawler-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+302, U+306-307, U+30A-30C, U+327-328, U+3BC, U+2074, U+E0FF, U+EFFD, U+F000, U+F6C9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "brawler-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "brawler-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+302, U+306-307, U+30A-30C, U+327-328, U+3BC, U+2074, U+E0FF, U+EFFD, U+F000, U+F6C9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "brawler-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0,
+        2
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1,
+        3
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "700.css": [
+        2,
+        3
+      ],
+      "latin-700.css": [
+        2
+      ],
+      "extra-700.css": [
+        3
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/brawler-extra-400-normal.woff2": {
+      "sha256": "3c77f0dc1e0444756a61d598ea1fa0768fa9195731d9988b5c589ffb0ec2d2c2",
+      "size": 3212
+    },
+    "files/brawler-extra-700-normal.woff2": {
+      "sha256": "a3b397d5145a105b8367995c79840a0d2124010cc900fe2170fd273c38abb67f",
+      "size": 3276
+    },
+    "files/brawler-latin-400-normal.woff2": {
+      "sha256": "0d3c054fb7683cc0bf0a988b73dcb97a2016a4056c63fa79e48b5120880d5684",
+      "size": 20788
+    },
+    "files/brawler-latin-700-normal.woff2": {
+      "sha256": "78396b698f6775d4700779173bdf82185f6d075511398b88019a38b119615c90",
+      "size": 19096
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "@fontsource-variable/pretendard-std",
+  "version": "6.0.0",
+  "description": "Self-host the Pretendard Std font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "pretendard-std",
+    "Pretendard Std",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/pretendard-std",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/fontsource/variable/pretendard-std"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "0b9d2095eb08c11fd4fa7a4f8857fed0f35dab4ba38e7d051652d97fe1d1f4a5",
+  "publishHash": "1010ed47f72f772833a8e9dbc97efb3c77a7be6b8d759b68c36206152c5035d5",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

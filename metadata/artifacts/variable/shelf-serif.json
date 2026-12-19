@@ -1,0 +1,98 @@
+{
+  "artifact": "b61af4b8bb4223e2448dc89989f347a8ee52845d9f25bd4d80588d888d1a734d",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "shelf-serif",
+    "family": "Shelf Serif",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 thecsguy",
+    "category": "serif",
+    "variable": true,
+    "weights": [
+      "300 700"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Shelf Serif",
+    "sourceModified": "2026-12-15",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "300 700",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "shelf-serif-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "300 700",
+        "style": "normal",
+        "unicodeRange": "U+160-161, U+178, U+17D-17E, U+237, U+2C7, U+2D9, U+302, U+307, U+30A, U+30C, U+327, U+2020-2021, U+2030",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "shelf-serif-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/shelf-serif-extra-wght-normal.woff2": {
+      "sha256": "898130cf74316e8308307d21a72c078f354f7d870de2766860fa7c4d773108bc",
+      "size": 3612
+    },
+    "files/shelf-serif-latin-wght-normal.woff2": {
+      "sha256": "10baf688359d392a9254ef46833ac37a46b0b7fb9661b7036305a157b90b0288",
+      "size": 25632
+    }
+  }
+}

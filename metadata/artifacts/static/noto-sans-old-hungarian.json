@@ -1,0 +1,148 @@
+{
+  "artifact": "944b7904674d6a126f620357ee9361719c3cc2333ce5b107ab411044d2b967e2",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "noto-sans-old-hungarian",
+    "family": "Noto Sans Old Hungarian",
+    "provider": "google",
+    "attribution": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/old-hungarian)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext",
+      "old-hungarian"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Noto Sans Old Hungarian",
+    "sourceModified": "2026-03-12",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-15B, U+15E-161, U+164-165, U+16A-17E, U+218-21B, U+237, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-old-hungarian-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "old-hungarian",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+200D, U+205A, U+205D-205E, U+10C80-10CB2, U+10CC0-10CF2, U+10CFA-10CFF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-old-hungarian-old-hungarian-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-old-hungarian-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+326-328",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-old-hungarian-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "old-hungarian.css": [
+        1
+      ],
+      "old-hungarian-400.css": [
+        1
+      ],
+      "latin.css": [
+        2
+      ],
+      "latin-400.css": [
+        2
+      ],
+      "extra.css": [
+        3
+      ],
+      "extra-400.css": [
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/noto-sans-old-hungarian-extra-400-normal.woff2": {
+      "sha256": "2d204e016e4beb02be8adfc6b8b30ffbd92ae4410241444d54ca7e01bf9766b7",
+      "size": 3304
+    },
+    "files/noto-sans-old-hungarian-latin-400-normal.woff2": {
+      "sha256": "91d509edc152c7ba4d0efb7ca18cfdb13ca4f775d417a7d06f09b7077df3d7b9",
+      "size": 15164
+    },
+    "files/noto-sans-old-hungarian-latin-ext-400-normal.woff2": {
+      "sha256": "41bbe2f9a0528c9919b0d902c1b09e4aa4a2c0c4c3667b6d259dce6909c02b44",
+      "size": 9492
+    },
+    "files/noto-sans-old-hungarian-old-hungarian-400-normal.woff2": {
+      "sha256": "74485260d03c7a5c3cd522555d9d311e758703c2b626b95b27cfa868c994075f",
+      "size": 20900
+    }
+  }
+}

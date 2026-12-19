@@ -1,0 +1,92 @@
+{
+  "artifact": "7bc9b4114fa50437db3ed59c50915936d67a0e03887fc21369d7014a47f7cf06",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "anomaly-mono",
+    "family": "Anomaly Mono",
+    "provider": "fontsource",
+    "attribution": "Copyright 2019 Ben Busby (contact@benbusby.com); Copyright 2021 The AnomalyMono Project Authors (https://github.com/benbusby/anomaly-mono)",
+    "category": "monospace",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Anomaly Mono",
+    "sourceModified": "2026-12-15",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anomaly-mono-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+A, U+178, U+410, U+430, U+2074",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anomaly-mono-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/anomaly-mono-extra-400-normal.woff2": {
+      "sha256": "de5a27e370f32955376b1d14b7dffec82aadfe8815e2fa61090bb1cec5ee3b30",
+      "size": 1632
+    },
+    "files/anomaly-mono-latin-400-normal.woff2": {
+      "sha256": "9e5e73241eeade1b3da311b71405bc8b4656db3c36067201cddc600594c4acb4",
+      "size": 21708
+    }
+  }
+}

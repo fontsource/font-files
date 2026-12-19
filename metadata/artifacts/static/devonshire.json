@@ -1,0 +1,120 @@
+{
+  "artifact": "16c7387a77ff729787af3e429aca68523e7b3c6277cfb5bc077acb4e93cc0e15",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "devonshire",
+    "family": "Devonshire",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Name \"Devonshire\"",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Devonshire",
+    "sourceModified": "2026-09-04",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+192, U+1FC-1FF, U+237, U+2C7, U+2DD, U+1E80-1E85, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "devonshire-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "devonshire-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+312, U+315, U+326, U+3BC, U+2021, U+2030, U+2202, U+2248, U+2260, U+2264-2265, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "devonshire-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/devonshire-extra-400-normal.woff2": {
+      "sha256": "efab358aded100d5329c0fa24d8bb672b772f566369e7d77dd17e3c645fcaf20",
+      "size": 2180
+    },
+    "files/devonshire-latin-400-normal.woff2": {
+      "sha256": "02a0fe0cc0aa44ac9c9700db92bd5c99dbc24a820d3de2765d844a4b33083615",
+      "size": 17388
+    },
+    "files/devonshire-latin-ext-400-normal.woff2": {
+      "sha256": "3866654786782dc19bf3a4b3e40687c9f0530f9d033e7497a86010e72226f84d",
+      "size": 10120
+    }
+  }
+}

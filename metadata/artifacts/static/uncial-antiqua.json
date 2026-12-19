@@ -1,0 +1,100 @@
+{
+  "artifact": "4f6228681dfa7272a78b4fbc6b932077f0b7c179f08524a5288099f5beb2127b",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "uncial-antiqua",
+    "family": "Uncial Antiqua",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Name \"Uncial Antiqua\"",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Uncial Antiqua",
+    "sourceModified": "2026-11-20",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "uncial-antiqua-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17E, U+1FC-1FF, U+237, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+312, U+315, U+326, U+3C0, U+1E80-1E85, U+1EF2-1EF3, U+2020-2021, U+2030, U+2202, U+220F, U+2248, U+2260, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "uncial-antiqua-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ],
+      "latin-ext-400.css": [
+        0,
+        1
+      ],
+      "latin-ext.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/uncial-antiqua-extra-400-normal.woff2": {
+      "sha256": "1df05a670d7f3e71af121a2a2601fd8b9c1e99d18a3ffe544b5d6d9dec28bd94",
+      "size": 9992
+    },
+    "files/uncial-antiqua-latin-400-normal.woff2": {
+      "sha256": "41bd2f258bd605da054e8adee48265e8f53ce2df358fa4c5440d009aa9751362",
+      "size": 19560
+    }
+  }
+}

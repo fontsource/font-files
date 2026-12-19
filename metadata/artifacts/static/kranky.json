@@ -1,0 +1,92 @@
+{
+  "artifact": "f0b0bfd5ae5af61ec6b7bf9b340513369dc8b82923c0440bfa7f232454dfc6da",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "kranky",
+    "family": "Kranky",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010 by Font Diner, Inc DBA Sideshow. All rights reserved.",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Kranky",
+    "sourceModified": "2026-10-23",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "kranky-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+141-142, U+160-161, U+178, U+17D-17E, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+2030, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "kranky-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/kranky-extra-400-normal.woff2": {
+      "sha256": "8bac401d211b131502008a069e7b78825e7d19fe74ae00c19505f289bba5e286",
+      "size": 8308
+    },
+    "files/kranky-latin-400-normal.woff2": {
+      "sha256": "c91184fcf2069803df8d8b4df2c292cbeb13caaad656afc818484cac2d1d2e67",
+      "size": 74184
+    }
+  }
+}

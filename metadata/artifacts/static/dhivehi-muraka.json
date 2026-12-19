@@ -1,0 +1,120 @@
+{
+  "artifact": "d01bfdf9b68f944a406c92fe34b9e097d2d96fabe3786dbb634164ad11cc5987",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "dhivehi-muraka",
+    "family": "Dhivehi Muraka",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 The Dhivehi Muraka Project Authors (https://github.com/Viennnaa/dhivehi-muraka)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "thaana"
+    ],
+    "defaultSubset": "thaana"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Dhivehi Muraka",
+    "sourceModified": "2026-12-15",
+    "faces": [
+      {
+        "subset": "thaana",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-21, U+28-29, U+2C, U+2E, U+3A-3B, U+A0, U+780-7B1, U+2018-2019, U+201C-201D, U+20C2, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "dhivehi-muraka-thaana-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5, U+A7, U+A9, U+AB, U+AE, U+B0-B1, U+B7, U+BB, U+BF-FF, U+152-153, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "dhivehi-muraka-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+160-161, U+178, U+17D-17E, U+191-192, U+2020-2021, U+2030",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "dhivehi-muraka-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "thaana.css": [
+        0
+      ],
+      "thaana-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/dhivehi-muraka-extra-400-normal.woff2": {
+      "sha256": "a638dead52f0f35d2ad71ec20497816bddf08de63d0df7fcbb79408ce48dd94f",
+      "size": 1364
+    },
+    "files/dhivehi-muraka-latin-400-normal.woff2": {
+      "sha256": "f5fe80692a4cd750fcaa8e7bd4dbd9e3ae82a34a7ceaaad7adb3a767003138fc",
+      "size": 12368
+    },
+    "files/dhivehi-muraka-thaana-400-normal.woff2": {
+      "sha256": "f11fca78910a59b4fd5a96b8354e6e4e8535df58ad7008259d329a538f0dd3df",
+      "size": 4864
+    }
+  }
+}

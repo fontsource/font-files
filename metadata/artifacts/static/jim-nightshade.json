@@ -1,0 +1,120 @@
+{
+  "artifact": "72fe7a969f86a01615d2c3bedfab01ed6eaa587a4fe5a6df9a99cfaa493cd691",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "jim-nightshade",
+    "family": "Jim Nightshade",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Name \"Jim Nightshade\"",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Jim Nightshade",
+    "sourceModified": "2026-11-20",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+1FC-1FF, U+237, U+2C7, U+2DD, U+1E80-1E85, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jim-nightshade-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-B0, U+B2-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jim-nightshade-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+312, U+315, U+326, U+3C0, U+2021, U+2030, U+2202, U+220F, U+221E, U+222B, U+2248, U+2260, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jim-nightshade-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/jim-nightshade-extra-400-normal.woff2": {
+      "sha256": "755ca415d9f1e90f264cf783a332696a15d0b3af2bfa92756fff7ad42cc77ee8",
+      "size": 5992
+    },
+    "files/jim-nightshade-latin-400-normal.woff2": {
+      "sha256": "912555a363547da76d73a3b7473ab8bbe0fe7466a1182e8629716f0896c964fb",
+      "size": 50760
+    },
+    "files/jim-nightshade-latin-ext-400-normal.woff2": {
+      "sha256": "1dc78523a51b32d2b1e949b60266c1cf46f6d873017a72582ba46f3e739c1310",
+      "size": 23580
+    }
+  }
+}

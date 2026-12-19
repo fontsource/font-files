@@ -1,0 +1,120 @@
+{
+  "artifact": "2273a46be74c83293f44da191615afbdaa5818db096264a943dae25931e466b2",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "suravaram",
+    "family": "Suravaram",
+    "provider": "google",
+    "attribution": "Copyright (c) 2012 Silicon Andhra (fonts.siliconandhra.org). Copyright (c) 2011 by vernon adams (vern@newtypography.co.uk) with Reserved Font Name 'Tienne'",
+    "category": "serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "telugu"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Suravaram",
+    "sourceModified": "2026-11-18",
+    "faces": [
+      {
+        "subset": "telugu",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+951-952, U+964-965, U+C01-C03, U+C05-C0C, U+C0E-C10, U+C12-C28, U+C2A-C39, U+C3D-C44, U+C46-C48, U+C4A-C4D, U+C55-C56, U+C58-C59, U+C60-C63, U+C66-C6F, U+C78-C7F, U+200D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "suravaram-telugu-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-BF, U+D7, U+F7, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "suravaram-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+192, U+3BC, U+3C0, U+950, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "suravaram-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "telugu.css": [
+        0
+      ],
+      "telugu-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/suravaram-extra-400-normal.woff2": {
+      "sha256": "e4cbe7efc0583689635dc2d6364c2d2bfe105091a49c41f80274843705215112",
+      "size": 3240
+    },
+    "files/suravaram-latin-400-normal.woff2": {
+      "sha256": "8b8541fc753c06a8476aa97c55033b8c84fffdc72520f72fa5a0c8f149b20f91",
+      "size": 15652
+    },
+    "files/suravaram-telugu-400-normal.woff2": {
+      "sha256": "2118991b87af029cd55cca4c76a0c3782f011bcbbe1d8b4c88054562e8dd4fe3",
+      "size": 67836
+    }
+  }
+}

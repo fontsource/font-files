@@ -1,0 +1,49 @@
+# Fontsource Trispace
+
+[![npm version](https://img.shields.io/npm/v/@fontsource/trispace)](https://www.npmjs.com/package/@fontsource/trispace) [![Fontsource](https://img.shields.io/badge/fontsource-passing-brightgreen)](https://github.com/fontsource/fontsource) [![Monthly downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Ftrispace&query=%24.static.npmDownloadMonthly&label=downloads&suffix=%2Fmonth&color=brightgreen)](https://api.fontsource.org/v1/stats/trispace) [![Total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Ftrispace&query=%24.static.npmDownloadTotal&label=total%20downloads&color=brightgreen)](https://api.fontsource.org/v1/stats/trispace)
+
+Self-host [Trispace](https://fontsource.org/fonts/trispace) with the CSS and WOFF2 files in this package.
+
+## Quick Installation
+
+```sh
+npm install @fontsource/trispace
+```
+
+Import the font in your app’s entry file (default: 400 normal):
+
+```js
+import '@fontsource/trispace';
+```
+
+To choose a specific weight or style instead, import the stylesheet you need:
+
+```js
+import '@fontsource/trispace/400.css';
+```
+
+Then use the font in your CSS:
+
+```css
+body {
+  font-family: "Trispace";
+}
+```
+
+## Supported variants
+
+- Weights: 100, 200, 300, 400, 500, 600, 700, 800
+- Styles: normal
+- Subsets: extra, latin, latin-ext, vietnamese
+
+See [all available variants](https://fontsource.org/fonts/trispace) or read the [installation guide](https://fontsource.org/docs/getting-started/install).
+
+## Licensing
+
+[License](./LICENSE): OFL-1.1
+
+    Copyright 2020 The Trispace Project Authors (https://github.com/Etcetera-Type-Co/Trispace)
+
+## Other Notes
+
+Found a problem? [Open an issue](https://github.com/fontsource/font-files/issues) on GitHub.

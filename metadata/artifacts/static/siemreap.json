@@ -1,0 +1,92 @@
+{
+  "artifact": "ee814b8201e88459c4de1e17df8499bec2035e47f24628cabc429dc28c8a51e2",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "siemreap",
+    "family": "Siemreap",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010, Danh Hong (khmertype.blogspot.com danhhong@gmail.com), with Reserved Font Name Khmer OS Siemreap. This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "khmer"
+    ],
+    "defaultSubset": "khmer"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Siemreap",
+    "sourceModified": "2026-12-03",
+    "faces": [
+      {
+        "subset": "khmer",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-40, U+A0, U+AD, U+1780-17B3, U+17B6-17DB, U+17E0-17E9, U+200B, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "siemreap-khmer-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+37E",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "siemreap-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "khmer.css": [
+        0
+      ],
+      "khmer-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/siemreap-extra-400-normal.woff2": {
+      "sha256": "de6256f7eec9a6dd4b53d431447d6953a1e62b19d5d254f6fbbc84bb9e1efe08",
+      "size": 656
+    },
+    "files/siemreap-khmer-400-normal.woff2": {
+      "sha256": "fd12a986ba01730e542e1523fcaa870226f679d688498066c22e30bba6f9ce02",
+      "size": 29948
+    }
+  }
+}

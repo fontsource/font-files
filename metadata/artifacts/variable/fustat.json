@@ -1,0 +1,160 @@
+{
+  "artifact": "deb905439bab4fa5cd803eee824c08aa5850e884a108235dcf3c133bb75d6eee",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "fustat",
+    "family": "Fustat",
+    "provider": "google",
+    "attribution": "Copyright 2022 The Fustat Project Authors (https://github.com/Kief-Type-Foundry/Fustat)",
+    "category": "sans-serif",
+    "variable": true,
+    "weights": [
+      "200 800"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "arabic",
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Fustat",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "arabic",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+609, U+60C, U+61B, U+61F-656, U+65A-65B, U+660-671, U+679-6C4, U+6C6-6D0, U+6D2-6D5, U+6EE-6FF, U+751-75A, U+75C-769, U+76B-772, U+77E-77F, U+889-88D, U+8A0-8A5, U+8A7-8A9, U+8AB, U+8AE-8B0, U+8B2-8B5, U+8BB-8C7, U+204F, U+2E41, U+FDF2",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "fustat-arabic-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+136-137, U+139-148, U+14A-14D, U+150-151, U+154-15B, U+15E-161, U+164-165, U+16A-17E, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020, U+20A4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "fustat-latin-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B1, U+B4, U+B6-B8, U+BA-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "fustat-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+326-328, U+335, U+337-338, U+2021, U+2030, U+2116, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2196-2199, U+2248, U+2260, U+2264-2265, U+2460-2468, U+24EA, U+24FF, U+25CC, U+26AA-26AB, U+2776-277E, U+2B1B-2B1C, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "fustat-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/fustat-arabic-wght-normal.woff2": {
+      "sha256": "5d4fc50b8a00613eb65001ca7ff4ea5abdda8096e32a99cdb27c54e81d85c08b",
+      "size": 30364
+    },
+    "files/fustat-extra-wght-normal.woff2": {
+      "sha256": "6f30fbdf33dfad8c19876bd47a10744c13dfc925905d18f5156fe0ebccf78001",
+      "size": 8436
+    },
+    "files/fustat-latin-ext-wght-normal.woff2": {
+      "sha256": "721168f515ea7e39b39ab26b07f52cea82574cf72e71aa98ddf934dded02da6e",
+      "size": 12132
+    },
+    "files/fustat-latin-wght-normal.woff2": {
+      "sha256": "b67fcf8cdc7694ed406b386e612feab58180c6c0bdbe239b09603142e828f8c8",
+      "size": 23724
+    }
+  }
+}

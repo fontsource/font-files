@@ -1,0 +1,92 @@
+{
+  "artifact": "0c957e278ac09851879d6985c4b805e455472a928858c085e8116c3193fe875d",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "cerne",
+    "family": "Cerne",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2021 by Peter S. Baker; Copyright 2020 The Elstob Project Authors (b.tarde@gmail.com)",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Cerne",
+    "sourceModified": "2026-12-15",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+2C6, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2013-2014, U+2018-2019, U+201C-201D, U+20AC, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cerne-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-101, U+112-113, U+119, U+12A-12B, U+14C-14D, U+16A-16B, U+17F, U+1BF, U+1E2-1E3, U+1FC-1FD, U+232-233, U+237, U+302, U+327, U+1D79, U+204A, U+223B, U+2E4E, U+A749, U+A751, U+A753, U+A76B, U+A76F, U+A77A, U+A77C, U+A783, U+A785, U+A787",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cerne-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/cerne-extra-400-normal.woff2": {
+      "sha256": "2c209430cfa285b96125ab6df8d426211bb9ba5030dee283ae655a8c9e1d7eed",
+      "size": 10180
+    },
+    "files/cerne-latin-400-normal.woff2": {
+      "sha256": "f77ab073693c82d1fb240be48a7c5288282eecf6cb2184dd1ce104bf9c52246c",
+      "size": 42308
+    }
+  }
+}

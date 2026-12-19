@@ -1,0 +1,914 @@
+{
+  "artifact": "c5cd57b7fa5ddfe7617e8c7565dcd4fa223c9cebde95614f565bcf279e5cc602",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "anuphan",
+    "family": "Anuphan",
+    "provider": "google",
+    "attribution": "Copyright 2019 The Anuphan Project Authors (https://github.com/cadsondemak/Anuphan)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext",
+      "thai",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Anuphan",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1B3-1B4, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-latin-ext-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-thai-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF5, U+1EF8-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-vietnamese-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-latin-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+37E, U+384-385, U+387, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2116, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+ECE0, U+EFCC, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-extra-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1B3-1B4, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-latin-ext-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-thai-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF5, U+1EF8-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-vietnamese-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-latin-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+37E, U+384-385, U+387, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2116, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+ECE0, U+EFCC, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-extra-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1B3-1B4, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-latin-ext-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-thai-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF5, U+1EF8-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-vietnamese-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-latin-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+37E, U+384-385, U+387, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2116, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+ECE0, U+EFCC, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-extra-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1B3-1B4, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-thai-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF5, U+1EF8-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-vietnamese-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+37E, U+384-385, U+387, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2116, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+ECE0, U+EFCC, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1B3-1B4, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-latin-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-thai-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF5, U+1EF8-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-vietnamese-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+37E, U+384-385, U+387, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2116, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+ECE0, U+EFCC, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1B3-1B4, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-latin-ext-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-thai-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF5, U+1EF8-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-vietnamese-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-latin-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+37E, U+384-385, U+387, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2116, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+ECE0, U+EFCC, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-extra-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1B3-1B4, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-latin-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-thai-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF5, U+1EF8-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-vietnamese-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+37E, U+384-385, U+387, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2116, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+ECE0, U+EFCC, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anuphan-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "100.css": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "latin-ext.css": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "latin-ext-100.css": [
+        0
+      ],
+      "thai.css": [
+        1,
+        6,
+        11,
+        16,
+        21,
+        26,
+        31
+      ],
+      "thai-100.css": [
+        1
+      ],
+      "vietnamese.css": [
+        2,
+        7,
+        12,
+        17,
+        22,
+        27,
+        32
+      ],
+      "vietnamese-100.css": [
+        2
+      ],
+      "latin.css": [
+        3,
+        8,
+        13,
+        18,
+        23,
+        28,
+        33
+      ],
+      "latin-100.css": [
+        3
+      ],
+      "extra.css": [
+        4,
+        9,
+        14,
+        19,
+        24,
+        29,
+        34
+      ],
+      "extra-100.css": [
+        4
+      ],
+      "200.css": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "latin-ext-200.css": [
+        5
+      ],
+      "thai-200.css": [
+        6
+      ],
+      "vietnamese-200.css": [
+        7
+      ],
+      "latin-200.css": [
+        8
+      ],
+      "extra-200.css": [
+        9
+      ],
+      "300.css": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "latin-ext-300.css": [
+        10
+      ],
+      "thai-300.css": [
+        11
+      ],
+      "vietnamese-300.css": [
+        12
+      ],
+      "latin-300.css": [
+        13
+      ],
+      "extra-300.css": [
+        14
+      ],
+      "400.css": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "latin-ext-400.css": [
+        15
+      ],
+      "thai-400.css": [
+        16
+      ],
+      "vietnamese-400.css": [
+        17
+      ],
+      "latin-400.css": [
+        18
+      ],
+      "extra-400.css": [
+        19
+      ],
+      "500.css": [
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "latin-ext-500.css": [
+        20
+      ],
+      "thai-500.css": [
+        21
+      ],
+      "vietnamese-500.css": [
+        22
+      ],
+      "latin-500.css": [
+        23
+      ],
+      "extra-500.css": [
+        24
+      ],
+      "600.css": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "latin-ext-600.css": [
+        25
+      ],
+      "thai-600.css": [
+        26
+      ],
+      "vietnamese-600.css": [
+        27
+      ],
+      "latin-600.css": [
+        28
+      ],
+      "extra-600.css": [
+        29
+      ],
+      "700.css": [
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "latin-ext-700.css": [
+        30
+      ],
+      "thai-700.css": [
+        31
+      ],
+      "vietnamese-700.css": [
+        32
+      ],
+      "latin-700.css": [
+        33
+      ],
+      "extra-700.css": [
+        34
+      ],
+      "index.css": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    }
+  },
+  "files": {
+    "files/anuphan-extra-100-normal.woff2": {
+      "sha256": "c060958c2ab7bd61a23ab0ae901985e5d71991b5703f99c79cb6bae114921ef9",
+      "size": 4660
+    },
+    "files/anuphan-extra-200-normal.woff2": {
+      "sha256": "da43d3fedfb45dfc672caf0f905109f666adb0574c33bb5965864d7b6b003df6",
+      "size": 5108
+    },
+    "files/anuphan-extra-300-normal.woff2": {
+      "sha256": "ac2053605141315cf2d040803abdda1c6683f4687f7fe59858f3df71fad8612d",
+      "size": 5056
+    },
+    "files/anuphan-extra-400-normal.woff2": {
+      "sha256": "683556cda59050162cfb1920d90b720f865ac6aff9296613bd5432379b91f1b8",
+      "size": 4736
+    },
+    "files/anuphan-extra-500-normal.woff2": {
+      "sha256": "aaff88721ab0a481087d4976a4ef169fb4961bf2a90a2a8c18d6a7a6c0c58c78",
+      "size": 5196
+    },
+    "files/anuphan-extra-600-normal.woff2": {
+      "sha256": "50b22c22e2d789ebf59f3e4df17e4c4598caa6713562445527699ef3d49aa3cb",
+      "size": 5148
+    },
+    "files/anuphan-extra-700-normal.woff2": {
+      "sha256": "45b660ff63032b846eb071bfee4281c4ee9956cb4e5fbede70fb1f665f057d6e",
+      "size": 4780
+    },
+    "files/anuphan-latin-100-normal.woff2": {
+      "sha256": "93a0bf0f375b53394e97a3748c5bd21f96cc118e9493e458e1341c92c53861fa",
+      "size": 13956
+    },
+    "files/anuphan-latin-200-normal.woff2": {
+      "sha256": "940526ec197a6383317545d64a0571feb86ffa6f591ecc034acb61e4a478f4c2",
+      "size": 15060
+    },
+    "files/anuphan-latin-300-normal.woff2": {
+      "sha256": "18b5ad9ed5088e36b15f853175f5f36e9638250f7cad3e9020a43613e6ba5ebc",
+      "size": 14976
+    },
+    "files/anuphan-latin-400-normal.woff2": {
+      "sha256": "8eb34c2e0b7b1d2c65c215f6e822c0f6309782b9e35f1ef1cb696d03eeacb98b",
+      "size": 14020
+    },
+    "files/anuphan-latin-500-normal.woff2": {
+      "sha256": "4030614baa17b870648dff31a9c69c26224c29bf264aab67a93a84357eeba575",
+      "size": 15152
+    },
+    "files/anuphan-latin-600-normal.woff2": {
+      "sha256": "8b1283ae2759dc4d18d31c9fb15b0c3a4e643f1226ed12c87564375321e7830f",
+      "size": 14924
+    },
+    "files/anuphan-latin-700-normal.woff2": {
+      "sha256": "7cdd7ec050e090f7ac4980bc275f94e36bd447d16cee8c2f93ce038120b0aae8",
+      "size": 14396
+    },
+    "files/anuphan-latin-ext-100-normal.woff2": {
+      "sha256": "53b8354d23ac40aae04aa565cf0e864a2dbcbd0f8bca89af758b6fe593d1e340",
+      "size": 9280
+    },
+    "files/anuphan-latin-ext-200-normal.woff2": {
+      "sha256": "95661c3ce622eac2f4741b89e7d7af6076e96ecd0291a5df8e8c0446891f4d63",
+      "size": 9812
+    },
+    "files/anuphan-latin-ext-300-normal.woff2": {
+      "sha256": "f8494b55c2be1d27d06ec021d8a6ca5806b77749681932f5d95d78903065d889",
+      "size": 9796
+    },
+    "files/anuphan-latin-ext-400-normal.woff2": {
+      "sha256": "f57f41da07f60c00412b1e0d7071cf591f0de571fbbe10ed2426bfc398517b2a",
+      "size": 9412
+    },
+    "files/anuphan-latin-ext-500-normal.woff2": {
+      "sha256": "55b32f4e27b7276973558d65720449476308b7fa05557aa9e6978a7e3d1e6c4d",
+      "size": 9764
+    },
+    "files/anuphan-latin-ext-600-normal.woff2": {
+      "sha256": "6693adf9e44af9fb312880d39e4f186d940e3266b1bab4c4ecf173bf5a177bb4",
+      "size": 9848
+    },
+    "files/anuphan-latin-ext-700-normal.woff2": {
+      "sha256": "4398c16200a53e59cc2581a0bc1d2c7e74faaa274899064beff7c6f2d8fadb91",
+      "size": 9608
+    },
+    "files/anuphan-thai-100-normal.woff2": {
+      "sha256": "05983804cd903ba8d1e976659c062d6e61aa083b109ccc9456160fa03dbc5e2f",
+      "size": 6380
+    },
+    "files/anuphan-thai-200-normal.woff2": {
+      "sha256": "f35b7f5d56d1737362e697d62766c0a0eca624d0139276c2e11aa4324f70dc65",
+      "size": 6944
+    },
+    "files/anuphan-thai-300-normal.woff2": {
+      "sha256": "eff69e334d355bbbcbc0d0b59746d1f413deae32d32a7df188519ba0054bb40f",
+      "size": 7036
+    },
+    "files/anuphan-thai-400-normal.woff2": {
+      "sha256": "17881a5db007e784903a32bbc37ee316e614f9a07a71f1c1a914db2351eb59ab",
+      "size": 6840
+    },
+    "files/anuphan-thai-500-normal.woff2": {
+      "sha256": "9f094e40502214369c251e4b84c8499ebd18437fbfe718f01b418a376597e5e5",
+      "size": 7144
+    },
+    "files/anuphan-thai-600-normal.woff2": {
+      "sha256": "52c0eeda0d81e19ccf98edb84f54e9b6ef2fd4dc61d24c20ca34d0f54f1ae3bc",
+      "size": 7212
+    },
+    "files/anuphan-thai-700-normal.woff2": {
+      "sha256": "409f18e5451a54d9d4c2e689147c939c47e8ed4eddc3ca1017389ffa923173f7",
+      "size": 6852
+    },
+    "files/anuphan-vietnamese-100-normal.woff2": {
+      "sha256": "94adb54099e0dabcedcaf90be0853cc6d50002945d1639dc4f65f54ad1e03910",
+      "size": 3664
+    },
+    "files/anuphan-vietnamese-200-normal.woff2": {
+      "sha256": "4ba7d86e040ce68eebbc73cad5a015ae92b6f9542d8d2c85890075b0159aa01d",
+      "size": 3872
+    },
+    "files/anuphan-vietnamese-300-normal.woff2": {
+      "sha256": "3e5bd16fe213df6da74721877a851629d91040b1112d69485ded2b46bde11b65",
+      "size": 3928
+    },
+    "files/anuphan-vietnamese-400-normal.woff2": {
+      "sha256": "c2adaead3d79dd5e1eb9f478cf1b07c7a354f9651f7a9d6fdba7e09e2f540f08",
+      "size": 3748
+    },
+    "files/anuphan-vietnamese-500-normal.woff2": {
+      "sha256": "480e13727050e9c0c0619bbbb2d6b2128c888aa81f949d3ed04f264f84733990",
+      "size": 3960
+    },
+    "files/anuphan-vietnamese-600-normal.woff2": {
+      "sha256": "a4268a068e89d4f23510b0ed8696dbe2fa568685bb2bb25eb67b60943c10d7f6",
+      "size": 3964
+    },
+    "files/anuphan-vietnamese-700-normal.woff2": {
+      "sha256": "f41e9db413642459696e04e90bb2d1a00c31a3cc18c787a32976b9806d7347c2",
+      "size": 3948
+    }
+  }
+}

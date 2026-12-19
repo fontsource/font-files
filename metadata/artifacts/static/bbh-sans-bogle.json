@@ -1,0 +1,92 @@
+{
+  "artifact": "5edbbfed7ddf93d734ceb270453e6010f42b9127861b8de4b1bec9ae990ee96d",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "bbh-sans-bogle",
+    "family": "BBH Sans Bogle",
+    "provider": "google",
+    "attribution": "Copyright 2025 The BBHSans Project Authors (https://github.com/Studio-DRAMA/BBHSans)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "BBH Sans Bogle",
+    "sourceModified": "2025-09-25",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+A2-A3, U+A5, U+A9, U+AE, U+B0, U+B7, U+D7, U+F7, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bbh-sans-bogle-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2000-2001, U+2003-2008, U+200A, U+2028-2029, U+202F, U+205F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bbh-sans-bogle-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/bbh-sans-bogle-extra-400-normal.woff2": {
+      "sha256": "ef20d8d9d795a7a8a7968fe80eca291b7d3cb993532a20d027014d5abc50828e",
+      "size": 556
+    },
+    "files/bbh-sans-bogle-latin-400-normal.woff2": {
+      "sha256": "3747366e381fa7bebe1a03627529d31a93764d29c375b4cbaa3c32180321e622",
+      "size": 6512
+    }
+  }
+}

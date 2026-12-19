@@ -1,0 +1,2463 @@
+{
+  "artifact": "3a0c1e8a57006d76b019a31d4dd35c9d70cb976f0eb21a22530cb9342dd74dec",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "ibm-plex-mono",
+    "family": "IBM Plex Mono",
+    "provider": "google",
+    "attribution": "Copyright 2017 IBM Corp. All rights reserved.",
+    "category": "monospace",
+    "variable": false,
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700
+    ],
+    "styles": [
+      "italic",
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "cyrillic-ext",
+      "extra",
+      "latin",
+      "latin-ext",
+      "symbols2",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "IBM Plex Mono",
+    "sourceModified": "2026-11-14",
+    "faces": [
+      {
+        "subset": "cyrillic",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+472-473, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4BB, U+4C0-4C2, U+4CF-4D9, U+4DC-4DF, U+4E2-4E9, U+4EE-4F5, U+4F8-4F9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-ext-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-ext-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-symbols2-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-vietnamese-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+3C0, U+E3F, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+F6D7-F6D8, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-extra-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+472-473, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4BB, U+4C0-4C2, U+4CF-4D9, U+4DC-4DF, U+4E2-4E9, U+4EE-4F5, U+4F8-4F9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-ext-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-ext-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-symbols2-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-vietnamese-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+3C0, U+E3F, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+F6D7-F6D8, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-extra-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+472-473, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4BB, U+4C0-4C2, U+4CF-4D9, U+4DC-4DF, U+4E2-4E9, U+4EE-4F5, U+4F8-4F9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-ext-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-ext-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-symbols2-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-vietnamese-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+3C0, U+E3F, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+F6D7-F6D8, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-extra-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+472-473, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4BB, U+4C0-4C2, U+4CF-4D9, U+4DC-4DF, U+4E2-4E9, U+4EE-4F5, U+4F8-4F9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-ext-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-ext-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-symbols2-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-vietnamese-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+3C0, U+E3F, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+F6D7-F6D8, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-extra-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+472-473, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4BB, U+4C0-4C2, U+4CF-4D9, U+4DC-4DF, U+4E2-4E9, U+4EE-4F5, U+4F8-4F9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-ext-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-ext-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-symbols2-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-vietnamese-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+3C0, U+E3F, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+F6D7-F6D8, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-extra-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+472-473, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4BB, U+4C0-4C2, U+4CF-4D9, U+4DC-4DF, U+4E2-4E9, U+4EE-4F5, U+4F8-4F9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-ext-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-ext-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-symbols2-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-vietnamese-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+3C0, U+E3F, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+F6D7-F6D8, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-extra-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+472-473, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4BB, U+4C0-4C2, U+4CF-4D9, U+4DC-4DF, U+4E2-4E9, U+4EE-4F5, U+4F8-4F9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-ext-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-ext-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-symbols2-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-vietnamese-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+3C0, U+E3F, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+F6D7-F6D8, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-extra-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+472-473, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4BB, U+4C0-4C2, U+4CF-4D9, U+4DC-4DF, U+4E2-4E9, U+4EE-4F5, U+4F8-4F9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-symbols2-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-vietnamese-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+3C0, U+E3F, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+F6D7-F6D8, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+472-473, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4BB, U+4C0-4C2, U+4CF-4D9, U+4DC-4DF, U+4E2-4E9, U+4EE-4F5, U+4F8-4F9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-ext-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-ext-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-symbols2-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-vietnamese-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+3C0, U+E3F, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+F6D7-F6D8, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-extra-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+472-473, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4BB, U+4C0-4C2, U+4CF-4D9, U+4DC-4DF, U+4E2-4E9, U+4EE-4F5, U+4F8-4F9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-symbols2-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-vietnamese-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+3C0, U+E3F, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+F6D7-F6D8, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+472-473, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4BB, U+4C0-4C2, U+4CF-4D9, U+4DC-4DF, U+4E2-4E9, U+4EE-4F5, U+4F8-4F9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-ext-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-ext-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-symbols2-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-vietnamese-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+3C0, U+E3F, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+F6D7-F6D8, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-extra-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+472-473, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4BB, U+4C0-4C2, U+4CF-4D9, U+4DC-4DF, U+4E2-4E9, U+4EE-4F5, U+4F8-4F9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-ext-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-ext-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-symbols2-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-vietnamese-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+3C0, U+E3F, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+F6D7-F6D8, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-extra-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+472-473, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4BB, U+4C0-4C2, U+4CF-4D9, U+4DC-4DF, U+4E2-4E9, U+4EE-4F5, U+4F8-4F9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-ext-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-ext-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-symbols2-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-vietnamese-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+3C0, U+E3F, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+F6D7-F6D8, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-extra-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+472-473, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4BB, U+4C0-4C2, U+4CF-4D9, U+4DC-4DF, U+4E2-4E9, U+4EE-4F5, U+4F8-4F9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-cyrillic-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-symbols2-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-vietnamese-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+3C0, U+E3F, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+2713, U+274C, U+2B0E-2B11, U+F6D7-F6D8, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ibm-plex-mono-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "100-italic.css": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "cyrillic-italic.css": [
+        0,
+        14,
+        28,
+        42,
+        56,
+        70,
+        84
+      ],
+      "cyrillic-100-italic.css": [
+        0
+      ],
+      "cyrillic-ext-italic.css": [
+        1,
+        15,
+        29,
+        43,
+        57,
+        71,
+        85
+      ],
+      "cyrillic-ext-100-italic.css": [
+        1
+      ],
+      "latin-ext-italic.css": [
+        2,
+        16,
+        30,
+        44,
+        58,
+        72,
+        86
+      ],
+      "latin-ext-100-italic.css": [
+        2
+      ],
+      "symbols2-italic.css": [
+        3,
+        17,
+        31,
+        45,
+        59,
+        73,
+        87
+      ],
+      "symbols2-100-italic.css": [
+        3
+      ],
+      "vietnamese-italic.css": [
+        4,
+        18,
+        32,
+        46,
+        60,
+        74,
+        88
+      ],
+      "vietnamese-100-italic.css": [
+        4
+      ],
+      "latin-italic.css": [
+        5,
+        19,
+        33,
+        47,
+        61,
+        75,
+        89
+      ],
+      "latin-100-italic.css": [
+        5
+      ],
+      "extra-italic.css": [
+        6,
+        20,
+        34,
+        48,
+        62,
+        76,
+        90
+      ],
+      "extra-100-italic.css": [
+        6
+      ],
+      "100.css": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "cyrillic.css": [
+        7,
+        21,
+        35,
+        49,
+        63,
+        77,
+        91
+      ],
+      "cyrillic-100.css": [
+        7
+      ],
+      "cyrillic-ext.css": [
+        8,
+        22,
+        36,
+        50,
+        64,
+        78,
+        92
+      ],
+      "cyrillic-ext-100.css": [
+        8
+      ],
+      "latin-ext.css": [
+        9,
+        23,
+        37,
+        51,
+        65,
+        79,
+        93
+      ],
+      "latin-ext-100.css": [
+        9
+      ],
+      "symbols2.css": [
+        10,
+        24,
+        38,
+        52,
+        66,
+        80,
+        94
+      ],
+      "symbols2-100.css": [
+        10
+      ],
+      "vietnamese.css": [
+        11,
+        25,
+        39,
+        53,
+        67,
+        81,
+        95
+      ],
+      "vietnamese-100.css": [
+        11
+      ],
+      "latin.css": [
+        12,
+        26,
+        40,
+        54,
+        68,
+        82,
+        96
+      ],
+      "latin-100.css": [
+        12
+      ],
+      "extra.css": [
+        13,
+        27,
+        41,
+        55,
+        69,
+        83,
+        97
+      ],
+      "extra-100.css": [
+        13
+      ],
+      "200-italic.css": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "cyrillic-200-italic.css": [
+        14
+      ],
+      "cyrillic-ext-200-italic.css": [
+        15
+      ],
+      "latin-ext-200-italic.css": [
+        16
+      ],
+      "symbols2-200-italic.css": [
+        17
+      ],
+      "vietnamese-200-italic.css": [
+        18
+      ],
+      "latin-200-italic.css": [
+        19
+      ],
+      "extra-200-italic.css": [
+        20
+      ],
+      "200.css": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "cyrillic-200.css": [
+        21
+      ],
+      "cyrillic-ext-200.css": [
+        22
+      ],
+      "latin-ext-200.css": [
+        23
+      ],
+      "symbols2-200.css": [
+        24
+      ],
+      "vietnamese-200.css": [
+        25
+      ],
+      "latin-200.css": [
+        26
+      ],
+      "extra-200.css": [
+        27
+      ],
+      "300-italic.css": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "cyrillic-300-italic.css": [
+        28
+      ],
+      "cyrillic-ext-300-italic.css": [
+        29
+      ],
+      "latin-ext-300-italic.css": [
+        30
+      ],
+      "symbols2-300-italic.css": [
+        31
+      ],
+      "vietnamese-300-italic.css": [
+        32
+      ],
+      "latin-300-italic.css": [
+        33
+      ],
+      "extra-300-italic.css": [
+        34
+      ],
+      "300.css": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "cyrillic-300.css": [
+        35
+      ],
+      "cyrillic-ext-300.css": [
+        36
+      ],
+      "latin-ext-300.css": [
+        37
+      ],
+      "symbols2-300.css": [
+        38
+      ],
+      "vietnamese-300.css": [
+        39
+      ],
+      "latin-300.css": [
+        40
+      ],
+      "extra-300.css": [
+        41
+      ],
+      "400-italic.css": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "cyrillic-400-italic.css": [
+        42
+      ],
+      "cyrillic-ext-400-italic.css": [
+        43
+      ],
+      "latin-ext-400-italic.css": [
+        44
+      ],
+      "symbols2-400-italic.css": [
+        45
+      ],
+      "vietnamese-400-italic.css": [
+        46
+      ],
+      "latin-400-italic.css": [
+        47
+      ],
+      "extra-400-italic.css": [
+        48
+      ],
+      "400.css": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "cyrillic-400.css": [
+        49
+      ],
+      "cyrillic-ext-400.css": [
+        50
+      ],
+      "latin-ext-400.css": [
+        51
+      ],
+      "symbols2-400.css": [
+        52
+      ],
+      "vietnamese-400.css": [
+        53
+      ],
+      "latin-400.css": [
+        54
+      ],
+      "extra-400.css": [
+        55
+      ],
+      "500-italic.css": [
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "cyrillic-500-italic.css": [
+        56
+      ],
+      "cyrillic-ext-500-italic.css": [
+        57
+      ],
+      "latin-ext-500-italic.css": [
+        58
+      ],
+      "symbols2-500-italic.css": [
+        59
+      ],
+      "vietnamese-500-italic.css": [
+        60
+      ],
+      "latin-500-italic.css": [
+        61
+      ],
+      "extra-500-italic.css": [
+        62
+      ],
+      "500.css": [
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "cyrillic-500.css": [
+        63
+      ],
+      "cyrillic-ext-500.css": [
+        64
+      ],
+      "latin-ext-500.css": [
+        65
+      ],
+      "symbols2-500.css": [
+        66
+      ],
+      "vietnamese-500.css": [
+        67
+      ],
+      "latin-500.css": [
+        68
+      ],
+      "extra-500.css": [
+        69
+      ],
+      "600-italic.css": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ],
+      "cyrillic-600-italic.css": [
+        70
+      ],
+      "cyrillic-ext-600-italic.css": [
+        71
+      ],
+      "latin-ext-600-italic.css": [
+        72
+      ],
+      "symbols2-600-italic.css": [
+        73
+      ],
+      "vietnamese-600-italic.css": [
+        74
+      ],
+      "latin-600-italic.css": [
+        75
+      ],
+      "extra-600-italic.css": [
+        76
+      ],
+      "600.css": [
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "cyrillic-600.css": [
+        77
+      ],
+      "cyrillic-ext-600.css": [
+        78
+      ],
+      "latin-ext-600.css": [
+        79
+      ],
+      "symbols2-600.css": [
+        80
+      ],
+      "vietnamese-600.css": [
+        81
+      ],
+      "latin-600.css": [
+        82
+      ],
+      "extra-600.css": [
+        83
+      ],
+      "700-italic.css": [
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "cyrillic-700-italic.css": [
+        84
+      ],
+      "cyrillic-ext-700-italic.css": [
+        85
+      ],
+      "latin-ext-700-italic.css": [
+        86
+      ],
+      "symbols2-700-italic.css": [
+        87
+      ],
+      "vietnamese-700-italic.css": [
+        88
+      ],
+      "latin-700-italic.css": [
+        89
+      ],
+      "extra-700-italic.css": [
+        90
+      ],
+      "700.css": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      "cyrillic-700.css": [
+        91
+      ],
+      "cyrillic-ext-700.css": [
+        92
+      ],
+      "latin-ext-700.css": [
+        93
+      ],
+      "symbols2-700.css": [
+        94
+      ],
+      "vietnamese-700.css": [
+        95
+      ],
+      "latin-700.css": [
+        96
+      ],
+      "extra-700.css": [
+        97
+      ],
+      "index.css": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ]
+    }
+  },
+  "files": {
+    "files/ibm-plex-mono-cyrillic-100-italic.woff2": {
+      "sha256": "4896624dbd8e1dcb3e2c643b4793e53308822feaf715606b08f3942f7d72fa71",
+      "size": 9752
+    },
+    "files/ibm-plex-mono-cyrillic-100-normal.woff2": {
+      "sha256": "edb669a7f097065c0b2a4ebd7148b9cd1d2974cb106fe26ba6eda5bbc1208534",
+      "size": 7752
+    },
+    "files/ibm-plex-mono-cyrillic-200-italic.woff2": {
+      "sha256": "4bde987956db1f81cc4e8ad6a2bb5afee27d38366c214890e219aa4caae010fa",
+      "size": 9732
+    },
+    "files/ibm-plex-mono-cyrillic-200-normal.woff2": {
+      "sha256": "5321a48dd87743fac1e1ab38c364b366e53324fb98f57558ecf125f286c65b4d",
+      "size": 7648
+    },
+    "files/ibm-plex-mono-cyrillic-300-italic.woff2": {
+      "sha256": "83b92142f76deada8ac31cd799b2312f1c5dbc5510f7cee49f5cfaeb5f610d28",
+      "size": 9936
+    },
+    "files/ibm-plex-mono-cyrillic-300-normal.woff2": {
+      "sha256": "d7d710912b44b24c8a5f0508ff1aedc80baa33ea5273c32d94b637d1ccea9328",
+      "size": 7668
+    },
+    "files/ibm-plex-mono-cyrillic-400-italic.woff2": {
+      "sha256": "e6eea9b9fb988bb2516c945e25a6562c68f09128f61b97168d50c918ba6fc2d7",
+      "size": 9760
+    },
+    "files/ibm-plex-mono-cyrillic-400-normal.woff2": {
+      "sha256": "d1b96e1f3b6986db4666ab5eecf3d0f31958b57b3ee049e9b6d24f87d1029e63",
+      "size": 7760
+    },
+    "files/ibm-plex-mono-cyrillic-500-italic.woff2": {
+      "sha256": "f21cec7d22e934bde06bb3c1f44d10fe93ca67ed3d01650c2096ba244fa698f6",
+      "size": 10020
+    },
+    "files/ibm-plex-mono-cyrillic-500-normal.woff2": {
+      "sha256": "04055b30ae0265ac0f7f34360c4b4fdfb3aa1fd25fcc1c3c5cdc6af21fb924ed",
+      "size": 7888
+    },
+    "files/ibm-plex-mono-cyrillic-600-italic.woff2": {
+      "sha256": "7ff4829e2c7d981c2693b179069b78e384ff122214e63e85e8d421eb5adbc730",
+      "size": 10804
+    },
+    "files/ibm-plex-mono-cyrillic-600-normal.woff2": {
+      "sha256": "f5e832ef9a3e84b4b8442fde3a2a85b5e589f0d46d0315aaad1d324e157ec1bc",
+      "size": 8780
+    },
+    "files/ibm-plex-mono-cyrillic-700-italic.woff2": {
+      "sha256": "a9ec310ba703b16181bac68b277e3486c55052edbb738d91cafabf2e0efc39ae",
+      "size": 9812
+    },
+    "files/ibm-plex-mono-cyrillic-700-normal.woff2": {
+      "sha256": "de08277fa82793e691f2e8502e8ff4ce68ed9224b64c223cd8e5c641f7b66fe6",
+      "size": 8060
+    },
+    "files/ibm-plex-mono-cyrillic-ext-100-italic.woff2": {
+      "sha256": "8e89bdee9a2eb9fb323e14fd9743915b3d9c661134452705e243d0d566d9a7a5",
+      "size": 7152
+    },
+    "files/ibm-plex-mono-cyrillic-ext-100-normal.woff2": {
+      "sha256": "e12b0c2d809b5b27fd4cfdd4c2db53b0fd2e8a788f1d56610522c5784e82ec47",
+      "size": 6360
+    },
+    "files/ibm-plex-mono-cyrillic-ext-200-italic.woff2": {
+      "sha256": "8f982801ceba1adadfbe75fbd596e474d02bf3567d9200984a40cd4d0334b36d",
+      "size": 6940
+    },
+    "files/ibm-plex-mono-cyrillic-ext-200-normal.woff2": {
+      "sha256": "9c684f24664991de68a91fd94385478915d24a469ffebf25b358c7c3f2e936b1",
+      "size": 6104
+    },
+    "files/ibm-plex-mono-cyrillic-ext-300-italic.woff2": {
+      "sha256": "c48cc2f9842522636a433773b81622629f938e001b7023b740429d9ddb90aca9",
+      "size": 7188
+    },
+    "files/ibm-plex-mono-cyrillic-ext-300-normal.woff2": {
+      "sha256": "73bbadcd69602d39419f2b9543d77f89cc512a1cb217473b356d8d0568dce5a0",
+      "size": 6212
+    },
+    "files/ibm-plex-mono-cyrillic-ext-400-italic.woff2": {
+      "sha256": "d0618c96890618a40b20749e96dc4c0290fd275d47fd1b701c1b232024ed54a8",
+      "size": 7172
+    },
+    "files/ibm-plex-mono-cyrillic-ext-400-normal.woff2": {
+      "sha256": "7d9be6eb666020275f19ffaede292afac93a572493b3403c1f73b4d70d106486",
+      "size": 6348
+    },
+    "files/ibm-plex-mono-cyrillic-ext-500-italic.woff2": {
+      "sha256": "2d263e4d24776c8358f034c5093f6d94ef5ce9ed39f7d95eed4c77222385ac7f",
+      "size": 7272
+    },
+    "files/ibm-plex-mono-cyrillic-ext-500-normal.woff2": {
+      "sha256": "5d5b4f70e17b56648f431ad30d9f76f080cc0630e4a7949d65045ad4ee0e1508",
+      "size": 6336
+    },
+    "files/ibm-plex-mono-cyrillic-ext-600-italic.woff2": {
+      "sha256": "eb0be10ddd12c5092423a664fdb68f64e33faba65312033c80601dcd8f304abe",
+      "size": 8028
+    },
+    "files/ibm-plex-mono-cyrillic-ext-600-normal.woff2": {
+      "sha256": "142cd3f29800b3c7e3580e8d4a8116afac77070bbc1fb8d5407e65e3d19199e9",
+      "size": 7172
+    },
+    "files/ibm-plex-mono-cyrillic-ext-700-italic.woff2": {
+      "sha256": "a37deb8085cc101d964748fc509f7eaebf9a5d99d7635067daecda3a9b7f0fe0",
+      "size": 7188
+    },
+    "files/ibm-plex-mono-cyrillic-ext-700-normal.woff2": {
+      "sha256": "e01e8c2ba14ab120df890bad4606613a5f082c27ae2f3898fb668b7f5543323c",
+      "size": 6528
+    },
+    "files/ibm-plex-mono-extra-100-italic.woff2": {
+      "sha256": "fd02118f21e70bc18c79a06546642c52361c8a1dbce7aa7d62e65f1589713a88",
+      "size": 6952
+    },
+    "files/ibm-plex-mono-extra-100-normal.woff2": {
+      "sha256": "c19219d9fc15220ee00cbc583d9611e29e5fc647a54f54ac21b8d089803f3d4b",
+      "size": 6600
+    },
+    "files/ibm-plex-mono-extra-200-italic.woff2": {
+      "sha256": "9bdd36d7874d07717e444c515cb578f48eefc8aedf90079dcaa7689cc0fe1677",
+      "size": 7092
+    },
+    "files/ibm-plex-mono-extra-200-normal.woff2": {
+      "sha256": "4a81524bcea3a6159735ee76842d675f9ab82d6e79deda3802feba69a623c3bc",
+      "size": 6744
+    },
+    "files/ibm-plex-mono-extra-300-italic.woff2": {
+      "sha256": "1f9f5dc89af08208fe6766dd3d0f68d621647796f19dd312ec393252a32d7256",
+      "size": 7172
+    },
+    "files/ibm-plex-mono-extra-300-normal.woff2": {
+      "sha256": "dabfe45df912c420843280def23bdcf4cdefbf88ff5dc2cc85123523da7d031a",
+      "size": 6668
+    },
+    "files/ibm-plex-mono-extra-400-italic.woff2": {
+      "sha256": "af3c6b5b5d3892b6a986c6936167aaedefa3e2782f92fd63bda22e75ba4ec502",
+      "size": 7120
+    },
+    "files/ibm-plex-mono-extra-400-normal.woff2": {
+      "sha256": "55f8ab1df25bc301f1ab90359ff6bd02b3ccb5b57386eadad1710541c2531002",
+      "size": 6628
+    },
+    "files/ibm-plex-mono-extra-500-italic.woff2": {
+      "sha256": "71b551bf1e33fae1ce6cfa83879217734cb0f47ea4ede9fdc45a5ae6eb5e9a74",
+      "size": 7112
+    },
+    "files/ibm-plex-mono-extra-500-normal.woff2": {
+      "sha256": "2f42695081ec84624a61ab666c98a1a0b9d9fafe373ff8c578135bb1236424a0",
+      "size": 6812
+    },
+    "files/ibm-plex-mono-extra-600-italic.woff2": {
+      "sha256": "3027901afdd5c755f4413194a9e1d02f19d494084e388f05d60bf71ccb3eeebf",
+      "size": 7948
+    },
+    "files/ibm-plex-mono-extra-600-normal.woff2": {
+      "sha256": "f34f07541104543f7c512a420e2b43c3b5fe9a1c4b80bd3af7b569fe9689bfbb",
+      "size": 7548
+    },
+    "files/ibm-plex-mono-extra-700-italic.woff2": {
+      "sha256": "d8a9104e89b1adece502022b412a5deffe8f425e33ce17bec34fe5718f85ba36",
+      "size": 7200
+    },
+    "files/ibm-plex-mono-extra-700-normal.woff2": {
+      "sha256": "50364a876447f41c30cb0e2b574fa8b555495551d56e7b13876e6f3a2fbc3035",
+      "size": 6804
+    },
+    "files/ibm-plex-mono-latin-100-italic.woff2": {
+      "sha256": "649f21f6f304b0c843834a37ae33e55cff5735b67baa8ec3c50336d45d645bb5",
+      "size": 15204
+    },
+    "files/ibm-plex-mono-latin-100-normal.woff2": {
+      "sha256": "aa8a59f2e03569515c595d908ffcabe5f24405dc0facf20adedd979f2daa8d6a",
+      "size": 14132
+    },
+    "files/ibm-plex-mono-latin-200-italic.woff2": {
+      "sha256": "77a4e794b2f1b2fccdd6ab11117aff48c74b128a2017cceac3f9652a9ed303b6",
+      "size": 15532
+    },
+    "files/ibm-plex-mono-latin-200-normal.woff2": {
+      "sha256": "9cd913a64f5f2860382de97a462a4f0e875a83f48da7ecf894abd7a33e3e7c6c",
+      "size": 14200
+    },
+    "files/ibm-plex-mono-latin-300-italic.woff2": {
+      "sha256": "31d75a1233f220d6b9aa928fc51a30ca497fb5d35b6e7d348b216bacf53fe06d",
+      "size": 15440
+    },
+    "files/ibm-plex-mono-latin-300-normal.woff2": {
+      "sha256": "d2e2d102cee8b9f609d18bada90c521993e3323d1726b1e71b044070381ccaa5",
+      "size": 13996
+    },
+    "files/ibm-plex-mono-latin-400-italic.woff2": {
+      "sha256": "9ef9f24014b1c0228369cdc5bcacdfc0dbf4b67508b94e52bdd4f06fc54ca680",
+      "size": 15560
+    },
+    "files/ibm-plex-mono-latin-400-normal.woff2": {
+      "sha256": "b398bb9ac5851a7f30984dc501741f90fe57ee6d33280d5c9d7ee9bc63ca11c8",
+      "size": 13948
+    },
+    "files/ibm-plex-mono-latin-500-italic.woff2": {
+      "sha256": "975d6d87d59248689a2ebf9c8b9e667b84c53db0ff707742eb4248b0fd0a64e8",
+      "size": 15600
+    },
+    "files/ibm-plex-mono-latin-500-normal.woff2": {
+      "sha256": "3af1455fe84a5ebc0b68d2e64984660cd00cc2aef1b5f8274631b3f5f2617341",
+      "size": 14184
+    },
+    "files/ibm-plex-mono-latin-600-italic.woff2": {
+      "sha256": "9aa7fb7e4a25c5e2f9002ebc7a763d353a29bff536d2e7507702a99acd60de34",
+      "size": 16432
+    },
+    "files/ibm-plex-mono-latin-600-normal.woff2": {
+      "sha256": "68cf1428cbe3d2635965fdfaed621a763308f291c47aef2bc4b9cf45f262ed5e",
+      "size": 14912
+    },
+    "files/ibm-plex-mono-latin-700-italic.woff2": {
+      "sha256": "4aaef8823cf3c3ffbdf3053e3e7e6377037ead15fdf24c0d2a74b1aa92721881",
+      "size": 15704
+    },
+    "files/ibm-plex-mono-latin-700-normal.woff2": {
+      "sha256": "68c6aaf52e8dc9b3efe96ae3620799f91c8c5806596d479b413ec2be9ff10616",
+      "size": 14136
+    },
+    "files/ibm-plex-mono-latin-ext-100-italic.woff2": {
+      "sha256": "78f7538add3fc513d692eab40bb350f87296385f99a42c74efe1989e6a0954a9",
+      "size": 12996
+    },
+    "files/ibm-plex-mono-latin-ext-100-normal.woff2": {
+      "sha256": "0de85bc12b6c10deafb8943472caa8ac4ca442a9d6d9cf73584cca0b2098345d",
+      "size": 12160
+    },
+    "files/ibm-plex-mono-latin-ext-200-italic.woff2": {
+      "sha256": "9ca6a6bcd7818961b67023998371df97cc15151b4cfb0a2a73b92494550d67b2",
+      "size": 13348
+    },
+    "files/ibm-plex-mono-latin-ext-200-normal.woff2": {
+      "sha256": "eb8a73889ad3ad82d365ee99288400682fc5741d85cffc086732666f7127624f",
+      "size": 12264
+    },
+    "files/ibm-plex-mono-latin-ext-300-italic.woff2": {
+      "sha256": "8a464c9307dcc7c4054945bbcd873f96eb0984e7afd5411b124be59d1350975c",
+      "size": 13248
+    },
+    "files/ibm-plex-mono-latin-ext-300-normal.woff2": {
+      "sha256": "78d9c732a1011f5b7cc13329b69932804e88f9d7dc95fc4a27d6bb1975b97b04",
+      "size": 12256
+    },
+    "files/ibm-plex-mono-latin-ext-400-italic.woff2": {
+      "sha256": "49a75ce9b813e677734febdc74ebfd5f639eb900f16f6b15ef580206f81810ec",
+      "size": 13220
+    },
+    "files/ibm-plex-mono-latin-ext-400-normal.woff2": {
+      "sha256": "551db3bf9d398498cede7159f1e25bba04d9cc545a17cf07aba07e635533a89f",
+      "size": 12112
+    },
+    "files/ibm-plex-mono-latin-ext-500-italic.woff2": {
+      "sha256": "e817b7439a4970b39107b27a076938eb04c8f74233f77a369c6eff77cb8e1b90",
+      "size": 13488
+    },
+    "files/ibm-plex-mono-latin-ext-500-normal.woff2": {
+      "sha256": "3e032ecd524c884778b85a7f9209bafe0d514cc449d2ec42a810fa51dea576d5",
+      "size": 12208
+    },
+    "files/ibm-plex-mono-latin-ext-600-italic.woff2": {
+      "sha256": "5b076d0b6e9007d1fefd05d9da8d6d8ec95654f9eb97ee0e4ff7eb6dffe973bb",
+      "size": 14204
+    },
+    "files/ibm-plex-mono-latin-ext-600-normal.woff2": {
+      "sha256": "dcfcc7bf2061bf71d1da32983ca6f84d29653c27d77a8d9f128601dcfe1c5b61",
+      "size": 13152
+    },
+    "files/ibm-plex-mono-latin-ext-700-italic.woff2": {
+      "sha256": "e913af8290dcb5784f6c296e1520c88ed963f2488f8005e6df108ff15ac3f6ee",
+      "size": 13368
+    },
+    "files/ibm-plex-mono-latin-ext-700-normal.woff2": {
+      "sha256": "e102018d5c97b923c3362a060f4d8b7965b1a70ed0a9d8e6df2b040e5cd0187e",
+      "size": 12208
+    },
+    "files/ibm-plex-mono-symbols2-100-italic.woff2": {
+      "sha256": "b7d43d0dfc07a7e41f905ba422d5d4507c8818abe7b544a5e4067297c826d866",
+      "size": 4508
+    },
+    "files/ibm-plex-mono-symbols2-100-normal.woff2": {
+      "sha256": "31b291979202a8c8a1ad5b5f777174444f4a1f1c039aabbb8edfc13ba4603522",
+      "size": 4528
+    },
+    "files/ibm-plex-mono-symbols2-200-italic.woff2": {
+      "sha256": "b410e96c81415029e45a5bcafbabf6bc7e5c3bff4295633185e1ed21c052f2c9",
+      "size": 4516
+    },
+    "files/ibm-plex-mono-symbols2-200-normal.woff2": {
+      "sha256": "0b43691deec049abc3bcab1e302242c13b76dda660f6fa53004f84a5a12c653f",
+      "size": 4528
+    },
+    "files/ibm-plex-mono-symbols2-300-italic.woff2": {
+      "sha256": "9997e98859cefc3fd6583d35c32289829a769a6da910eb7a21fefd03b7cfa93e",
+      "size": 4552
+    },
+    "files/ibm-plex-mono-symbols2-300-normal.woff2": {
+      "sha256": "2cdf9169d20e50012866d1cd2a3a54130da9d4d6b60cdb4dff47fbe260cf684b",
+      "size": 4524
+    },
+    "files/ibm-plex-mono-symbols2-400-italic.woff2": {
+      "sha256": "825778ee75d2ec9a8fddb260344e033c1ca5e7955aa30023241d39129b3d59a2",
+      "size": 4572
+    },
+    "files/ibm-plex-mono-symbols2-400-normal.woff2": {
+      "sha256": "dc1d1648ee563e94f038187d71043a3d87e813f846762d45286b30d8a48664b8",
+      "size": 4560
+    },
+    "files/ibm-plex-mono-symbols2-500-italic.woff2": {
+      "sha256": "3686da5fc4515d7e3c68c88906f96cb83c992d6b7497b7db9605a521b3491e1b",
+      "size": 4604
+    },
+    "files/ibm-plex-mono-symbols2-500-normal.woff2": {
+      "sha256": "06c2f79b0798a50a34b842eb4482ea167110a3f33cbac7b98bd061ed77ee5165",
+      "size": 4584
+    },
+    "files/ibm-plex-mono-symbols2-600-italic.woff2": {
+      "sha256": "fe65447d11058375262f353e5842b01f84fd5c8f23ab1d13507b597affa0e1d2",
+      "size": 5340
+    },
+    "files/ibm-plex-mono-symbols2-600-normal.woff2": {
+      "sha256": "c1e511bc6a146e4adf86cb198ea66213c0b57bf89986ffb483d7043847774e0a",
+      "size": 5312
+    },
+    "files/ibm-plex-mono-symbols2-700-italic.woff2": {
+      "sha256": "3aec0ba911b5507c150f12383ad0e245c032e826686063cda9cff68b9c2b893d",
+      "size": 4584
+    },
+    "files/ibm-plex-mono-symbols2-700-normal.woff2": {
+      "sha256": "c5af912bfb224deff54f0fb952f2e3313708fcfbfc89a64e851c2c5bbaae75bb",
+      "size": 4564
+    },
+    "files/ibm-plex-mono-vietnamese-100-italic.woff2": {
+      "sha256": "a8036eac1187d0e761c97ec396b929f554fa9f425e195a360f5f1298708f403d",
+      "size": 5328
+    },
+    "files/ibm-plex-mono-vietnamese-100-normal.woff2": {
+      "sha256": "13f904a272c9235bebaca3e6095983183a172923b0539c05214b5d225369ab61",
+      "size": 4972
+    },
+    "files/ibm-plex-mono-vietnamese-200-italic.woff2": {
+      "sha256": "004906045e3285900e231c53ca783d87a164e945490d520c4f17dac228e4b103",
+      "size": 5596
+    },
+    "files/ibm-plex-mono-vietnamese-200-normal.woff2": {
+      "sha256": "9f96cf8e71aa425955314ac6256c7e490d93ce751d1b6724fa7932a2f4122e55",
+      "size": 5092
+    },
+    "files/ibm-plex-mono-vietnamese-300-italic.woff2": {
+      "sha256": "8401eb72cd23c16a63deeec0361e8e890d86b03344ede77a315dcae33b5947ca",
+      "size": 5468
+    },
+    "files/ibm-plex-mono-vietnamese-300-normal.woff2": {
+      "sha256": "69687a01afde26bc9cf93b10be7ca84f3fe90d97da24c56000fc31ba417dbc96",
+      "size": 5096
+    },
+    "files/ibm-plex-mono-vietnamese-400-italic.woff2": {
+      "sha256": "1129909e3961af7796643e3da1e9237ca247a9419f018704cd8635070b1d396e",
+      "size": 5412
+    },
+    "files/ibm-plex-mono-vietnamese-400-normal.woff2": {
+      "sha256": "9efb7a12c1198dfb0d1348f0f4e73bf4c72770c22d236b3bfe20900476a5f9f0",
+      "size": 5060
+    },
+    "files/ibm-plex-mono-vietnamese-500-italic.woff2": {
+      "sha256": "23c95529912fcf8a16a0f31d9ad54383e5f6a5375203595a537234abbaa47d66",
+      "size": 5560
+    },
+    "files/ibm-plex-mono-vietnamese-500-normal.woff2": {
+      "sha256": "b028ae1e6906c9d6b564b075ac0063f1100d24e26265848c74c269d643ce5b16",
+      "size": 5204
+    },
+    "files/ibm-plex-mono-vietnamese-600-italic.woff2": {
+      "sha256": "c33f32ffdaa77930feea2c574712d1685ca700493128233b27137b3db5c99266",
+      "size": 6360
+    },
+    "files/ibm-plex-mono-vietnamese-600-normal.woff2": {
+      "sha256": "66aeae60b5e216c6628db42e6958676b9bcb407d5a5e919c7d014282d6ef2ef9",
+      "size": 6076
+    },
+    "files/ibm-plex-mono-vietnamese-700-italic.woff2": {
+      "sha256": "9558aea1362e21e4c8bae51758d6384e6aec5f5d8a7b27b45eb5cc835e39e5f5",
+      "size": 5572
+    },
+    "files/ibm-plex-mono-vietnamese-700-normal.woff2": {
+      "sha256": "19d4738bc545d891d01085c34091ccbc3de65ae3aee2c9c810ee43d007d7ab78",
+      "size": 5260
+    }
+  }
+}

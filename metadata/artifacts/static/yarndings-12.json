@@ -1,0 +1,148 @@
+{
+  "artifact": "e2fc3ab32b3196a08da96fedf48ce0abbb4a953d0b19a2ee5df8a0cd58cd356f",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "yarndings-12",
+    "family": "Yarndings 12",
+    "provider": "google",
+    "attribution": "Copyright 2023 The Soft Type Project Authors (https://github.com/scfried/soft-type-yarndings)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "math",
+      "symbols"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Yarndings 12",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "math",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-23, U+27-3F, U+41-5D, U+5F, U+61-7B, U+7D, U+A0",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "yarndings-12-math-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+23, U+2A, U+30-39, U+41-5A, U+61-7A, U+A0, U+2022",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "yarndings-12-symbols-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-23, U+27-3F, U+41-5D, U+5F, U+61-7B, U+7D, U+A0, U+B7, U+2013-2014, U+2022",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "yarndings-12-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+200A",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "yarndings-12-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "math.css": [
+        0
+      ],
+      "math-400.css": [
+        0
+      ],
+      "symbols.css": [
+        1
+      ],
+      "symbols-400.css": [
+        1
+      ],
+      "latin.css": [
+        2
+      ],
+      "latin-400.css": [
+        2
+      ],
+      "extra.css": [
+        3
+      ],
+      "extra-400.css": [
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/yarndings-12-extra-400-normal.woff2": {
+      "sha256": "49172ece1246a2b4dcd038c3f068fa7cc16c78b53654c409fd83a902ad600bd7",
+      "size": 2296
+    },
+    "files/yarndings-12-latin-400-normal.woff2": {
+      "sha256": "ea020eed9aa1510ab268b3f1458cf79d3b4c00aaaadf4ba6af697216518662fe",
+      "size": 10596
+    },
+    "files/yarndings-12-math-400-normal.woff2": {
+      "sha256": "e10bfbd9b7f22ddd45eaac70bbae8369c96bd5ea9fccf8409a3eff0f11fc18d0",
+      "size": 10288
+    },
+    "files/yarndings-12-symbols-400-normal.woff2": {
+      "sha256": "1617e1b95c9f71abede57119cf39b1a1a7838d4f1e5ec36e3dde4c60eb5ddedb",
+      "size": 9136
+    }
+  }
+}

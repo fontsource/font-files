@@ -1,0 +1,120 @@
+{
+  "artifact": "074beaa2f9a53b2acab47e604749582daf808d75201ecd6634cb65bde6fe332b",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "niconne",
+    "family": "Niconne",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 by vernon adams (vern@newtypography.co.uk), with Reserved Font Name Niconne.",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Niconne",
+    "sourceModified": "2026-11-04",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+108-109, U+127-129, U+12E-12F, U+132-135, U+137-138, U+13F-144, U+154, U+156-159, U+160-161, U+16A-16B, U+172-173, U+178, U+17D-17E, U+192, U+1F1-1F2, U+20B-217, U+237, U+2C7, U+2DD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "niconne-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "niconne-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+1, U+2D8-2D9, U+2DB, U+307, U+30F, U+311, U+326, U+3A0, U+2074, U+F6C3, U+FB00-FB04, U+FB06",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "niconne-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/niconne-extra-400-normal.woff2": {
+      "sha256": "703e5d303c2d6bd5cd9fccdb3baa4bb692672103ff6f05e39eef623b70c7de28",
+      "size": 2072
+    },
+    "files/niconne-latin-400-normal.woff2": {
+      "sha256": "14f3a8ce12f85c08471ba8976087c0adff591864c40cb16663bf4fa227eed4f3",
+      "size": 14804
+    },
+    "files/niconne-latin-ext-400-normal.woff2": {
+      "sha256": "123e9530951f20fd9af832d1280e48ac4e029568018a6bb2390f9c136555b01f",
+      "size": 5032
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "artifact": "ac0b68a841228b4a1572b2f7f9f0da9a341856b3b34c4631425634263d6ca73f",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "bayon",
+    "family": "Bayon",
+    "provider": "google",
+    "attribution": "Copyright 2019 The Bayon Project Authors (https://github.com/danhhong/Bayon)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "khmer",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Bayon",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "khmer",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-5F, U+61-7E, U+A0, U+AB, U+BB, U+1780-17DD, U+17E0-17E9, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bayon-khmer-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+AB, U+BB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bayon-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "khmer.css": [
+        0
+      ],
+      "khmer-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/bayon-khmer-400-normal.woff2": {
+      "sha256": "86ea97ada8b7b6f30243a6e7ddefe0f30bd9e688dd04ddd5c25c86f20ae421ce",
+      "size": 19564
+    },
+    "files/bayon-latin-400-normal.woff2": {
+      "sha256": "281059e8b922978c468908da84aab4e317dab50a886681090e6cead1637f862a",
+      "size": 8180
+    }
+  }
+}

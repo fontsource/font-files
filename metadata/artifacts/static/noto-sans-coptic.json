@@ -1,0 +1,148 @@
+{
+  "artifact": "fa1aa5561d10e356db139ba72b1641e8e18fe6290d5ebde65432de5cfe9d6a59",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "noto-sans-coptic",
+    "family": "Noto Sans Coptic",
+    "provider": "google",
+    "attribution": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/coptic)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "coptic",
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Noto Sans Coptic",
+    "sourceModified": "2026-03-12",
+    "faces": [
+      {
+        "subset": "coptic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+2C-2E, U+3A-3B, U+A0, U+B7, U+300-302, U+304-305, U+307-308, U+311, U+323, U+33F, U+35E, U+361, U+374-375, U+3E2-3EF, U+1DCD, U+2010, U+2053, U+2056, U+2058-2059, U+25CC, U+2C80-2CF3, U+2CF9-2CFF, U+2E17, U+2E33-2E34, U+FE24-FE26, U+102E0-102FB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-coptic-coptic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+136-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-15B, U+15E-161, U+164-165, U+16A-17E, U+218-21B, U+237, U+2B9, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-coptic-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-coptic-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+306, U+30A-30C, U+312, U+326-328, U+605",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-coptic-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "coptic.css": [
+        0
+      ],
+      "coptic-400.css": [
+        0
+      ],
+      "latin-ext.css": [
+        1
+      ],
+      "latin-ext-400.css": [
+        1
+      ],
+      "latin.css": [
+        2
+      ],
+      "latin-400.css": [
+        2
+      ],
+      "extra.css": [
+        3
+      ],
+      "extra-400.css": [
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/noto-sans-coptic-coptic-400-normal.woff2": {
+      "sha256": "0c1ea9951aa015a8701b81471a2b9e1555d9d303be331b7893ab944965356d90",
+      "size": 19428
+    },
+    "files/noto-sans-coptic-extra-400-normal.woff2": {
+      "sha256": "a6af6c4d0ffd76a54bf7e0625f0685e07ad00368121c94b2cbb40deaae7715d4",
+      "size": 3360
+    },
+    "files/noto-sans-coptic-latin-400-normal.woff2": {
+      "sha256": "5e0583749594eabf6d2261eedd2f55530df5d154470f6ff29cc8a01d92e33e99",
+      "size": 15568
+    },
+    "files/noto-sans-coptic-latin-ext-400-normal.woff2": {
+      "sha256": "367e284fe1eaafb97bc2d584f08720a22528f919f8c5d16d147b86d67032ae1d",
+      "size": 9656
+    }
+  }
+}

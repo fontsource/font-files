@@ -1,0 +1,98 @@
+{
+  "artifact": "9f5796c494d7965f53678f57b3f0575ce0816469373850836f149494c93da6e4",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "edu-au-vic-wa-nt-dots",
+    "family": "Edu AU VIC WA NT Dots",
+    "provider": "google",
+    "attribution": "Copyright 2023 The VIC WA NT School Hand Australia Project Authors (https://github.com/SorkinType/VICWANTSchoolhandAustralia)",
+    "category": "handwriting",
+    "variable": true,
+    "weights": [
+      "400 700"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Edu AU VIC WA NT Dots",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "edu-au-vic-wa-nt-dots-latin-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+20, U+30-39, U+41-5A, U+61-7A, U+A0",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "edu-au-vic-wa-nt-dots-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/edu-au-vic-wa-nt-dots-latin-ext-wght-normal.woff2": {
+      "sha256": "8443786f0925348f6e0b092fcc125c49b46b3aff7c5ce3c67425194fc96604ab",
+      "size": 856
+    },
+    "files/edu-au-vic-wa-nt-dots-latin-wght-normal.woff2": {
+      "sha256": "853a803a358c07dbe8c81c5a357370854b71126339d48413afd65597644e8d3f",
+      "size": 21628
+    }
+  }
+}

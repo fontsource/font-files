@@ -1,0 +1,92 @@
+{
+  "artifact": "ee616b968fe78d47c89736f16c6d7c491081e591dd7ade80a1b9ff224e47c948",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "contrail-one",
+    "family": "Contrail One",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Sorkin Type Co (www.sorkintype.com eben@eyebytes.com) with Reserved Font Names \"Contrail\" and \"Contrail One\".",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Contrail One",
+    "sourceModified": "2026-11-18",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A1-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2039-203A, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "contrail-one-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+127-129, U+132-135, U+137-138, U+140-144, U+154, U+156-159, U+237, U+3BC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "contrail-one-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/contrail-one-extra-400-normal.woff2": {
+      "sha256": "d1107d5d2c4151996e48cad03a16e19470530a496a3fc5d183a2a8d4e50504e3",
+      "size": 1948
+    },
+    "files/contrail-one-latin-400-normal.woff2": {
+      "sha256": "55cc9e9f87657f6ba1126c9216b34a9106b741a648ad8d93b088d1676bac4db9",
+      "size": 10268
+    }
+  }
+}

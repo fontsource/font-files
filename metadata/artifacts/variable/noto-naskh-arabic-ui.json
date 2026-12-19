@@ -1,0 +1,98 @@
+{
+  "artifact": "f9885a02bc1c80db04a7b3825bfc7e670651f387086ab2212fc3858f97bd6604",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "noto-naskh-arabic-ui",
+    "family": "Noto Naskh Arabic UI",
+    "provider": "google",
+    "attribution": "Copyright 2019 Google LLC. All Rights Reserved.",
+    "category": "serif",
+    "variable": true,
+    "weights": [
+      "400 700"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "arabic",
+      "extra"
+    ],
+    "defaultSubset": "arabic"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Noto Naskh Arabic UI",
+    "sourceModified": "2026-05-21",
+    "faces": [
+      {
+        "subset": "arabic",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+600-604, U+606-61B, U+61E-6FF, U+750-77F, U+8A0, U+8A2-8AC, U+8E4-8FE, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FBC1, U+FBD3-FD3F, U+FD50-FD8F, U+FD92-FDC7, U+FDF0-FDFD, U+FE70-FE74, U+FE76-FEFC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-naskh-arabic-ui-arabic-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+21, U+2C, U+2E, U+30-3A, U+AB, U+BB, U+200B, U+200F, U+25CC, U+FEFF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-naskh-arabic-ui-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/noto-naskh-arabic-ui-arabic-wght-normal.woff2": {
+      "sha256": "a366d865923dfc6842822d2675789ae4459bd3f620e722503f9d15da9d6020f4",
+      "size": 70416
+    },
+    "files/noto-naskh-arabic-ui-extra-wght-normal.woff2": {
+      "sha256": "6a534513106c0b3525c7ad2ec85c80946253a3664692c7fe0d60db656cbaf3d7",
+      "size": 3128
+    }
+  }
+}

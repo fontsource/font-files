@@ -1,0 +1,792 @@
+{
+  "artifact": "d5131fab08c8a3e30fd976aa5d5ce755c2fb37717e2b292d9d264a84fc9fabe1",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "overpass-mono",
+    "family": "Overpass Mono",
+    "provider": "google",
+    "attribution": "Copyright 2021 The Overpass Project Authors (https://github.com/RedHatOfficial/Overpass)",
+    "category": "monospace",
+    "variable": false,
+    "weights": [
+      300,
+      400,
+      500,
+      600,
+      700
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "cyrillic-ext",
+      "extra",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Overpass Mono",
+    "sourceModified": "2026-03-12",
+    "faces": [
+      {
+        "subset": "cyrillic",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-cyrillic-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-477, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4BB, U+4C0-4C2, U+4CB-4CC, U+4CF-4DF, U+4E2-4F9, U+51A-51D, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-cyrillic-ext-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+181, U+186-18A, U+18E-194, U+196-199, U+19D, U+1A0-1A1, U+1A4-1A5, U+1A9, U+1AC-1B4, U+1B7, U+1C0-1F5, U+1F8-21B, U+21E-21F, U+226-233, U+237, U+242-245, U+24B-24C, U+250-254, U+256-257, U+259, U+25B, U+25F-261, U+263, U+265-266, U+268-269, U+26E-26F, U+272, U+279, U+27D-27E, U+283, U+288-28E, U+292, U+294-295, U+29E, U+2A1-2A4, U+2A6-2A7, U+2A9-2AC, U+2B0, U+2B2, U+2B7-2BA, U+2BC, U+2C7, U+2C9, U+2D6, U+2DD, U+2E1-2E3, U+300-301, U+303-304, U+308-309, U+323, U+1E04-1E05, U+1E0C-1E0F, U+1E12-1E13, U+1E20-1E21, U+1E24-1E25, U+1E2E-1E2F, U+1E36-1E37, U+1E3C-1E3F, U+1E44-1E47, U+1E4A-1E4D, U+1E50-1E53, U+1E62-1E63, U+1E6C-1E71, U+1E80-1E85, U+1E92-1E93, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1-20AB, U+20AD-20BF, U+2113, U+2C64, U+2C6D, U+2C72-2C73, U+A78B-A78D, U+A7AA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-latin-ext-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-vietnamese-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-latin-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+321, U+324, U+326-328, U+32D-32E, U+331, U+335-337, U+3A9, U+3BC, U+3C0-3C1, U+60B, U+E3F, U+17DB, U+2000-2001, U+2003-2008, U+200A, U+200C-2010, U+2015, U+2017, U+201B, U+2021, U+202F-2030, U+203C-203E, U+2052, U+205F, U+2070-2071, U+2074-208E, U+2090-209C, U+20DD, U+2105, U+2120-2121, U+2126, U+212E, U+2150-215E, U+2189, U+2190, U+2192, U+2194-2199, U+21A8, U+21B3-21BA, U+21DA-21EA, U+2200-2211, U+2213-2214, U+2216-22FF, U+2302, U+2310, U+2317-2318, U+2320-2321, U+2325-2328, U+232B, U+23BD, U+23CE-23CF, U+23FB, U+2407, U+2460-2468, U+24EA, U+24FF-257F, U+25A0-25FF, U+2620, U+263A-263C, U+2640, U+2642, U+2660, U+2663, U+2665-2666, U+266A-266B, U+2776-277E, U+27A1, U+27E8-27E9, U+2B05-2B07, U+2B1B-2B1C, U+2B24, U+2B98-2B9F, U+E0A0-E0A2, U+E0B0-E0B3, U+F005, U+F6C3, U+FB01-FB02, U+FDFC, U+1F310, U+1F3A9, U+1F427",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-extra-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-477, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4BB, U+4C0-4C2, U+4CB-4CC, U+4CF-4DF, U+4E2-4F9, U+51A-51D, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-cyrillic-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+181, U+186-18A, U+18E-194, U+196-199, U+19D, U+1A0-1A1, U+1A4-1A5, U+1A9, U+1AC-1B4, U+1B7, U+1C0-1F5, U+1F8-21B, U+21E-21F, U+226-233, U+237, U+242-245, U+24B-24C, U+250-254, U+256-257, U+259, U+25B, U+25F-261, U+263, U+265-266, U+268-269, U+26E-26F, U+272, U+279, U+27D-27E, U+283, U+288-28E, U+292, U+294-295, U+29E, U+2A1-2A4, U+2A6-2A7, U+2A9-2AC, U+2B0, U+2B2, U+2B7-2BA, U+2BC, U+2C7, U+2C9, U+2D6, U+2DD, U+2E1-2E3, U+300-301, U+303-304, U+308-309, U+323, U+1E04-1E05, U+1E0C-1E0F, U+1E12-1E13, U+1E20-1E21, U+1E24-1E25, U+1E2E-1E2F, U+1E36-1E37, U+1E3C-1E3F, U+1E44-1E47, U+1E4A-1E4D, U+1E50-1E53, U+1E62-1E63, U+1E6C-1E71, U+1E80-1E85, U+1E92-1E93, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1-20AB, U+20AD-20BF, U+2113, U+2C64, U+2C6D, U+2C72-2C73, U+A78B-A78D, U+A7AA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-vietnamese-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+321, U+324, U+326-328, U+32D-32E, U+331, U+335-337, U+3A9, U+3BC, U+3C0-3C1, U+60B, U+E3F, U+17DB, U+2000-2001, U+2003-2008, U+200A, U+200C-2010, U+2015, U+2017, U+201B, U+2021, U+202F-2030, U+203C-203E, U+2052, U+205F, U+2070-2071, U+2074-208E, U+2090-209C, U+20DD, U+2105, U+2120-2121, U+2126, U+212E, U+2150-215E, U+2189, U+2190, U+2192, U+2194-2199, U+21A8, U+21B3-21BA, U+21DA-21EA, U+2200-2211, U+2213-2214, U+2216-22FF, U+2302, U+2310, U+2317-2318, U+2320-2321, U+2325-2328, U+232B, U+23BD, U+23CE-23CF, U+23FB, U+2407, U+2460-2468, U+24EA, U+24FF-257F, U+25A0-25FF, U+2620, U+263A-263C, U+2640, U+2642, U+2660, U+2663, U+2665-2666, U+266A-266B, U+2776-277E, U+27A1, U+27E8-27E9, U+2B05-2B07, U+2B1B-2B1C, U+2B24, U+2B98-2B9F, U+E0A0-E0A2, U+E0B0-E0B3, U+F005, U+F6C3, U+FB01-FB02, U+FDFC, U+1F310, U+1F3A9, U+1F427",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-cyrillic-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-477, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4BB, U+4C0-4C2, U+4CB-4CC, U+4CF-4DF, U+4E2-4F9, U+51A-51D, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-cyrillic-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+181, U+186-18A, U+18E-194, U+196-199, U+19D, U+1A0-1A1, U+1A4-1A5, U+1A9, U+1AC-1B4, U+1B7, U+1C0-1F5, U+1F8-21B, U+21E-21F, U+226-233, U+237, U+242-245, U+24B-24C, U+250-254, U+256-257, U+259, U+25B, U+25F-261, U+263, U+265-266, U+268-269, U+26E-26F, U+272, U+279, U+27D-27E, U+283, U+288-28E, U+292, U+294-295, U+29E, U+2A1-2A4, U+2A6-2A7, U+2A9-2AC, U+2B0, U+2B2, U+2B7-2BA, U+2BC, U+2C7, U+2C9, U+2D6, U+2DD, U+2E1-2E3, U+300-301, U+303-304, U+308-309, U+323, U+1E04-1E05, U+1E0C-1E0F, U+1E12-1E13, U+1E20-1E21, U+1E24-1E25, U+1E2E-1E2F, U+1E36-1E37, U+1E3C-1E3F, U+1E44-1E47, U+1E4A-1E4D, U+1E50-1E53, U+1E62-1E63, U+1E6C-1E71, U+1E80-1E85, U+1E92-1E93, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1-20AB, U+20AD-20BF, U+2113, U+2C64, U+2C6D, U+2C72-2C73, U+A78B-A78D, U+A7AA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-latin-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-vietnamese-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+321, U+324, U+326-328, U+32D-32E, U+331, U+335-337, U+3A9, U+3BC, U+3C0-3C1, U+60B, U+E3F, U+17DB, U+2000-2001, U+2003-2008, U+200A, U+200C-2010, U+2015, U+2017, U+201B, U+2021, U+202F-2030, U+203C-203E, U+2052, U+205F, U+2070-2071, U+2074-208E, U+2090-209C, U+20DD, U+2105, U+2120-2121, U+2126, U+212E, U+2150-215E, U+2189, U+2190, U+2192, U+2194-2199, U+21A8, U+21B3-21BA, U+21DA-21EA, U+2200-2211, U+2213-2214, U+2216-22FF, U+2302, U+2310, U+2317-2318, U+2320-2321, U+2325-2328, U+232B, U+23BD, U+23CE-23CF, U+23FB, U+2407, U+2460-2468, U+24EA, U+24FF-257F, U+25A0-25FF, U+2620, U+263A-263C, U+2640, U+2642, U+2660, U+2663, U+2665-2666, U+266A-266B, U+2776-277E, U+27A1, U+27E8-27E9, U+2B05-2B07, U+2B1B-2B1C, U+2B24, U+2B98-2B9F, U+E0A0-E0A2, U+E0B0-E0B3, U+F005, U+F6C3, U+FB01-FB02, U+FDFC, U+1F310, U+1F3A9, U+1F427",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-cyrillic-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-477, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4BB, U+4C0-4C2, U+4CB-4CC, U+4CF-4DF, U+4E2-4F9, U+51A-51D, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-cyrillic-ext-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+181, U+186-18A, U+18E-194, U+196-199, U+19D, U+1A0-1A1, U+1A4-1A5, U+1A9, U+1AC-1B4, U+1B7, U+1C0-1F5, U+1F8-21B, U+21E-21F, U+226-233, U+237, U+242-245, U+24B-24C, U+250-254, U+256-257, U+259, U+25B, U+25F-261, U+263, U+265-266, U+268-269, U+26E-26F, U+272, U+279, U+27D-27E, U+283, U+288-28E, U+292, U+294-295, U+29E, U+2A1-2A4, U+2A6-2A7, U+2A9-2AC, U+2B0, U+2B2, U+2B7-2BA, U+2BC, U+2C7, U+2C9, U+2D6, U+2DD, U+2E1-2E3, U+300-301, U+303-304, U+308-309, U+323, U+1E04-1E05, U+1E0C-1E0F, U+1E12-1E13, U+1E20-1E21, U+1E24-1E25, U+1E2E-1E2F, U+1E36-1E37, U+1E3C-1E3F, U+1E44-1E47, U+1E4A-1E4D, U+1E50-1E53, U+1E62-1E63, U+1E6C-1E71, U+1E80-1E85, U+1E92-1E93, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1-20AB, U+20AD-20BF, U+2113, U+2C64, U+2C6D, U+2C72-2C73, U+A78B-A78D, U+A7AA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-latin-ext-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-vietnamese-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-latin-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+321, U+324, U+326-328, U+32D-32E, U+331, U+335-337, U+3A9, U+3BC, U+3C0-3C1, U+60B, U+E3F, U+17DB, U+2000-2001, U+2003-2008, U+200A, U+200C-2010, U+2015, U+2017, U+201B, U+2021, U+202F-2030, U+203C-203E, U+2052, U+205F, U+2070-2071, U+2074-208E, U+2090-209C, U+20DD, U+2105, U+2120-2121, U+2126, U+212E, U+2150-215E, U+2189, U+2190, U+2192, U+2194-2199, U+21A8, U+21B3-21BA, U+21DA-21EA, U+2200-2211, U+2213-2214, U+2216-22FF, U+2302, U+2310, U+2317-2318, U+2320-2321, U+2325-2328, U+232B, U+23BD, U+23CE-23CF, U+23FB, U+2407, U+2460-2468, U+24EA, U+24FF-257F, U+25A0-25FF, U+2620, U+263A-263C, U+2640, U+2642, U+2660, U+2663, U+2665-2666, U+266A-266B, U+2776-277E, U+27A1, U+27E8-27E9, U+2B05-2B07, U+2B1B-2B1C, U+2B24, U+2B98-2B9F, U+E0A0-E0A2, U+E0B0-E0B3, U+F005, U+F6C3, U+FB01-FB02, U+FDFC, U+1F310, U+1F3A9, U+1F427",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-extra-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-cyrillic-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-477, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4BB, U+4C0-4C2, U+4CB-4CC, U+4CF-4DF, U+4E2-4F9, U+51A-51D, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-cyrillic-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+181, U+186-18A, U+18E-194, U+196-199, U+19D, U+1A0-1A1, U+1A4-1A5, U+1A9, U+1AC-1B4, U+1B7, U+1C0-1F5, U+1F8-21B, U+21E-21F, U+226-233, U+237, U+242-245, U+24B-24C, U+250-254, U+256-257, U+259, U+25B, U+25F-261, U+263, U+265-266, U+268-269, U+26E-26F, U+272, U+279, U+27D-27E, U+283, U+288-28E, U+292, U+294-295, U+29E, U+2A1-2A4, U+2A6-2A7, U+2A9-2AC, U+2B0, U+2B2, U+2B7-2BA, U+2BC, U+2C7, U+2C9, U+2D6, U+2DD, U+2E1-2E3, U+300-301, U+303-304, U+308-309, U+323, U+1E04-1E05, U+1E0C-1E0F, U+1E12-1E13, U+1E20-1E21, U+1E24-1E25, U+1E2E-1E2F, U+1E36-1E37, U+1E3C-1E3F, U+1E44-1E47, U+1E4A-1E4D, U+1E50-1E53, U+1E62-1E63, U+1E6C-1E71, U+1E80-1E85, U+1E92-1E93, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1-20AB, U+20AD-20BF, U+2113, U+2C64, U+2C6D, U+2C72-2C73, U+A78B-A78D, U+A7AA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-latin-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-vietnamese-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+321, U+324, U+326-328, U+32D-32E, U+331, U+335-337, U+3A9, U+3BC, U+3C0-3C1, U+60B, U+E3F, U+17DB, U+2000-2001, U+2003-2008, U+200A, U+200C-2010, U+2015, U+2017, U+201B, U+2021, U+202F-2030, U+203C-203E, U+2052, U+205F, U+2070-2071, U+2074-208E, U+2090-209C, U+20DD, U+2105, U+2120-2121, U+2126, U+212E, U+2150-215E, U+2189, U+2190, U+2192, U+2194-2199, U+21A8, U+21B3-21BA, U+21DA-21EA, U+2200-2211, U+2213-2214, U+2216-22FF, U+2302, U+2310, U+2317-2318, U+2320-2321, U+2325-2328, U+232B, U+23BD, U+23CE-23CF, U+23FB, U+2407, U+2460-2468, U+24EA, U+24FF-257F, U+25A0-25FF, U+2620, U+263A-263C, U+2640, U+2642, U+2660, U+2663, U+2665-2666, U+266A-266B, U+2776-277E, U+27A1, U+27E8-27E9, U+2B05-2B07, U+2B1B-2B1C, U+2B24, U+2B98-2B9F, U+E0A0-E0A2, U+E0B0-E0B3, U+F005, U+F6C3, U+FB01-FB02, U+FDFC, U+1F310, U+1F3A9, U+1F427",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "overpass-mono-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "300.css": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cyrillic.css": [
+        0,
+        6,
+        12,
+        18,
+        24
+      ],
+      "cyrillic-300.css": [
+        0
+      ],
+      "cyrillic-ext.css": [
+        1,
+        7,
+        13,
+        19,
+        25
+      ],
+      "cyrillic-ext-300.css": [
+        1
+      ],
+      "latin-ext.css": [
+        2,
+        8,
+        14,
+        20,
+        26
+      ],
+      "latin-ext-300.css": [
+        2
+      ],
+      "vietnamese.css": [
+        3,
+        9,
+        15,
+        21,
+        27
+      ],
+      "vietnamese-300.css": [
+        3
+      ],
+      "latin.css": [
+        4,
+        10,
+        16,
+        22,
+        28
+      ],
+      "latin-300.css": [
+        4
+      ],
+      "extra.css": [
+        5,
+        11,
+        17,
+        23,
+        29
+      ],
+      "extra-300.css": [
+        5
+      ],
+      "400.css": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cyrillic-400.css": [
+        6
+      ],
+      "cyrillic-ext-400.css": [
+        7
+      ],
+      "latin-ext-400.css": [
+        8
+      ],
+      "vietnamese-400.css": [
+        9
+      ],
+      "latin-400.css": [
+        10
+      ],
+      "extra-400.css": [
+        11
+      ],
+      "500.css": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "cyrillic-500.css": [
+        12
+      ],
+      "cyrillic-ext-500.css": [
+        13
+      ],
+      "latin-ext-500.css": [
+        14
+      ],
+      "vietnamese-500.css": [
+        15
+      ],
+      "latin-500.css": [
+        16
+      ],
+      "extra-500.css": [
+        17
+      ],
+      "600.css": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "cyrillic-600.css": [
+        18
+      ],
+      "cyrillic-ext-600.css": [
+        19
+      ],
+      "latin-ext-600.css": [
+        20
+      ],
+      "vietnamese-600.css": [
+        21
+      ],
+      "latin-600.css": [
+        22
+      ],
+      "extra-600.css": [
+        23
+      ],
+      "700.css": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "cyrillic-700.css": [
+        24
+      ],
+      "cyrillic-ext-700.css": [
+        25
+      ],
+      "latin-ext-700.css": [
+        26
+      ],
+      "vietnamese-700.css": [
+        27
+      ],
+      "latin-700.css": [
+        28
+      ],
+      "extra-700.css": [
+        29
+      ],
+      "index.css": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    }
+  },
+  "files": {
+    "files/overpass-mono-cyrillic-300-normal.woff2": {
+      "sha256": "5f167cd6f9afe871efe8a2976ad2c322f4a9842f6c24e88ae591e275e4028e7c",
+      "size": 7164
+    },
+    "files/overpass-mono-cyrillic-400-normal.woff2": {
+      "sha256": "f0e0ca15a1eb6bad604cd85292d6376283b2530fb170fb425f3df249125f2c6f",
+      "size": 7436
+    },
+    "files/overpass-mono-cyrillic-500-normal.woff2": {
+      "sha256": "3b5230bb81a61e41b5f7cb80217e59e37a94a18ad3c9e7b6066b5fab4252eb29",
+      "size": 7412
+    },
+    "files/overpass-mono-cyrillic-600-normal.woff2": {
+      "sha256": "903a9d8dca64272d6b30537b81dd27e6e1786fecbeda7e760409f243f37044fe",
+      "size": 7444
+    },
+    "files/overpass-mono-cyrillic-700-normal.woff2": {
+      "sha256": "a82afb0afb9dfd6be6c82e8293c88a5b70672a9f07b16932dcc9c5afb721c83e",
+      "size": 7312
+    },
+    "files/overpass-mono-cyrillic-ext-300-normal.woff2": {
+      "sha256": "6fdd1740b79e287f6789d9bb4af2973731506686e0bbfc0b17c4f46f0e64af53",
+      "size": 5192
+    },
+    "files/overpass-mono-cyrillic-ext-400-normal.woff2": {
+      "sha256": "a8eb033cf75506b35d440ba2ec5834b43476c29d3a157f4173209292308db082",
+      "size": 5336
+    },
+    "files/overpass-mono-cyrillic-ext-500-normal.woff2": {
+      "sha256": "83f6f1dc1a8e416ccfedbee0dd5060e988077d8e4afb469cae5151652c666848",
+      "size": 5288
+    },
+    "files/overpass-mono-cyrillic-ext-600-normal.woff2": {
+      "sha256": "4a549600ee7be9088d652bec64f534596420db0244414fa09c7394579a08a2fb",
+      "size": 5332
+    },
+    "files/overpass-mono-cyrillic-ext-700-normal.woff2": {
+      "sha256": "12463d2e35f5e9e50a83de5717fea37c827d24049b3d951e164dc33bc8e039ec",
+      "size": 5228
+    },
+    "files/overpass-mono-extra-300-normal.woff2": {
+      "sha256": "7457c162b74710838b9e76161277790f569c14232edc04a1863d147e0cf9daf5",
+      "size": 25500
+    },
+    "files/overpass-mono-extra-400-normal.woff2": {
+      "sha256": "72b7bcbe9c8c6142ad7464a42dc122fc7321b5056f0bb9f50f6cb2ed1f0c2813",
+      "size": 27444
+    },
+    "files/overpass-mono-extra-500-normal.woff2": {
+      "sha256": "90002133a9c5d1c2961f304d7dd834bba9a9081bf4e3db1e833bd8513a81335c",
+      "size": 27048
+    },
+    "files/overpass-mono-extra-600-normal.woff2": {
+      "sha256": "09d903268d9c5394084ea6041bd37ec65cf57fcc01760117d6c26a27111077a0",
+      "size": 27740
+    },
+    "files/overpass-mono-extra-700-normal.woff2": {
+      "sha256": "3dcd845534b54304df5daba985a7582e8d335571b1776cdb6482b747e7c1c275",
+      "size": 26588
+    },
+    "files/overpass-mono-latin-300-normal.woff2": {
+      "sha256": "23538ab705730b91e35ca3319b3c574430817942e386f460cb7eec2d4437f493",
+      "size": 11804
+    },
+    "files/overpass-mono-latin-400-normal.woff2": {
+      "sha256": "2d638b249f5f106e63401bebac1b3bcd4bd9e7e20f2b7815f0cf17fde0c37843",
+      "size": 12276
+    },
+    "files/overpass-mono-latin-500-normal.woff2": {
+      "sha256": "4b06cc080fad2dddfedf7c4780d126f549fc2c5e4acd055c653c0211226bb66e",
+      "size": 12292
+    },
+    "files/overpass-mono-latin-600-normal.woff2": {
+      "sha256": "d705b458b83b95f12e4ec843db7c70580450d91adf62b1173d67401e9c9bd3f5",
+      "size": 12264
+    },
+    "files/overpass-mono-latin-700-normal.woff2": {
+      "sha256": "68874a8fbbc1a647ad84d46f0477a4407524206d76030c5c6b25e7fb9a4411f1",
+      "size": 12080
+    },
+    "files/overpass-mono-latin-ext-300-normal.woff2": {
+      "sha256": "60062a41928404af42b75443663b410cf9fda01ce3c4bf355fce312b0f235b80",
+      "size": 17016
+    },
+    "files/overpass-mono-latin-ext-400-normal.woff2": {
+      "sha256": "87cf042fd585dabbe4cf663d0ea42e4bb132c2c319e453dea21a8dda8be30105",
+      "size": 17960
+    },
+    "files/overpass-mono-latin-ext-500-normal.woff2": {
+      "sha256": "7ee78b2f0849c340aa5ca515019277b012885b847a5a5d7ed7a7ead054608ee4",
+      "size": 17952
+    },
+    "files/overpass-mono-latin-ext-600-normal.woff2": {
+      "sha256": "fe89a33eb2b9502c01710210422754c873a59d1e11741526a27b21a0df00663a",
+      "size": 18168
+    },
+    "files/overpass-mono-latin-ext-700-normal.woff2": {
+      "sha256": "c4fd2530fb2a64322eb26862adfedbaea924ab03825646671fd5cf468a38e26f",
+      "size": 17608
+    },
+    "files/overpass-mono-vietnamese-300-normal.woff2": {
+      "sha256": "45e1ae6abbfe00d3a052908708d2ba0b2036ef3e079d609a1d0e5351df6078fd",
+      "size": 3740
+    },
+    "files/overpass-mono-vietnamese-400-normal.woff2": {
+      "sha256": "21328072da9e067d5ebc62d90dc2e313fb5b5d0a808420623a6d778af4e2238c",
+      "size": 3940
+    },
+    "files/overpass-mono-vietnamese-500-normal.woff2": {
+      "sha256": "a432a9ccd247e4a2c4069e2f6f7126ddba5ebc72f3151b7cdf7cee94f018f9a1",
+      "size": 3972
+    },
+    "files/overpass-mono-vietnamese-600-normal.woff2": {
+      "sha256": "6d771b485f4bc1b25eaa6c83d6e4dff76b714e760dd5ca36161af207201e35e4",
+      "size": 3948
+    },
+    "files/overpass-mono-vietnamese-700-normal.woff2": {
+      "sha256": "474ef4b6e258228e7b31d46f8cbe242346683650fef6eda85da74e455f603f71",
+      "size": 3848
+    }
+  }
+}

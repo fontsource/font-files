@@ -1,0 +1,160 @@
+{
+  "artifact": "b8ced928286f24e30830b864cd98d4481c1e54a57ddcba49d7c234308472ef6a",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "marhey",
+    "family": "Marhey",
+    "provider": "google",
+    "attribution": "Copyright 2022 The Marhey Project Authors (https://github.com/namelatype/Marhey)",
+    "category": "display",
+    "variable": true,
+    "weights": [
+      "300 700"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "arabic",
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Marhey",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "arabic",
+        "weight": "300 700",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+60C, U+615, U+61B, U+61F, U+621-63A, U+640-656, U+658, U+660-671, U+679, U+67E, U+686, U+688, U+68A, U+68E, U+690-691, U+695, U+698, U+69C, U+69F-6A1, U+6A4-6A5, U+6A7-6A9, U+6AE-6AF, U+6B5, U+6BA, U+6BD-6BE, U+6C1-6C3, U+6C6, U+6CC, U+6CE, U+6D1-6D5, U+6F0-6F9, U+762, U+FD3E-FD3F, U+FDFC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 700,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "marhey-arabic-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "300 700",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-12B, U+12E-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-15B, U+15E-165, U+168-17E, U+1CD-1CE, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+1EF8-1EF9, U+2020",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 700,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "marhey-latin-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "300 700",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 700,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "marhey-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "300 700",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+326-328, U+1EBC-1EBD, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+215B-215E, U+2260, U+2264-2265, U+3008-3009",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 700,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "marhey-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/marhey-arabic-wght-normal.woff2": {
+      "sha256": "0471d2fce8b11957c3b7e12564a0b72537bdd5a8b5cc452e48c80ad544aba319",
+      "size": 25012
+    },
+    "files/marhey-extra-wght-normal.woff2": {
+      "sha256": "ace1bdd1047ca6f4c9d28a16b22cd4e4e062eeeca66ee75d822e8642b24b95d0",
+      "size": 5880
+    },
+    "files/marhey-latin-ext-wght-normal.woff2": {
+      "sha256": "af7eb82a7c78aabb14b3ff705b6eb0a9d3800e9b686dddaeb8cef942e15d3946",
+      "size": 11380
+    },
+    "files/marhey-latin-wght-normal.woff2": {
+      "sha256": "506f5633c8057520eafb5f676a76af5e4bc027d240aa189e788e573db39e332b",
+      "size": 25304
+    }
+  }
+}

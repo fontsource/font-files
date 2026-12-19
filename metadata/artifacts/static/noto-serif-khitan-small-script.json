@@ -1,0 +1,148 @@
+{
+  "artifact": "63662c92df307d17d42bf89e2e488087eb78dbf69793311035e69bf35d4b5881",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "noto-serif-khitan-small-script",
+    "family": "Noto Serif Khitan Small Script",
+    "provider": "google",
+    "attribution": "Copyright 2022 Google LLC. All Rights Reserved.",
+    "category": "serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "khitan-small-script",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Noto Serif Khitan Small Script",
+    "sourceModified": "2026-03-12",
+    "faces": [
+      {
+        "subset": "khitan-small-script",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+16FE4, U+18B00-18CD5",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-serif-khitan-small-script-khitan-small-script-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-15B, U+15E-161, U+164-165, U+16A-17E, U+218-21B, U+237, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-serif-khitan-small-script-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-serif-khitan-small-script-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+326-328, U+25A1, U+2B1A, U+4E39, U+4EFF, U+4F53, U+5951, U+5B57, U+5B8B, U+5C0F, U+6B4C, U+8C37",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-serif-khitan-small-script-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "khitan-small-script.css": [
+        0
+      ],
+      "khitan-small-script-400.css": [
+        0
+      ],
+      "latin-ext.css": [
+        1
+      ],
+      "latin-ext-400.css": [
+        1
+      ],
+      "latin.css": [
+        2
+      ],
+      "latin-400.css": [
+        2
+      ],
+      "extra.css": [
+        3
+      ],
+      "extra-400.css": [
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/noto-serif-khitan-small-script-extra-400-normal.woff2": {
+      "sha256": "8a4af9246f76db5492b0f9d7ececcfea4d24e4e4f3a4e752c6717c3e4a966f8d",
+      "size": 7476
+    },
+    "files/noto-serif-khitan-small-script-khitan-small-script-400-normal.woff2": {
+      "sha256": "fa0416dc861bf8742682809f5f243a1b04a61ef2d0d55c66df97b03d8aee9ccc",
+      "size": 148192
+    },
+    "files/noto-serif-khitan-small-script-latin-400-normal.woff2": {
+      "sha256": "73e1496ec2e51dcf3f0b10ca55f6aad4084081662824465c2cc882c087740733",
+      "size": 16888
+    },
+    "files/noto-serif-khitan-small-script-latin-ext-400-normal.woff2": {
+      "sha256": "cf9bc2db6b917261e9a865513497253c2687b4b62a7a5e62469e0e65f73b3005",
+      "size": 10176
+    }
+  }
+}

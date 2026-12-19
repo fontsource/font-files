@@ -1,0 +1,92 @@
+{
+  "artifact": "e5d51e217ca1d3dd0bc017be14b8870d79a107936b7ce183d3cd67ba51a08a34",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "win95fa",
+    "family": "WIN95FA",
+    "provider": "fontsource",
+    "attribution": "Alina Sava",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "WIN95FA",
+    "sourceModified": "2026-07-27",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-5F, U+61-7E, U+A0, U+A7, U+AD, U+C0-CF, U+D1-D6, U+D8-DD, U+DF-EF, U+F1-F6, U+F8-FD, U+FF, U+152-153, U+2018-2019, U+201C-201D, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "win95fa-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+A, U+178, U+E900",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "win95fa-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/win95fa-extra-400-normal.woff2": {
+      "sha256": "02a7b641f65cf232cf28a00ebf41d78dd10ba2f2236ec926220d7d5f4dc78284",
+      "size": 652
+    },
+    "files/win95fa-latin-400-normal.woff2": {
+      "sha256": "817f4f6c9b2c1b4b719420a7b6ab0e78bd13b02a143072e7d363316b8720f6ce",
+      "size": 7148
+    }
+  }
+}

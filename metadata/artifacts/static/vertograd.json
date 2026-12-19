@@ -1,0 +1,92 @@
+{
+  "artifact": "0325cffcca4ea79b170b3886447830dffbd656a189b2e67bde3842855061d4ae",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "vertograd",
+    "family": "Vertograd",
+    "provider": "fontsource",
+    "attribution": "Copyright 2025 The Vertograd Project Authors (https://github.com/slavonic/Vertograd.git); Copyright 2025 The Vertograd Project Authors (https://github.com/slavonic/Vertograd)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "extra"
+    ],
+    "defaultSubset": "cyrillic"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Vertograd",
+    "sourceModified": "2026-12-15",
+    "faces": [
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "vertograd-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+B6-B7, U+300, U+306, U+308, U+30B, U+30F, U+311, U+460-463, U+466-467, U+46E-47F, U+486, U+1C82, U+2020-2021, U+2026, U+2030, U+2039-203A, U+2122, U+A64A-A64D, U+A656-A657, U+E002, U+E004-E005",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "vertograd-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "cyrillic.css": [
+        0
+      ],
+      "cyrillic-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/vertograd-cyrillic-400-normal.woff2": {
+      "sha256": "1f9c1cd7d54986f2aed123948f536826676af7e6b8598b8fc07788c5c59a3bcf",
+      "size": 84348
+    },
+    "files/vertograd-extra-400-normal.woff2": {
+      "sha256": "7e8accd011da0e1a8997d03edcae94db3faa2a6f4d1bf8a43e6de5f01e63adf3",
+      "size": 44260
+    }
+  }
+}

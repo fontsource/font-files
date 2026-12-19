@@ -1,0 +1,835 @@
+{
+  "artifact": "e056e80c67021178d61fb6650ab4a1d2f1b6a3b4c69b551e8103b31357a2ff5a",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "bitcount",
+    "family": "Bitcount",
+    "provider": "google",
+    "attribution": "Copyright 2024 The Bitcount Project Authors (https://github.com/petrvanblokland/TYPETR-Bitcount)",
+    "category": "display",
+    "variable": true,
+    "weights": [
+      "100 900"
+    ],
+    "styles": [
+      "normal",
+      "oblique 0deg 8deg"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Bitcount",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+134-137, U+139-148, U+14A-151, U+154-17E, U+192, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "CRSV",
+        "axes": [
+          {
+            "tag": "CRSV",
+            "min": 0,
+            "max": 1,
+            "default": 0.5
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-ext-crsv-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "CRSV",
+        "axes": [
+          {
+            "tag": "CRSV",
+            "min": 0,
+            "max": 1,
+            "default": 0.5
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-crsv-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3C0, U+2021, U+2030, U+2117, U+2126, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B9, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "CRSV",
+        "axes": [
+          {
+            "tag": "CRSV",
+            "min": 0,
+            "max": 1,
+            "default": 0.5
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-extra-crsv-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+134-137, U+139-148, U+14A-151, U+154-17E, U+192, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELSH",
+        "axes": [
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-ext-elsh-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELSH",
+        "axes": [
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-elsh-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3C0, U+2021, U+2030, U+2117, U+2126, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B9, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELSH",
+        "axes": [
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-extra-elsh-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+134-137, U+139-148, U+14A-151, U+154-17E, U+192, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELXP",
+        "axes": [
+          {
+            "tag": "ELXP",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-ext-elxp-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELXP",
+        "axes": [
+          {
+            "tag": "ELXP",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-elxp-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3C0, U+2021, U+2030, U+2117, U+2126, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B9, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELXP",
+        "axes": [
+          {
+            "tag": "ELXP",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-extra-elxp-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "oblique 0deg 8deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+134-137, U+139-148, U+14A-151, U+154-17E, U+192, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "CRSV",
+            "min": 0,
+            "max": 1,
+            "default": 0.5
+          },
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "ELXP",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "slnt",
+            "min": -8,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-ext-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "oblique 0deg 8deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "CRSV",
+            "min": 0,
+            "max": 1,
+            "default": 0.5
+          },
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "ELXP",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "slnt",
+            "min": -8,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "oblique 0deg 8deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3C0, U+2021, U+2030, U+2117, U+2126, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B9, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "CRSV",
+            "min": 0,
+            "max": 1,
+            "default": 0.5
+          },
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "ELXP",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "slnt",
+            "min": -8,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-extra-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "oblique 0deg 8deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+134-137, U+139-148, U+14A-151, U+154-17E, U+192, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "slnt",
+        "axes": [
+          {
+            "tag": "slnt",
+            "min": -8,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-ext-slnt-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "oblique 0deg 8deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "slnt",
+        "axes": [
+          {
+            "tag": "slnt",
+            "min": -8,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-slnt-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "oblique 0deg 8deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3C0, U+2021, U+2030, U+2117, U+2126, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B9, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "slnt",
+        "axes": [
+          {
+            "tag": "slnt",
+            "min": -8,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-extra-slnt-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "oblique 0deg 8deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+134-137, U+139-148, U+14A-151, U+154-17E, U+192, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "slnt",
+            "min": -8,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-ext-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "oblique 0deg 8deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "slnt",
+            "min": -8,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "oblique 0deg 8deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3C0, U+2021, U+2030, U+2117, U+2126, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B9, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "slnt",
+            "min": -8,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-extra-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+134-137, U+139-148, U+14A-151, U+154-17E, U+192, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3C0, U+2021, U+2030, U+2117, U+2126, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B9, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "crsv.css": [
+        0,
+        1,
+        2
+      ],
+      "elsh.css": [
+        3,
+        4,
+        5
+      ],
+      "elxp.css": [
+        6,
+        7,
+        8
+      ],
+      "full.css": [
+        9,
+        10,
+        11
+      ],
+      "slnt.css": [
+        12,
+        13,
+        14
+      ],
+      "standard.css": [
+        15,
+        16,
+        17
+      ],
+      "wght.css": [
+        18,
+        19,
+        20
+      ],
+      "index.css": [
+        18,
+        19,
+        20
+      ]
+    }
+  },
+  "files": {
+    "files/bitcount-extra-crsv-normal.woff2": {
+      "sha256": "6d5c97a5cd29347c92304a8cfc19340cc98f77e812e94ffb1992e85ac4b14ecc",
+      "size": 2076
+    },
+    "files/bitcount-extra-elsh-normal.woff2": {
+      "sha256": "05f14d9a4cfe37fa26c578d4d31593a5a600f879417fb5f8b581e6e6f077f445",
+      "size": 4648
+    },
+    "files/bitcount-extra-elxp-normal.woff2": {
+      "sha256": "c7b7e6363fc6558d2002127c95c9b3b59246dc5f3512415ab5a1f29a0aef495b",
+      "size": 2216
+    },
+    "files/bitcount-extra-full-normal.woff2": {
+      "sha256": "b9f287b3d6e52c47c289c7ac818d27ed194a42f2f5d0a452b52cac40c4489b48",
+      "size": 12084
+    },
+    "files/bitcount-extra-slnt-normal.woff2": {
+      "sha256": "dc4c63b5765b5402fa8709e4f371ec80eeefd378070e2d33fb5a382114567c01",
+      "size": 2500
+    },
+    "files/bitcount-extra-standard-normal.woff2": {
+      "sha256": "dc4c63b5765b5402fa8709e4f371ec80eeefd378070e2d33fb5a382114567c01",
+      "size": 2500
+    },
+    "files/bitcount-extra-wght-normal.woff2": {
+      "sha256": "1bf4f862debfbbfe3202d173eeb266e1595c0dd9698136451651527323c2b9dd",
+      "size": 1988
+    },
+    "files/bitcount-latin-crsv-normal.woff2": {
+      "sha256": "ce539de81db33d1012044c65214877d1e4338f76cac329dea587f502e49bf261",
+      "size": 4280
+    },
+    "files/bitcount-latin-elsh-normal.woff2": {
+      "sha256": "465d378fbd63ebbe924e642a715b83a106af59f99daf96f6b63ae70338112f66",
+      "size": 6684
+    },
+    "files/bitcount-latin-elxp-normal.woff2": {
+      "sha256": "7c21363df7a1c7b5caef9fc22a1c0f05c0b10257b2e543cd97a542ef9beea084",
+      "size": 4316
+    },
+    "files/bitcount-latin-ext-crsv-normal.woff2": {
+      "sha256": "d84e3866ce6cffb4f36eedd684d8796e6db88a8372720e32a9ac37c8962bf0be",
+      "size": 3232
+    },
+    "files/bitcount-latin-ext-elsh-normal.woff2": {
+      "sha256": "6ab940859cce3ad9c1b603b3a807418d42c6a54256ae45ee11a05e318102b652",
+      "size": 5820
+    },
+    "files/bitcount-latin-ext-elxp-normal.woff2": {
+      "sha256": "4947279cf05d3132d4da2e0f224bd8b72801ff393fa58c8c4ac1be31c6a727b2",
+      "size": 3436
+    },
+    "files/bitcount-latin-ext-full-normal.woff2": {
+      "sha256": "0db32c95a7d15150d11d7f5333331f2376fc8cd5cbe9708708c6d813984cd3ed",
+      "size": 14540
+    },
+    "files/bitcount-latin-ext-slnt-normal.woff2": {
+      "sha256": "2b129d8470022b281a2e96fbb27b884b2b9b6b22ed8eefb81578aa49e2fa8d20",
+      "size": 4876
+    },
+    "files/bitcount-latin-ext-standard-normal.woff2": {
+      "sha256": "2b129d8470022b281a2e96fbb27b884b2b9b6b22ed8eefb81578aa49e2fa8d20",
+      "size": 4876
+    },
+    "files/bitcount-latin-ext-wght-normal.woff2": {
+      "sha256": "9f8e0c4d718e1fa582d65129be4fd87054fae37cf2fd5ab623dff2a01fef6458",
+      "size": 3132
+    },
+    "files/bitcount-latin-full-normal.woff2": {
+      "sha256": "8285b26ec5e89b9b718ebdd2135745e91676cb851f3bdfec4f70144a4d18a777",
+      "size": 15928
+    },
+    "files/bitcount-latin-slnt-normal.woff2": {
+      "sha256": "43c4117afdc1067ff4be4999fc0af8b475adec8bdf15775b5b8e7e8cedc93c74",
+      "size": 6188
+    },
+    "files/bitcount-latin-standard-normal.woff2": {
+      "sha256": "43c4117afdc1067ff4be4999fc0af8b475adec8bdf15775b5b8e7e8cedc93c74",
+      "size": 6188
+    },
+    "files/bitcount-latin-wght-normal.woff2": {
+      "sha256": "8495e5d93f6b7af8e2abf4f977054f7ac46123c1ffff973ec9644601f3fe8039",
+      "size": 4044
+    }
+  }
+}

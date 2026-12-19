@@ -1,0 +1,92 @@
+{
+  "artifact": "868e1182e085c0d191b6fce5a98efa706d7f588e499a1440824128261fac7018",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "walter-turncoat",
+    "family": "Walter Turncoat",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010 by Font Diner, Inc DBA Sideshow. All rights reserved.",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Walter Turncoat",
+    "sourceModified": "2026-10-23",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "walter-turncoat-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+141-142, U+160-161, U+178, U+17D-17E, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+2030, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "walter-turncoat-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/walter-turncoat-extra-400-normal.woff2": {
+      "sha256": "5dfc6b07bf521c41c00e93135ab6beeee730786fd38b5c38193e50d274009d6d",
+      "size": 6156
+    },
+    "files/walter-turncoat-latin-400-normal.woff2": {
+      "sha256": "6e39d0c490a017db7ef4329e8f79135f93087e82e0ee7102974ac96903b53005",
+      "size": 58108
+    }
+  }
+}

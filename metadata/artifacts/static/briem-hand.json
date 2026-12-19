@@ -1,0 +1,1380 @@
+{
+  "artifact": "658d12339eaeba62dd8ee0afb873a897dab0f2d3e52ccf268658f1d628930321",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "briem-hand",
+    "family": "Briem Hand",
+    "provider": "google",
+    "attribution": "Copyright 2019 The Briem Hand Project Authors (https://github.com/SorkinType/Briem-Hand)",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic-ext",
+      "extra",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Briem Hand",
+    "sourceModified": "2026-03-03",
+    "faces": [
+      {
+        "subset": "cyrillic-ext",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+481-482, U+4AA-4AB, U+4D8-4D9, U+510-511, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-cyrillic-ext-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-greek-ext-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-183, U+186-18C, U+18E-194, U+196-1A1, U+1A4-1A5, U+1A9, U+1AC-1B9, U+1C0-1F5, U+1F8-21B, U+21D-220, U+222-223, U+226-233, U+237, U+23A-23E, U+241-251, U+253-254, U+256-259, U+25B-25C, U+25F-261, U+263-266, U+268-26C, U+26F, U+271-272, U+274-275, U+27D-27E, U+280, U+283, U+287-28C, U+28E, U+292, U+294-295, U+298, U+29D, U+2B0, U+2B7-2BA, U+2BC-2C0, U+2C7-2CC, U+2D7, U+2DD, U+2EC, U+2EE, U+2FB-2FC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1D05, U+1D10, U+1D1C, U+1D3A, U+1D43, U+1D49, U+1D4B, U+1D4D, U+1D52-1D53, U+1D58, U+1D5B, U+1D7B, U+1D7D, U+1D91, U+1DA4, U+1DB6, U+1DBB, U+1DBF, U+1E00-1E9B, U+1E9E-1E9F, U+1EF2-1EF9, U+2020, U+20A1, U+20A6-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2C60-2C66, U+2C6D-2C6F, U+2C72-2C73, U+A726-A727, U+A740-A741, U+A789-A78D, U+A792-A793, U+A7A8-A7AB, U+A7AD-A7AE, U+A7B2-A7B9, U+A7C7-A7C8, U+A7CB-A7CD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-latin-ext-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-vietnamese-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-latin-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+2CD, U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30D, U+30F-313, U+315, U+31B, U+320, U+324-328, U+32D-332, U+334-336, U+338, U+358, U+35F, U+361, U+391-39A, U+39C-39D, U+39F, U+3A1, U+3A3-3A5, U+3A7, U+3A9, U+3B1-3B3, U+3B8-3B9, U+3BB-3BC, U+3BF-3C1, U+3C6-3C7, U+3CA, U+3D1, U+401, U+405-408, U+410, U+412, U+415, U+41A, U+41C-41E, U+420-422, U+425, U+430, U+432, U+435, U+43A, U+43C-43E, U+440-443, U+445, U+451, U+455-458, U+E3F, U+1DC4-1DC8, U+1DCA, U+2000-2001, U+2003-2008, U+200A, U+200C-200D, U+2011, U+2016, U+2021, U+202F-2030, U+203C, U+2042, U+204A, U+205F, U+2070-2071, U+2074-2079, U+207F-2089, U+2116, U+2126, U+212E, U+2144, U+2150-2156, U+2158-215E, U+2183-2184, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B6, U+24D0, U+25CA, U+25CC, U+A717-A71A, U+AB53, U+E03A-E03B, U+E03E-E040, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-extra-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+481-482, U+4AA-4AB, U+4D8-4D9, U+510-511, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-cyrillic-ext-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-greek-ext-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-183, U+186-18C, U+18E-194, U+196-1A1, U+1A4-1A5, U+1A9, U+1AC-1B9, U+1C0-1F5, U+1F8-21B, U+21D-220, U+222-223, U+226-233, U+237, U+23A-23E, U+241-251, U+253-254, U+256-259, U+25B-25C, U+25F-261, U+263-266, U+268-26C, U+26F, U+271-272, U+274-275, U+27D-27E, U+280, U+283, U+287-28C, U+28E, U+292, U+294-295, U+298, U+29D, U+2B0, U+2B7-2BA, U+2BC-2C0, U+2C7-2CC, U+2D7, U+2DD, U+2EC, U+2EE, U+2FB-2FC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1D05, U+1D10, U+1D1C, U+1D3A, U+1D43, U+1D49, U+1D4B, U+1D4D, U+1D52-1D53, U+1D58, U+1D5B, U+1D7B, U+1D7D, U+1D91, U+1DA4, U+1DB6, U+1DBB, U+1DBF, U+1E00-1E9B, U+1E9E-1E9F, U+1EF2-1EF9, U+2020, U+20A1, U+20A6-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2C60-2C66, U+2C6D-2C6F, U+2C72-2C73, U+A726-A727, U+A740-A741, U+A789-A78D, U+A792-A793, U+A7A8-A7AB, U+A7AD-A7AE, U+A7B2-A7B9, U+A7C7-A7C8, U+A7CB-A7CD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-latin-ext-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-vietnamese-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-latin-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+2CD, U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30D, U+30F-313, U+315, U+31B, U+320, U+324-328, U+32D-332, U+334-336, U+338, U+358, U+35F, U+361, U+391-39A, U+39C-39D, U+39F, U+3A1, U+3A3-3A5, U+3A7, U+3A9, U+3B1-3B3, U+3B8-3B9, U+3BB-3BC, U+3BF-3C1, U+3C6-3C7, U+3CA, U+3D1, U+401, U+405-408, U+410, U+412, U+415, U+41A, U+41C-41E, U+420-422, U+425, U+430, U+432, U+435, U+43A, U+43C-43E, U+440-443, U+445, U+451, U+455-458, U+E3F, U+1DC4-1DC8, U+1DCA, U+2000-2001, U+2003-2008, U+200A, U+200C-200D, U+2011, U+2016, U+2021, U+202F-2030, U+203C, U+2042, U+204A, U+205F, U+2070-2071, U+2074-2079, U+207F-2089, U+2116, U+2126, U+212E, U+2144, U+2150-2156, U+2158-215E, U+2183-2184, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B6, U+24D0, U+25CA, U+25CC, U+A717-A71A, U+AB53, U+E03A-E03B, U+E03E-E040, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-extra-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+481-482, U+4AA-4AB, U+4D8-4D9, U+510-511, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-cyrillic-ext-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-greek-ext-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-183, U+186-18C, U+18E-194, U+196-1A1, U+1A4-1A5, U+1A9, U+1AC-1B9, U+1C0-1F5, U+1F8-21B, U+21D-220, U+222-223, U+226-233, U+237, U+23A-23E, U+241-251, U+253-254, U+256-259, U+25B-25C, U+25F-261, U+263-266, U+268-26C, U+26F, U+271-272, U+274-275, U+27D-27E, U+280, U+283, U+287-28C, U+28E, U+292, U+294-295, U+298, U+29D, U+2B0, U+2B7-2BA, U+2BC-2C0, U+2C7-2CC, U+2D7, U+2DD, U+2EC, U+2EE, U+2FB-2FC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1D05, U+1D10, U+1D1C, U+1D3A, U+1D43, U+1D49, U+1D4B, U+1D4D, U+1D52-1D53, U+1D58, U+1D5B, U+1D7B, U+1D7D, U+1D91, U+1DA4, U+1DB6, U+1DBB, U+1DBF, U+1E00-1E9B, U+1E9E-1E9F, U+1EF2-1EF9, U+2020, U+20A1, U+20A6-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2C60-2C66, U+2C6D-2C6F, U+2C72-2C73, U+A726-A727, U+A740-A741, U+A789-A78D, U+A792-A793, U+A7A8-A7AB, U+A7AD-A7AE, U+A7B2-A7B9, U+A7C7-A7C8, U+A7CB-A7CD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-latin-ext-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-vietnamese-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-latin-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+2CD, U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30D, U+30F-313, U+315, U+31B, U+320, U+324-328, U+32D-332, U+334-336, U+338, U+358, U+35F, U+361, U+391-39A, U+39C-39D, U+39F, U+3A1, U+3A3-3A5, U+3A7, U+3A9, U+3B1-3B3, U+3B8-3B9, U+3BB-3BC, U+3BF-3C1, U+3C6-3C7, U+3CA, U+3D1, U+401, U+405-408, U+410, U+412, U+415, U+41A, U+41C-41E, U+420-422, U+425, U+430, U+432, U+435, U+43A, U+43C-43E, U+440-443, U+445, U+451, U+455-458, U+E3F, U+1DC4-1DC8, U+1DCA, U+2000-2001, U+2003-2008, U+200A, U+200C-200D, U+2011, U+2016, U+2021, U+202F-2030, U+203C, U+2042, U+204A, U+205F, U+2070-2071, U+2074-2079, U+207F-2089, U+2116, U+2126, U+212E, U+2144, U+2150-2156, U+2158-215E, U+2183-2184, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B6, U+24D0, U+25CA, U+25CC, U+A717-A71A, U+AB53, U+E03A-E03B, U+E03E-E040, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-extra-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+481-482, U+4AA-4AB, U+4D8-4D9, U+510-511, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-cyrillic-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-greek-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-183, U+186-18C, U+18E-194, U+196-1A1, U+1A4-1A5, U+1A9, U+1AC-1B9, U+1C0-1F5, U+1F8-21B, U+21D-220, U+222-223, U+226-233, U+237, U+23A-23E, U+241-251, U+253-254, U+256-259, U+25B-25C, U+25F-261, U+263-266, U+268-26C, U+26F, U+271-272, U+274-275, U+27D-27E, U+280, U+283, U+287-28C, U+28E, U+292, U+294-295, U+298, U+29D, U+2B0, U+2B7-2BA, U+2BC-2C0, U+2C7-2CC, U+2D7, U+2DD, U+2EC, U+2EE, U+2FB-2FC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1D05, U+1D10, U+1D1C, U+1D3A, U+1D43, U+1D49, U+1D4B, U+1D4D, U+1D52-1D53, U+1D58, U+1D5B, U+1D7B, U+1D7D, U+1D91, U+1DA4, U+1DB6, U+1DBB, U+1DBF, U+1E00-1E9B, U+1E9E-1E9F, U+1EF2-1EF9, U+2020, U+20A1, U+20A6-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2C60-2C66, U+2C6D-2C6F, U+2C72-2C73, U+A726-A727, U+A740-A741, U+A789-A78D, U+A792-A793, U+A7A8-A7AB, U+A7AD-A7AE, U+A7B2-A7B9, U+A7C7-A7C8, U+A7CB-A7CD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-vietnamese-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2CD, U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30D, U+30F-313, U+315, U+31B, U+320, U+324-328, U+32D-332, U+334-336, U+338, U+358, U+35F, U+361, U+391-39A, U+39C-39D, U+39F, U+3A1, U+3A3-3A5, U+3A7, U+3A9, U+3B1-3B3, U+3B8-3B9, U+3BB-3BC, U+3BF-3C1, U+3C6-3C7, U+3CA, U+3D1, U+401, U+405-408, U+410, U+412, U+415, U+41A, U+41C-41E, U+420-422, U+425, U+430, U+432, U+435, U+43A, U+43C-43E, U+440-443, U+445, U+451, U+455-458, U+E3F, U+1DC4-1DC8, U+1DCA, U+2000-2001, U+2003-2008, U+200A, U+200C-200D, U+2011, U+2016, U+2021, U+202F-2030, U+203C, U+2042, U+204A, U+205F, U+2070-2071, U+2074-2079, U+207F-2089, U+2116, U+2126, U+212E, U+2144, U+2150-2156, U+2158-215E, U+2183-2184, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B6, U+24D0, U+25CA, U+25CC, U+A717-A71A, U+AB53, U+E03A-E03B, U+E03E-E040, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+481-482, U+4AA-4AB, U+4D8-4D9, U+510-511, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-cyrillic-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-greek-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-183, U+186-18C, U+18E-194, U+196-1A1, U+1A4-1A5, U+1A9, U+1AC-1B9, U+1C0-1F5, U+1F8-21B, U+21D-220, U+222-223, U+226-233, U+237, U+23A-23E, U+241-251, U+253-254, U+256-259, U+25B-25C, U+25F-261, U+263-266, U+268-26C, U+26F, U+271-272, U+274-275, U+27D-27E, U+280, U+283, U+287-28C, U+28E, U+292, U+294-295, U+298, U+29D, U+2B0, U+2B7-2BA, U+2BC-2C0, U+2C7-2CC, U+2D7, U+2DD, U+2EC, U+2EE, U+2FB-2FC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1D05, U+1D10, U+1D1C, U+1D3A, U+1D43, U+1D49, U+1D4B, U+1D4D, U+1D52-1D53, U+1D58, U+1D5B, U+1D7B, U+1D7D, U+1D91, U+1DA4, U+1DB6, U+1DBB, U+1DBF, U+1E00-1E9B, U+1E9E-1E9F, U+1EF2-1EF9, U+2020, U+20A1, U+20A6-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2C60-2C66, U+2C6D-2C6F, U+2C72-2C73, U+A726-A727, U+A740-A741, U+A789-A78D, U+A792-A793, U+A7A8-A7AB, U+A7AD-A7AE, U+A7B2-A7B9, U+A7C7-A7C8, U+A7CB-A7CD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-latin-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-vietnamese-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+2CD, U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30D, U+30F-313, U+315, U+31B, U+320, U+324-328, U+32D-332, U+334-336, U+338, U+358, U+35F, U+361, U+391-39A, U+39C-39D, U+39F, U+3A1, U+3A3-3A5, U+3A7, U+3A9, U+3B1-3B3, U+3B8-3B9, U+3BB-3BC, U+3BF-3C1, U+3C6-3C7, U+3CA, U+3D1, U+401, U+405-408, U+410, U+412, U+415, U+41A, U+41C-41E, U+420-422, U+425, U+430, U+432, U+435, U+43A, U+43C-43E, U+440-443, U+445, U+451, U+455-458, U+E3F, U+1DC4-1DC8, U+1DCA, U+2000-2001, U+2003-2008, U+200A, U+200C-200D, U+2011, U+2016, U+2021, U+202F-2030, U+203C, U+2042, U+204A, U+205F, U+2070-2071, U+2074-2079, U+207F-2089, U+2116, U+2126, U+212E, U+2144, U+2150-2156, U+2158-215E, U+2183-2184, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B6, U+24D0, U+25CA, U+25CC, U+A717-A71A, U+AB53, U+E03A-E03B, U+E03E-E040, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+481-482, U+4AA-4AB, U+4D8-4D9, U+510-511, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-cyrillic-ext-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-greek-ext-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-183, U+186-18C, U+18E-194, U+196-1A1, U+1A4-1A5, U+1A9, U+1AC-1B9, U+1C0-1F5, U+1F8-21B, U+21D-220, U+222-223, U+226-233, U+237, U+23A-23E, U+241-251, U+253-254, U+256-259, U+25B-25C, U+25F-261, U+263-266, U+268-26C, U+26F, U+271-272, U+274-275, U+27D-27E, U+280, U+283, U+287-28C, U+28E, U+292, U+294-295, U+298, U+29D, U+2B0, U+2B7-2BA, U+2BC-2C0, U+2C7-2CC, U+2D7, U+2DD, U+2EC, U+2EE, U+2FB-2FC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1D05, U+1D10, U+1D1C, U+1D3A, U+1D43, U+1D49, U+1D4B, U+1D4D, U+1D52-1D53, U+1D58, U+1D5B, U+1D7B, U+1D7D, U+1D91, U+1DA4, U+1DB6, U+1DBB, U+1DBF, U+1E00-1E9B, U+1E9E-1E9F, U+1EF2-1EF9, U+2020, U+20A1, U+20A6-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2C60-2C66, U+2C6D-2C6F, U+2C72-2C73, U+A726-A727, U+A740-A741, U+A789-A78D, U+A792-A793, U+A7A8-A7AB, U+A7AD-A7AE, U+A7B2-A7B9, U+A7C7-A7C8, U+A7CB-A7CD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-latin-ext-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-vietnamese-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-latin-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+2CD, U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30D, U+30F-313, U+315, U+31B, U+320, U+324-328, U+32D-332, U+334-336, U+338, U+358, U+35F, U+361, U+391-39A, U+39C-39D, U+39F, U+3A1, U+3A3-3A5, U+3A7, U+3A9, U+3B1-3B3, U+3B8-3B9, U+3BB-3BC, U+3BF-3C1, U+3C6-3C7, U+3CA, U+3D1, U+401, U+405-408, U+410, U+412, U+415, U+41A, U+41C-41E, U+420-422, U+425, U+430, U+432, U+435, U+43A, U+43C-43E, U+440-443, U+445, U+451, U+455-458, U+E3F, U+1DC4-1DC8, U+1DCA, U+2000-2001, U+2003-2008, U+200A, U+200C-200D, U+2011, U+2016, U+2021, U+202F-2030, U+203C, U+2042, U+204A, U+205F, U+2070-2071, U+2074-2079, U+207F-2089, U+2116, U+2126, U+212E, U+2144, U+2150-2156, U+2158-215E, U+2183-2184, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B6, U+24D0, U+25CA, U+25CC, U+A717-A71A, U+AB53, U+E03A-E03B, U+E03E-E040, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-extra-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+481-482, U+4AA-4AB, U+4D8-4D9, U+510-511, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-cyrillic-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-greek-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-183, U+186-18C, U+18E-194, U+196-1A1, U+1A4-1A5, U+1A9, U+1AC-1B9, U+1C0-1F5, U+1F8-21B, U+21D-220, U+222-223, U+226-233, U+237, U+23A-23E, U+241-251, U+253-254, U+256-259, U+25B-25C, U+25F-261, U+263-266, U+268-26C, U+26F, U+271-272, U+274-275, U+27D-27E, U+280, U+283, U+287-28C, U+28E, U+292, U+294-295, U+298, U+29D, U+2B0, U+2B7-2BA, U+2BC-2C0, U+2C7-2CC, U+2D7, U+2DD, U+2EC, U+2EE, U+2FB-2FC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1D05, U+1D10, U+1D1C, U+1D3A, U+1D43, U+1D49, U+1D4B, U+1D4D, U+1D52-1D53, U+1D58, U+1D5B, U+1D7B, U+1D7D, U+1D91, U+1DA4, U+1DB6, U+1DBB, U+1DBF, U+1E00-1E9B, U+1E9E-1E9F, U+1EF2-1EF9, U+2020, U+20A1, U+20A6-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2C60-2C66, U+2C6D-2C6F, U+2C72-2C73, U+A726-A727, U+A740-A741, U+A789-A78D, U+A792-A793, U+A7A8-A7AB, U+A7AD-A7AE, U+A7B2-A7B9, U+A7C7-A7C8, U+A7CB-A7CD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-latin-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-vietnamese-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+2CD, U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30D, U+30F-313, U+315, U+31B, U+320, U+324-328, U+32D-332, U+334-336, U+338, U+358, U+35F, U+361, U+391-39A, U+39C-39D, U+39F, U+3A1, U+3A3-3A5, U+3A7, U+3A9, U+3B1-3B3, U+3B8-3B9, U+3BB-3BC, U+3BF-3C1, U+3C6-3C7, U+3CA, U+3D1, U+401, U+405-408, U+410, U+412, U+415, U+41A, U+41C-41E, U+420-422, U+425, U+430, U+432, U+435, U+43A, U+43C-43E, U+440-443, U+445, U+451, U+455-458, U+E3F, U+1DC4-1DC8, U+1DCA, U+2000-2001, U+2003-2008, U+200A, U+200C-200D, U+2011, U+2016, U+2021, U+202F-2030, U+203C, U+2042, U+204A, U+205F, U+2070-2071, U+2074-2079, U+207F-2089, U+2116, U+2126, U+212E, U+2144, U+2150-2156, U+2158-215E, U+2183-2184, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B6, U+24D0, U+25CA, U+25CC, U+A717-A71A, U+AB53, U+E03A-E03B, U+E03E-E040, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+481-482, U+4AA-4AB, U+4D8-4D9, U+510-511, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-cyrillic-ext-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-greek-ext-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-183, U+186-18C, U+18E-194, U+196-1A1, U+1A4-1A5, U+1A9, U+1AC-1B9, U+1C0-1F5, U+1F8-21B, U+21D-220, U+222-223, U+226-233, U+237, U+23A-23E, U+241-251, U+253-254, U+256-259, U+25B-25C, U+25F-261, U+263-266, U+268-26C, U+26F, U+271-272, U+274-275, U+27D-27E, U+280, U+283, U+287-28C, U+28E, U+292, U+294-295, U+298, U+29D, U+2B0, U+2B7-2BA, U+2BC-2C0, U+2C7-2CC, U+2D7, U+2DD, U+2EC, U+2EE, U+2FB-2FC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1D05, U+1D10, U+1D1C, U+1D3A, U+1D43, U+1D49, U+1D4B, U+1D4D, U+1D52-1D53, U+1D58, U+1D5B, U+1D7B, U+1D7D, U+1D91, U+1DA4, U+1DB6, U+1DBB, U+1DBF, U+1E00-1E9B, U+1E9E-1E9F, U+1EF2-1EF9, U+2020, U+20A1, U+20A6-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2C60-2C66, U+2C6D-2C6F, U+2C72-2C73, U+A726-A727, U+A740-A741, U+A789-A78D, U+A792-A793, U+A7A8-A7AB, U+A7AD-A7AE, U+A7B2-A7B9, U+A7C7-A7C8, U+A7CB-A7CD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-latin-ext-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-vietnamese-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-latin-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+2CD, U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30D, U+30F-313, U+315, U+31B, U+320, U+324-328, U+32D-332, U+334-336, U+338, U+358, U+35F, U+361, U+391-39A, U+39C-39D, U+39F, U+3A1, U+3A3-3A5, U+3A7, U+3A9, U+3B1-3B3, U+3B8-3B9, U+3BB-3BC, U+3BF-3C1, U+3C6-3C7, U+3CA, U+3D1, U+401, U+405-408, U+410, U+412, U+415, U+41A, U+41C-41E, U+420-422, U+425, U+430, U+432, U+435, U+43A, U+43C-43E, U+440-443, U+445, U+451, U+455-458, U+E3F, U+1DC4-1DC8, U+1DCA, U+2000-2001, U+2003-2008, U+200A, U+200C-200D, U+2011, U+2016, U+2021, U+202F-2030, U+203C, U+2042, U+204A, U+205F, U+2070-2071, U+2074-2079, U+207F-2089, U+2116, U+2126, U+212E, U+2144, U+2150-2156, U+2158-215E, U+2183-2184, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B6, U+24D0, U+25CA, U+25CC, U+A717-A71A, U+AB53, U+E03A-E03B, U+E03E-E040, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-extra-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+481-482, U+4AA-4AB, U+4D8-4D9, U+510-511, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-cyrillic-ext-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-greek-ext-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-183, U+186-18C, U+18E-194, U+196-1A1, U+1A4-1A5, U+1A9, U+1AC-1B9, U+1C0-1F5, U+1F8-21B, U+21D-220, U+222-223, U+226-233, U+237, U+23A-23E, U+241-251, U+253-254, U+256-259, U+25B-25C, U+25F-261, U+263-266, U+268-26C, U+26F, U+271-272, U+274-275, U+27D-27E, U+280, U+283, U+287-28C, U+28E, U+292, U+294-295, U+298, U+29D, U+2B0, U+2B7-2BA, U+2BC-2C0, U+2C7-2CC, U+2D7, U+2DD, U+2EC, U+2EE, U+2FB-2FC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1D05, U+1D10, U+1D1C, U+1D3A, U+1D43, U+1D49, U+1D4B, U+1D4D, U+1D52-1D53, U+1D58, U+1D5B, U+1D7B, U+1D7D, U+1D91, U+1DA4, U+1DB6, U+1DBB, U+1DBF, U+1E00-1E9B, U+1E9E-1E9F, U+1EF2-1EF9, U+2020, U+20A1, U+20A6-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2C60-2C66, U+2C6D-2C6F, U+2C72-2C73, U+A726-A727, U+A740-A741, U+A789-A78D, U+A792-A793, U+A7A8-A7AB, U+A7AD-A7AE, U+A7B2-A7B9, U+A7C7-A7C8, U+A7CB-A7CD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-latin-ext-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-vietnamese-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-latin-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+2CD, U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30D, U+30F-313, U+315, U+31B, U+320, U+324-328, U+32D-332, U+334-336, U+338, U+358, U+35F, U+361, U+391-39A, U+39C-39D, U+39F, U+3A1, U+3A3-3A5, U+3A7, U+3A9, U+3B1-3B3, U+3B8-3B9, U+3BB-3BC, U+3BF-3C1, U+3C6-3C7, U+3CA, U+3D1, U+401, U+405-408, U+410, U+412, U+415, U+41A, U+41C-41E, U+420-422, U+425, U+430, U+432, U+435, U+43A, U+43C-43E, U+440-443, U+445, U+451, U+455-458, U+E3F, U+1DC4-1DC8, U+1DCA, U+2000-2001, U+2003-2008, U+200A, U+200C-200D, U+2011, U+2016, U+2021, U+202F-2030, U+203C, U+2042, U+204A, U+205F, U+2070-2071, U+2074-2079, U+207F-2089, U+2116, U+2126, U+212E, U+2144, U+2150-2156, U+2158-215E, U+2183-2184, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B6, U+24D0, U+25CA, U+25CC, U+A717-A71A, U+AB53, U+E03A-E03B, U+E03E-E040, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "briem-hand-extra-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "100.css": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cyrillic-ext.css": [
+        0,
+        6,
+        12,
+        18,
+        24,
+        30,
+        36,
+        42,
+        48
+      ],
+      "cyrillic-ext-100.css": [
+        0
+      ],
+      "greek-ext.css": [
+        1,
+        7,
+        13,
+        19,
+        25,
+        31,
+        37,
+        43,
+        49
+      ],
+      "greek-ext-100.css": [
+        1
+      ],
+      "latin-ext.css": [
+        2,
+        8,
+        14,
+        20,
+        26,
+        32,
+        38,
+        44,
+        50
+      ],
+      "latin-ext-100.css": [
+        2
+      ],
+      "vietnamese.css": [
+        3,
+        9,
+        15,
+        21,
+        27,
+        33,
+        39,
+        45,
+        51
+      ],
+      "vietnamese-100.css": [
+        3
+      ],
+      "latin.css": [
+        4,
+        10,
+        16,
+        22,
+        28,
+        34,
+        40,
+        46,
+        52
+      ],
+      "latin-100.css": [
+        4
+      ],
+      "extra.css": [
+        5,
+        11,
+        17,
+        23,
+        29,
+        35,
+        41,
+        47,
+        53
+      ],
+      "extra-100.css": [
+        5
+      ],
+      "200.css": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cyrillic-ext-200.css": [
+        6
+      ],
+      "greek-ext-200.css": [
+        7
+      ],
+      "latin-ext-200.css": [
+        8
+      ],
+      "vietnamese-200.css": [
+        9
+      ],
+      "latin-200.css": [
+        10
+      ],
+      "extra-200.css": [
+        11
+      ],
+      "300.css": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "cyrillic-ext-300.css": [
+        12
+      ],
+      "greek-ext-300.css": [
+        13
+      ],
+      "latin-ext-300.css": [
+        14
+      ],
+      "vietnamese-300.css": [
+        15
+      ],
+      "latin-300.css": [
+        16
+      ],
+      "extra-300.css": [
+        17
+      ],
+      "400.css": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "cyrillic-ext-400.css": [
+        18
+      ],
+      "greek-ext-400.css": [
+        19
+      ],
+      "latin-ext-400.css": [
+        20
+      ],
+      "vietnamese-400.css": [
+        21
+      ],
+      "latin-400.css": [
+        22
+      ],
+      "extra-400.css": [
+        23
+      ],
+      "500.css": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "cyrillic-ext-500.css": [
+        24
+      ],
+      "greek-ext-500.css": [
+        25
+      ],
+      "latin-ext-500.css": [
+        26
+      ],
+      "vietnamese-500.css": [
+        27
+      ],
+      "latin-500.css": [
+        28
+      ],
+      "extra-500.css": [
+        29
+      ],
+      "600.css": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "cyrillic-ext-600.css": [
+        30
+      ],
+      "greek-ext-600.css": [
+        31
+      ],
+      "latin-ext-600.css": [
+        32
+      ],
+      "vietnamese-600.css": [
+        33
+      ],
+      "latin-600.css": [
+        34
+      ],
+      "extra-600.css": [
+        35
+      ],
+      "700.css": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "cyrillic-ext-700.css": [
+        36
+      ],
+      "greek-ext-700.css": [
+        37
+      ],
+      "latin-ext-700.css": [
+        38
+      ],
+      "vietnamese-700.css": [
+        39
+      ],
+      "latin-700.css": [
+        40
+      ],
+      "extra-700.css": [
+        41
+      ],
+      "800.css": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "cyrillic-ext-800.css": [
+        42
+      ],
+      "greek-ext-800.css": [
+        43
+      ],
+      "latin-ext-800.css": [
+        44
+      ],
+      "vietnamese-800.css": [
+        45
+      ],
+      "latin-800.css": [
+        46
+      ],
+      "extra-800.css": [
+        47
+      ],
+      "900.css": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "cyrillic-ext-900.css": [
+        48
+      ],
+      "greek-ext-900.css": [
+        49
+      ],
+      "latin-ext-900.css": [
+        50
+      ],
+      "vietnamese-900.css": [
+        51
+      ],
+      "latin-900.css": [
+        52
+      ],
+      "extra-900.css": [
+        53
+      ],
+      "index.css": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ]
+    }
+  },
+  "files": {
+    "files/briem-hand-cyrillic-ext-100-normal.woff2": {
+      "sha256": "9d6cdde4a52b3dbf48f2363af8bde5ad0e0953132bca6ad552cb9fc5f859e650",
+      "size": 1972
+    },
+    "files/briem-hand-cyrillic-ext-200-normal.woff2": {
+      "sha256": "7e031548f2ba7c66edd2081e0b790f712e203cc475a4d933b5db7f8729e0302f",
+      "size": 2000
+    },
+    "files/briem-hand-cyrillic-ext-300-normal.woff2": {
+      "sha256": "44d4c35bdc5ecc093482ca45803fdccca41bac397a4f225704381e562b6a726d",
+      "size": 2000
+    },
+    "files/briem-hand-cyrillic-ext-400-normal.woff2": {
+      "sha256": "e4ef0bd14b4d76251330b2ee779c832ec208a653c290c8f13de902db97b9c473",
+      "size": 2004
+    },
+    "files/briem-hand-cyrillic-ext-500-normal.woff2": {
+      "sha256": "15dfe2f9f4b25d7552987d53ead6b1e81f127e49eb79ac37930a557ec2f684d9",
+      "size": 2040
+    },
+    "files/briem-hand-cyrillic-ext-600-normal.woff2": {
+      "sha256": "e043bc56940d874545410af21d1d278bcd2ab3caf404acdaea73d66dd3b03643",
+      "size": 2024
+    },
+    "files/briem-hand-cyrillic-ext-700-normal.woff2": {
+      "sha256": "05b9afb089eee9f61cc8fe7df75fe92a3fe4aba506ebe9c1115ff1b987c324fd",
+      "size": 2044
+    },
+    "files/briem-hand-cyrillic-ext-800-normal.woff2": {
+      "sha256": "df1f7ac1933dc783aed2fd933d43c1c90086776074a050d98354a47755adf54b",
+      "size": 2040
+    },
+    "files/briem-hand-cyrillic-ext-900-normal.woff2": {
+      "sha256": "d7fc9c165cdb05a790cd64ac2fdb3c273b9afff4787e6778874000d1b35cf4a4",
+      "size": 1988
+    },
+    "files/briem-hand-extra-100-normal.woff2": {
+      "sha256": "c30adc0a43d98941a3a5e9c4326606a8493d5548fdca1bbbbae43cc395720842",
+      "size": 19812
+    },
+    "files/briem-hand-extra-200-normal.woff2": {
+      "sha256": "df52c0d8d5aca98356b5a454ed6b14ea79a948720b79542340c37e26d972dbf8",
+      "size": 21384
+    },
+    "files/briem-hand-extra-300-normal.woff2": {
+      "sha256": "ac42c15ad2e20bee56dd9e0c938155d3e27dbc3487a3961d821a508f6e55b28b",
+      "size": 21564
+    },
+    "files/briem-hand-extra-400-normal.woff2": {
+      "sha256": "985256f3ea78a37f6b58f518eb3eb9453949976ded82bc9ed4a2fcdf96995e75",
+      "size": 21732
+    },
+    "files/briem-hand-extra-500-normal.woff2": {
+      "sha256": "d111ca975b146de3f63b2a4e42401256ab83fa1e72d6ecb20f428c4fbfa500ec",
+      "size": 21684
+    },
+    "files/briem-hand-extra-600-normal.woff2": {
+      "sha256": "02d91ef5a9f7f4d4f0b9f57114fd7b80767df9eb4757dc915ccdbcaa83344dcb",
+      "size": 21716
+    },
+    "files/briem-hand-extra-700-normal.woff2": {
+      "sha256": "2e9967f0e1500afc7b1960ad17041e644a4a4cb34f9de7106620574474ecab1a",
+      "size": 21728
+    },
+    "files/briem-hand-extra-800-normal.woff2": {
+      "sha256": "26857826fe7ba40214a4133c5759b830d6d8839d9cd49540c84a3462556fa458",
+      "size": 21704
+    },
+    "files/briem-hand-extra-900-normal.woff2": {
+      "sha256": "7bde918265ab1ae577ac5b33ec6d6df81dad53b49a77dfa5de7025f2180c5d73",
+      "size": 20320
+    },
+    "files/briem-hand-greek-ext-100-normal.woff2": {
+      "sha256": "4546cff79546c61e8fefcc33ce09d3fc7b90375f545ff4a62f659e4a299484d3",
+      "size": 544
+    },
+    "files/briem-hand-greek-ext-200-normal.woff2": {
+      "sha256": "b1d577fc18420fca362fdc357036406b011dc3aa9ea4f8552c31a1b587f95256",
+      "size": 552
+    },
+    "files/briem-hand-greek-ext-300-normal.woff2": {
+      "sha256": "bf8707410a2018f20dc774821148f47ce441d99ff8661584a6adf799a06583e7",
+      "size": 560
+    },
+    "files/briem-hand-greek-ext-400-normal.woff2": {
+      "sha256": "90e0ecbca19cee2a5841020bcba7c2bfb486bb4b01e04152a7058962ce562ae6",
+      "size": 532
+    },
+    "files/briem-hand-greek-ext-500-normal.woff2": {
+      "sha256": "baf4a979b80c25040782344d0481eb75c5fdfd6d949b9ef6e9d54470a4c7ab62",
+      "size": 548
+    },
+    "files/briem-hand-greek-ext-600-normal.woff2": {
+      "sha256": "6d25d3a9f1174e221ff4c07106ab7a5bc912aadaecb9d9d252c66ab0f56fe063",
+      "size": 544
+    },
+    "files/briem-hand-greek-ext-700-normal.woff2": {
+      "sha256": "6fddb3e43898c13f366d87c196a3b54fcac06f3fc340c57720318de7e1ac1e89",
+      "size": 556
+    },
+    "files/briem-hand-greek-ext-800-normal.woff2": {
+      "sha256": "127b390da2c87b23d432f90b83bc7209ea5d14ae5e3029d3cb1beef4353338d1",
+      "size": 552
+    },
+    "files/briem-hand-greek-ext-900-normal.woff2": {
+      "sha256": "14c65b3aa613f06000c0b1b2aac0699d8c00d11e0e61a431eb07e7dad75568bd",
+      "size": 552
+    },
+    "files/briem-hand-latin-100-normal.woff2": {
+      "sha256": "e2e2d696fef35ffea16d944508308b61634020f3a107cac024ad7a9c9c39457f",
+      "size": 51036
+    },
+    "files/briem-hand-latin-200-normal.woff2": {
+      "sha256": "d87755345ca17a08f7f62839a25a400001d53df8118747f540567ea4874eb446",
+      "size": 53272
+    },
+    "files/briem-hand-latin-300-normal.woff2": {
+      "sha256": "d82cc222bfefda48bba2d9735255fe011c2f62982e7976ffa66ebfd803bcf5f7",
+      "size": 53756
+    },
+    "files/briem-hand-latin-400-normal.woff2": {
+      "sha256": "f860679ac8374e3c1dcaff1aad429a0c6cae9579d9113caf00121a9cc0f0d73e",
+      "size": 53916
+    },
+    "files/briem-hand-latin-500-normal.woff2": {
+      "sha256": "19567cad9a2bfe3676d4e0625da6f82a7fdb8786213f421946e01459c58d0264",
+      "size": 53680
+    },
+    "files/briem-hand-latin-600-normal.woff2": {
+      "sha256": "7165192b415cad4c3388ca8e2ec274b45bc794279ade13a76e85ee416ac9f287",
+      "size": 54000
+    },
+    "files/briem-hand-latin-700-normal.woff2": {
+      "sha256": "cc73e5c2fbe617e5d706f34e7d44bfcdf7dc38977f4f2309e7dc1b3e551d73aa",
+      "size": 53780
+    },
+    "files/briem-hand-latin-800-normal.woff2": {
+      "sha256": "bbea7b4f71545f60e951f49b814644cbb7212eec97c2ccab0b5a0dd98e7e57fa",
+      "size": 53664
+    },
+    "files/briem-hand-latin-900-normal.woff2": {
+      "sha256": "9094083ab6b0f8636ca349bb2cd485bf2881fec90293c36024f5e25015fc9246",
+      "size": 51304
+    },
+    "files/briem-hand-latin-ext-100-normal.woff2": {
+      "sha256": "9ce61acc959d703b0c3e2150f66a1c3de3279f11992f7e9a2d15791282cf57c9",
+      "size": 56836
+    },
+    "files/briem-hand-latin-ext-200-normal.woff2": {
+      "sha256": "7d6e635afb6b31518f34e9ed9e4951b85379a5b5c45259171dfcfd8a5297f072",
+      "size": 61060
+    },
+    "files/briem-hand-latin-ext-300-normal.woff2": {
+      "sha256": "ed653810c6a5797c912bd60887bb994547af1f63fc3423013cf2246a37a641d3",
+      "size": 61568
+    },
+    "files/briem-hand-latin-ext-400-normal.woff2": {
+      "sha256": "942b843acd3b60aa91dc85e43a86a5c207efef06dbe45fc39243209cec5c8253",
+      "size": 61996
+    },
+    "files/briem-hand-latin-ext-500-normal.woff2": {
+      "sha256": "4fbf7f943557c1f32671861a91e5d6f5286043ca9322399017ea7f92e9f06c08",
+      "size": 61888
+    },
+    "files/briem-hand-latin-ext-600-normal.woff2": {
+      "sha256": "46fbfead74905b3afd5b39b28b62a827a9a70f2aa0bf906b225a395c80fe428b",
+      "size": 62168
+    },
+    "files/briem-hand-latin-ext-700-normal.woff2": {
+      "sha256": "64d1db14f5de2527216d2d7484aa32a9fe6ec945f0a10bed8f14fcacff8521c4",
+      "size": 61996
+    },
+    "files/briem-hand-latin-ext-800-normal.woff2": {
+      "sha256": "52593a1055b6f195aa6f1f285d19142684b63d7772c96e5011edff754544d6e0",
+      "size": 61700
+    },
+    "files/briem-hand-latin-ext-900-normal.woff2": {
+      "sha256": "4def43557f2cffc52404c56fa1d31923718b26c08262d1f2a90044bf688489ed",
+      "size": 57052
+    },
+    "files/briem-hand-vietnamese-100-normal.woff2": {
+      "sha256": "266645b5b171cb132af4048d203081be67a4dad85c13a1c3d89a93a7eb67b2b7",
+      "size": 8244
+    },
+    "files/briem-hand-vietnamese-200-normal.woff2": {
+      "sha256": "88c75b810005a7805dcb865d7d210f783ce0c0ee557de9d6f4076d5bb40677eb",
+      "size": 9028
+    },
+    "files/briem-hand-vietnamese-300-normal.woff2": {
+      "sha256": "9ce3c03e3e1310abd88068580004cef4258c41d34ef9cdd441b739dbb2be2c04",
+      "size": 9084
+    },
+    "files/briem-hand-vietnamese-400-normal.woff2": {
+      "sha256": "40fbfcaf1249adb15c6697bb9c9b667b00178a487ea118c9bfd9097f51e569e2",
+      "size": 9096
+    },
+    "files/briem-hand-vietnamese-500-normal.woff2": {
+      "sha256": "cb537c8ba960f8b306f0fcafbea0bbd6732dab7528f5baf9dedf42992d74d468",
+      "size": 9160
+    },
+    "files/briem-hand-vietnamese-600-normal.woff2": {
+      "sha256": "8ba739a6e98ca01bc784af7a0148fb355d94626b769f0b210794e904053256ba",
+      "size": 9184
+    },
+    "files/briem-hand-vietnamese-700-normal.woff2": {
+      "sha256": "719ddca2127482fd9050fe7d38749000151932e7a81407040a3671d1a954a2f3",
+      "size": 9092
+    },
+    "files/briem-hand-vietnamese-800-normal.woff2": {
+      "sha256": "5f590634ef652bed68618ccf33ad1660cd34cdf30225abd72666a3e25e861ca5",
+      "size": 9172
+    },
+    "files/briem-hand-vietnamese-900-normal.woff2": {
+      "sha256": "0305f1709ec1209a86d6f26197a5547739bd7d1238bb5713af29c042e63e9b82",
+      "size": 8448
+    }
+  }
+}

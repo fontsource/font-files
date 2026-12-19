@@ -1,0 +1,92 @@
+{
+  "artifact": "04a31b08e94e0e27f8ca68d12f8fff82963b8f869e1ee6b47293951c678257f0",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "prociono",
+    "family": "Prociono",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Barry Schwartz (chemoelectric@chemoelectric.org)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Prociono",
+    "sourceModified": "2026-04-24",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A1-A3, U+A6-AB, U+AD-B1, U+B4, U+B6-B8, U+BA-BB, U+BF-CF, U+D1-D6, U+D8-DD, U+DF-EF, U+F1-F6, U+F8-FD, U+FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "prociono-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-103, U+106-10F, U+112-117, U+11A-121, U+124-125, U+128-12D, U+130, U+132-135, U+139-13A, U+13D-13E, U+143-144, U+147-148, U+14C-151, U+154-155, U+158-15D, U+160-161, U+164-165, U+168-171, U+174-17F, U+237, U+2C7, U+2D8-2D9, U+2DD, U+302, U+306-307, U+30A-30C, U+327, U+2010-2012, U+2015, U+2020-2021, U+2030, U+FB00-FB04, U+FB06",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "prociono-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/prociono-extra-400-normal.woff2": {
+      "sha256": "87adcafe36173a6be09702322a1b048f9b18d3e577343df94309970e52e356ba",
+      "size": 6312
+    },
+    "files/prociono-latin-400-normal.woff2": {
+      "sha256": "f63fe825788790bcb050d052de8b0ff329c80beb7c831277f8442890384a3cf3",
+      "size": 11444
+    }
+  }
+}

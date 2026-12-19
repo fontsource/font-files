@@ -1,0 +1,92 @@
+{
+  "artifact": "4206ce0dc535fc5f46815b44c502f2ec44ae790d869cb8c4265dd2631db440fc",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "salsa",
+    "family": "Salsa",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 by John Vargas Beltrn (john.vargasbeltran@gmail.com), with Reserved Font Name Salsa.",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Salsa",
+    "sourceModified": "2026-11-04",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-24, U+26-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2039-203A, U+2044, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "salsa-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+127-129, U+133-135, U+137-138, U+140-144, U+154, U+156-159, U+178, U+2D9, U+2070, U+2074, U+2080, U+2082, U+2084, U+FB00-FB04",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "salsa-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/salsa-extra-400-normal.woff2": {
+      "sha256": "8c5640eaff4c4b711c30f365781bbf7cd537bdcc0541b6edd18ee9a738e57ecb",
+      "size": 2840
+    },
+    "files/salsa-latin-400-normal.woff2": {
+      "sha256": "a9347e8d9b75cc750ca5919159f1d362886bb41634b38823fb4edadc33edc317",
+      "size": 13092
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "artifact": "d75d9f696a5562f42e93f1d81ccbad38fefde4595c0b2ea4cd00bc961e43d5b2",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "edu-tas-beginner",
+    "family": "Edu TAS Beginner",
+    "provider": "google",
+    "attribution": "Copyright 2022 The AU School Handwriting Fonts Project Authors (https://github.com/MezMerrit/AU-School-Handwriting-Fonts)",
+    "category": "handwriting",
+    "variable": true,
+    "weights": [
+      "400 700"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Edu TAS Beginner",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5-A6, U+A9, U+AE, U+B0-B1, U+B7, U+BF, U+D7, U+F7, U+2DC, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "edu-tas-beginner-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+221E, U+2248, U+2260, U+2264-2265",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "edu-tas-beginner-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/edu-tas-beginner-extra-wght-normal.woff2": {
+      "sha256": "67344a90c3a51d1f916d6307722ead144f5333034c4dffb9720c2bcce668af7a",
+      "size": 1688
+    },
+    "files/edu-tas-beginner-latin-wght-normal.woff2": {
+      "sha256": "aef2985ad4bae362db93bb1f4501dbb45dad3c866680da2374661050346e5e6e",
+      "size": 16748
+    }
+  }
+}

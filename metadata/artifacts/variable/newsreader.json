@@ -1,0 +1,847 @@
+{
+  "artifact": "b382381b87ef8ca224e8532c625368b203b6e8a69c833c8ee15ca50c96bf68c1",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "newsreader",
+    "family": "Newsreader",
+    "provider": "google",
+    "attribution": "Copyright 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader)",
+    "category": "serif",
+    "variable": true,
+    "weights": [
+      "200 800"
+    ],
+    "styles": [
+      "italic",
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Newsreader",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": "200 800",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+134-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1CC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 6,
+            "max": 72,
+            "default": 18
+          },
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newsreader-latin-ext-opsz-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "200 800",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 6,
+            "max": 72,
+            "default": 18
+          },
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newsreader-vietnamese-opsz-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "200 800",
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 6,
+            "max": 72,
+            "default": 18
+          },
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newsreader-latin-opsz-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "200 800",
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335, U+2010, U+2021, U+2030, U+2052, U+2070, U+2074, U+2116, U+2219, U+2248, U+2260, U+2264-2265, U+27E8-27E9, U+FB00-FB04",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 6,
+            "max": 72,
+            "default": 18
+          },
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newsreader-extra-opsz-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+134-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1CC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 6,
+            "max": 72,
+            "default": 18
+          },
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newsreader-latin-ext-opsz-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 6,
+            "max": 72,
+            "default": 18
+          },
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newsreader-vietnamese-opsz-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 6,
+            "max": 72,
+            "default": 18
+          },
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newsreader-latin-opsz-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335, U+2010, U+2021, U+2030, U+2052, U+2070, U+2074, U+2116, U+2219, U+2248, U+2260, U+2264-2265, U+27E8-27E9, U+FB00-FB04",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 6,
+            "max": 72,
+            "default": 18
+          },
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newsreader-extra-opsz-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "200 800",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+134-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1CC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 6,
+            "max": 72,
+            "default": 18
+          },
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newsreader-latin-ext-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "200 800",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 6,
+            "max": 72,
+            "default": 18
+          },
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newsreader-vietnamese-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "200 800",
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 6,
+            "max": 72,
+            "default": 18
+          },
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newsreader-latin-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "200 800",
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335, U+2010, U+2021, U+2030, U+2052, U+2070, U+2074, U+2116, U+2219, U+2248, U+2260, U+2264-2265, U+27E8-27E9, U+FB00-FB04",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 6,
+            "max": 72,
+            "default": 18
+          },
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newsreader-extra-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+134-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1CC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 6,
+            "max": 72,
+            "default": 18
+          },
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newsreader-latin-ext-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 6,
+            "max": 72,
+            "default": 18
+          },
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newsreader-vietnamese-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 6,
+            "max": 72,
+            "default": 18
+          },
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newsreader-latin-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335, U+2010, U+2021, U+2030, U+2052, U+2070, U+2074, U+2116, U+2219, U+2248, U+2260, U+2264-2265, U+27E8-27E9, U+FB00-FB04",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 6,
+            "max": 72,
+            "default": 18
+          },
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newsreader-extra-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "200 800",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+134-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1CC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newsreader-latin-ext-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "200 800",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newsreader-vietnamese-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "200 800",
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newsreader-latin-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "200 800",
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335, U+2010, U+2021, U+2030, U+2052, U+2070, U+2074, U+2116, U+2219, U+2248, U+2260, U+2264-2265, U+27E8-27E9, U+FB00-FB04",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newsreader-extra-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+134-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1CC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newsreader-latin-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newsreader-vietnamese-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newsreader-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335, U+2010, U+2021, U+2030, U+2052, U+2070, U+2074, U+2116, U+2219, U+2248, U+2260, U+2264-2265, U+27E8-27E9, U+FB00-FB04",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newsreader-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "opsz-italic.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "opsz.css": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "standard-italic.css": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "standard.css": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "wght-italic.css": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "wght.css": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "index.css": [
+        20,
+        21,
+        22,
+        23
+      ]
+    }
+  },
+  "files": {
+    "files/newsreader-extra-opsz-italic.woff2": {
+      "sha256": "cb82ff24cfc349a2300e9674dca982b4b863d6195078dc48dd023f251b2cbea9",
+      "size": 16820
+    },
+    "files/newsreader-extra-opsz-normal.woff2": {
+      "sha256": "5cc595fff5b5ad45bee4836bac570639e950ee3d43d23f5b0f183427a9cb755f",
+      "size": 14104
+    },
+    "files/newsreader-extra-standard-italic.woff2": {
+      "sha256": "cb82ff24cfc349a2300e9674dca982b4b863d6195078dc48dd023f251b2cbea9",
+      "size": 16820
+    },
+    "files/newsreader-extra-standard-normal.woff2": {
+      "sha256": "5cc595fff5b5ad45bee4836bac570639e950ee3d43d23f5b0f183427a9cb755f",
+      "size": 14104
+    },
+    "files/newsreader-extra-wght-italic.woff2": {
+      "sha256": "d50f055ba21b012845e07261c960d0493e5836cfe12476cf9c50551638c324d0",
+      "size": 6896
+    },
+    "files/newsreader-extra-wght-normal.woff2": {
+      "sha256": "5f8b9741f9d6653b3b229fbeebee264d8d27380d7e3d791c4473edc803e15d85",
+      "size": 5824
+    },
+    "files/newsreader-latin-ext-opsz-italic.woff2": {
+      "sha256": "834899e6638fd01484b764eb06f2f98bf9a81a1412b270542b0aca30f0b4d52f",
+      "size": 94456
+    },
+    "files/newsreader-latin-ext-opsz-normal.woff2": {
+      "sha256": "d999ca4a8c4bf2c4d712420c8e39fe9dfc835f1bacc8ca0909f4e981a269f73b",
+      "size": 85252
+    },
+    "files/newsreader-latin-ext-standard-italic.woff2": {
+      "sha256": "834899e6638fd01484b764eb06f2f98bf9a81a1412b270542b0aca30f0b4d52f",
+      "size": 94456
+    },
+    "files/newsreader-latin-ext-standard-normal.woff2": {
+      "sha256": "d999ca4a8c4bf2c4d712420c8e39fe9dfc835f1bacc8ca0909f4e981a269f73b",
+      "size": 85252
+    },
+    "files/newsreader-latin-ext-wght-italic.woff2": {
+      "sha256": "707ae179b4c72490b020bf492aeae2cc959e35318663e4f322123d483d3b8991",
+      "size": 35756
+    },
+    "files/newsreader-latin-ext-wght-normal.woff2": {
+      "sha256": "226194b4d935bd79b7f20ec95635be48dc9e3a70800b569c3ae0f441069d0e90",
+      "size": 32924
+    },
+    "files/newsreader-latin-opsz-italic.woff2": {
+      "sha256": "1948b0c6dadea88eb242c62d530d64585f48aaac8374b5079b87e26ed02283b7",
+      "size": 146592
+    },
+    "files/newsreader-latin-opsz-normal.woff2": {
+      "sha256": "232b59cb3e3138c209195a13af2d909246589663e803781ebd4a653624d719ef",
+      "size": 131220
+    },
+    "files/newsreader-latin-standard-italic.woff2": {
+      "sha256": "1948b0c6dadea88eb242c62d530d64585f48aaac8374b5079b87e26ed02283b7",
+      "size": 146592
+    },
+    "files/newsreader-latin-standard-normal.woff2": {
+      "sha256": "232b59cb3e3138c209195a13af2d909246589663e803781ebd4a653624d719ef",
+      "size": 131220
+    },
+    "files/newsreader-latin-wght-italic.woff2": {
+      "sha256": "f01fea48b9578f06f30f8890eb4ab89f579347f8593b3243533eb02c59830022",
+      "size": 60676
+    },
+    "files/newsreader-latin-wght-normal.woff2": {
+      "sha256": "23c4ed21ff98366432a6bfa48fd41693e6b4cc7ce01daafaaf87eb1e8bb5524b",
+      "size": 55000
+    },
+    "files/newsreader-vietnamese-opsz-italic.woff2": {
+      "sha256": "96294bb4f6c3038da202e5efc0802a0e60283afe5bf7f423e3cb48a539e7970a",
+      "size": 27292
+    },
+    "files/newsreader-vietnamese-opsz-normal.woff2": {
+      "sha256": "95428e406e8f56ff9484bbf1f301e6f00bcac42437d52e193cbffc617ce017e8",
+      "size": 26592
+    },
+    "files/newsreader-vietnamese-standard-italic.woff2": {
+      "sha256": "96294bb4f6c3038da202e5efc0802a0e60283afe5bf7f423e3cb48a539e7970a",
+      "size": 27292
+    },
+    "files/newsreader-vietnamese-standard-normal.woff2": {
+      "sha256": "95428e406e8f56ff9484bbf1f301e6f00bcac42437d52e193cbffc617ce017e8",
+      "size": 26592
+    },
+    "files/newsreader-vietnamese-wght-italic.woff2": {
+      "sha256": "4cfa96d54c7aa7b9796d810b6f26f46b8d873dec07c8143176a271b1e6211a99",
+      "size": 11440
+    },
+    "files/newsreader-vietnamese-wght-normal.woff2": {
+      "sha256": "4b39ace7aa4b153d7d5a1c4c3777e8e877c3f80bfd0e7bdd44a49387aa7ab37b",
+      "size": 11280
+    }
+  }
+}

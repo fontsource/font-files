@@ -1,0 +1,92 @@
+{
+  "artifact": "b3d06a54d28e8b893c7c567408f448e992f86239e18f68dbe3177b8c3003740f",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "mess",
+    "family": "Mess",
+    "provider": "fontsource",
+    "attribution": "Tezzo Suzuki",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Mess",
+    "sourceModified": "2026-12-06",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-21, U+23-7E, U+A1-AC, U+AE-B1, U+B4, U+B6-B8, U+BA-BB, U+BF-CF, U+D1-DD, U+DF-EF, U+F1-FD, U+FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2018-2019, U+201C-201D, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mess-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+178",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mess-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/mess-extra-400-normal.woff2": {
+      "sha256": "d90c6191dc765b7d33ff2040b9d807db33d6a4312def3d6cf45db52eede79433",
+      "size": 1156
+    },
+    "files/mess-latin-400-normal.woff2": {
+      "sha256": "039329be6a2cf309bbd450129f1bc763bffd8b28ce6bd631aad0a332f4735464",
+      "size": 57124
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "artifact": "6aad5118768b4a837b8b39859848de26cfed01fce9e35b8975aab4ea74df6efe",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "permanent-marker",
+    "family": "Permanent Marker",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010 by Font Diner, Inc. All rights reserved.",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Permanent Marker",
+    "sourceModified": "2026-10-23",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "permanent-marker-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+141-142, U+160-161, U+178, U+17D-17E, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+2030, U+2206, U+2248, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "permanent-marker-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/permanent-marker-extra-400-normal.woff2": {
+      "sha256": "85637c9ce45ae8eca175756cd313133009db5f4bc631e375c67105d83a52b8da",
+      "size": 4156
+    },
+    "files/permanent-marker-latin-400-normal.woff2": {
+      "sha256": "efadde12cf1f8adb4f91bb2c7c76b21209569d7735b0712589e9df7f1beb833f",
+      "size": 27196
+    }
+  }
+}

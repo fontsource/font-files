@@ -1,0 +1,92 @@
+{
+  "artifact": "667f4d3efc1a81ccd4325702d9686a7a36586e2e348eab2b6cc3cdeb4966ded8",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "matris-kod",
+    "family": "Matris Kod",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 The Matris Project Authors (https://github.com/serkankosemek-maker/matris)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Matris Kod",
+    "sourceModified": "2026-12-15",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "matris-kod-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-148, U+14A-151, U+154-17F, U+218-21B, U+237, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+302, U+306-307, U+30A-30C, U+326-328, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2010-2011, U+2020-2021, U+2030, U+20BA, U+2190, U+2192",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "matris-kod-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/matris-kod-extra-400-normal.woff2": {
+      "sha256": "e3493744e32814b07f3c52cf279ba97ca95602970c2d06c2d4ec26fb8fbcd34e",
+      "size": 34724
+    },
+    "files/matris-kod-latin-400-normal.woff2": {
+      "sha256": "6c9bbd8dd33a919805a8aea7fbe87d8a3d7bdc6b3e59f1e6c16482b8bfde40c5",
+      "size": 49728
+    }
+  }
+}

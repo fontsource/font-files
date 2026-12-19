@@ -1,0 +1,120 @@
+{
+  "artifact": "7b087df248805e592ca24892805baf0d0a762b509bf44576aed4fdcf965bde62",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "meie-script",
+    "family": "Meie Script",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, 2012 Johan Kallas (johankallas@gmail.com), Mihkel Virkus (mihkelvirkus@gmail.com), with Reserved Font Name 'Meie Script'",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Meie Script",
+    "sourceModified": "2026-10-15",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+10C-10D, U+178, U+2C7, U+2DD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "meie-script-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-2019, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "meie-script-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+2074, U+2082, U+2084",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "meie-script-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/meie-script-extra-400-normal.woff2": {
+      "sha256": "2e1bf33392c658da11d38b85868a18ab6962e9f60521f2215fa1b708111d3a57",
+      "size": 2192
+    },
+    "files/meie-script-latin-400-normal.woff2": {
+      "sha256": "fc6e310eea542dfdbed680ab23e01ecb7ff356fb4b6da0929b8138c7532789fa",
+      "size": 40100
+    },
+    "files/meie-script-latin-ext-400-normal.woff2": {
+      "sha256": "16e43461660255dab07301ce564e5ddd875e6d434c6655beab0da2d134027c06",
+      "size": 2832
+    }
+  }
+}

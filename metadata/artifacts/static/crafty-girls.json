@@ -1,0 +1,92 @@
+{
+  "artifact": "78a2f2be3950b75fe7a3e85b7426f15d4b525855fe6128c385b4b74f5159f352",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "crafty-girls",
+    "family": "Crafty Girls",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010 by Font Diner, Inc DBA Tart Workshop. All rights reserved.",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Crafty Girls",
+    "sourceModified": "2026-10-23",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "crafty-girls-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+141-142, U+160-161, U+178, U+17D-17E, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+2030, U+2202, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "crafty-girls-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/crafty-girls-extra-400-normal.woff2": {
+      "sha256": "e6ca4290a6e92d4e8ad45cf6de54982100e84d867b1b41416bea0a12018cd79d",
+      "size": 4808
+    },
+    "files/crafty-girls-latin-400-normal.woff2": {
+      "sha256": "34600673628fd9e3c7a693f4cd6ca8ef4480741ca6f9a78bcc7d31de491896f5",
+      "size": 36060
+    }
+  }
+}

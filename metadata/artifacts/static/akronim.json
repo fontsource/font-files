@@ -1,0 +1,120 @@
+{
+  "artifact": "5d8312439e98d0ce964530c410b7b73ce01098d974ab50612389b5cdaa80b1fb",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "akronim",
+    "family": "Akronim",
+    "provider": "google",
+    "attribution": "Copyright (c) 2012 Grzegorz Klimczewski, Fonty.PL (www.fonty.pl), with Reserved Font Name 'Akronim'",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Akronim",
+    "sourceModified": "2026-11-18",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-107, U+10C-111, U+118-11B, U+139-13A, U+13D-13E, U+141-144, U+147-148, U+150-151, U+154-155, U+158-15B, U+15E-165, U+16E-171, U+178-17E, U+2C7, U+2DD, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "akronim-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A1, U+A3-A5, U+A7-A9, U+AE, U+B4, U+B6-B8, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+20AC, U+2122",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "akronim-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2021, U+FB01",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "akronim-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/akronim-extra-400-normal.woff2": {
+      "sha256": "97bd2b9aafee840b0fa0507a1dc6db1ce34430fce391870401ddae5dad095caf",
+      "size": 2660
+    },
+    "files/akronim-latin-400-normal.woff2": {
+      "sha256": "618eb0b3d4d055d4b7f6170aee67294a27507fa4a4809e22cfbfb570c20a9c0b",
+      "size": 47164
+    },
+    "files/akronim-latin-ext-400-normal.woff2": {
+      "sha256": "4fb51350d648c7b6c428d123aafed23fd1bd9c8b5e03121dc983423885fd9979",
+      "size": 15964
+    }
+  }
+}

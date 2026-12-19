@@ -1,0 +1,100 @@
+{
+  "artifact": "87d69d34185967456506b6830613966854e0212f373fe0f594f3148fc787a452",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "shadows-into-light",
+    "family": "Shadows Into Light",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010, Kimberly Geswein (kimberlygeswein.com kimberlygeswein@gmail.com)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Shadows Into Light",
+    "sourceModified": "2026-03-25",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "shadows-into-light-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-10E, U+112-122, U+124-129, U+12B-130, U+134-137, U+139-13D, U+13F-149, U+14C-151, U+154-164, U+166, U+168-17E, U+192, U+1FC-1FF, U+218-219, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+1E80-1E85, U+1EF2-1EF3, U+2020-2021, U+F6C3, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "shadows-into-light-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ],
+      "latin-ext-400.css": [
+        0,
+        1
+      ],
+      "latin-ext.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/shadows-into-light-extra-400-normal.woff2": {
+      "sha256": "3972c36a1e34a69d5f5f9e97dd7b6f38eb7d10114607971228443cf7990b6b2f",
+      "size": 9116
+    },
+    "files/shadows-into-light-latin-400-normal.woff2": {
+      "sha256": "0e55479ce23cdaf62c1292c3e4b5131a730d861b0afd849a4327f8e2c3d7c0fc",
+      "size": 16024
+    }
+  }
+}

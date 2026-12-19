@@ -1,0 +1,129 @@
+{
+  "artifact": "899897a1366cc1bb3d5cedc20f42c7631316190714868e38064d2708e5179575",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "edu-vic-wa-nt-hand-pre",
+    "family": "Edu VIC WA NT Hand Pre",
+    "provider": "google",
+    "attribution": "Copyright 2023 The VIC WA NT School Hand Australia Project Authors (https://github.com/SorkinType/VICWANTSchoolHandAustralia)",
+    "category": "handwriting",
+    "variable": true,
+    "weights": [
+      "400 700"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Edu VIC WA NT Hand Pre",
+    "sourceModified": "2024-04-04",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-12B, U+12E-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-15B, U+15E-165, U+168-17E, U+1CD-1CE, U+1D1-1D2, U+1DE-1DF, U+1E6-1E7, U+218-21B, U+228-22B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E20-1E21, U+1E3E-1E3F, U+1E50-1E53, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+1EF8-1EF9, U+2020",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "edu-vic-wa-nt-hand-pre-latin-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AB, U+AE-B1, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "edu-vic-wa-nt-hand-pre-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+326-328, U+1EBC-1EBD, U+2000-2001, U+2003-2008, U+200A, U+200C-200D, U+2021, U+202F, U+205F, U+2116, U+212E, U+2190, U+2192, U+2196-2199, U+221E, U+2248, U+2260, U+2264-2265, U+25CA, U+25CC, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "edu-vic-wa-nt-hand-pre-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1,
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/edu-vic-wa-nt-hand-pre-extra-wght-normal.woff2": {
+      "sha256": "c89c6245114f07fd3720e60620cdb3ace86790df1aa50b179ba622c77f2d690b",
+      "size": 7516
+    },
+    "files/edu-vic-wa-nt-hand-pre-latin-ext-wght-normal.woff2": {
+      "sha256": "2e0210e18120478cd49fcc5e017d026e557508e27b90db0d92595eaed8c8ae45",
+      "size": 21040
+    },
+    "files/edu-vic-wa-nt-hand-pre-latin-wght-normal.woff2": {
+      "sha256": "d964f19247afdfb16db67806408c2ac19ece135ee8098959492b062c0f9697ab",
+      "size": 79744
+    }
+  }
+}

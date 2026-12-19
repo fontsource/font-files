@@ -1,0 +1,92 @@
+{
+  "artifact": "640a1fad8069e6562608d839b64f7391366c2bf7a9f9c6ca5d07b203ae1120bd",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "spira",
+    "family": "Spira",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2019 ANRT. All rights reserved.; Copyright 2019 Gotico-Antiqua project authors (thomas.huot-marchand@anrt-type.fr)",
+    "category": "serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Spira",
+    "sourceModified": "2026-12-15",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+26, U+2D-2E, U+3A, U+3F, U+41-5A, U+61-7A, U+2002, U+2009",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "spira-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+101, U+113, U+119, U+12B, U+14D, U+16B, U+17F, U+3B1, U+3B8, U+3C0, U+3C6, U+3C8-3C9, U+3CE, U+2003-2005, U+200A, U+A750, U+A753, U+A757, U+A775, U+E6E2",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "spira-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/spira-extra-400-normal.woff2": {
+      "sha256": "5b8a1c835d46e08b12fc480dc77e47ed229435fe720c9f737cd673202458e2fa",
+      "size": 3968
+    },
+    "files/spira-latin-400-normal.woff2": {
+      "sha256": "143558b7c1f52a4c027715f0a789bf448b42accd9a78f8919dd0ab4fd79760af",
+      "size": 8516
+    }
+  }
+}

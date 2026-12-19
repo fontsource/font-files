@@ -1,0 +1,120 @@
+{
+  "artifact": "51d2c1b121c3bab3635be4d6042ea581b9e3a20133a4c2dbf52fed61885ec8e1",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "seaweed-script",
+    "family": "Seaweed Script",
+    "provider": "google",
+    "attribution": "Copyright (c) 2012 by Font Diner, Inc DBA Neapolitan (diner@fontdiner.com) with Reseved Font Name \"Seaweed Script\"",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Seaweed Script",
+    "sourceModified": "2026-11-04",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+141-142, U+160-161, U+178, U+17D-17E, U+2C7, U+2DD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "seaweed-script-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "seaweed-script-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+2030, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "seaweed-script-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/seaweed-script-extra-400-normal.woff2": {
+      "sha256": "bae448587f613b21c0b8fdf60012bd8f92b5b8ce2530ec23c9a3e2bbc8c10989",
+      "size": 2696
+    },
+    "files/seaweed-script-latin-400-normal.woff2": {
+      "sha256": "1bf4ee5887851b5fcc040ea0ec2445f8ff05f5bed9d8427306647621bcb4da01",
+      "size": 43116
+    },
+    "files/seaweed-script-latin-ext-400-normal.woff2": {
+      "sha256": "c292900cd99e06d9daad19452dbecc83b1557b0ee5bbb1ad7567bffb52bb9c34",
+      "size": 3932
+    }
+  }
+}

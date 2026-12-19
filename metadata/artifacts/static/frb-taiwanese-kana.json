@@ -1,0 +1,98 @@
+{
+  "artifact": "4d87b2f4c049ef389b0894c7a39686efbd98e80a9fa67b195b56c85615ba10b8",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "frb-taiwanese-kana",
+    "family": "FRBTaiwaneseKana",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2020, Fredrick R. Brennan <copypaste@kittens.ph>; Copyright (c) 2020, Fredrick R. Brennan (<copypaste@kittens.ph>)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "japanese"
+    ],
+    "defaultSubset": "japanese"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "FRBTaiwaneseKana",
+    "sourceModified": "2026-12-16",
+    "faces": [
+      {
+        "subset": "japanese",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+3099-309C, U+30A1-30FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "frb-taiwanese-kana-japanese-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+305, U+323, U+25CC, U+31F0-31FF, U+1AFF0-1AFF3, U+1AFF5-1AFFB, U+1AFFD-1AFFE, U+1B166",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "frb-taiwanese-kana-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "japanese.css": [
+        0
+      ],
+      "japanese-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ],
+      "katakana.css": [
+        0
+      ],
+      "katakana-400.css": [
+        0
+      ]
+    }
+  },
+  "files": {
+    "files/frb-taiwanese-kana-extra-400-normal.woff2": {
+      "sha256": "2684e2adc7594a34e07f16cac0532a6d3e2e5535f685910c1ee2ba10b994150e",
+      "size": 4756
+    },
+    "files/frb-taiwanese-kana-japanese-400-normal.woff2": {
+      "sha256": "46b9dfc505f72b0663960fcc3f00da697a6b0e8b1b66de059737b9bb13b85cc3",
+      "size": 11284
+    }
+  }
+}

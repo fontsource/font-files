@@ -1,0 +1,53 @@
+@font-face {
+  font-family: 'DejaVu Mono';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url(./files/dejavu-mono-latin-700-italic.woff2) format(woff2);
+  unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD;
+}
+
+@font-face {
+  font-family: 'DejaVu Mono';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url(./files/dejavu-mono-cyrillic-700-italic.woff2) format(woff2);
+  unicode-range: U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116;
+}
+
+@font-face {
+  font-family: 'DejaVu Mono';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url(./files/dejavu-mono-greek-700-italic.woff2) format(woff2);
+  unicode-range: U+20, U+A0, U+374-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE, U+3D0-3E1, U+3F0-3FF;
+}
+
+@font-face {
+  font-family: 'DejaVu Mono';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url(./files/dejavu-mono-armenian-700-italic.woff2) format(woff2);
+  unicode-range: U+20, U+2D, U+A0, U+308, U+531-556, U+559-55F, U+561-587, U+589-58A, U+2010, U+25CC;
+}
+
+@font-face {
+  font-family: 'DejaVu Mono';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url(./files/dejavu-mono-georgian-700-italic.woff2) format(woff2);
+  unicode-range: U+20, U+A0, U+B7, U+589, U+10D0-10FC;
+}
+
+@font-face {
+  font-family: 'DejaVu Mono';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 700;
+  src: url(./files/dejavu-mono-extra-700-italic.woff2) format(woff2);
+  unicode-range: U+100-130, U+132-151, U+154-1C3, U+1CD-1E3, U+1E6-1EF, U+1F4-1F6, U+1F8-1F9, U+1FC-21F, U+221, U+224-241, U+243-245, U+24C-24D, U+250-2B9, U+2BD-2C1, U+2C7-2C9, U+2CC-2D3, U+2D6-2D9, U+2DB, U+2DD-2DE, U+2E0-2E9, U+2EE, U+2F3, U+302, U+305-307, U+30A-322, U+324-328, U+32A-33F, U+343, U+358, U+361, U+462-463, U+472-473, U+492-49B, U+4A2-4A5, U+4AA-4AF, U+4B2-4B3, U+4BA-4BB, U+4C0-4C4, U+4C7-4C8, U+4CB-4CC, U+4CF-4F9, U+510-511, U+51A-51D, U+E3F, U+E81-E82, U+E84, U+E87-E88, U+E8A, U+E8D, U+E94-E97, U+E99-E9F, U+EA1-EA3, U+EA5, U+EA7, U+EAA-EAB, U+EAD-EB9, U+EBB-EBC, U+EC8-ECD, U+1D02, U+1D08-1D09, U+1D14, U+1D16-1D17, U+1D1D-1D1F, U+1D2C-1D2E, U+1D30-1D3C, U+1D3E-1D5B, U+1D62-1D65, U+1D77-1D78, U+1D7B, U+1D85, U+1D9B-1DB7, U+1DB9-1DBF, U+1E00-1E13, U+1E18-1E2D, U+1E30-1E4D, U+1E54-1E63, U+1E68-1E79, U+1E7C-1E99, U+1E9B, U+1E9F-1EA1, U+1EAC-1EAD, U+1EB0-1EB1, U+1EB6-1EB9, U+1EBC-1EBD, U+1EC6-1EC7, U+1ECA-1ECD, U+1ED8-1EDD, U+1EE0-1EE5, U+1EE8-1EEB, U+1EEE-1EF5, U+1EF8-1EF9, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE, U+2000-2001, U+2003-2008, U+200A, U+2011-2012, U+2015-2017, U+201B, U+201F-2021, U+2023, U+202F-2031, U+2034-2037, U+203C-203F, U+2045-2049, U+204B, U+205F, U+2070-2071, U+2074-208E, U+2090-209C, U+20A0-20AB, U+20AD-20B5, U+20B8-20BA, U+20BD, U+2102, U+2105, U+210D-210F, U+2115, U+2117, U+2119-211A, U+211D, U+2124, U+2126, U+212A-212B, U+212E, U+2148, U+2150-2151, U+2153-215F, U+2189, U+2190, U+2192, U+2194-2211, U+2213, U+2217-2220, U+2223, U+2227-222D, U+2234-223D, U+2241-2269, U+226D-228B, U+228D-22A5, U+22B2-22B5, U+22B8, U+22C2-22C6, U+22CD-22D1, U+22DA-22E9, U+22EF, U+2300-2306, U+2308-2315, U+2318-2319, U+231C-2321, U+2325-2328, U+232B, U+2335-237A, U+237D, U+2380-2383, U+2388-238B, U+2395, U+239B-23AE, U+23CE-23CF, U+2423, U+2500-25CB, U+25CD-2600, U+2638-263C, U+263F-2647, U+2660-2667, U+2669-266F, U+27C2, U+27C5-27C6, U+27DC, U+27E0, U+27E6-27EB, U+27F5-27F7, U+2987-2988, U+2997-2998, U+29EB, U+29FA-29FB, U+2A00, U+2A2F, U+2A6A-2A6B, U+2B05-2B0D, U+2B12-2B1A, U+2C64, U+2C6D-2C70, U+2C75-2C77, U+2C79-2C7A, U+2C7C-2C7F, U+2E18, U+2E1F, U+2E22-2E25, U+2E2E, U+A708-A716, U+A71B-A71F, U+A722-A727, U+A789-A78E, U+A790-A791, U+A7AA, U+A7F8-A7F9, U+F6C5, U+FB01-FB02, U+FFF9-FFFC, U+1D55A;
+}

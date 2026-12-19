@@ -1,0 +1,98 @@
+{
+  "artifact": "dc97edb97c6086e3ca0c1780d20ffa95e6f3d6b4a9e7bd07e7eb8e3e8ed804f0",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "edu-vic-wa-nt-beginner",
+    "family": "Edu VIC WA NT Beginner",
+    "provider": "google",
+    "attribution": "Copyright 2022 The AU School Handwriting Fonts Project Authors (https://github.com/MezMerrit/AU-School-Handwriting-Fonts)",
+    "category": "handwriting",
+    "variable": true,
+    "weights": [
+      "400 700"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Edu VIC WA NT Beginner",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5-A6, U+A9, U+AE, U+B0-B1, U+B7, U+BF, U+D7, U+F7, U+2DC, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "edu-vic-wa-nt-beginner-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+221E, U+2248, U+2260, U+2264-2265",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "edu-vic-wa-nt-beginner-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/edu-vic-wa-nt-beginner-extra-wght-normal.woff2": {
+      "sha256": "981c82247f94c051b461d5378623750cb18650b4a5a699a0e8360973860ab6a2",
+      "size": 1732
+    },
+    "files/edu-vic-wa-nt-beginner-latin-wght-normal.woff2": {
+      "sha256": "2c0ab3992df8de76532f1fb0b07086325e4e48216766d4f037d0cf81fd190ee8",
+      "size": 17368
+    }
+  }
+}

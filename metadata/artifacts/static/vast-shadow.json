@@ -1,0 +1,92 @@
+{
+  "artifact": "2440b61ed096b0fb97c521becfe2b7d276ce40d3f7afa39d7c64261ce18ee0b2",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "vast-shadow",
+    "family": "Vast Shadow",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010 by Sorkin Type Co (eben@eyebytes.com) with Reserved Font Name Vast and Vast Shadow. This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Vast Shadow",
+    "sourceModified": "2026-11-18",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2039-203A, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "vast-shadow-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+127-129, U+132-135, U+137-138, U+140-144, U+154, U+156-159, U+237, U+3BC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "vast-shadow-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/vast-shadow-extra-400-normal.woff2": {
+      "sha256": "9158cb2f130bef6b05838983a1f10a5823173e6288632d0b36a09c1b89c6f74f",
+      "size": 3264
+    },
+    "files/vast-shadow-latin-400-normal.woff2": {
+      "sha256": "19c2d8a573cf1443ac83fef34e1dbdbafc1b0578daf2a56e25d0327a64f8dd9f",
+      "size": 22592
+    }
+  }
+}

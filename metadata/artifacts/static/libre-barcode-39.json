@@ -1,0 +1,92 @@
+{
+  "artifact": "43e46d04574ba3156b08cf6b1fd9ce210e747a802735498b295d3f5fcbd60919",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "libre-barcode-39",
+    "family": "Libre Barcode 39",
+    "provider": "google",
+    "attribution": "Copyright 2017-2020 The Libre Barcode Project Authors (https://github.com/graphicore/librebarcode)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Libre Barcode 39",
+    "sourceModified": "2026-03-27",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+24-25, U+2A-2B, U+2D-39, U+41-5A, U+61-7A, U+A0, U+C2, U+200B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "libre-barcode-39-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+200C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "libre-barcode-39-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/libre-barcode-39-extra-400-normal.woff2": {
+      "sha256": "fbb58df7bace7d573ad7c813529a6c950838d2e0f0eabeefb7b3e47c3f9c8290",
+      "size": 2308
+    },
+    "files/libre-barcode-39-latin-400-normal.woff2": {
+      "sha256": "23115fec008b4e54ffebd73ca39d74ffd0e63aa18edf10a4289dfd42a6ecc753",
+      "size": 2688
+    }
+  }
+}

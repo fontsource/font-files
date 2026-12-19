@@ -1,0 +1,176 @@
+{
+  "artifact": "34f6ab4ca08152608a4295f9d081496ceea662b9876154d5cf517f05e208a54c",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "prata",
+    "family": "Prata",
+    "provider": "google",
+    "attribution": "Copyright 2011 The Prata Project Authors (contact@cyreal.org)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "cyrillic-ext",
+      "extra",
+      "latin",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Prata",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "prata-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B6-4BB, U+4C0-4C2, U+4CB-4CC, U+4CF-4D9, U+4DC-4DF, U+4E2-4E9, U+4EE-4F9, U+51A-51D, U+524-525, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "prata-cyrillic-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "prata-vietnamese-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2039-203A, U+2044, U+20AC, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "prata-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2C7, U+302, U+306, U+30A-30C, U+31B, U+326-327, U+335, U+2074, U+20AE, U+20B8, U+20BD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "prata-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "cyrillic.css": [
+        0
+      ],
+      "cyrillic-400.css": [
+        0
+      ],
+      "cyrillic-ext.css": [
+        1
+      ],
+      "cyrillic-ext-400.css": [
+        1
+      ],
+      "vietnamese.css": [
+        2
+      ],
+      "vietnamese-400.css": [
+        2
+      ],
+      "latin.css": [
+        3
+      ],
+      "latin-400.css": [
+        3
+      ],
+      "extra.css": [
+        4
+      ],
+      "extra-400.css": [
+        4
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "files": {
+    "files/prata-cyrillic-400-normal.woff2": {
+      "sha256": "2ed433ff8afe3848c7e4fc790bdb440191b2891f06cd0000f64173a63deb7e9a",
+      "size": 12696
+    },
+    "files/prata-cyrillic-ext-400-normal.woff2": {
+      "sha256": "c5bfd7dfdc22f24fa2436ca652f37e38beaf75275519e52373e024da7fda0d93",
+      "size": 12472
+    },
+    "files/prata-extra-400-normal.woff2": {
+      "sha256": "74d0ec55e4b5d0c12c673943cca0da341f2cb2bd2b8af8316583c2133bfa10cc",
+      "size": 3668
+    },
+    "files/prata-latin-400-normal.woff2": {
+      "sha256": "4cf5b8a7d45ae5a38d8c881383eb1b2c04d890618b08595b65a29a7dc57b3754",
+      "size": 18768
+    },
+    "files/prata-vietnamese-400-normal.woff2": {
+      "sha256": "c3c19443f5686410063e4037392ea6bfdbd9f1b701fce55bf3c18adff4731d4d",
+      "size": 6876
+    }
+  }
+}

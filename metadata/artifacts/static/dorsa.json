@@ -1,0 +1,92 @@
+{
+  "artifact": "d2ae3b175c1690863e1524b99e7d572c21cfe1257f13e0df857c3f97c5a9bc19",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "dorsa",
+    "family": "Dorsa",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Santiago Orozco (hi@typemade.mx), with Reserved Font Name \"Dorsa\"",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Dorsa",
+    "sourceModified": "2026-07-09",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE, U+B0-FF, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "dorsa-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+178, U+3BC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "dorsa-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/dorsa-extra-400-normal.woff2": {
+      "sha256": "c6e628728ee0424da6572dd02c100ebc35485083250a0fbe9323a11350a6f900",
+      "size": 644
+    },
+    "files/dorsa-latin-400-normal.woff2": {
+      "sha256": "e5917ab056b1f22507e7e7ede3b8280d3227eab47758317818e27c8b43910191",
+      "size": 6796
+    }
+  }
+}

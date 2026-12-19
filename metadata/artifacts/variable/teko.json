@@ -1,0 +1,160 @@
+{
+  "artifact": "861a8e2154c257179b45fc7f4e150f750d87d2aa2fbf918e395d63cae107710c",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "teko",
+    "family": "Teko",
+    "provider": "google",
+    "attribution": "Copyright 2023 The Teko Project Authors (https://www.github.com/googlefonts/teko)",
+    "category": "display",
+    "variable": true,
+    "weights": [
+      "300 700"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "devanagari",
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Teko",
+    "sourceModified": "2026-03-12",
+    "faces": [
+      {
+        "subset": "devanagari",
+        "weight": "300 700",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2BC, U+901-903, U+905-90C, U+90F-911, U+913-928, U+92A-939, U+93C-944, U+946-949, U+94B-94D, U+950, U+958-95E, U+960-970, U+200B-200D, U+2044, U+20B9, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 700,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "teko-devanagari-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "300 700",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-107, U+10C-113, U+116-11B, U+11E-11F, U+122-123, U+12A-12B, U+12E-130, U+136-137, U+139-13C, U+13E, U+141-148, U+14C-14D, U+150-151, U+154-15B, U+15E-165, U+16A-16B, U+16E-173, U+178-17E, U+192, U+218-21B, U+2BC, U+2C7, U+2C9, U+2DD, U+2020, U+20B9-20BA, U+2113",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 700,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "teko-latin-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "300 700",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-BB, U+BF-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215, U+FEFF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 700,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "teko-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "300 700",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+2021, U+2030, U+2126, U+212E, U+220F, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 700,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "teko-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/teko-devanagari-wght-normal.woff2": {
+      "sha256": "a6483ee7b2f71bcd33e0458d188ba273ae98a523b5c2e8407b8048cd1eb1cd37",
+      "size": 60432
+    },
+    "files/teko-extra-wght-normal.woff2": {
+      "sha256": "9a00873cd25d1e4b2b46780d1ac070fcb4802990864aa392fc645cf0c1c8db5a",
+      "size": 3224
+    },
+    "files/teko-latin-ext-wght-normal.woff2": {
+      "sha256": "02d3d576cdeef25bcc7d0bfc39888dfe3721e24746657c21536e79fa1843c08d",
+      "size": 6616
+    },
+    "files/teko-latin-wght-normal.woff2": {
+      "sha256": "e9277c2406a764baf2a698ee203cf939ae8ad4249c8d47d226fc360723421afa",
+      "size": 14808
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "artifact": "11732a85a8aa84807bfa7e8f75f6b861bc23c409a1cecc0bcaca4dbd627d66e2",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "sevillana",
+    "family": "Sevillana",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Brownfox (gayaneh.b@gmail.com), with Reserved Font Names \"Sevillana\"",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Sevillana",
+    "sourceModified": "2026-11-18",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+160-161, U+178, U+17D-17E, U+2C7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "sevillana-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2039-203A, U+2044, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "sevillana-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+3BC, U+2074",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "sevillana-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/sevillana-extra-400-normal.woff2": {
+      "sha256": "563c6df772e55ae7cbeb82caf1969c1d910590b9bac34e3602aef0e6c3fe7247",
+      "size": 2900
+    },
+    "files/sevillana-latin-400-normal.woff2": {
+      "sha256": "152f945d6f3e76f66a63ce6b8791b76b56095323dda0609baddd22a380b065d6",
+      "size": 52304
+    },
+    "files/sevillana-latin-ext-400-normal.woff2": {
+      "sha256": "f85d5dc9009afb876cac102968a51294f8ec3f2bad1bf5996edeee5d1655b4c4",
+      "size": 6100
+    }
+  }
+}

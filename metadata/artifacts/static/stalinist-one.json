@@ -1,0 +1,148 @@
+{
+  "artifact": "7e2198079112f67517687a0b28f58a95ef872e6f8e1d00eaafca4df4e17973dd",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "stalinist-one",
+    "family": "Stalinist One",
+    "provider": "google",
+    "attribution": "Copyright (c) 2009-2011, Alexey Maslov, Jovanny Lemonad (lemonad@jovanny.ru), with Reserved Font Name 'Stalinist'",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Stalinist One",
+    "sourceModified": "2026-11-04",
+    "faces": [
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "stalinist-one-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+127-129, U+133-135, U+137-138, U+140-144, U+154, U+156-159, U+160-161, U+178, U+17D-17E, U+192, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "stalinist-one-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AE, U+B0-FF, U+131, U+152-153, U+2C6, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "stalinist-one-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+3BC, U+2021, U+2030, U+E000",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "stalinist-one-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "cyrillic.css": [
+        0
+      ],
+      "cyrillic-400.css": [
+        0
+      ],
+      "latin-ext.css": [
+        1
+      ],
+      "latin-ext-400.css": [
+        1
+      ],
+      "latin.css": [
+        2
+      ],
+      "latin-400.css": [
+        2
+      ],
+      "extra.css": [
+        3
+      ],
+      "extra-400.css": [
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/stalinist-one-cyrillic-400-normal.woff2": {
+      "sha256": "ac68ea542cf5b104a604912ee2b573f5172b26e812c295c22857b587c930fb4c",
+      "size": 6368
+    },
+    "files/stalinist-one-extra-400-normal.woff2": {
+      "sha256": "6e025cdff7000679fc00a4d2e406337b4143f9b8252c0bcede576dd727572310",
+      "size": 2124
+    },
+    "files/stalinist-one-latin-400-normal.woff2": {
+      "sha256": "8e97bc31bffd879d965b44a595c183300d3381dd05e9a3972087dc4b04ba5619",
+      "size": 11044
+    },
+    "files/stalinist-one-latin-ext-400-normal.woff2": {
+      "sha256": "ea30b03d58cde9f460e413bd63ec762e3ecd4040b81a075484baa55d0baba166",
+      "size": 3444
+    }
+  }
+}

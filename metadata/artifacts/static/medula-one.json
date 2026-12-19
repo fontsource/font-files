@@ -1,0 +1,120 @@
+{
+  "artifact": "519fbe70c4ff4834e199be94401c6b3dfa4544ea46bc6f3a0527051a1f9cfa6f",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "medula-one",
+    "family": "Medula One",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 by LatinoType Limitada (luciano@latinotype.com), with Reserved Font Names \"Medula\"",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Medula One",
+    "sourceModified": "2026-10-15",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+160-161, U+178, U+17D-17E, U+192, U+2C7, U+2DD, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "medula-one-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "medula-one-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D9, U+2021, U+2030, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "medula-one-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/medula-one-extra-400-normal.woff2": {
+      "sha256": "7d78e811ddef78f2c77c5749615cd4fecc5a1bfb9cf4c8ea2ef5617f7c228887",
+      "size": 928
+    },
+    "files/medula-one-latin-400-normal.woff2": {
+      "sha256": "3441353fd090e11731e72c1b3e0a30c0bb4b0fa2d49a0e04e38c940e2b186ab8",
+      "size": 10516
+    },
+    "files/medula-one-latin-ext-400-normal.woff2": {
+      "sha256": "d8f7f06d6fc7315203d8886ddffc0381ffca8a0c52f1f0217cbbbdb31fb71f24",
+      "size": 1256
+    }
+  }
+}

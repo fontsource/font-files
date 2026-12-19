@@ -1,0 +1,92 @@
+{
+  "artifact": "b5aa496bbc8762aaac70d9bcf0c269101a087aeeb34483242e2fd03dfb14d050",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "libre-barcode-128-text",
+    "family": "Libre Barcode 128 Text",
+    "provider": "google",
+    "attribution": "Copyright 2017-2020 The Libre Barcode Project Authors (https://github.com/graphicore/librebarcode)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Libre Barcode 128 Text",
+    "sourceModified": "2026-03-27",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0, U+C2-CE, U+200B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "libre-barcode-128-text-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+200C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "libre-barcode-128-text-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/libre-barcode-128-text-extra-400-normal.woff2": {
+      "sha256": "c979f85b71833fea8553c16af079ea0711d3de573702f6befc28b8a3ba555625",
+      "size": 2300
+    },
+    "files/libre-barcode-128-text-latin-400-normal.woff2": {
+      "sha256": "a8b20b7572638ad1aa0b2933d1ed74367ebc67142d85beac8183729d1ceda730",
+      "size": 10756
+    }
+  }
+}

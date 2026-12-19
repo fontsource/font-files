@@ -1,0 +1,120 @@
+{
+  "artifact": "d469ab3c323aff3d258884a7381dba99cf94758b42b794856e480edddb039e24",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "new-amsterdam",
+    "family": "New Amsterdam",
+    "provider": "google",
+    "attribution": "Copyright 2024 The New Amsterdam Project Authors (https://github.com/vladimirnikolic1/NewAmsterdam)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "New Amsterdam",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+192, U+1FC-1FF, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "new-amsterdam-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-A5, U+A7-AB, U+AE-B1, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "new-amsterdam-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+305-307, U+30A-30C, U+326-328, U+37E, U+2012, U+2030, U+203C, U+212E, U+221E, U+2248, U+2260, U+2264-2265",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "new-amsterdam-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/new-amsterdam-extra-400-normal.woff2": {
+      "sha256": "b23c9892ac9aa6ee6f054f62bddd7434adeb5824b52ccbf55bf5008c94872b50",
+      "size": 4288
+    },
+    "files/new-amsterdam-latin-400-normal.woff2": {
+      "sha256": "d5d20bcddf3f3017eae5c0c452aa153226422c90b5120ff43e584f772d5e913f",
+      "size": 13040
+    },
+    "files/new-amsterdam-latin-ext-400-normal.woff2": {
+      "sha256": "87565748314868c26f2949ccb09e5172c03a402180ec2b43a97a53a9a9ac7098",
+      "size": 8884
+    }
+  }
+}

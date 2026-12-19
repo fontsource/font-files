@@ -1,0 +1,574 @@
+{
+  "artifact": "75387a6d25589293f117dab15bcfdb99986dbe135ef583811eeb4de1f0113e05",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "david-libre",
+    "family": "David Libre",
+    "provider": "google",
+    "attribution": "Copyright 2016 The David Libre Project Authors (https://github.com/meirsadan/david-libre), with reserved font name \"Hadash\", \"Gentium\" and 'SIL'.",
+    "category": "serif",
+    "variable": false,
+    "weights": [
+      400,
+      500,
+      700
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "hebrew",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "David Libre",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "hebrew",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+307-308, U+5B0-5BC, U+5BE-5C7, U+5D0-5EA, U+5F0-5F4, U+200C-200F, U+20AA, U+25CC, U+FB1D, U+FB1F-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "david-libre-hebrew-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+14A-151, U+154-161, U+164-165, U+168-17E, U+181, U+186, U+189-18A, U+18E, U+190, U+197-19A, U+19D, U+19F-1A1, U+1A9-1AA, U+1AF-1B0, U+1B3-1B4, U+1B7, U+1CD-1E3, U+1E6-1E9, U+1EE-1EF, U+1F4-1F5, U+1F8-1FF, U+218-21B, U+21E-21F, U+226-233, U+237, U+23D, U+241-242, U+244-245, U+24A-24B, U+251, U+253-254, U+256-257, U+259, U+25B, U+263, U+268-269, U+26B, U+272, U+275, U+283, U+289-28A, U+28C, U+292, U+294, U+2A0, U+2BC, U+2C0, U+2C7, U+2C9-2CB, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E02-1E0F, U+1E14-1E17, U+1E1C-1E27, U+1E2E-1E3B, U+1E3E-1E49, U+1E4C-1E6F, U+1E78-1E99, U+1E9E, U+1EF2-1EF9, U+2020, U+20AA, U+2C60-2C62, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "david-libre-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "math",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0, U+A7, U+AC, U+B1, U+D7, U+F7, U+302-303, U+307-308, U+312, U+326-327, U+3A0, U+3A9, U+3C0, U+2212, U+2219, U+2264-2265, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "david-libre-math-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+23, U+2A, U+30-39, U+41-5A, U+61-7A, U+A0, U+2022, U+2219, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "david-libre-symbols-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "david-libre-vietnamese-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-A5, U+A7-AC, U+AE-B1, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "david-libre-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2CD, U+2D8-2D9, U+2DB, U+306, U+30A-30C, U+31B, U+328, U+331, U+33F, U+34F, U+35E-35F, U+201F, U+2021, U+202A-202E, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "david-libre-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+307-308, U+5B0-5BC, U+5BE-5C7, U+5D0-5EA, U+5F0-5F4, U+200C-200F, U+20AA, U+25CC, U+FB1D, U+FB1F-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "david-libre-hebrew-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+14A-151, U+154-161, U+164-165, U+168-17E, U+181, U+186, U+189-18A, U+18E, U+190, U+197-19A, U+19D, U+19F-1A1, U+1A9-1AA, U+1AF-1B0, U+1B3-1B4, U+1B7, U+1CD-1E3, U+1E6-1E9, U+1EE-1EF, U+1F4-1F5, U+1F8-1FF, U+218-21B, U+21E-21F, U+226-233, U+237, U+23D, U+241-242, U+244-245, U+24A-24B, U+251, U+253-254, U+256-257, U+259, U+25B, U+263, U+268-269, U+26B, U+272, U+275, U+283, U+289-28A, U+28C, U+292, U+294, U+2A0, U+2BC, U+2C0, U+2C7, U+2C9-2CB, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E02-1E0F, U+1E14-1E17, U+1E1C-1E27, U+1E2E-1E3B, U+1E3E-1E49, U+1E4C-1E6F, U+1E78-1E99, U+1E9E, U+1EF2-1EF9, U+2020, U+20AA, U+2C60-2C62, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "david-libre-latin-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "math",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0, U+A7, U+AC, U+B1, U+D7, U+F7, U+302-303, U+307-308, U+312, U+326-327, U+3A0, U+3A9, U+3C0, U+2212, U+2219, U+2264-2265, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "david-libre-math-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+23, U+2A, U+30-39, U+41-5A, U+61-7A, U+A0, U+2022, U+2219, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "david-libre-symbols-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "david-libre-vietnamese-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-A5, U+A7-AC, U+AE-B1, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "david-libre-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+2CD, U+2D8-2D9, U+2DB, U+306, U+30A-30C, U+31B, U+328, U+331, U+33F, U+34F, U+35E-35F, U+201F, U+2021, U+202A-202E, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "david-libre-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+307-308, U+5B0-5BC, U+5BE-5C7, U+5D0-5EA, U+5F0-5F4, U+200C-200F, U+20AA, U+25CC, U+FB1D, U+FB1F-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "david-libre-hebrew-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+14A-151, U+154-161, U+164-165, U+168-17E, U+181, U+186, U+189-18A, U+18E, U+190, U+197-19A, U+19D, U+19F-1A1, U+1A9-1AA, U+1AF-1B0, U+1B3-1B4, U+1B7, U+1CD-1E3, U+1E6-1E9, U+1EE-1EF, U+1F4-1F5, U+1F8-1FF, U+218-21B, U+21E-21F, U+226-233, U+237, U+23D, U+241-242, U+244-245, U+24A-24B, U+251, U+253-254, U+256-257, U+259, U+25B, U+263, U+268-269, U+26B, U+272, U+275, U+283, U+289-28A, U+28C, U+292, U+294, U+2A0, U+2BC, U+2C0, U+2C7, U+2C9-2CB, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E02-1E0F, U+1E14-1E17, U+1E1C-1E27, U+1E2E-1E3B, U+1E3E-1E49, U+1E4C-1E6F, U+1E78-1E99, U+1E9E, U+1EF2-1EF9, U+2020, U+20AA, U+2C60-2C62, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "david-libre-latin-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "math",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0, U+A7, U+AC, U+B1, U+D7, U+F7, U+302-303, U+307-308, U+312, U+326-327, U+3A0, U+3A9, U+3C0, U+2212, U+2219, U+2264-2265, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "david-libre-math-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+23, U+2A, U+30-39, U+41-5A, U+61-7A, U+A0, U+2022, U+2219, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "david-libre-symbols-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "david-libre-vietnamese-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-A5, U+A7-AC, U+AE-B1, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "david-libre-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+2CD, U+2D8-2D9, U+2DB, U+306, U+30A-30C, U+31B, U+328, U+331, U+33F, U+34F, U+35E-35F, U+201F, U+2021, U+202A-202E, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "david-libre-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "hebrew.css": [
+        0,
+        7,
+        14
+      ],
+      "hebrew-400.css": [
+        0
+      ],
+      "latin-ext.css": [
+        1,
+        8,
+        15
+      ],
+      "latin-ext-400.css": [
+        1
+      ],
+      "math.css": [
+        2,
+        9,
+        16
+      ],
+      "math-400.css": [
+        2
+      ],
+      "symbols.css": [
+        3,
+        10,
+        17
+      ],
+      "symbols-400.css": [
+        3
+      ],
+      "vietnamese.css": [
+        4,
+        11,
+        18
+      ],
+      "vietnamese-400.css": [
+        4
+      ],
+      "latin.css": [
+        5,
+        12,
+        19
+      ],
+      "latin-400.css": [
+        5
+      ],
+      "extra.css": [
+        6,
+        13,
+        20
+      ],
+      "extra-400.css": [
+        6
+      ],
+      "500.css": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "hebrew-500.css": [
+        7
+      ],
+      "latin-ext-500.css": [
+        8
+      ],
+      "math-500.css": [
+        9
+      ],
+      "symbols-500.css": [
+        10
+      ],
+      "vietnamese-500.css": [
+        11
+      ],
+      "latin-500.css": [
+        12
+      ],
+      "extra-500.css": [
+        13
+      ],
+      "700.css": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "hebrew-700.css": [
+        14
+      ],
+      "latin-ext-700.css": [
+        15
+      ],
+      "math-700.css": [
+        16
+      ],
+      "symbols-700.css": [
+        17
+      ],
+      "vietnamese-700.css": [
+        18
+      ],
+      "latin-700.css": [
+        19
+      ],
+      "extra-700.css": [
+        20
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  },
+  "files": {
+    "files/david-libre-extra-400-normal.woff2": {
+      "sha256": "fbe18501d81491c8f4e029b01a88628043c5c76ca7300081970f1666d4f8876c",
+      "size": 4444
+    },
+    "files/david-libre-extra-500-normal.woff2": {
+      "sha256": "a1ac0d5a2d682cd4f83bba957796b89de9a02da8f01cb7effe011fa58c37a387",
+      "size": 4464
+    },
+    "files/david-libre-extra-700-normal.woff2": {
+      "sha256": "efb85acdb34e9830263db11a077d7b8d8880be544f97a401eece346df828a731",
+      "size": 4624
+    },
+    "files/david-libre-hebrew-400-normal.woff2": {
+      "sha256": "747b1edf06d49f02cc3490826232af32edfbdb2f8cac0d6aa69a2a9a04e8eaa7",
+      "size": 11460
+    },
+    "files/david-libre-hebrew-500-normal.woff2": {
+      "sha256": "5504d486f9b1d6647f86601d0ea82edfd3768c7485e08b10bb5734a270a9da57",
+      "size": 11492
+    },
+    "files/david-libre-hebrew-700-normal.woff2": {
+      "sha256": "d3673306da570f37137db17812697d99e81b1b5b6e063cdc2d7624880f2d72a2",
+      "size": 12144
+    },
+    "files/david-libre-latin-400-normal.woff2": {
+      "sha256": "e0a913b9cd860cd3e21ea61680c252ef5ac9fca4591ebf4fce4e3e5a94aca40b",
+      "size": 24408
+    },
+    "files/david-libre-latin-500-normal.woff2": {
+      "sha256": "d6b5a05a5f1c0d181c9dc8db84f1211255fdf7227be53811d35d1482206da982",
+      "size": 24876
+    },
+    "files/david-libre-latin-700-normal.woff2": {
+      "sha256": "326a4c632adfe659dfaac52dc960dbdc2e8f38d61affa102e115a97ff9eec60f",
+      "size": 25620
+    },
+    "files/david-libre-latin-ext-400-normal.woff2": {
+      "sha256": "3e5605f71397518d16e674f8820d49dc670929b9433bad1244af3487511119c5",
+      "size": 22168
+    },
+    "files/david-libre-latin-ext-500-normal.woff2": {
+      "sha256": "72636a779db0842546351146c028502d3bc2635f49ac54518049fd1702a7527a",
+      "size": 23400
+    },
+    "files/david-libre-latin-ext-700-normal.woff2": {
+      "sha256": "2358f8edc5cfe485fda57267dc92ff748acab5b4f1231af8f616b0099b819d0e",
+      "size": 23636
+    },
+    "files/david-libre-math-400-normal.woff2": {
+      "sha256": "4e9a893b247d36f14404efbe5cd6aec28406550573134013eb86a9f74a00448b",
+      "size": 19236
+    },
+    "files/david-libre-math-500-normal.woff2": {
+      "sha256": "fa87fd5601a6119fa3fa3c88f9a9f06e7dcecf933ba07e2b62acf6c583d52f45",
+      "size": 19324
+    },
+    "files/david-libre-math-700-normal.woff2": {
+      "sha256": "a4f736fe95c52f92fb186f01e86816832bd050d36d6f36f789e04ba26eb370e5",
+      "size": 19900
+    },
+    "files/david-libre-symbols-400-normal.woff2": {
+      "sha256": "75d946ba1f6e06f290731b8e4fd0bc4d8d105e6951ea001fc6136cc65b491ebc",
+      "size": 12792
+    },
+    "files/david-libre-symbols-500-normal.woff2": {
+      "sha256": "d9e1f259784dfd506f90ec073885ad385d0c905a0ca17d74b14c5acba3ab6c6c",
+      "size": 12740
+    },
+    "files/david-libre-symbols-700-normal.woff2": {
+      "sha256": "78ab5a8c4ec67cd1c9cae7d0193e50d87f17f1cc76e356a3fdccc5f031954506",
+      "size": 13272
+    },
+    "files/david-libre-vietnamese-400-normal.woff2": {
+      "sha256": "e967e1a44efd0d1038f616700312662a93ee06ce4d13ba75ad6ed0db583fdcd4",
+      "size": 7284
+    },
+    "files/david-libre-vietnamese-500-normal.woff2": {
+      "sha256": "03a16a8d5cde8704ca06cbe867416068667628c66ba042beedd078c56c7721aa",
+      "size": 7492
+    },
+    "files/david-libre-vietnamese-700-normal.woff2": {
+      "sha256": "55eedd9c9f57859f1846f83cf0bf0252f99a3958e76a1fc4925bef7f056ccf50",
+      "size": 7588
+    }
+  }
+}

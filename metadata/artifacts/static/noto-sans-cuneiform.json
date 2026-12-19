@@ -1,0 +1,148 @@
+{
+  "artifact": "2bb3e9a654993f5e211fa50ae3655e4499b93be81a774bee27cbff98a817aa33",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "noto-sans-cuneiform",
+    "family": "Noto Sans Cuneiform",
+    "provider": "google",
+    "attribution": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/cuneiform)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cuneiform",
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Noto Sans Cuneiform",
+    "sourceModified": "2026-03-12",
+    "faces": [
+      {
+        "subset": "cuneiform",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+12000-12399, U+12400-1246E, U+12470-12474, U+12480-12543",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-cuneiform-cuneiform-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-15B, U+15E-161, U+164-165, U+16A-17E, U+1CD-1CE, U+218-21B, U+237, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-cuneiform-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-cuneiform-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+326-328",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-cuneiform-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "cuneiform.css": [
+        0
+      ],
+      "cuneiform-400.css": [
+        0
+      ],
+      "latin-ext.css": [
+        1
+      ],
+      "latin-ext-400.css": [
+        1
+      ],
+      "latin.css": [
+        2
+      ],
+      "latin-400.css": [
+        2
+      ],
+      "extra.css": [
+        3
+      ],
+      "extra-400.css": [
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/noto-sans-cuneiform-cuneiform-400-normal.woff2": {
+      "sha256": "d1b3000e10d9e1ec546381fb8619b07e62f84188500d0d22031616883eeba3e1",
+      "size": 465932
+    },
+    "files/noto-sans-cuneiform-extra-400-normal.woff2": {
+      "sha256": "b17f8602467a6f9052e0c509e4c959ed40d5f7d1c2caa471fbb7ce04b49d8e36",
+      "size": 3288
+    },
+    "files/noto-sans-cuneiform-latin-400-normal.woff2": {
+      "sha256": "d519916d0bc7ea98b1bd78b2504c8162fe9fabd1fe2dc610d18cd4a9a5d9f2ef",
+      "size": 14800
+    },
+    "files/noto-sans-cuneiform-latin-ext-400-normal.woff2": {
+      "sha256": "63e8a1465427cd92eb9207a40d24cfc7404a301b02cac52c91904e2056541f5a",
+      "size": 9356
+    }
+  }
+}

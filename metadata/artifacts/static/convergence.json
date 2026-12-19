@@ -1,0 +1,120 @@
+{
+  "artifact": "03c1a9c382df3b6ddb2e2100f577a6c4ae235a0de50ea0f17b8f8f4f58b03e34",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "convergence",
+    "family": "Convergence",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010 by Jos Nicols Silva Schwarzenberg.<info@nsilva.com> and John Vargas Beltran <http://www.johnvargasbeltran.com/>, with Reserved Font Names \"Convergence\".",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Convergence",
+    "sourceModified": "2026-11-18",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+127-129, U+132-135, U+137-138, U+13F-144, U+154, U+156-159, U+192, U+237, U+2C7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "convergence-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A1-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "convergence-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+307, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "convergence-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/convergence-extra-400-normal.woff2": {
+      "sha256": "02c9aedb856d6717839e1aab8ef93b69e9ad3502d9b353bd4cdf5876162f23f1",
+      "size": 788
+    },
+    "files/convergence-latin-400-normal.woff2": {
+      "sha256": "c9ee81956b7da309ad00a5582e3f149ee209348aa4f622daf6627190f478bf28",
+      "size": 9168
+    },
+    "files/convergence-latin-ext-400-normal.woff2": {
+      "sha256": "53cce6152de3d6c67c8d9061d14136faa1b3137390b22f3a593658216687bf2f",
+      "size": 1672
+    }
+  }
+}

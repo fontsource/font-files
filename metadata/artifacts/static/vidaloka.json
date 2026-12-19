@@ -1,0 +1,92 @@
+{
+  "artifact": "7d04ac1ea63eff32c03f965d2e1a339b2975becd68b9b190cfedab5c74b23063",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "vidaloka",
+    "family": "Vidaloka",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Cyreal (www.cyreal.org a@cyreal.org) with Reserved Font Name \"Vidaloka\".",
+    "category": "serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Vidaloka",
+    "sourceModified": "2026-04-24",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2039-203A, U+2044, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "vidaloka-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+192, U+2C7, U+3BC, U+2020-2021, U+2074, U+2219, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "vidaloka-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/vidaloka-extra-400-normal.woff2": {
+      "sha256": "ce9144cb42ede38c61303712218d67e05cb85f57456622259ad980d40f350720",
+      "size": 3224
+    },
+    "files/vidaloka-latin-400-normal.woff2": {
+      "sha256": "f24ef0614888c8664466b6ddda988cc725aaed38a8fb878695db7ee1861792c5",
+      "size": 29664
+    }
+  }
+}

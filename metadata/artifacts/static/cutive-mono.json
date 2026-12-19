@@ -1,0 +1,120 @@
+{
+  "artifact": "59751c9d7e9ef80a21842a46de31fca78d1fcdb1816348aa92cdd9ce7886037f",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "cutive-mono",
+    "family": "Cutive Mono",
+    "provider": "google",
+    "attribution": "Copyright 2012 The Cutive Project Authors (https://github.com/googlefonts/cutivemono)",
+    "category": "monospace",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Cutive Mono",
+    "sourceModified": "2026-11-18",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-161, U+164-17E, U+192, U+1C4-1CC, U+1F1-1F5, U+200-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E02-1E03, U+1E0A-1E0B, U+1E1E-1E1F, U+1E40-1E41, U+1E56-1E57, U+1E60-1E61, U+1E6A-1E6B, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cutive-mono-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cutive-mono-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+91-94, U+9A-9B, U+9D, U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311, U+326-328, U+3BC, U+2021, U+2030, U+2074, U+2206, U+220F, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cutive-mono-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/cutive-mono-extra-400-normal.woff2": {
+      "sha256": "9c37b8424d1883aef04c247b5cb92b0d28cec007b6582957e1cb194b180418a4",
+      "size": 6164
+    },
+    "files/cutive-mono-latin-400-normal.woff2": {
+      "sha256": "3ecb45f1581780dbbf157343e52acd48f64b60a57655aa32728b34d05fad1eae",
+      "size": 21180
+    },
+    "files/cutive-mono-latin-ext-400-normal.woff2": {
+      "sha256": "cc64f1d051061db69a53de9a0b182808c3aacb99acf34d52d340b81acbd3f784",
+      "size": 16092
+    }
+  }
+}

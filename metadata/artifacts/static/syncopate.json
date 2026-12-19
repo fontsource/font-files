@@ -1,0 +1,157 @@
+{
+  "artifact": "33acf7068b07cde6fbdf3f1c43bb4a211fb893b53a05e1e078b846be00b3b4be",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "syncopate",
+    "family": "Syncopate",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010 by Brian J. Bonislawsky DBA Astigmatic (AOETI). All rights reserved. Available under the Apache 2.0 licence. http://www.apache.org/licenses/LICENSE-2.0.html",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400,
+      700
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Syncopate",
+    "sourceModified": "2026-10-15",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "syncopate-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17E, U+192, U+1FC-1FF, U+237, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+326, U+3BC, U+1E80-1E85, U+1EF2-1EF3, U+2020-2021, U+2030, U+2202, U+2248, U+2260, U+2264-2265, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "syncopate-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "syncopate-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17E, U+192, U+1FC-1FF, U+237, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+326, U+3BC, U+1E80-1E85, U+1EF2-1EF3, U+2020-2021, U+2030, U+2202, U+2248, U+2260, U+2264-2265, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "syncopate-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0,
+        2
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1,
+        3
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "700.css": [
+        2,
+        3
+      ],
+      "latin-700.css": [
+        2
+      ],
+      "extra-700.css": [
+        3
+      ],
+      "index.css": [
+        0,
+        1
+      ],
+      "latin-ext-400.css": [
+        0,
+        1
+      ],
+      "latin-ext-700.css": [
+        2,
+        3
+      ],
+      "latin-ext.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/syncopate-extra-400-normal.woff2": {
+      "sha256": "cba9a3bb28ee9529d91ce7b1f04f89800f727109a801462eee52689e38638b8e",
+      "size": 19160
+    },
+    "files/syncopate-extra-700-normal.woff2": {
+      "sha256": "9f44acb479f11023fc888df7336162301b4d2f570e392cc3f7487d2610ba15fe",
+      "size": 10540
+    },
+    "files/syncopate-latin-400-normal.woff2": {
+      "sha256": "be17b443e4ccace45ab49f752d14f201e8ce5091d2c743e8f00a4e1e9e6f2e7b",
+      "size": 32112
+    },
+    "files/syncopate-latin-700-normal.woff2": {
+      "sha256": "a95a27e38f3100d4206887160d1c4e20412c13e84fefcee4b494aa9ae4096d05",
+      "size": 17112
+    }
+  }
+}
