@@ -55,13 +55,11 @@ jobs:
             /metadata/
             /fonts/*/*/package.json
             /fonts/*/*/*/package.json
-            /fonts/*/*/manifest.json
-            /fonts/*/*/*/manifest.json
             /scripts/v6-release.sh
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: fontsource/fontsource
-          ref: 3c6976c6c54e26f44efe5f4933eee3db954ba7f7
+          ref: 5294fe93a8d88f38124c93ba4eac90928ed3c69d
           path: .fontsource/tooling
           persist-credentials: false
       - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
