@@ -1,0 +1,1 @@
+Orlo Mono is a monospace font for code editors, terminals and technical tables. Its letters come from Geist Mono, condensed to a fixed cell. Texture healing gives wide letters such as m and w extra room next to narrow ones such as i and l, so code looks evenly spaced. It has box-drawing, Braille, Powerline and interface symbols, and optional coding ligatures such as -> and !=.
