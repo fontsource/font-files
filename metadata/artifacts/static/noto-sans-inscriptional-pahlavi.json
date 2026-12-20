@@ -1,0 +1,148 @@
+{
+  "artifact": "bf347a4b6340ef91ad4bfffbe918a8267f084a469bf2106fa95c66fc8d2b22c8",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "noto-sans-inscriptional-pahlavi",
+    "family": "Noto Sans Inscriptional Pahlavi",
+    "provider": "google",
+    "attribution": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/inscriptional-pahlavi)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "inscriptional-pahlavi",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Noto Sans Inscriptional Pahlavi",
+    "sourceModified": "2026-03-12",
+    "faces": [
+      {
+        "subset": "inscriptional-pahlavi",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+10B60-10B72, U+10B78-10B7F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-inscriptional-pahlavi-inscriptional-pahlavi-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+136-137, U+139-13E, U+141-148, U+150-151, U+154-155, U+158-15B, U+15E-161, U+164-165, U+16A-16B, U+16E-17E, U+218-21B, U+237, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-inscriptional-pahlavi-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-inscriptional-pahlavi-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-inscriptional-pahlavi-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "inscriptional-pahlavi.css": [
+        0
+      ],
+      "inscriptional-pahlavi-400.css": [
+        0
+      ],
+      "latin-ext.css": [
+        1
+      ],
+      "latin-ext-400.css": [
+        1
+      ],
+      "latin.css": [
+        2
+      ],
+      "latin-400.css": [
+        2
+      ],
+      "extra.css": [
+        3
+      ],
+      "extra-400.css": [
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/noto-sans-inscriptional-pahlavi-extra-400-normal.woff2": {
+      "sha256": "33d1a5505b7ae9f3c2c62f5fee167a3a1f33779d4988ae60abb3fa5a25ee529e",
+      "size": 3256
+    },
+    "files/noto-sans-inscriptional-pahlavi-inscriptional-pahlavi-400-normal.woff2": {
+      "sha256": "f92e10694892a34fa3a558678e43e0efa3c976f20c11ddab31b95fe4e8b01217",
+      "size": 5084
+    },
+    "files/noto-sans-inscriptional-pahlavi-latin-400-normal.woff2": {
+      "sha256": "b7fc3fadaaeb27e0cd5ff4f895a136903816e73cb6fdb719a1c684b169967d29",
+      "size": 15192
+    },
+    "files/noto-sans-inscriptional-pahlavi-latin-ext-400-normal.woff2": {
+      "sha256": "a1f99dfc72fec6dc7a3f41389a36533cf630cd6f34015806128814804cf402ef",
+      "size": 9112
+    }
+  }
+}

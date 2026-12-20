@@ -1,0 +1,610 @@
+{
+  "artifact": "36be695c1359bdebdf7101b3e16ef92d1f31789cbe827b2193df3a290bbc1fa3",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "nabla",
+    "family": "Nabla",
+    "provider": "google",
+    "attribution": "Copyright 2022 The Nabla Project Authors (https://github.com/justvanrossum/nabla)",
+    "category": "display",
+    "variable": true,
+    "weights": [
+      "400"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic-ext",
+      "extra",
+      "latin",
+      "latin-ext",
+      "math",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Nabla",
+    "sourceModified": "2026-03-27",
+    "faces": [
+      {
+        "subset": "cyrillic-ext",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "EDPT",
+        "axes": [
+          {
+            "tag": "EDPT",
+            "min": 0,
+            "max": 200,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nabla-cyrillic-ext-edpt-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-113, U+116-12B, U+12E-130, U+132-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-165, U+168-17E, U+18F, U+1CD-1CE, U+1E6-1E7, U+218-21B, U+237, U+259, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E20-1E21, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+1EF8-1EF9, U+2020, U+20AA, U+20B4, U+20B9-20BA, U+20BD, U+20BF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "EDPT",
+        "axes": [
+          {
+            "tag": "EDPT",
+            "min": 0,
+            "max": 200,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nabla-latin-ext-edpt-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "math",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+A7, U+B1, U+D7, U+F7, U+302-303, U+307-308, U+312, U+326-327, U+2207, U+2212, U+221E, U+2248, U+2260, U+2264-2265",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "EDPT",
+        "axes": [
+          {
+            "tag": "EDPT",
+            "min": 0,
+            "max": 200,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nabla-math-edpt-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+300-301, U+303-304, U+308, U+1EBC-1EBD, U+1EF2-1EF3, U+1EF8-1EF9",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "EDPT",
+        "axes": [
+          {
+            "tag": "EDPT",
+            "min": 0,
+            "max": 200,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nabla-vietnamese-edpt-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AB, U+AE-B1, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "EDPT",
+        "axes": [
+          {
+            "tag": "EDPT",
+            "min": 0,
+            "max": 200,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nabla-latin-edpt-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+306, U+30A-30C, U+328, U+2021, U+2030",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "EDPT",
+        "axes": [
+          {
+            "tag": "EDPT",
+            "min": 0,
+            "max": 200,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nabla-extra-edpt-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "EHLT",
+        "axes": [
+          {
+            "tag": "EHLT",
+            "min": 0,
+            "max": 24,
+            "default": 12
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nabla-cyrillic-ext-ehlt-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-113, U+116-12B, U+12E-130, U+132-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-165, U+168-17E, U+18F, U+1CD-1CE, U+1E6-1E7, U+218-21B, U+237, U+259, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E20-1E21, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+1EF8-1EF9, U+2020, U+20AA, U+20B4, U+20B9-20BA, U+20BD, U+20BF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "EHLT",
+        "axes": [
+          {
+            "tag": "EHLT",
+            "min": 0,
+            "max": 24,
+            "default": 12
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nabla-latin-ext-ehlt-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "math",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+A7, U+B1, U+D7, U+F7, U+302-303, U+307-308, U+312, U+326-327, U+2207, U+2212, U+221E, U+2248, U+2260, U+2264-2265",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "EHLT",
+        "axes": [
+          {
+            "tag": "EHLT",
+            "min": 0,
+            "max": 24,
+            "default": 12
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nabla-math-ehlt-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+300-301, U+303-304, U+308, U+1EBC-1EBD, U+1EF2-1EF3, U+1EF8-1EF9",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "EHLT",
+        "axes": [
+          {
+            "tag": "EHLT",
+            "min": 0,
+            "max": 24,
+            "default": 12
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nabla-vietnamese-ehlt-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AB, U+AE-B1, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "EHLT",
+        "axes": [
+          {
+            "tag": "EHLT",
+            "min": 0,
+            "max": 24,
+            "default": 12
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nabla-latin-ehlt-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+306, U+30A-30C, U+328, U+2021, U+2030",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "EHLT",
+        "axes": [
+          {
+            "tag": "EHLT",
+            "min": 0,
+            "max": 24,
+            "default": 12
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nabla-extra-ehlt-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "EDPT",
+            "min": 0,
+            "max": 200,
+            "default": 100
+          },
+          {
+            "tag": "EHLT",
+            "min": 0,
+            "max": 24,
+            "default": 12
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nabla-cyrillic-ext-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-113, U+116-12B, U+12E-130, U+132-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-165, U+168-17E, U+18F, U+1CD-1CE, U+1E6-1E7, U+218-21B, U+237, U+259, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E20-1E21, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+1EF8-1EF9, U+2020, U+20AA, U+20B4, U+20B9-20BA, U+20BD, U+20BF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "EDPT",
+            "min": 0,
+            "max": 200,
+            "default": 100
+          },
+          {
+            "tag": "EHLT",
+            "min": 0,
+            "max": 24,
+            "default": 12
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nabla-latin-ext-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "math",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+A7, U+B1, U+D7, U+F7, U+302-303, U+307-308, U+312, U+326-327, U+2207, U+2212, U+221E, U+2248, U+2260, U+2264-2265",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "EDPT",
+            "min": 0,
+            "max": 200,
+            "default": 100
+          },
+          {
+            "tag": "EHLT",
+            "min": 0,
+            "max": 24,
+            "default": 12
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nabla-math-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+300-301, U+303-304, U+308, U+1EBC-1EBD, U+1EF2-1EF3, U+1EF8-1EF9",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "EDPT",
+            "min": 0,
+            "max": 200,
+            "default": 100
+          },
+          {
+            "tag": "EHLT",
+            "min": 0,
+            "max": 24,
+            "default": 12
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nabla-vietnamese-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AB, U+AE-B1, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "EDPT",
+            "min": 0,
+            "max": 200,
+            "default": 100
+          },
+          {
+            "tag": "EHLT",
+            "min": 0,
+            "max": 24,
+            "default": 12
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nabla-latin-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+306, U+30A-30C, U+328, U+2021, U+2030",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "EDPT",
+            "min": 0,
+            "max": 200,
+            "default": 100
+          },
+          {
+            "tag": "EHLT",
+            "min": 0,
+            "max": 24,
+            "default": 12
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nabla-extra-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "edpt.css": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "ehlt.css": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "full.css": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "index.css": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    }
+  },
+  "files": {
+    "files/nabla-cyrillic-ext-edpt-normal.woff2": {
+      "sha256": "91d5c0a3f4d84fb27316c13cc53f5320d78d2b40b2e325086aa378ea48371012",
+      "size": 2376
+    },
+    "files/nabla-cyrillic-ext-ehlt-normal.woff2": {
+      "sha256": "8d2bd076560188675ef4614e37ed292d34bdf9bcc5425ea32b38a8b82706a514",
+      "size": 2264
+    },
+    "files/nabla-cyrillic-ext-full-normal.woff2": {
+      "sha256": "e2c7fb0f372d2b06aacd9c8b9b1b36846f67fbcd5b04e95c169a3fc1832783bb",
+      "size": 2536
+    },
+    "files/nabla-extra-edpt-normal.woff2": {
+      "sha256": "37e47fa42bc7806a9dcae98abe22502d584f1ab0f3a6496cadce7eff913f53c2",
+      "size": 4324
+    },
+    "files/nabla-extra-ehlt-normal.woff2": {
+      "sha256": "b6835d12594f07382de3419d9a06486ff318120b283c3be5db4bdd95e5929c79",
+      "size": 4232
+    },
+    "files/nabla-extra-full-normal.woff2": {
+      "sha256": "dc5d5ac4ba00bb06224cf4bf112a32124638ab31fd7c9ee8e549bbec1ca5756b",
+      "size": 4804
+    },
+    "files/nabla-latin-edpt-normal.woff2": {
+      "sha256": "0ec29b2d2aadf1bcd42b9d228decfcd3a26b740527bf9b6e87cd6e26c440bcc9",
+      "size": 44764
+    },
+    "files/nabla-latin-ehlt-normal.woff2": {
+      "sha256": "614f44814fff58ac55153b26d7466ce9afa22bdbb93e713825b7867ecb70a7f8",
+      "size": 46844
+    },
+    "files/nabla-latin-ext-edpt-normal.woff2": {
+      "sha256": "d519d68e92074d5aba89c4c2d8e3230d8fb3f2ffdda9bcd296ca8dcc2ef8d6b1",
+      "size": 37924
+    },
+    "files/nabla-latin-ext-ehlt-normal.woff2": {
+      "sha256": "35a8c532d9b0ce1d5bc8f5bef328c732dc9f9efccdb597d033a0068ed71c767a",
+      "size": 38984
+    },
+    "files/nabla-latin-ext-full-normal.woff2": {
+      "sha256": "3ddb9feae661517ee6602bad487b44e8172e6807477daafe19fd6b4214ec7c57",
+      "size": 44164
+    },
+    "files/nabla-latin-full-normal.woff2": {
+      "sha256": "73955d786372a532eea11489777a24700dfbb0457ae04bac318a0eb7147d773c",
+      "size": 52320
+    },
+    "files/nabla-math-edpt-normal.woff2": {
+      "sha256": "9fdc7dbda53ef9a3bb50335559ed2956a710e9c32d5dc1823b8beab6ad0ac497",
+      "size": 26976
+    },
+    "files/nabla-math-ehlt-normal.woff2": {
+      "sha256": "2cff3ff534acb6ac69f47e200b63d8ee51eb4c7578a25758a92043aae782fa50",
+      "size": 27828
+    },
+    "files/nabla-math-full-normal.woff2": {
+      "sha256": "2eb38ec73133f56d3844feb964fcbc8b9a1f2d68fe24ed6f38b1335c488cdfea",
+      "size": 30984
+    },
+    "files/nabla-vietnamese-edpt-normal.woff2": {
+      "sha256": "303b519cf1ac6530e7c6c49cce4ea7d248f802d4b2e0b3a3bbe68f59eedf22f8",
+      "size": 8192
+    },
+    "files/nabla-vietnamese-ehlt-normal.woff2": {
+      "sha256": "c8a4e9c2f52d41395540f94786d1811374de0d71c568d380687379b873af246e",
+      "size": 8336
+    },
+    "files/nabla-vietnamese-full-normal.woff2": {
+      "sha256": "e08f09e91baed59be36ed64a4fecf7291b966fad85a73b3a5fe4c142ec5215b9",
+      "size": 9292
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "artifact": "89e435bcebb38523411d9cee53b11f0626da14e75e84b94f2db461b859d233e6",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "galindo",
+    "family": "Galindo",
+    "provider": "google",
+    "attribution": "Copyright (c) 2012 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Name \"Galindo\"",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Galindo",
+    "sourceModified": "2026-11-20",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+1FC-1FF, U+237, U+2C7, U+2DD, U+1E80-1E85, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "galindo-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "galindo-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+312, U+315, U+326, U+2021, U+2030, U+2202, U+221E, U+2248, U+2260, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "galindo-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/galindo-extra-400-normal.woff2": {
+      "sha256": "1edf2763af7cba6600d723429574c1ff25fe982ce5c89193d0547a3ad725100b",
+      "size": 2320
+    },
+    "files/galindo-latin-400-normal.woff2": {
+      "sha256": "2ced941856b418f1aa8fa22a31ebb41d22b4fa47a427940d537433d7b860c417",
+      "size": 19780
+    },
+    "files/galindo-latin-ext-400-normal.woff2": {
+      "sha256": "f894fb21b908c5ecb7c8cd00a4646ca50c2eae5976a88a6c3363cc87856e91be",
+      "size": 9748
+    }
+  }
+}

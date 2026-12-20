@@ -1,0 +1,92 @@
+{
+  "artifact": "9a20f7f81d8d476a621dad582354121fd40be60d1e9d69ead9d3b9f87c6a0365",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "electrolize",
+    "family": "Electrolize",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Cyreal (www.cyreal.org a@cyreal.org) with Reserved Font Name \"Electrolize\" This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Electrolize",
+    "sourceModified": "2026-11-04",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2039-203A, U+2044, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "electrolize-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2C7, U+2074",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "electrolize-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/electrolize-extra-400-normal.woff2": {
+      "sha256": "4fc148f345cb58cd179681c18d4af839b61ff21afbab24b7ac4329680cf4556d",
+      "size": 2760
+    },
+    "files/electrolize-latin-400-normal.woff2": {
+      "sha256": "5963080bce5ea6440626f60800cdc440e00046894b15bd62f6122e5199ded03a",
+      "size": 15088
+    }
+  }
+}

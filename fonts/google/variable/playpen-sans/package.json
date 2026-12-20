@@ -1,0 +1,61 @@
+{
+  "name": "@fontsource-variable/playpen-sans",
+  "version": "6.0.0",
+  "description": "Self-host the Playpen Sans font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "google fonts",
+    "playpen-sans",
+    "Playpen Sans",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/playpen-sans",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/google/variable/playpen-sans"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "0b93a17c605f726613286684460b79b6eda8e7547f5da9b289b0a57bcc875467",
+  "publishHash": "affbfab823eba0163495094be3e3fe1c912536b5f0c6b10d868d1cb1e1fca709",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "artifact": "6304ce5d97c9797f1518f9ee9ca4dda00451513afa9f84f2ceae9fa1f961aec1",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "shojumaru",
+    "family": "Shojumaru",
+    "provider": "google",
+    "attribution": "Copyright (c) 2012 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Name \"Shojumaru\"",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Shojumaru",
+    "sourceModified": "2026-11-20",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+1FC-1FF, U+237, U+2C7, U+2DD, U+1E80-1E85, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "shojumaru-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "shojumaru-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+312, U+315, U+326, U+3C0, U+2021, U+2030, U+2202, U+220F, U+2248, U+2260, U+2264-2265, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "shojumaru-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/shojumaru-extra-400-normal.woff2": {
+      "sha256": "982d2e58d9db60c9b856790ca4a71cbd5343baa6274b31d66594625dde761bd9",
+      "size": 2972
+    },
+    "files/shojumaru-latin-400-normal.woff2": {
+      "sha256": "51e71f43c86060d15568fa9d1eb2bcbf3d4ca81945c1c2e5cb2cf7ebfb9a0751",
+      "size": 24332
+    },
+    "files/shojumaru-latin-ext-400-normal.woff2": {
+      "sha256": "bff1ec88751c39b24727beaad767fb1373261c68c64405c73f57519dc50794fb",
+      "size": 11080
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "artifact": "6da446f12d7be6da6911e83ab2d5c4e6e8a0999b31fd4544f89aab3c5799ce13",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "noto-sans-osmanya",
+    "family": "Noto Sans Osmanya",
+    "provider": "google",
+    "attribution": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/osmanya)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext",
+      "osmanya"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Noto Sans Osmanya",
+    "sourceModified": "2026-03-12",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-15B, U+15E-161, U+164-165, U+16A-17E, U+1CD-1CE, U+218-21B, U+237, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-osmanya-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "osmanya",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+10480-1049D, U+104A0-104A9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-osmanya-osmanya-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-osmanya-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+326-328",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-osmanya-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "osmanya.css": [
+        1
+      ],
+      "osmanya-400.css": [
+        1
+      ],
+      "latin.css": [
+        2
+      ],
+      "latin-400.css": [
+        2
+      ],
+      "extra.css": [
+        3
+      ],
+      "extra-400.css": [
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/noto-sans-osmanya-extra-400-normal.woff2": {
+      "sha256": "5c4dd683d70e0a914e51cc9ab46f05d21703e9dd91477fd7ac71a2b6dc58f2ca",
+      "size": 3308
+    },
+    "files/noto-sans-osmanya-latin-400-normal.woff2": {
+      "sha256": "0ceaf04b3ecb905305ad1d77aded52ac6db5613be4c0c28660b9dc7292116805",
+      "size": 14820
+    },
+    "files/noto-sans-osmanya-latin-ext-400-normal.woff2": {
+      "sha256": "d568de5b49ef3d6d30c5edb5ae178c94137d7a6b641c16790efb0ff1476e490e",
+      "size": 9392
+    },
+    "files/noto-sans-osmanya-osmanya-400-normal.woff2": {
+      "sha256": "7f911432c472c485ad56e5e3f1635d002c31e182f3d848956ad2cc4e63b736e1",
+      "size": 7664
+    }
+  }
+}

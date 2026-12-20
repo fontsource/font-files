@@ -1,0 +1,191 @@
+{
+  "artifact": "8a4b07262844a95fd34644a8bb2ddfc109463a1d48af37aeeeaef4ce69deb22a",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "noto-rashi-hebrew",
+    "family": "Noto Rashi Hebrew",
+    "provider": "google",
+    "attribution": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/hebrew)",
+    "category": "serif",
+    "variable": true,
+    "weights": [
+      "100 900"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "greek-ext",
+      "hebrew",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Noto Rashi Hebrew",
+    "sourceModified": "2026-03-12",
+    "faces": [
+      {
+        "subset": "greek-ext",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+20, U+A0",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-rashi-hebrew-greek-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+20, U+2D, U+A0, U+307-308, U+591-5C7, U+5D0-5EA, U+5EF-5F4, U+200C-200F, U+25CC, U+FB1D, U+FB1F, U+FB2F",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-rashi-hebrew-hebrew-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+136-137, U+139-13E, U+141-148, U+150-151, U+154-155, U+158-15B, U+15E-161, U+164-165, U+16A-16B, U+16E-17E, U+218-21B, U+237, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-rashi-hebrew-latin-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-rashi-hebrew-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306, U+30A-30C, U+326-328",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-rashi-hebrew-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    }
+  },
+  "files": {
+    "files/noto-rashi-hebrew-extra-wght-normal.woff2": {
+      "sha256": "b830e360e5a0b9045a34908fc17ba68c4c45740e9b78c7c08b1024866ccb25a8",
+      "size": 2244
+    },
+    "files/noto-rashi-hebrew-greek-ext-wght-normal.woff2": {
+      "sha256": "1ad19ee251d778cebb623175c54087fed5775562fef102e48eb8577af3c1c215",
+      "size": 816
+    },
+    "files/noto-rashi-hebrew-hebrew-wght-normal.woff2": {
+      "sha256": "d02e6b7b26ce79ac085d56fa41d4288aa471027622eca94b63b476c3f4d9832f",
+      "size": 17956
+    },
+    "files/noto-rashi-hebrew-latin-ext-wght-normal.woff2": {
+      "sha256": "1a7473eeb6fa7db194d536061e118f685386c2a599cbf0cd62edd55cdc69336e",
+      "size": 14452
+    },
+    "files/noto-rashi-hebrew-latin-wght-normal.woff2": {
+      "sha256": "04e65171f80627118d3dfcaee2ae93af4be3ba847b9f4a4dd1608b1427650155",
+      "size": 28388
+    }
+  }
+}

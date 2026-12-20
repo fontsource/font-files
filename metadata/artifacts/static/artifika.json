@@ -1,0 +1,92 @@
+{
+  "artifact": "426a40ff3e730395f7ba728b4e6b10e60e268173e3860c7d718f3bdd84b4964e",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "artifika",
+    "family": "Artifika",
+    "provider": "google",
+    "attribution": "Copyright 2010 The Artifika Project Authors (https://github.com/cyrealtype/Artifika)",
+    "category": "serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Artifika",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "artifika-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+302, U+306-307, U+30A-30C, U+327-328, U+2074, U+E0FF, U+EFFD, U+F000",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "artifika-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/artifika-extra-400-normal.woff2": {
+      "sha256": "bd2c64e798315bfe0abdf11e4c7006433da68c8df30c5a14b24d6a0c5a890437",
+      "size": 3476
+    },
+    "files/artifika-latin-400-normal.woff2": {
+      "sha256": "1c0d600229f479a53b76e2b515898000f0436ef9a2837479ad61fa59f2709893",
+      "size": 24444
+    }
+  }
+}

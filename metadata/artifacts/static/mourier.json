@@ -1,0 +1,120 @@
+{
+  "artifact": "11576b3bd360400820f9cdf0c928cc586b86a94bc7b13b2170fd2032440b09d3",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "mourier",
+    "family": "Mourier",
+    "provider": "fontsource",
+    "attribution": "Created by Eric Mourier in 1973. Digitalized in Nov. 2011 by Sebastien Hayez. Contributed by Alexander Kondratenko and Ariel Martín Pérez in 2020.",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Mourier",
+    "sourceModified": "2026-12-06",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-24, U+26-3B, U+3D, U+3F-5B, U+5D, U+5F-7E, U+A1-A9, U+AB, U+AE-B0, U+B4, U+B6-B8, U+BB, U+BF-D6, U+D8-F6, U+F8-FF, U+131, U+152-153, U+2C6, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mourier-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+401, U+410-44F, U+451",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mourier-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+132, U+136-137, U+139-148, U+14A-14D, U+150-151, U+154-15B, U+15E-167, U+16A-16B, U+16E-17E, U+218-21B, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020-2021, U+25CA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mourier-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "cyrillic.css": [
+        1
+      ],
+      "cyrillic-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/mourier-cyrillic-400-normal.woff2": {
+      "sha256": "685f0cad544c4f69977c58f42f77ac7affd134b39d10886f1f8607b7d0e1f0e3",
+      "size": 3200
+    },
+    "files/mourier-extra-400-normal.woff2": {
+      "sha256": "487889e29ab47e8fcced8ff58e0278de814ae7a07a916433582867b286a02a94",
+      "size": 4868
+    },
+    "files/mourier-latin-400-normal.woff2": {
+      "sha256": "cde79387156f615e5a2ea02cd8dda0547b197f23e61b9eeff351c4af51cda2e3",
+      "size": 6464
+    }
+  }
+}

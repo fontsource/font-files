@@ -1,0 +1,92 @@
+{
+  "artifact": "5d03df1bedfa67a799efd903c0d345bf12de7f71b451bf15afab5d3c9e15da52",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "actor",
+    "family": "Actor",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Thomas Junold <hallo@buerofueraufmerksamkeit.de>, with Reserved Font Name \"Actor\".",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Actor",
+    "sourceModified": "2026-11-04",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "actor-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+141-142, U+160-161, U+178, U+17D-17E, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+3BC, U+2020-2021, U+2030, U+2084, U+2219, U+221E, U+2248, U+2260, U+2264-2265, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "actor-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/actor-extra-400-normal.woff2": {
+      "sha256": "f528eb78e5a5a88f7f28816b6bcc35f1dcecf26ca17e9242bade86f622685359",
+      "size": 4804
+    },
+    "files/actor-latin-400-normal.woff2": {
+      "sha256": "c656be53b7dfb2a2927e0e58cd6166812a67a13c9fb820f5970ba56ca4adda68",
+      "size": 21548
+    }
+  }
+}

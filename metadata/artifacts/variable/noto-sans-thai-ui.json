@@ -1,0 +1,242 @@
+{
+  "artifact": "d208eaa9b68a6e6c575a73dc2d31395ed250c99f7272611d3bca6b1e69c1baf5",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "noto-sans-thai-ui",
+    "family": "Noto Sans Thai UI",
+    "provider": "google",
+    "attribution": "Copyright 2016 Google Inc. All Rights Reserved.",
+    "category": "sans-serif",
+    "variable": true,
+    "weights": [
+      "100 900"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "thai"
+    ],
+    "defaultSubset": "thai"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Noto Sans Thai UI",
+    "sourceModified": "2026-04-24",
+    "faces": [
+      {
+        "subset": "thai",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2BC, U+2D7, U+303, U+331, U+E01-E3A, U+E3F-E5B, U+200B-200D, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 62.5,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "62.5% 100%",
+        "sources": [
+          {
+            "filename": "noto-sans-thai-ui-thai-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+2D, U+2010",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 62.5,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "62.5% 100%",
+        "sources": [
+          {
+            "filename": "noto-sans-thai-ui-extra-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2BC, U+2D7, U+303, U+331, U+E01-E3A, U+E3F-E5B, U+200B-200D, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 62.5,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "62.5% 100%",
+        "sources": [
+          {
+            "filename": "noto-sans-thai-ui-thai-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+2D, U+2010",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 62.5,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "62.5% 100%",
+        "sources": [
+          {
+            "filename": "noto-sans-thai-ui-extra-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2BC, U+2D7, U+303, U+331, U+E01-E3A, U+E3F-E5B, U+200B-200D, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-thai-ui-thai-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+2D, U+2010",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-thai-ui-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "standard.css": [
+        0,
+        1
+      ],
+      "wdth.css": [
+        2,
+        3
+      ],
+      "wght.css": [
+        4,
+        5
+      ],
+      "index.css": [
+        4,
+        5
+      ]
+    }
+  },
+  "files": {
+    "files/noto-sans-thai-ui-extra-standard-normal.woff2": {
+      "sha256": "c2333e359289aadb126bc4e394134f5653af1a39b0530e29bf7ee7817a64dab6",
+      "size": 1204
+    },
+    "files/noto-sans-thai-ui-extra-wdth-normal.woff2": {
+      "sha256": "c2333e359289aadb126bc4e394134f5653af1a39b0530e29bf7ee7817a64dab6",
+      "size": 1204
+    },
+    "files/noto-sans-thai-ui-extra-wght-normal.woff2": {
+      "sha256": "09fb6a724fbd7436010cdedc3f7e8f8aaa50d19f1cbae194e7152967a2cc739a",
+      "size": 1300
+    },
+    "files/noto-sans-thai-ui-thai-standard-normal.woff2": {
+      "sha256": "0bf7378880be5423ea64e9c6846660d13a6ff49f643956ee6ef082096aa1c3ba",
+      "size": 47536
+    },
+    "files/noto-sans-thai-ui-thai-wdth-normal.woff2": {
+      "sha256": "0bf7378880be5423ea64e9c6846660d13a6ff49f643956ee6ef082096aa1c3ba",
+      "size": 47536
+    },
+    "files/noto-sans-thai-ui-thai-wght-normal.woff2": {
+      "sha256": "632f7848f523fb593a6deb50c6e907593860b15587a5669781a54f969c3d9ea8",
+      "size": 27024
+    }
+  }
+}

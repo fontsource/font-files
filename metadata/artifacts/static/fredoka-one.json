@@ -1,0 +1,92 @@
+{
+  "artifact": "851b472fdc91607130e1046fbcf3d94bd902b2cd8aedd0cd4f6aadb49332cbc6",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "fredoka-one",
+    "family": "Fredoka One",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 Milena B Brandao (milenabbrandao@gmail.com), with Reserved Font Name \"Fredoka\"",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Fredoka One",
+    "sourceModified": "2022-05-23",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A1-AC, U+AE, U+B0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "fredoka-one-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+141-142, U+160-161, U+178, U+17D-17E, U+192, U+2C7, U+2D9, U+2DB, U+2020-2021, U+2030, U+FB00-FB03",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "fredoka-one-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/fredoka-one-extra-400-normal.woff2": {
+      "sha256": "a2b7ebdb5bc99871b18df7ef137cd9da2e69761cdb9ef64f9ec753c7ec83c1a9",
+      "size": 2216
+    },
+    "files/fredoka-one-latin-400-normal.woff2": {
+      "sha256": "65817e6dcb18ad8d4d1c21a3bcc533491a3ba598233589779f39b58ef43c77ef",
+      "size": 15240
+    }
+  }
+}

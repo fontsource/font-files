@@ -1,0 +1,61 @@
+{
+  "name": "@fontsource-variable/yanone-kaffeesatz",
+  "version": "6.0.0",
+  "description": "Self-host the Yanone Kaffeesatz font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "google fonts",
+    "yanone-kaffeesatz",
+    "Yanone Kaffeesatz",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/yanone-kaffeesatz",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/google/variable/yanone-kaffeesatz"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "47b468c58ebd299b0bfae834f6a86bd87a8e2b2a17541a3c078edf4f83d19e5e",
+  "publishHash": "936a631140e4b5bdb021369ea67e86e31a4c05068676f819c05c7db528677deb",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

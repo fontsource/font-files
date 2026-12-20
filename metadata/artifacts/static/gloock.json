@@ -1,0 +1,148 @@
+{
+  "artifact": "0b94002ff04027dbb0850d28e0b0fec19d4f49277cfd2a7d8bc2602deb6e1ddb",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "gloock",
+    "family": "Gloock",
+    "provider": "google",
+    "attribution": "Copyright 2022 The Gloock Project Authors (https://github.com/duartp/gloock)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic-ext",
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Gloock",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "cyrillic-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gloock-cyrillic-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-15B, U+15E-161, U+164-165, U+16A-17E, U+1CD-1CE, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gloock-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gloock-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+326-328, U+3C0, U+E3F, U+2016, U+2021, U+2030, U+2074-2079, U+2081-2089, U+2116, U+2126, U+212E, U+2153-2154, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25A0-25A1, U+25AA-25AB, U+25B2-25B9, U+25BC-25C3, U+25C6-25C7, U+25CA-25CB, U+25CF, U+25E6, U+27E8-27E9, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gloock-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "cyrillic-ext.css": [
+        0
+      ],
+      "cyrillic-ext-400.css": [
+        0
+      ],
+      "latin-ext.css": [
+        1
+      ],
+      "latin-ext-400.css": [
+        1
+      ],
+      "latin.css": [
+        2
+      ],
+      "latin-400.css": [
+        2
+      ],
+      "extra.css": [
+        3
+      ],
+      "extra-400.css": [
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/gloock-cyrillic-ext-400-normal.woff2": {
+      "sha256": "be6e18ca9bf8ef3902830bed94ad5dc6228f9cb3059d8f2fecc08d73b7c31f89",
+      "size": 2648
+    },
+    "files/gloock-extra-400-normal.woff2": {
+      "sha256": "71604779a9bda43e144cd9b4467c14b49984d31d2b30ece5919e947abd6adefa",
+      "size": 10004
+    },
+    "files/gloock-latin-400-normal.woff2": {
+      "sha256": "7ce76a9e4379b41a41948ddbcdcfe6bbdd0510e0dbca6dbdd7d22208ff5d75f8",
+      "size": 25356
+    },
+    "files/gloock-latin-ext-400-normal.woff2": {
+      "sha256": "c3d2e1b017467647f0ba35a5f53e067c2f7ec0a654112d14417b4c2d5c5b87e8",
+      "size": 13624
+    }
+  }
+}

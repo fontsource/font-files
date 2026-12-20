@@ -1,0 +1,160 @@
+{
+  "artifact": "2d2147efb4fe062948ca842f2dfbdfff26df1fef8d52510ad5958c6e8efdc0d9",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "grenze-gotisch",
+    "family": "Grenze Gotisch",
+    "provider": "google",
+    "attribution": "Copyright 2020 The Grenze Gotisch Project Authors (https://github.com/Omnibus-Type/Grenze-Gotisch)",
+    "category": "display",
+    "variable": true,
+    "weights": [
+      "100 900"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Grenze Gotisch",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+19D, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+272, U+2B9-2BA, U+2BC, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E24-1E25, U+1E62, U+1E6C-1E6D, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "grenze-gotisch-latin-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "grenze-gotisch-vietnamese-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215, U+FEFF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "grenze-gotisch-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+9-A, U+10-14, U+1E-1F, U+7F, U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-313, U+31B, U+324, U+327-328, U+32E, U+331, U+335-338, U+394, U+3A9, U+3BC, U+3C0, U+2010-2011, U+2021, U+2030, U+2052, U+2070, U+2074-2079, U+207F-2089, U+2099, U+2116-2117, U+2126, U+212E, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+27E8-27E9, U+E132-E133, U+FB01-FB02, U+FB06",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "grenze-gotisch-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/grenze-gotisch-extra-wght-normal.woff2": {
+      "sha256": "75c5d8b406ca61f639189c5f2a5f730d9109ec028ba80dbbe738c6a62c756018",
+      "size": 13856
+    },
+    "files/grenze-gotisch-latin-ext-wght-normal.woff2": {
+      "sha256": "2d7f172c0b354a7d793d0876c9dba3e96f7e318720316de1baf70447cadceb88",
+      "size": 29672
+    },
+    "files/grenze-gotisch-latin-wght-normal.woff2": {
+      "sha256": "02fdcfc79aa60dc19c7d8d9124f144751399310d38d3943c58743396d392c99f",
+      "size": 41588
+    },
+    "files/grenze-gotisch-vietnamese-wght-normal.woff2": {
+      "sha256": "91d0572706e601bcf518c572e1aa976f3cd6e0be4a883a533ca635b4179bfa7e",
+      "size": 11612
+    }
+  }
+}

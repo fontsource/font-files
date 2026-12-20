@@ -1,0 +1,120 @@
+{
+  "artifact": "d60f28a68d72421ea12458e736162b3e3b67bd19fe55f3e5b3392636418647de",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "rouge-script",
+    "family": "Rouge Script",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 Typesenses (typesenses@live.com.ar), with Reserved Font Name \"Rouge Script\"",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Rouge Script",
+    "sourceModified": "2026-11-04",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+160-161, U+178, U+17D-17E, U+192, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "rouge-script-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A1-AE, U+B0-FF, U+152-153, U+2C6, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "rouge-script-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D9, U+3BC, U+2021, U+2030",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "rouge-script-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/rouge-script-extra-400-normal.woff2": {
+      "sha256": "daddc30b7b7a8f9cf5efca0cc5e5710de8d0c3e3659d934bd33593134db4b841",
+      "size": 1004
+    },
+    "files/rouge-script-latin-400-normal.woff2": {
+      "sha256": "9ffde5256177810debaa54f44947025d81e5aaf5235f9c0b81e2df94e8a3b89e",
+      "size": 16148
+    },
+    "files/rouge-script-latin-ext-400-normal.woff2": {
+      "sha256": "e8cf6141373905ff3ef5c70e8b2560d14d173a2b102978659eb1bd3fc69d344a",
+      "size": 1836
+    }
+  }
+}

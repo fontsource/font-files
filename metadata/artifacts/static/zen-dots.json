@@ -1,0 +1,120 @@
+{
+  "artifact": "1541ba3bf1d39c1eadc1836dce9a1a9a527486d8749b4f6a9f39c68118a448de",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "zen-dots",
+    "family": "Zen Dots",
+    "provider": "google",
+    "attribution": "Copyright 2021 The Dots Project Authors (https://github.com/googlefonts/zen-dots)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Zen Dots",
+    "sourceModified": "2026-03-12",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+174-178, U+237, U+300-301, U+303, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "zen-dots-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "zen-dots-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+302, U+307, U+30A, U+327, U+2074",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "zen-dots-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/zen-dots-extra-400-normal.woff2": {
+      "sha256": "7dac87285a29b1e23f07f3dd9b56f9b8f624a1ac9ec46b5e05e018276605dad3",
+      "size": 3012
+    },
+    "files/zen-dots-latin-400-normal.woff2": {
+      "sha256": "d24909964517c5ee46867def1f0bee3db99edd21535f35ab6d2d136a04c09b78",
+      "size": 13356
+    },
+    "files/zen-dots-latin-ext-400-normal.woff2": {
+      "sha256": "e0396b47ff89c76012563adcc334ad367f241903415bb8399f656a2d9238a8e1",
+      "size": 3716
+    }
+  }
+}

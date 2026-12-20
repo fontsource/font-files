@@ -1,0 +1,100 @@
+{
+  "artifact": "4fe9861d69db6dbc2af3df2a0953b7961ceb6db8ad8e7df6bece6ea334c50857",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "gloria-hallelujah",
+    "family": "Gloria Hallelujah",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010, Kimberly Geswein (kimberlygeswein.com kimberlygeswein@gmail.com)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Gloria Hallelujah",
+    "sourceModified": "2026-02-27",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gloria-hallelujah-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-12C, U+12E-130, U+134-137, U+139-149, U+14C-151, U+154-17E, U+192, U+1FC-1FF, U+218-219, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+1E80-1E85, U+1EF2-1EF3, U+2020-2021, U+2605, U+2665, U+F6C3, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gloria-hallelujah-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ],
+      "latin-ext-400.css": [
+        0,
+        1
+      ],
+      "latin-ext.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/gloria-hallelujah-extra-400-normal.woff2": {
+      "sha256": "21b41f79529e14a27cea955b9f161c135da29416eab0b258956cb70a340a587f",
+      "size": 11072
+    },
+    "files/gloria-hallelujah-latin-400-normal.woff2": {
+      "sha256": "129654dae3894ca12a1e1a5d620f2c8451de8d343e5b032003e8c09b112e9b6b",
+      "size": 18280
+    }
+  }
+}

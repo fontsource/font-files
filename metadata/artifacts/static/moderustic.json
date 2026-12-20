@@ -1,0 +1,939 @@
+{
+  "artifact": "0ff8bb5d3704f7ff33a7d7d63d53d9705583db374f6cf731eeba314182053958",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "moderustic",
+    "family": "Moderustic",
+    "provider": "google",
+    "attribution": "Copyright 2021 The Moderustic Project Authors (https://github.com/Tural/Moderustic)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      300,
+      400,
+      500,
+      600,
+      700,
+      800
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "cyrillic-ext",
+      "extra",
+      "greek",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Moderustic",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "cyrillic",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-cyrillic-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+492-493, U+496-49B, U+4A0-4A3, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4C0-4C2, U+4CF-4DF, U+4E2-4F5, U+4F8-4F9, U+500-501, U+510-511, U+51A-51D, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-cyrillic-ext-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-greek-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1C4-1DC, U+1E6-1E7, U+1F1-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E22-1E23, U+1E30-1E31, U+1E54-1E57, U+1E6A-1E6B, U+1E80-1E85, U+1E90-1E91, U+1E9E, U+1EF2-1EF3, U+1EF8-1EF9, U+2020, U+20A4, U+20B3-20B4, U+20BA, U+20BC-20BD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-latin-ext-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-A3, U+A5-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-latin-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+344, U+1EBC-1EBD, U+1FEE, U+1FFD, U+2021, U+2030, U+2070, U+2074-207E, U+2080-208E, U+2126, U+212E, U+2150-215F, U+2189, U+2202, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+FB00-FB01",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-extra-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+492-493, U+496-49B, U+4A0-4A3, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4C0-4C2, U+4CF-4DF, U+4E2-4F5, U+4F8-4F9, U+500-501, U+510-511, U+51A-51D, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-cyrillic-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-greek-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1C4-1DC, U+1E6-1E7, U+1F1-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E22-1E23, U+1E30-1E31, U+1E54-1E57, U+1E6A-1E6B, U+1E80-1E85, U+1E90-1E91, U+1E9E, U+1EF2-1EF3, U+1EF8-1EF9, U+2020, U+20A4, U+20B3-20B4, U+20BA, U+20BC-20BD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-A3, U+A5-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+344, U+1EBC-1EBD, U+1FEE, U+1FFD, U+2021, U+2030, U+2070, U+2074-207E, U+2080-208E, U+2126, U+212E, U+2150-215F, U+2189, U+2202, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+FB00-FB01",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-cyrillic-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+492-493, U+496-49B, U+4A0-4A3, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4C0-4C2, U+4CF-4DF, U+4E2-4F5, U+4F8-4F9, U+500-501, U+510-511, U+51A-51D, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-cyrillic-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-greek-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1C4-1DC, U+1E6-1E7, U+1F1-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E22-1E23, U+1E30-1E31, U+1E54-1E57, U+1E6A-1E6B, U+1E80-1E85, U+1E90-1E91, U+1E9E, U+1EF2-1EF3, U+1EF8-1EF9, U+2020, U+20A4, U+20B3-20B4, U+20BA, U+20BC-20BD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-latin-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-A3, U+A5-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+344, U+1EBC-1EBD, U+1FEE, U+1FFD, U+2021, U+2030, U+2070, U+2074-207E, U+2080-208E, U+2126, U+212E, U+2150-215F, U+2189, U+2202, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+FB00-FB01",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-cyrillic-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+492-493, U+496-49B, U+4A0-4A3, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4C0-4C2, U+4CF-4DF, U+4E2-4F5, U+4F8-4F9, U+500-501, U+510-511, U+51A-51D, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-cyrillic-ext-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-greek-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1C4-1DC, U+1E6-1E7, U+1F1-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E22-1E23, U+1E30-1E31, U+1E54-1E57, U+1E6A-1E6B, U+1E80-1E85, U+1E90-1E91, U+1E9E, U+1EF2-1EF3, U+1EF8-1EF9, U+2020, U+20A4, U+20B3-20B4, U+20BA, U+20BC-20BD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-latin-ext-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-A3, U+A5-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-latin-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+344, U+1EBC-1EBD, U+1FEE, U+1FFD, U+2021, U+2030, U+2070, U+2074-207E, U+2080-208E, U+2126, U+212E, U+2150-215F, U+2189, U+2202, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+FB00-FB01",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-extra-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-cyrillic-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+492-493, U+496-49B, U+4A0-4A3, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4C0-4C2, U+4CF-4DF, U+4E2-4F5, U+4F8-4F9, U+500-501, U+510-511, U+51A-51D, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-cyrillic-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-greek-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1C4-1DC, U+1E6-1E7, U+1F1-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E22-1E23, U+1E30-1E31, U+1E54-1E57, U+1E6A-1E6B, U+1E80-1E85, U+1E90-1E91, U+1E9E, U+1EF2-1EF3, U+1EF8-1EF9, U+2020, U+20A4, U+20B3-20B4, U+20BA, U+20BC-20BD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-latin-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-A3, U+A5-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+344, U+1EBC-1EBD, U+1FEE, U+1FFD, U+2021, U+2030, U+2070, U+2074-207E, U+2080-208E, U+2126, U+212E, U+2150-215F, U+2189, U+2202, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+FB00-FB01",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-cyrillic-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+492-493, U+496-49B, U+4A0-4A3, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4C0-4C2, U+4CF-4DF, U+4E2-4F5, U+4F8-4F9, U+500-501, U+510-511, U+51A-51D, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-cyrillic-ext-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-greek-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1C4-1DC, U+1E6-1E7, U+1F1-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E22-1E23, U+1E30-1E31, U+1E54-1E57, U+1E6A-1E6B, U+1E80-1E85, U+1E90-1E91, U+1E9E, U+1EF2-1EF3, U+1EF8-1EF9, U+2020, U+20A4, U+20B3-20B4, U+20BA, U+20BC-20BD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-latin-ext-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-A3, U+A5-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-latin-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+344, U+1EBC-1EBD, U+1FEE, U+1FFD, U+2021, U+2030, U+2070, U+2074-207E, U+2080-208E, U+2126, U+212E, U+2150-215F, U+2189, U+2202, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+FB00-FB01",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moderustic-extra-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "300.css": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cyrillic.css": [
+        0,
+        6,
+        12,
+        18,
+        24,
+        30
+      ],
+      "cyrillic-300.css": [
+        0
+      ],
+      "cyrillic-ext.css": [
+        1,
+        7,
+        13,
+        19,
+        25,
+        31
+      ],
+      "cyrillic-ext-300.css": [
+        1
+      ],
+      "greek.css": [
+        2,
+        8,
+        14,
+        20,
+        26,
+        32
+      ],
+      "greek-300.css": [
+        2
+      ],
+      "latin-ext.css": [
+        3,
+        9,
+        15,
+        21,
+        27,
+        33
+      ],
+      "latin-ext-300.css": [
+        3
+      ],
+      "latin.css": [
+        4,
+        10,
+        16,
+        22,
+        28,
+        34
+      ],
+      "latin-300.css": [
+        4
+      ],
+      "extra.css": [
+        5,
+        11,
+        17,
+        23,
+        29,
+        35
+      ],
+      "extra-300.css": [
+        5
+      ],
+      "400.css": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cyrillic-400.css": [
+        6
+      ],
+      "cyrillic-ext-400.css": [
+        7
+      ],
+      "greek-400.css": [
+        8
+      ],
+      "latin-ext-400.css": [
+        9
+      ],
+      "latin-400.css": [
+        10
+      ],
+      "extra-400.css": [
+        11
+      ],
+      "500.css": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "cyrillic-500.css": [
+        12
+      ],
+      "cyrillic-ext-500.css": [
+        13
+      ],
+      "greek-500.css": [
+        14
+      ],
+      "latin-ext-500.css": [
+        15
+      ],
+      "latin-500.css": [
+        16
+      ],
+      "extra-500.css": [
+        17
+      ],
+      "600.css": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "cyrillic-600.css": [
+        18
+      ],
+      "cyrillic-ext-600.css": [
+        19
+      ],
+      "greek-600.css": [
+        20
+      ],
+      "latin-ext-600.css": [
+        21
+      ],
+      "latin-600.css": [
+        22
+      ],
+      "extra-600.css": [
+        23
+      ],
+      "700.css": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "cyrillic-700.css": [
+        24
+      ],
+      "cyrillic-ext-700.css": [
+        25
+      ],
+      "greek-700.css": [
+        26
+      ],
+      "latin-ext-700.css": [
+        27
+      ],
+      "latin-700.css": [
+        28
+      ],
+      "extra-700.css": [
+        29
+      ],
+      "800.css": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "cyrillic-800.css": [
+        30
+      ],
+      "cyrillic-ext-800.css": [
+        31
+      ],
+      "greek-800.css": [
+        32
+      ],
+      "latin-ext-800.css": [
+        33
+      ],
+      "latin-800.css": [
+        34
+      ],
+      "extra-800.css": [
+        35
+      ],
+      "index.css": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    }
+  },
+  "files": {
+    "files/moderustic-cyrillic-300-normal.woff2": {
+      "sha256": "3312db0cf825b8b6626026627f54418da3f1faa3b5d6358da44798d18113026f",
+      "size": 7432
+    },
+    "files/moderustic-cyrillic-400-normal.woff2": {
+      "sha256": "4dba6642227c00619d38f2779f8c75fab116aeae4a93c5a2b6fb0e291d24739f",
+      "size": 7444
+    },
+    "files/moderustic-cyrillic-500-normal.woff2": {
+      "sha256": "5e50aeedabe25b198e0c217824d84b200edd7c809556cbe27e682098a7eae911",
+      "size": 7576
+    },
+    "files/moderustic-cyrillic-600-normal.woff2": {
+      "sha256": "7b05a7af4f7d9de20b16e03f2878b1e2ef63b50987c9e848dc80e1312001c628",
+      "size": 7580
+    },
+    "files/moderustic-cyrillic-700-normal.woff2": {
+      "sha256": "3fc61bdef2d9b43d9c2f0bda194a78fa3e7a5f6bcb0c50f691a5657458491326",
+      "size": 7592
+    },
+    "files/moderustic-cyrillic-800-normal.woff2": {
+      "sha256": "a1527fd579ec5cfc070fe501279877225b2830f31201368b7c7e1cd06892fcb8",
+      "size": 7456
+    },
+    "files/moderustic-cyrillic-ext-300-normal.woff2": {
+      "sha256": "3736cc3e05ac58109bd0ab95d99b79420bd56ffad542500460f47c3369bd4c19",
+      "size": 4276
+    },
+    "files/moderustic-cyrillic-ext-400-normal.woff2": {
+      "sha256": "0021bba44d4f23d12ac29f28c6b65a8e13df66d756f20d2de7b73631ec8f3532",
+      "size": 4304
+    },
+    "files/moderustic-cyrillic-ext-500-normal.woff2": {
+      "sha256": "b4718f7d39e53cb5fdc568185cc7fc43ba919d265db66572e5b169d147754032",
+      "size": 4324
+    },
+    "files/moderustic-cyrillic-ext-600-normal.woff2": {
+      "sha256": "7d816e7e37c2e5c45802dddcb3ec4d8089146a4bdb42a7be459068e09419b987",
+      "size": 4356
+    },
+    "files/moderustic-cyrillic-ext-700-normal.woff2": {
+      "sha256": "2792f687a5e76c70e052f43b1e6468e087028236184b396d19ce8e66ea89c450",
+      "size": 4340
+    },
+    "files/moderustic-cyrillic-ext-800-normal.woff2": {
+      "sha256": "f06092ed5ab1bfe8a3cbb44c4c65524c34115db6c19515446386e970b9108b0a",
+      "size": 4284
+    },
+    "files/moderustic-extra-300-normal.woff2": {
+      "sha256": "f87184a9a380dad497fb172a0f0119b462099404e244b7647bc62cfa1759342e",
+      "size": 4868
+    },
+    "files/moderustic-extra-400-normal.woff2": {
+      "sha256": "355c2227f528051c495e1749e0b04ae4372a6b887f8d67acaf0101e35d7cc324",
+      "size": 4900
+    },
+    "files/moderustic-extra-500-normal.woff2": {
+      "sha256": "faa194639d67c661bcfed1d625dc1251e1e2de218c4720025e47d2fb6597b629",
+      "size": 4964
+    },
+    "files/moderustic-extra-600-normal.woff2": {
+      "sha256": "31aeb03ce49f51ea0230614406f35f09b8af1828fb49e9f3dc291b61d33c0548",
+      "size": 4948
+    },
+    "files/moderustic-extra-700-normal.woff2": {
+      "sha256": "8ff5d60802c7032093aa258a807ba85cdf2835a0eb8197c8bb8524c3c778c5a2",
+      "size": 4920
+    },
+    "files/moderustic-extra-800-normal.woff2": {
+      "sha256": "8725e3d78e9af365421c134fe5f8633f75238b58b2edcee7e49834a20f520776",
+      "size": 4912
+    },
+    "files/moderustic-greek-300-normal.woff2": {
+      "sha256": "d9cc42cc76a9aadea815a87cef43b1f51037753d0c456a2da304515689fc8f56",
+      "size": 4152
+    },
+    "files/moderustic-greek-400-normal.woff2": {
+      "sha256": "43946c679cbe9bfb7cb2a88a5f7a15dd767455b20b933086df38f92a4f08eb96",
+      "size": 4156
+    },
+    "files/moderustic-greek-500-normal.woff2": {
+      "sha256": "0447d74859f52cb5e4e1cfdcb9f30f68796220fe620b9b0f3d21abb11c1ee000",
+      "size": 4224
+    },
+    "files/moderustic-greek-600-normal.woff2": {
+      "sha256": "d46844fae3bae58de0849719f5f928a889b81e8600bd391e182ce8694278ab40",
+      "size": 4220
+    },
+    "files/moderustic-greek-700-normal.woff2": {
+      "sha256": "4d35c80ac04fc53f9e7c78fd1d4d7751c5c8001bee8edb34efcf76add57c3549",
+      "size": 4264
+    },
+    "files/moderustic-greek-800-normal.woff2": {
+      "sha256": "133a344de0b3d3977bef3c9583ece6a501eddf326479246e57a00249ff4bc6ed",
+      "size": 4208
+    },
+    "files/moderustic-latin-300-normal.woff2": {
+      "sha256": "01370d27effe32901c792c1ae5ba179441164e34c4eb9c015dc572fbed810ffe",
+      "size": 12336
+    },
+    "files/moderustic-latin-400-normal.woff2": {
+      "sha256": "5db954b4e1115451f1c6a7a3ac4baa799f7c11ace9203352f52659ba232fe85c",
+      "size": 12284
+    },
+    "files/moderustic-latin-500-normal.woff2": {
+      "sha256": "76dc79bed69863dc3ea6c3454815a0514865f0858196b4096a61b19aa251d451",
+      "size": 12536
+    },
+    "files/moderustic-latin-600-normal.woff2": {
+      "sha256": "734ac5fa1ef20e09969f31d17bd1adfcd0a7cc61b82d4566e0f2979289c18a72",
+      "size": 12464
+    },
+    "files/moderustic-latin-700-normal.woff2": {
+      "sha256": "cebf9c14bb48ff11263629f19c420281d5c5a7b410842b58962550b1a6473dc1",
+      "size": 12524
+    },
+    "files/moderustic-latin-800-normal.woff2": {
+      "sha256": "19202a7ff08f57a5a19e0a92168622241b595f4602579b2266d5fbdd4ce2bc40",
+      "size": 12336
+    },
+    "files/moderustic-latin-ext-300-normal.woff2": {
+      "sha256": "ea01f8c5cb62fc2bb26cf29c8ef6e90c3c48e7b6c9c9400cc61d7bd64bb36503",
+      "size": 9228
+    },
+    "files/moderustic-latin-ext-400-normal.woff2": {
+      "sha256": "f3fa5e6f92238487862e0178013fe00d0e39b4f9b86cea7e6fe587b28b99a120",
+      "size": 9216
+    },
+    "files/moderustic-latin-ext-500-normal.woff2": {
+      "sha256": "e8fd02c857cdf728aa5f73f0dfa2379d2f91e2a3a5c028d5fa115617223be196",
+      "size": 9372
+    },
+    "files/moderustic-latin-ext-600-normal.woff2": {
+      "sha256": "aeb2e3d2a225807b07afecf81a993b90b13a8cb54e70381c8a27ba55d2243ca0",
+      "size": 9308
+    },
+    "files/moderustic-latin-ext-700-normal.woff2": {
+      "sha256": "ed02dab4396c04bfcde34d2b3e3eb36a668d9d1f1a6998c4a79938d9ef9a8a7e",
+      "size": 9336
+    },
+    "files/moderustic-latin-ext-800-normal.woff2": {
+      "sha256": "d2655ec7feea4de7a51fb228544fd3ed8bfd32d40f871d75db24c0eabe3d7043",
+      "size": 9176
+    }
+  }
+}

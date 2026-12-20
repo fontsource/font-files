@@ -1,0 +1,2805 @@
+{
+  "artifact": "0fedbacec3bd989299e42cc259a8ac7c7aaaa65c1f6aa746fb5e98c1d3152b88",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "lilex",
+    "family": "Lilex",
+    "provider": "google",
+    "attribution": "Copyright 2019 The Lilex Project Authors (https://github.com/mishamyrt/Lilex)",
+    "category": "monospace",
+    "variable": false,
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700
+    ],
+    "styles": [
+      "italic",
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "cyrillic-ext",
+      "extra",
+      "greek",
+      "latin",
+      "latin-ext",
+      "symbols2",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Lilex",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "cyrillic",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+492-4AF, U+4B2-4C2, U+4CF-4D9, U+4DC-4E9, U+4EE-4F9, U+524-525, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-ext-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-greek-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1EA-1EB, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E28-1E29, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-ext-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+2000-2001, U+2004-2008, U+200A, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-symbols2-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-vietnamese-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+E3F, U+2003, U+2010-2012, U+2015, U+2021, U+2028-2029, U+202F-2030, U+205F, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+23FB-23FE, U+25CA-25CB, U+25CF-25D4, U+25D6-25D7, U+25DC-25DF, U+25EF, U+2713, U+2B0E-2B11, U+2B58, U+3000, U+E0A0-E0A2, U+E0B0-E0B3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-extra-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+492-4AF, U+4B2-4C2, U+4CF-4D9, U+4DC-4E9, U+4EE-4F9, U+524-525, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-ext-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-greek-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1EA-1EB, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E28-1E29, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-ext-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+2000-2001, U+2004-2008, U+200A, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-symbols2-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-vietnamese-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+E3F, U+2003, U+2010-2012, U+2015, U+2021, U+2028-2029, U+202F-2030, U+205F, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+23FB-23FE, U+25CA-25CB, U+25CF-25D4, U+25D6-25D7, U+25DC-25DF, U+25EF, U+2713, U+2B0E-2B11, U+2B58, U+3000, U+E0A0-E0A2, U+E0B0-E0B3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-extra-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+492-4AF, U+4B2-4C2, U+4CF-4D9, U+4DC-4E9, U+4EE-4F9, U+524-525, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-ext-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-greek-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1EA-1EB, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E28-1E29, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-ext-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+2000-2001, U+2004-2008, U+200A, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-symbols2-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-vietnamese-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+E3F, U+2003, U+2010-2012, U+2015, U+2021, U+2028-2029, U+202F-2030, U+205F, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+23FB-23FE, U+25CA-25CB, U+25CF-25D4, U+25D6-25D7, U+25DC-25DF, U+25EF, U+2713, U+2B0E-2B11, U+2B58, U+3000, U+E0A0-E0A2, U+E0B0-E0B3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-extra-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+492-4AF, U+4B2-4C2, U+4CF-4D9, U+4DC-4E9, U+4EE-4F9, U+524-525, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-ext-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-greek-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1EA-1EB, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E28-1E29, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-ext-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+2000-2001, U+2004-2008, U+200A, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-symbols2-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-vietnamese-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+E3F, U+2003, U+2010-2012, U+2015, U+2021, U+2028-2029, U+202F-2030, U+205F, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+23FB-23FE, U+25CA-25CB, U+25CF-25D4, U+25D6-25D7, U+25DC-25DF, U+25EF, U+2713, U+2B0E-2B11, U+2B58, U+3000, U+E0A0-E0A2, U+E0B0-E0B3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-extra-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+492-4AF, U+4B2-4C2, U+4CF-4D9, U+4DC-4E9, U+4EE-4F9, U+524-525, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-ext-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-greek-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1EA-1EB, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E28-1E29, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-ext-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+2000-2001, U+2004-2008, U+200A, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-symbols2-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-vietnamese-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+E3F, U+2003, U+2010-2012, U+2015, U+2021, U+2028-2029, U+202F-2030, U+205F, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+23FB-23FE, U+25CA-25CB, U+25CF-25D4, U+25D6-25D7, U+25DC-25DF, U+25EF, U+2713, U+2B0E-2B11, U+2B58, U+3000, U+E0A0-E0A2, U+E0B0-E0B3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-extra-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+492-4AF, U+4B2-4C2, U+4CF-4D9, U+4DC-4E9, U+4EE-4F9, U+524-525, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-ext-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-greek-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1EA-1EB, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E28-1E29, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-ext-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+2000-2001, U+2004-2008, U+200A, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-symbols2-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-vietnamese-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+E3F, U+2003, U+2010-2012, U+2015, U+2021, U+2028-2029, U+202F-2030, U+205F, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+23FB-23FE, U+25CA-25CB, U+25CF-25D4, U+25D6-25D7, U+25DC-25DF, U+25EF, U+2713, U+2B0E-2B11, U+2B58, U+3000, U+E0A0-E0A2, U+E0B0-E0B3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-extra-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+492-4AF, U+4B2-4C2, U+4CF-4D9, U+4DC-4E9, U+4EE-4F9, U+524-525, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-ext-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-greek-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1EA-1EB, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E28-1E29, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-ext-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+2000-2001, U+2004-2008, U+200A, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-symbols2-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-vietnamese-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+E3F, U+2003, U+2010-2012, U+2015, U+2021, U+2028-2029, U+202F-2030, U+205F, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+23FB-23FE, U+25CA-25CB, U+25CF-25D4, U+25D6-25D7, U+25DC-25DF, U+25EF, U+2713, U+2B0E-2B11, U+2B58, U+3000, U+E0A0-E0A2, U+E0B0-E0B3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-extra-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+492-4AF, U+4B2-4C2, U+4CF-4D9, U+4DC-4E9, U+4EE-4F9, U+524-525, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-greek-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1EA-1EB, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E28-1E29, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+2000-2001, U+2004-2008, U+200A, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-symbols2-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-vietnamese-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+E3F, U+2003, U+2010-2012, U+2015, U+2021, U+2028-2029, U+202F-2030, U+205F, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+23FB-23FE, U+25CA-25CB, U+25CF-25D4, U+25D6-25D7, U+25DC-25DF, U+25EF, U+2713, U+2B0E-2B11, U+2B58, U+3000, U+E0A0-E0A2, U+E0B0-E0B3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+492-4AF, U+4B2-4C2, U+4CF-4D9, U+4DC-4E9, U+4EE-4F9, U+524-525, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-ext-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-greek-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1EA-1EB, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E28-1E29, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-ext-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+2000-2001, U+2004-2008, U+200A, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-symbols2-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-vietnamese-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+E3F, U+2003, U+2010-2012, U+2015, U+2021, U+2028-2029, U+202F-2030, U+205F, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+23FB-23FE, U+25CA-25CB, U+25CF-25D4, U+25D6-25D7, U+25DC-25DF, U+25EF, U+2713, U+2B0E-2B11, U+2B58, U+3000, U+E0A0-E0A2, U+E0B0-E0B3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-extra-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+492-4AF, U+4B2-4C2, U+4CF-4D9, U+4DC-4E9, U+4EE-4F9, U+524-525, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-greek-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1EA-1EB, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E28-1E29, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+2000-2001, U+2004-2008, U+200A, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-symbols2-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-vietnamese-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+E3F, U+2003, U+2010-2012, U+2015, U+2021, U+2028-2029, U+202F-2030, U+205F, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+23FB-23FE, U+25CA-25CB, U+25CF-25D4, U+25D6-25D7, U+25DC-25DF, U+25EF, U+2713, U+2B0E-2B11, U+2B58, U+3000, U+E0A0-E0A2, U+E0B0-E0B3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+492-4AF, U+4B2-4C2, U+4CF-4D9, U+4DC-4E9, U+4EE-4F9, U+524-525, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-ext-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-greek-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1EA-1EB, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E28-1E29, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-ext-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+2000-2001, U+2004-2008, U+200A, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-symbols2-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-vietnamese-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+E3F, U+2003, U+2010-2012, U+2015, U+2021, U+2028-2029, U+202F-2030, U+205F, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+23FB-23FE, U+25CA-25CB, U+25CF-25D4, U+25D6-25D7, U+25DC-25DF, U+25EF, U+2713, U+2B0E-2B11, U+2B58, U+3000, U+E0A0-E0A2, U+E0B0-E0B3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-extra-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+492-4AF, U+4B2-4C2, U+4CF-4D9, U+4DC-4E9, U+4EE-4F9, U+524-525, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-ext-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-greek-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1EA-1EB, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E28-1E29, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-ext-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+2000-2001, U+2004-2008, U+200A, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-symbols2-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-vietnamese-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+E3F, U+2003, U+2010-2012, U+2015, U+2021, U+2028-2029, U+202F-2030, U+205F, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+23FB-23FE, U+25CA-25CB, U+25CF-25D4, U+25D6-25D7, U+25DC-25DF, U+25EF, U+2713, U+2B0E-2B11, U+2B58, U+3000, U+E0A0-E0A2, U+E0B0-E0B3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-extra-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+492-4AF, U+4B2-4C2, U+4CF-4D9, U+4DC-4E9, U+4EE-4F9, U+524-525, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-ext-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-greek-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1EA-1EB, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E28-1E29, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-ext-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+2000-2001, U+2004-2008, U+200A, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-symbols2-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-vietnamese-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+E3F, U+2003, U+2010-2012, U+2015, U+2021, U+2028-2029, U+202F-2030, U+205F, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+23FB-23FE, U+25CA-25CB, U+25CF-25D4, U+25D6-25D7, U+25DC-25DF, U+25EF, U+2713, U+2B0E-2B11, U+2B58, U+3000, U+E0A0-E0A2, U+E0B0-E0B3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-extra-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+492-4AF, U+4B2-4C2, U+4CF-4D9, U+4DC-4E9, U+4EE-4F9, U+524-525, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-cyrillic-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-greek-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1EA-1EB, U+1FA-1FF, U+218-21B, U+237, U+259, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E28-1E29, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6, U+20A8-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD, U+20BF, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+2000-2001, U+2004-2008, U+200A, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-symbols2-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-vietnamese-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+315, U+31B, U+326-328, U+E3F, U+2003, U+2010-2012, U+2015, U+2021, U+2028-2029, U+202F-2030, U+205F, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21B6-21B7, U+21BA-21BB, U+21C4, U+21C6, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+23FB-23FE, U+25CA-25CB, U+25CF-25D4, U+25D6-25D7, U+25DC-25DF, U+25EF, U+2713, U+2B0E-2B11, U+2B58, U+3000, U+E0A0-E0A2, U+E0B0-E0B3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lilex-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "100-italic.css": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "cyrillic-italic.css": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96
+      ],
+      "cyrillic-100-italic.css": [
+        0
+      ],
+      "cyrillic-ext-italic.css": [
+        1,
+        17,
+        33,
+        49,
+        65,
+        81,
+        97
+      ],
+      "cyrillic-ext-100-italic.css": [
+        1
+      ],
+      "greek-italic.css": [
+        2,
+        18,
+        34,
+        50,
+        66,
+        82,
+        98
+      ],
+      "greek-100-italic.css": [
+        2
+      ],
+      "latin-ext-italic.css": [
+        3,
+        19,
+        35,
+        51,
+        67,
+        83,
+        99
+      ],
+      "latin-ext-100-italic.css": [
+        3
+      ],
+      "symbols2-italic.css": [
+        4,
+        20,
+        36,
+        52,
+        68,
+        84,
+        100
+      ],
+      "symbols2-100-italic.css": [
+        4
+      ],
+      "vietnamese-italic.css": [
+        5,
+        21,
+        37,
+        53,
+        69,
+        85,
+        101
+      ],
+      "vietnamese-100-italic.css": [
+        5
+      ],
+      "latin-italic.css": [
+        6,
+        22,
+        38,
+        54,
+        70,
+        86,
+        102
+      ],
+      "latin-100-italic.css": [
+        6
+      ],
+      "extra-italic.css": [
+        7,
+        23,
+        39,
+        55,
+        71,
+        87,
+        103
+      ],
+      "extra-100-italic.css": [
+        7
+      ],
+      "100.css": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cyrillic.css": [
+        8,
+        24,
+        40,
+        56,
+        72,
+        88,
+        104
+      ],
+      "cyrillic-100.css": [
+        8
+      ],
+      "cyrillic-ext.css": [
+        9,
+        25,
+        41,
+        57,
+        73,
+        89,
+        105
+      ],
+      "cyrillic-ext-100.css": [
+        9
+      ],
+      "greek.css": [
+        10,
+        26,
+        42,
+        58,
+        74,
+        90,
+        106
+      ],
+      "greek-100.css": [
+        10
+      ],
+      "latin-ext.css": [
+        11,
+        27,
+        43,
+        59,
+        75,
+        91,
+        107
+      ],
+      "latin-ext-100.css": [
+        11
+      ],
+      "symbols2.css": [
+        12,
+        28,
+        44,
+        60,
+        76,
+        92,
+        108
+      ],
+      "symbols2-100.css": [
+        12
+      ],
+      "vietnamese.css": [
+        13,
+        29,
+        45,
+        61,
+        77,
+        93,
+        109
+      ],
+      "vietnamese-100.css": [
+        13
+      ],
+      "latin.css": [
+        14,
+        30,
+        46,
+        62,
+        78,
+        94,
+        110
+      ],
+      "latin-100.css": [
+        14
+      ],
+      "extra.css": [
+        15,
+        31,
+        47,
+        63,
+        79,
+        95,
+        111
+      ],
+      "extra-100.css": [
+        15
+      ],
+      "200-italic.css": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "cyrillic-200-italic.css": [
+        16
+      ],
+      "cyrillic-ext-200-italic.css": [
+        17
+      ],
+      "greek-200-italic.css": [
+        18
+      ],
+      "latin-ext-200-italic.css": [
+        19
+      ],
+      "symbols2-200-italic.css": [
+        20
+      ],
+      "vietnamese-200-italic.css": [
+        21
+      ],
+      "latin-200-italic.css": [
+        22
+      ],
+      "extra-200-italic.css": [
+        23
+      ],
+      "200.css": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "cyrillic-200.css": [
+        24
+      ],
+      "cyrillic-ext-200.css": [
+        25
+      ],
+      "greek-200.css": [
+        26
+      ],
+      "latin-ext-200.css": [
+        27
+      ],
+      "symbols2-200.css": [
+        28
+      ],
+      "vietnamese-200.css": [
+        29
+      ],
+      "latin-200.css": [
+        30
+      ],
+      "extra-200.css": [
+        31
+      ],
+      "300-italic.css": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "cyrillic-300-italic.css": [
+        32
+      ],
+      "cyrillic-ext-300-italic.css": [
+        33
+      ],
+      "greek-300-italic.css": [
+        34
+      ],
+      "latin-ext-300-italic.css": [
+        35
+      ],
+      "symbols2-300-italic.css": [
+        36
+      ],
+      "vietnamese-300-italic.css": [
+        37
+      ],
+      "latin-300-italic.css": [
+        38
+      ],
+      "extra-300-italic.css": [
+        39
+      ],
+      "300.css": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "cyrillic-300.css": [
+        40
+      ],
+      "cyrillic-ext-300.css": [
+        41
+      ],
+      "greek-300.css": [
+        42
+      ],
+      "latin-ext-300.css": [
+        43
+      ],
+      "symbols2-300.css": [
+        44
+      ],
+      "vietnamese-300.css": [
+        45
+      ],
+      "latin-300.css": [
+        46
+      ],
+      "extra-300.css": [
+        47
+      ],
+      "400-italic.css": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "cyrillic-400-italic.css": [
+        48
+      ],
+      "cyrillic-ext-400-italic.css": [
+        49
+      ],
+      "greek-400-italic.css": [
+        50
+      ],
+      "latin-ext-400-italic.css": [
+        51
+      ],
+      "symbols2-400-italic.css": [
+        52
+      ],
+      "vietnamese-400-italic.css": [
+        53
+      ],
+      "latin-400-italic.css": [
+        54
+      ],
+      "extra-400-italic.css": [
+        55
+      ],
+      "400.css": [
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "cyrillic-400.css": [
+        56
+      ],
+      "cyrillic-ext-400.css": [
+        57
+      ],
+      "greek-400.css": [
+        58
+      ],
+      "latin-ext-400.css": [
+        59
+      ],
+      "symbols2-400.css": [
+        60
+      ],
+      "vietnamese-400.css": [
+        61
+      ],
+      "latin-400.css": [
+        62
+      ],
+      "extra-400.css": [
+        63
+      ],
+      "500-italic.css": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "cyrillic-500-italic.css": [
+        64
+      ],
+      "cyrillic-ext-500-italic.css": [
+        65
+      ],
+      "greek-500-italic.css": [
+        66
+      ],
+      "latin-ext-500-italic.css": [
+        67
+      ],
+      "symbols2-500-italic.css": [
+        68
+      ],
+      "vietnamese-500-italic.css": [
+        69
+      ],
+      "latin-500-italic.css": [
+        70
+      ],
+      "extra-500-italic.css": [
+        71
+      ],
+      "500.css": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "cyrillic-500.css": [
+        72
+      ],
+      "cyrillic-ext-500.css": [
+        73
+      ],
+      "greek-500.css": [
+        74
+      ],
+      "latin-ext-500.css": [
+        75
+      ],
+      "symbols2-500.css": [
+        76
+      ],
+      "vietnamese-500.css": [
+        77
+      ],
+      "latin-500.css": [
+        78
+      ],
+      "extra-500.css": [
+        79
+      ],
+      "600-italic.css": [
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87
+      ],
+      "cyrillic-600-italic.css": [
+        80
+      ],
+      "cyrillic-ext-600-italic.css": [
+        81
+      ],
+      "greek-600-italic.css": [
+        82
+      ],
+      "latin-ext-600-italic.css": [
+        83
+      ],
+      "symbols2-600-italic.css": [
+        84
+      ],
+      "vietnamese-600-italic.css": [
+        85
+      ],
+      "latin-600-italic.css": [
+        86
+      ],
+      "extra-600-italic.css": [
+        87
+      ],
+      "600.css": [
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "cyrillic-600.css": [
+        88
+      ],
+      "cyrillic-ext-600.css": [
+        89
+      ],
+      "greek-600.css": [
+        90
+      ],
+      "latin-ext-600.css": [
+        91
+      ],
+      "symbols2-600.css": [
+        92
+      ],
+      "vietnamese-600.css": [
+        93
+      ],
+      "latin-600.css": [
+        94
+      ],
+      "extra-600.css": [
+        95
+      ],
+      "700-italic.css": [
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103
+      ],
+      "cyrillic-700-italic.css": [
+        96
+      ],
+      "cyrillic-ext-700-italic.css": [
+        97
+      ],
+      "greek-700-italic.css": [
+        98
+      ],
+      "latin-ext-700-italic.css": [
+        99
+      ],
+      "symbols2-700-italic.css": [
+        100
+      ],
+      "vietnamese-700-italic.css": [
+        101
+      ],
+      "latin-700-italic.css": [
+        102
+      ],
+      "extra-700-italic.css": [
+        103
+      ],
+      "700.css": [
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111
+      ],
+      "cyrillic-700.css": [
+        104
+      ],
+      "cyrillic-ext-700.css": [
+        105
+      ],
+      "greek-700.css": [
+        106
+      ],
+      "latin-ext-700.css": [
+        107
+      ],
+      "symbols2-700.css": [
+        108
+      ],
+      "vietnamese-700.css": [
+        109
+      ],
+      "latin-700.css": [
+        110
+      ],
+      "extra-700.css": [
+        111
+      ],
+      "index.css": [
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ]
+    }
+  },
+  "files": {
+    "files/lilex-cyrillic-100-italic.woff2": {
+      "sha256": "a1b3496a75f78e6adfbe05ca0b700d145458d0eb8a55c6dc7d0ebb0da5f676c7",
+      "size": 7356
+    },
+    "files/lilex-cyrillic-100-normal.woff2": {
+      "sha256": "9b08fee91f2d10ba64cf2e01b182ca855a98b34378c07c67f73d861ee55d0dd8",
+      "size": 6268
+    },
+    "files/lilex-cyrillic-200-italic.woff2": {
+      "sha256": "444535fd88f6e84cbde7136935aeda4717ca0b0a35a0fd8feaeb407de9874a2f",
+      "size": 7776
+    },
+    "files/lilex-cyrillic-200-normal.woff2": {
+      "sha256": "1859f87d9a4497b686347c409dc7aa604f2f71872161eb08c9690541654de94f",
+      "size": 6480
+    },
+    "files/lilex-cyrillic-300-italic.woff2": {
+      "sha256": "9a5af8b3cd2a14f6f793ceafd3a42fef6bef5b5e596902601bca0a2c285d28d6",
+      "size": 7756
+    },
+    "files/lilex-cyrillic-300-normal.woff2": {
+      "sha256": "f821c77fd4b82112d2532268e2f752d0f0ae64568d7620966d321f0c2e7a5a5a",
+      "size": 6496
+    },
+    "files/lilex-cyrillic-400-italic.woff2": {
+      "sha256": "9d7d5d5d9162a8ffe7c9b46196141b75a655fa8485234bfc7c746185e6901ddd",
+      "size": 7600
+    },
+    "files/lilex-cyrillic-400-normal.woff2": {
+      "sha256": "a584b32bc9a8289ee9c7a487280b9a37246c57319977b4f9df9ed96d1cf81cf6",
+      "size": 6340
+    },
+    "files/lilex-cyrillic-500-italic.woff2": {
+      "sha256": "0f980b4cedc2e878e5af340bf61ac5766b67f48eb0ee298b09a30f0b3d37f60b",
+      "size": 7800
+    },
+    "files/lilex-cyrillic-500-normal.woff2": {
+      "sha256": "494263294cfae5cc7c62622f5848971ca83399c6ad8f64dfd821665197bb63d2",
+      "size": 6660
+    },
+    "files/lilex-cyrillic-600-italic.woff2": {
+      "sha256": "e8cbde52dc6bb5ccfb20185b29d07dec6f102cf9bf8a2ca722c0bc9902857f48",
+      "size": 7840
+    },
+    "files/lilex-cyrillic-600-normal.woff2": {
+      "sha256": "fedf3b157370fbb66100a2ee510c1f01dcba7f36965ca076638b1df058e391bd",
+      "size": 6596
+    },
+    "files/lilex-cyrillic-700-italic.woff2": {
+      "sha256": "34d2e789d9059775311f9e997f5c867cb732c514e7416a9542cbe3983ce783ab",
+      "size": 7696
+    },
+    "files/lilex-cyrillic-700-normal.woff2": {
+      "sha256": "2b731033af607ca61ad80f76533c6056aafa8a37f3c8288f07b9f1d045c0bd9d",
+      "size": 6524
+    },
+    "files/lilex-cyrillic-ext-100-italic.woff2": {
+      "sha256": "6018b400251599f80a06b13c50d40b14d79cf748041a7c21da7e3f1a812edf00",
+      "size": 6328
+    },
+    "files/lilex-cyrillic-ext-100-normal.woff2": {
+      "sha256": "9c8e9508786ca10a568582b2ff10d489991c439048d5b7032b58458804514882",
+      "size": 5040
+    },
+    "files/lilex-cyrillic-ext-200-italic.woff2": {
+      "sha256": "cdcd119c2f5e56485d6ffd899e9821498e5788361939601d4b1ccbb9a24db643",
+      "size": 6808
+    },
+    "files/lilex-cyrillic-ext-200-normal.woff2": {
+      "sha256": "2fddd360d93f1a75c8a38f775b6acc264e48fea8b2e39656af387830e76b4946",
+      "size": 5368
+    },
+    "files/lilex-cyrillic-ext-300-italic.woff2": {
+      "sha256": "e08c8c3c4913516ac2565fe1ed94d869ffcd00885a578dfd992c9f6f0b1ca92c",
+      "size": 6836
+    },
+    "files/lilex-cyrillic-ext-300-normal.woff2": {
+      "sha256": "239c69857bb547fd7227451a774733b0c2ce598ca0b492357b1bbb50e416e7e8",
+      "size": 5380
+    },
+    "files/lilex-cyrillic-ext-400-italic.woff2": {
+      "sha256": "3282c01245c32359ab366b72c9b338036b697113c7892885c9892fa4d935f82d",
+      "size": 6620
+    },
+    "files/lilex-cyrillic-ext-400-normal.woff2": {
+      "sha256": "5ce175ea105521d689de8ed10f5ce9dbf55158590f3d8317b252a66f22bafc09",
+      "size": 5236
+    },
+    "files/lilex-cyrillic-ext-500-italic.woff2": {
+      "sha256": "65d61a7f0b1b17274923aaafd7f80ac6d4cad00ac09b5f13d4bdc9ddbfb6532e",
+      "size": 6908
+    },
+    "files/lilex-cyrillic-ext-500-normal.woff2": {
+      "sha256": "5804c7a0f0fb14846ff2dea955a2e70f60779800f057283c7f6c65d0ca1a6fa7",
+      "size": 5408
+    },
+    "files/lilex-cyrillic-ext-600-italic.woff2": {
+      "sha256": "38dd116a685021d34d15d15b3c7ad20ffd1ede1c8c92e2ed486844ff47f5894e",
+      "size": 6916
+    },
+    "files/lilex-cyrillic-ext-600-normal.woff2": {
+      "sha256": "ef4f6985cd4cab8926a1e9bfe80ef6aa5addc067db7cb4ec3f74d7d2805a9fa5",
+      "size": 5372
+    },
+    "files/lilex-cyrillic-ext-700-italic.woff2": {
+      "sha256": "65804c46b1e472361c63e929ffcac3555c2cfd17efa3252d539b34237089b1f8",
+      "size": 6608
+    },
+    "files/lilex-cyrillic-ext-700-normal.woff2": {
+      "sha256": "5389b3bd02efb6921852e8b851150b4ff2240e6bc6aefee475295e309b0d80f1",
+      "size": 5392
+    },
+    "files/lilex-extra-100-italic.woff2": {
+      "sha256": "b566d41de210d3971987b08ebd835bd81d491fe52cbeb5f468322f05120920ed",
+      "size": 5664
+    },
+    "files/lilex-extra-100-normal.woff2": {
+      "sha256": "cb59e158d8e5431b16ca19610b548d4568a5939a0a0af105c59cd832f43d2c77",
+      "size": 5544
+    },
+    "files/lilex-extra-200-italic.woff2": {
+      "sha256": "59fe4abba5e203957301f0fca266ec8b6814e8ce5706b1b00887f9e89a8db8f9",
+      "size": 5932
+    },
+    "files/lilex-extra-200-normal.woff2": {
+      "sha256": "5bbcdfd7ac00dc26c73f593e7748d21c6d2d66133ce32e9aa43cc7396f1f3778",
+      "size": 5676
+    },
+    "files/lilex-extra-300-italic.woff2": {
+      "sha256": "16d290c39210730c03c297a7c0dd8d301dfb776e52b35732c7c23dd32102f604",
+      "size": 5952
+    },
+    "files/lilex-extra-300-normal.woff2": {
+      "sha256": "a921d283489229cfe523778a36875cd650a299e88fd99a4ae1edeed073eaa13a",
+      "size": 5760
+    },
+    "files/lilex-extra-400-italic.woff2": {
+      "sha256": "a5132ac7d6be0b2937402e546935896d6956e1d2453adc63053ac0a4a596aacd",
+      "size": 5880
+    },
+    "files/lilex-extra-400-normal.woff2": {
+      "sha256": "6c75d6da4796d205319302df93e56a03855930da0a40717af97da26afeeb3f18",
+      "size": 5624
+    },
+    "files/lilex-extra-500-italic.woff2": {
+      "sha256": "58f70495841534aebedacc9123619f298e88d2f3621022d6d067842c1e01cc8a",
+      "size": 6068
+    },
+    "files/lilex-extra-500-normal.woff2": {
+      "sha256": "95023d85b1d465b8188d45198b31b2219187cf879804022b6c392e8ff3e3f4ad",
+      "size": 5732
+    },
+    "files/lilex-extra-600-italic.woff2": {
+      "sha256": "5f47ee902aac3bed500f324e65f91ae43f27392aaeb11aa88598bc03fd261628",
+      "size": 6036
+    },
+    "files/lilex-extra-600-normal.woff2": {
+      "sha256": "3c728af2208a6e5c89a12e5a0ac399b109db3dd4c67af4a1ec0c4fe2c17f6905",
+      "size": 5796
+    },
+    "files/lilex-extra-700-italic.woff2": {
+      "sha256": "55baad6e8e2b3af42adbf35322ec1d539b5c94c83ff4571bb4940b76c928767a",
+      "size": 5784
+    },
+    "files/lilex-extra-700-normal.woff2": {
+      "sha256": "a079f6e4a30bc6f8e26c742cdfacf07fa175a41b818f2b2cfc2b66398b6e3e2c",
+      "size": 5600
+    },
+    "files/lilex-greek-100-italic.woff2": {
+      "sha256": "2c93c74b826b99edc7dc09b77b0be027287ab5f3d22fd57cebb9a5d79eaf68e6",
+      "size": 4012
+    },
+    "files/lilex-greek-100-normal.woff2": {
+      "sha256": "3cf26d4529746c39af462dba7db8aac4eed3aaedb254149309f54c0d530f36d1",
+      "size": 3656
+    },
+    "files/lilex-greek-200-italic.woff2": {
+      "sha256": "457715e69d4401e45330d295d94c4431bc1dc611460ad6d6f299e6ebb8b7ad32",
+      "size": 4088
+    },
+    "files/lilex-greek-200-normal.woff2": {
+      "sha256": "9bd03392d2e5352bbb67d4693029b8eb9c8bafdeac215a5909c639ea877feae0",
+      "size": 3764
+    },
+    "files/lilex-greek-300-italic.woff2": {
+      "sha256": "09b6fec06169f15062a7bbcc4b722447340dcc1e66076cb179e2e674e5b0c00c",
+      "size": 4076
+    },
+    "files/lilex-greek-300-normal.woff2": {
+      "sha256": "71ca3839d1d6e6c544dae85edfc5e7a72537fd756b228d6f4b2bab2018a5b80f",
+      "size": 3752
+    },
+    "files/lilex-greek-400-italic.woff2": {
+      "sha256": "1d4460cfe384d293f62157498bc258d0199174a18743aa87f61a5869292510c9",
+      "size": 4064
+    },
+    "files/lilex-greek-400-normal.woff2": {
+      "sha256": "9906448701d6f16081fd89dcf91af87cd95c145d740a831aea9b59bd0e5b0fac",
+      "size": 3696
+    },
+    "files/lilex-greek-500-italic.woff2": {
+      "sha256": "5e11a0505c66250066c1b5e7d78f1d1c48397f245abbba5a18319e4c99fad686",
+      "size": 4204
+    },
+    "files/lilex-greek-500-normal.woff2": {
+      "sha256": "274792fcbdc58374aff86f886187148ecc24cf94cd48b93fe36fd204e57ccc33",
+      "size": 3772
+    },
+    "files/lilex-greek-600-italic.woff2": {
+      "sha256": "fa2b4be3c42db941944fe508b379548e2b3bbb5dfd6e0b2133bf64fecb5b5f8c",
+      "size": 4148
+    },
+    "files/lilex-greek-600-normal.woff2": {
+      "sha256": "bcaae35db87d01b6cbb6cba2268d1568761218b267d34ea87b24a023a14b2cad",
+      "size": 3744
+    },
+    "files/lilex-greek-700-italic.woff2": {
+      "sha256": "fa59ebd6b63d4f9a028441b76bc83c46f635a9274de2b6227391aaff6de45bdd",
+      "size": 4096
+    },
+    "files/lilex-greek-700-normal.woff2": {
+      "sha256": "6ba3f3a673554cf9286c6431e678e3a89da27a8e7c28adb1ee6a2dd077249bf8",
+      "size": 3720
+    },
+    "files/lilex-latin-100-italic.woff2": {
+      "sha256": "0f683a815179b41d32fd50b0f54a6c2a65ff547697b4e0768cfe7f628990fdf6",
+      "size": 19452
+    },
+    "files/lilex-latin-100-normal.woff2": {
+      "sha256": "5856eb185d23cab6a08a02a434d4ad0b885e174ee968163eb3dc495da18eb2b5",
+      "size": 18580
+    },
+    "files/lilex-latin-200-italic.woff2": {
+      "sha256": "340893e41830b9426f117fc8be0289533edddc1ef95c2386b5284191a1007acd",
+      "size": 20420
+    },
+    "files/lilex-latin-200-normal.woff2": {
+      "sha256": "b8091f08c57f4080d8fbb097d81cc16c581f525ddc6b74c1009feafe9a966f8b",
+      "size": 19172
+    },
+    "files/lilex-latin-300-italic.woff2": {
+      "sha256": "5d7b4e244d76b334da136e2e9fcc18ed5a13b202269a66cc134c9591eaff60e7",
+      "size": 20428
+    },
+    "files/lilex-latin-300-normal.woff2": {
+      "sha256": "aeba477a3470fa9031363698bbb5431832123c3111bf803edbed16132450755e",
+      "size": 19288
+    },
+    "files/lilex-latin-400-italic.woff2": {
+      "sha256": "9c29ff044ac5afbeecc838ac04158ed987f371ff8987256c45fc8e1c73eca505",
+      "size": 20032
+    },
+    "files/lilex-latin-400-normal.woff2": {
+      "sha256": "f8e6fd80a1d983ad0486615081774cda85d1141d9954a927384b71ad2db29f94",
+      "size": 18728
+    },
+    "files/lilex-latin-500-italic.woff2": {
+      "sha256": "3638d17c45469890a05c50d243b1606d0ab7e30ecf89843b9fdcddfbc432ab65",
+      "size": 20820
+    },
+    "files/lilex-latin-500-normal.woff2": {
+      "sha256": "0f61f7e7ab6eb5209a6c2054c0c42c5c511203f74318acca8da4ca65c1b5e074",
+      "size": 19380
+    },
+    "files/lilex-latin-600-italic.woff2": {
+      "sha256": "e743a22637e05720e0aea34432545e5a8c185711d68f5e3b72bf7732cb73d1fa",
+      "size": 20812
+    },
+    "files/lilex-latin-600-normal.woff2": {
+      "sha256": "72e7796df97c3b720cb090165c2ed41f62df3d2ccf95e718e6535e132f869968",
+      "size": 19428
+    },
+    "files/lilex-latin-700-italic.woff2": {
+      "sha256": "421400721c7090fe5ece38a5502e00ca3677f3e882606e14bf3e892ac0a8ca93",
+      "size": 20052
+    },
+    "files/lilex-latin-700-normal.woff2": {
+      "sha256": "4d3bb3186034a27d5d0e2c539ad47cd4c8e776c4b3cbf321f9bba833000b3d47",
+      "size": 18980
+    },
+    "files/lilex-latin-ext-100-italic.woff2": {
+      "sha256": "ae1211be4199544dd16cfb3b97345181360ef6bb2a8b8dd8f6f861abe513e5fd",
+      "size": 8632
+    },
+    "files/lilex-latin-ext-100-normal.woff2": {
+      "sha256": "26456717eb57c2500e92d20bef877d781412316c90cac525caf03ca9d7d395d1",
+      "size": 8316
+    },
+    "files/lilex-latin-ext-200-italic.woff2": {
+      "sha256": "b0e947520abd04705d3018ff624a9e6aaa2acae058d0b86992cf233b6473cc00",
+      "size": 9220
+    },
+    "files/lilex-latin-ext-200-normal.woff2": {
+      "sha256": "c2006c88d0f8bd488c789705ed7cf0b778ce68bbc03787ae20c8535288b03ba9",
+      "size": 8568
+    },
+    "files/lilex-latin-ext-300-italic.woff2": {
+      "sha256": "5b237d74de8485386f7b0847849dee85a52dfb73746311c461ce9d51b26c4a59",
+      "size": 9152
+    },
+    "files/lilex-latin-ext-300-normal.woff2": {
+      "sha256": "eab057a1569666b1942b041fa2c17bbd7165b9e4a231af440beee344f7413b7e",
+      "size": 8572
+    },
+    "files/lilex-latin-ext-400-italic.woff2": {
+      "sha256": "de4617e9b9e7ad44cb06f7132fbb50b9d1f3fb3ea16105f5257693c47f6bfe25",
+      "size": 8996
+    },
+    "files/lilex-latin-ext-400-normal.woff2": {
+      "sha256": "851e98a82279dc6ca79d1f90030cf67f67c8ecffc32537d889ddb0e9658bb0b0",
+      "size": 8372
+    },
+    "files/lilex-latin-ext-500-italic.woff2": {
+      "sha256": "d507271720030d8876f29d9c5f8a38af2ca751a19cbe8810abd9b4b3ba08f337",
+      "size": 9492
+    },
+    "files/lilex-latin-ext-500-normal.woff2": {
+      "sha256": "cb7d44288aba36410c99b1255adf40f6ef77184397aeeb886b8354ba06eb758b",
+      "size": 8576
+    },
+    "files/lilex-latin-ext-600-italic.woff2": {
+      "sha256": "bdb569ef1dd27c2fdeb14d0b12d233a561a4c3b5b08bbaa7642f3239df993e12",
+      "size": 9560
+    },
+    "files/lilex-latin-ext-600-normal.woff2": {
+      "sha256": "7d61dcc24fd4f6b135581e91743c2a3c8128f5a8a23e413714a826dc9825e245",
+      "size": 8600
+    },
+    "files/lilex-latin-ext-700-italic.woff2": {
+      "sha256": "ad5188e71a409e599a596653e4bead92b5808bd9155de0720d79e1ad8a8ca8b6",
+      "size": 9240
+    },
+    "files/lilex-latin-ext-700-normal.woff2": {
+      "sha256": "51d4b7ad73212fd4d851693d953bd7abf2b0a77412edbf6983d0b49bda2e2f88",
+      "size": 8468
+    },
+    "files/lilex-symbols2-100-italic.woff2": {
+      "sha256": "c9add7e5ac8bb06a30aa99fc058fc9c98379d17d1e60b6f4be11560707ff8e99",
+      "size": 2624
+    },
+    "files/lilex-symbols2-100-normal.woff2": {
+      "sha256": "429042b1d70c8347696708e2ceaea3b5d73a27667e188f4d3c563b1934efeecc",
+      "size": 2708
+    },
+    "files/lilex-symbols2-200-italic.woff2": {
+      "sha256": "d8840447a010765219ee2f3afce7b05961299775ae9a211aa2235da6b4769c57",
+      "size": 2600
+    },
+    "files/lilex-symbols2-200-normal.woff2": {
+      "sha256": "c7fab214dcc19cad134911d382dac1c7777a38b004030917885a3c2694142f4b",
+      "size": 2704
+    },
+    "files/lilex-symbols2-300-italic.woff2": {
+      "sha256": "fb055e2fe22a886a8a4443c03646787d27d0b9533fdcae4e78d174091d8cdc8a",
+      "size": 2572
+    },
+    "files/lilex-symbols2-300-normal.woff2": {
+      "sha256": "46156b22d33c5f7dcd13e5d8e7525893dffb972be09539a095cae5bfc9951626",
+      "size": 2708
+    },
+    "files/lilex-symbols2-400-italic.woff2": {
+      "sha256": "bfc437b3ed28bac03c7ab1451e3cf14602aaff04825baddfa378cfb228584b92",
+      "size": 2600
+    },
+    "files/lilex-symbols2-400-normal.woff2": {
+      "sha256": "784f549b4b5ce9484612cc1236e309813c8b1e4078380732fd2dd4e6f75a04a3",
+      "size": 2732
+    },
+    "files/lilex-symbols2-500-italic.woff2": {
+      "sha256": "66ed28b13136fcdc94bd45ff3c589fb8312753d31418924c3af245e12e00f923",
+      "size": 2704
+    },
+    "files/lilex-symbols2-500-normal.woff2": {
+      "sha256": "e834d5eed3b28756db8f6d9b070055251f73a1827c2eda2c74a5ee32d54ccbfb",
+      "size": 2740
+    },
+    "files/lilex-symbols2-600-italic.woff2": {
+      "sha256": "5d395c04a9f790779556396df08c433f5e71fedf91c7ca745ac99206fc86283b",
+      "size": 2596
+    },
+    "files/lilex-symbols2-600-normal.woff2": {
+      "sha256": "1e3fd51c9be26a47ea900a0674b74d9784adf8b91c09c83d31dd7378806899e3",
+      "size": 2720
+    },
+    "files/lilex-symbols2-700-italic.woff2": {
+      "sha256": "f9ae7bde6b7cace6f42975c0bf23e139142f7b7205446d6a5ba9a86ee9610e07",
+      "size": 2640
+    },
+    "files/lilex-symbols2-700-normal.woff2": {
+      "sha256": "ca34364357dff279746d6eaae84f140dbc9ecdb6041205231f66763a156c6ac4",
+      "size": 2764
+    },
+    "files/lilex-vietnamese-100-italic.woff2": {
+      "sha256": "2f18a1eefde1fb2d009ad22dabdf95b1ec31528eb14ad7037fbca9c480320389",
+      "size": 3464
+    },
+    "files/lilex-vietnamese-100-normal.woff2": {
+      "sha256": "2dab544c62702a0597729c1617c4246c1d3b7e03be936cc6e46fd0d40a304594",
+      "size": 3368
+    },
+    "files/lilex-vietnamese-200-italic.woff2": {
+      "sha256": "f99e9d5d4ca49cbedd48fd43a0733413335f2ff82015dc6e7803f4597d583226",
+      "size": 3780
+    },
+    "files/lilex-vietnamese-200-normal.woff2": {
+      "sha256": "b42615beec0bdf49318e4a7d7e2c5e551082271526a2387234c8b1c05a302002",
+      "size": 3652
+    },
+    "files/lilex-vietnamese-300-italic.woff2": {
+      "sha256": "7e5d0c330363d7a1f6ddcf22bb66e20235c1d9953e8f1ed9d3bee03f4d0fe459",
+      "size": 3792
+    },
+    "files/lilex-vietnamese-300-normal.woff2": {
+      "sha256": "ea252e19ffe1d5423a6f4c81fabce1c535f5a9520ee55dee5d87bc3cfde652b3",
+      "size": 3660
+    },
+    "files/lilex-vietnamese-400-italic.woff2": {
+      "sha256": "5d0c392acebd4005c9f6084a2a1efb9fe1247c3c009fb41195292dd6cec3f7e5",
+      "size": 3720
+    },
+    "files/lilex-vietnamese-400-normal.woff2": {
+      "sha256": "e90ba0479f3f1a095bdf57098991e9d838a3728bc9cbaa6dfefbcb0b1574deb5",
+      "size": 3532
+    },
+    "files/lilex-vietnamese-500-italic.woff2": {
+      "sha256": "7969a77bfc917a2351087bf34e0614f31a6cd7b317be2284ae660deb406f8c74",
+      "size": 4028
+    },
+    "files/lilex-vietnamese-500-normal.woff2": {
+      "sha256": "f6ba2b2529c18bff695a7a21ca10b2ee602338024c0eb5d43ccf362437cd2470",
+      "size": 3760
+    },
+    "files/lilex-vietnamese-600-italic.woff2": {
+      "sha256": "2d306054ee53ae2a27b9bb4c5e22e6fc9697e9ff82cb20803138b498c678d85a",
+      "size": 4040
+    },
+    "files/lilex-vietnamese-600-normal.woff2": {
+      "sha256": "69b53db943a1b82eaf106e7bd2e718966f6b0856ccc21108f0f55c9bf6a81827",
+      "size": 3756
+    },
+    "files/lilex-vietnamese-700-italic.woff2": {
+      "sha256": "cbf09e5bbf078f822084d2f60f9aebf05f0e4e69cdb8b222cd7075620482d226",
+      "size": 3828
+    },
+    "files/lilex-vietnamese-700-normal.woff2": {
+      "sha256": "0d7f516576d3ab98e3921dacd38ad03594544b028606729e517b15095f5c5571",
+      "size": 3592
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "artifact": "1225e54adc4f8a2341db2a033a79d67d8876813dbbbb02061e1284c1dc890cea",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "orbitron",
+    "family": "Orbitron",
+    "provider": "google",
+    "attribution": "Copyright 2018 The Orbitron Project Authors (https://github.com/theleagueof/orbitron)",
+    "category": "display",
+    "variable": true,
+    "weights": [
+      "400 900"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Orbitron",
+    "sourceModified": "2026-03-12",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "400 900",
+        "style": "normal",
+        "unicodeRange": "U+20-5D, U+5F-7E, U+A0-A3, U+A8, U+AF-B0, U+B4, U+B6, U+B8, U+BF-CF, U+D1-D7, U+D9-DD, U+DF-EF, U+F1-F7, U+F9-FD, U+FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303, U+308, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orbitron-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400 900",
+        "style": "normal",
+        "unicodeRange": "U+160-161, U+178, U+17D-17E, U+2C7, U+2D8-2D9, U+2DB, U+302, U+307, U+30A, U+30C, U+327, U+E002-E003, U+E005-E00C",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orbitron-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/orbitron-extra-wght-normal.woff2": {
+      "sha256": "6d69cb01b158cc5c0e754b45fa819fe4580fb4b2ab2c8e4796d3e1a9d36447f8",
+      "size": 2748
+    },
+    "files/orbitron-latin-wght-normal.woff2": {
+      "sha256": "6e77dccc09c99bfe5334e3f5aec04e5c3f834e88c8e3ed14a652b5e2508f5e79",
+      "size": 11284
+    }
+  }
+}

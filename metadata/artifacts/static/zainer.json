@@ -1,0 +1,92 @@
+{
+  "artifact": "a7016ae67243ffcded0de30834505bdc852e3ae943244a94115b932a315e4e40",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "zainer",
+    "family": "Zainer",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2019 ANRT. All rights reserved.; Copyright 2019 Gotico-Antiqua project authors (thomas.huot-marchand@anrt-type.fr)",
+    "category": "serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Zainer",
+    "sourceModified": "2026-12-15",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+26, U+2C-2E, U+30-3A, U+3F, U+41-5A, U+61-7A, U+A7, U+B7, U+131, U+2002, U+2009",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "zainer-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+101, U+113, U+12B, U+14D, U+16B, U+17F, U+2003-2005, U+200A, U+A750, U+A75F, U+A76F-A770, U+A775, U+E5B8, U+E5DC, U+E665, U+E681, U+E6E2, U+EEC5, U+EED6, U+FB00-FB01",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "zainer-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/zainer-extra-400-normal.woff2": {
+      "sha256": "162be0e5b697205555b8d5c511a4eaac6517e7fc00e164658a47dbc3685a7028",
+      "size": 4312
+    },
+    "files/zainer-latin-400-normal.woff2": {
+      "sha256": "9130dc229e0328f8c6b9908d806471ab4c6fb6679616b833154e6a7fb03538ad",
+      "size": 15924
+    }
+  }
+}

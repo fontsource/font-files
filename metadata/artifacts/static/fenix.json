@@ -1,0 +1,120 @@
+{
+  "artifact": "595a76dc08368725dc9625e93342c399236c13c2dd538ffca3dde3aa93ea6e60",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "fenix",
+    "family": "Fenix",
+    "provider": "google",
+    "attribution": "Copyright (c) 2012, Fernando Diaz (www.ferfolio.com fer@ferfolio.com) with Reserved Font Name 'Fenix'",
+    "category": "serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Fenix",
+    "sourceModified": "2026-09-04",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+141-142, U+160-161, U+178, U+17D-17E, U+192, U+237, U+2C7, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "fenix-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE, U+B0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "fenix-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D9, U+3BC, U+2021, U+2030, U+FB00-FB04",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "fenix-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/fenix-extra-400-normal.woff2": {
+      "sha256": "04010c34f189fd5971b6e8802c571001c31f0c7707805c63176919bdd6a4d1a8",
+      "size": 1208
+    },
+    "files/fenix-latin-400-normal.woff2": {
+      "sha256": "524fef43e73cbc114557742da365fbf9b302220e63a4872d910bfb854aa762b5",
+      "size": 12868
+    },
+    "files/fenix-latin-ext-400-normal.woff2": {
+      "sha256": "398d6be1ac616c81af7bf64224e4b173eb5b0dcc238cd35b666672c29119709b",
+      "size": 1408
+    }
+  }
+}

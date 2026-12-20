@@ -1,0 +1,100 @@
+{
+  "artifact": "4571b8502197c8494b07d50102b20dd81d9b40c002b06675d23fb37b7a3dc7e9",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "megrim",
+    "family": "Megrim",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010, 2011 by Daniel Johnson (il.basso.buffo@gmail.com). Released under the terms of the SIL Open Font License.",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Megrim",
+    "sourceModified": "2026-11-04",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A6, U+A8-A9, U+AB, U+AE-B0, U+B4, U+B7-B8, U+BB, U+BF-FF, U+131, U+152-153, U+2BB, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "megrim-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-137, U+139-151, U+154-17E, U+192, U+1FE-1FF, U+218-21B, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+2020-2021, U+2030, U+2116-2117",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "megrim-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ],
+      "latin-ext-400.css": [
+        0,
+        1
+      ],
+      "latin-ext.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/megrim-extra-400-normal.woff2": {
+      "sha256": "36742eebd3d9884e65a616bd27d60d04a3f38e074bc135c45b42c4251bac1b32",
+      "size": 8772
+    },
+    "files/megrim-latin-400-normal.woff2": {
+      "sha256": "3fb3f2c29a27085ed1d93cb2a6baad6a55dc4b1e067be941f41dd39f649709ef",
+      "size": 11300
+    }
+  }
+}

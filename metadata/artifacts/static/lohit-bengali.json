@@ -1,0 +1,92 @@
+{
+  "artifact": "10573d9047f481f431a1a9e6e38f29ff15e164183ac960c13d869015c5e783e0",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "lohit-bengali",
+    "family": "Lohit Bengali",
+    "provider": "google",
+    "attribution": "Copyright 2011 Lohit Fonts Project contributors (psatpute@redhat.com). <http://fedorahosted.org/lohit> Licensed under the SIL Open Font License 1.1 (see file OFL.txt)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "bengali",
+      "extra"
+    ],
+    "defaultSubset": "bengali"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Lohit Bengali",
+    "sourceModified": "2026-03-27",
+    "faces": [
+      {
+        "subset": "bengali",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+20, U+964-965, U+981-983, U+985-98C, U+98F-990, U+993-9A8, U+9AA-9B0, U+9B2, U+9B6-9B9, U+9BC-9C4, U+9C7-9C8, U+9CB-9CE, U+9D7, U+9DC-9DD, U+9DF-9E3, U+9E6-9FB, U+200C-200D, U+20B9, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lohit-bengali-bengali-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+C, U+21-40, U+5B-60, U+7B-7E, U+A2, U+D7, U+F7, U+2013-2014, U+2018-2019, U+201C-201D, U+2026, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lohit-bengali-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "bengali.css": [
+        0
+      ],
+      "bengali-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/lohit-bengali-bengali-400-normal.woff2": {
+      "sha256": "5c9b3b5f77b1d9421cc654c8ee7a88ab24f4d01643ca815bc88b397737e82aa0",
+      "size": 46824
+    },
+    "files/lohit-bengali-extra-400-normal.woff2": {
+      "sha256": "85a863b94b3f845283b468e45fee6c9a882e509f9620b77b2287506110852740",
+      "size": 3848
+    }
+  }
+}

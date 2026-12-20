@@ -1,0 +1,92 @@
+{
+  "artifact": "53721b873be5e393111763df189687c0b419d3453e84995e316f8958f3174324",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "henny-penny",
+    "family": "Henny Penny",
+    "provider": "google",
+    "attribution": "Copyright (c) 2012, Brownfox (gayaneh.b@gmail.com), with Reserved Font Name \"Henny Penny\"",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Henny Penny",
+    "sourceModified": "2026-11-18",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2039-203A, U+2044, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "henny-penny-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2C7, U+3BC, U+2074, U+FB00",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "henny-penny-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/henny-penny-extra-400-normal.woff2": {
+      "sha256": "e2d19f406c63f8fc42214906a7d123cf8d33a29c5a9edba60a9fb3ba05d0d251",
+      "size": 2952
+    },
+    "files/henny-penny-latin-400-normal.woff2": {
+      "sha256": "105aff869e197bf0044a3b169e0b0f7abdd76a6e0fedd6bbca6d090ac8e6260f",
+      "size": 44416
+    }
+  }
+}

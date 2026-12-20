@@ -1,0 +1,92 @@
+{
+  "artifact": "f804ff3bcfc5e5f151c00fab6434b50955d64a6fecba158e667f24b71dfbfa3e",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "koulen",
+    "family": "Koulen",
+    "provider": "google",
+    "attribution": "Copyright 2019 The Koulen Project Authors (https://github.com/danhhong/Koulen)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "khmer",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Koulen",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "khmer",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-5F, U+61-7E, U+A0, U+AB, U+BB, U+1780-17DD, U+17E0-17E9, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "koulen-khmer-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+AB, U+BB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "koulen-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "khmer.css": [
+        0
+      ],
+      "khmer-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/koulen-khmer-400-normal.woff2": {
+      "sha256": "6d9adb5a811db07e533fc6532b27a343062bf6c8c4f6a1442b2d5638c7ea455c",
+      "size": 19768
+    },
+    "files/koulen-latin-400-normal.woff2": {
+      "sha256": "2522e15a1d4260a192a8a9e8111ea859657c1e603eaf965bded3167a3a7e1097",
+      "size": 8196
+    }
+  }
+}

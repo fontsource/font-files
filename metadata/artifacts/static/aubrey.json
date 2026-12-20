@@ -1,0 +1,92 @@
+{
+  "artifact": "3e9a58d05884fcbde49dc4f85aacc7387111107796108d6f18e974d35953a729",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "aubrey",
+    "family": "Aubrey",
+    "provider": "google",
+    "attribution": "Copyright 2011 The Aubrey Project Authors (https://github.com/cyrealtype/Aubrey)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Aubrey",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2039-203A, U+2044, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "aubrey-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2C7, U+302, U+30A, U+30C, U+327, U+3BC, U+2074, U+E0FF, U+EFFD, U+F000",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "aubrey-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/aubrey-extra-400-normal.woff2": {
+      "sha256": "cf3ff033aaaaa96c6b045c56d17adae14e8aa1ca46e02985ebfcd98935b682f4",
+      "size": 2900
+    },
+    "files/aubrey-latin-400-normal.woff2": {
+      "sha256": "43c2d518a8b54b4aeb809dff1fcf8798560446dc72ed17bdbed781b4daaa6d4e",
+      "size": 18136
+    }
+  }
+}

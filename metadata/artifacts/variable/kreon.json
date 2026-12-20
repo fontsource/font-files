@@ -1,0 +1,129 @@
+{
+  "artifact": "3b19ea15942147300c9c3b05bd1a7eedef37ce8671cd0aed9aad172283af4d96",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "kreon",
+    "family": "Kreon",
+    "provider": "google",
+    "attribution": "Copyright 2018 The Kreon Project Authors (https://github.com/googlefonts/kreon), with Reserved Font Name \"Kreon\"",
+    "category": "serif",
+    "variable": true,
+    "weights": [
+      "300 700"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Kreon",
+    "sourceModified": "2026-03-03",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": "300 700",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+136-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-15B, U+15E-167, U+16A-16B, U+16E-17E, U+1CD-1DC, U+218-21B, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+323, U+1E80-1E85, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 700,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "kreon-latin-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "300 700",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 700,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "kreon-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "300 700",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+324, U+326-328, U+3BC, U+2021, U+215B-215E, U+2260",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 700,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "kreon-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1,
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/kreon-extra-wght-normal.woff2": {
+      "sha256": "f07b5999b0ea9d9665eff05950faad8287748b120b5bf82a69fed13a5d8e05eb",
+      "size": 2896
+    },
+    "files/kreon-latin-ext-wght-normal.woff2": {
+      "sha256": "91f01e33360a49dc8f3373d6f1234c870c182a3979350dcad3e8040a4b717b39",
+      "size": 10356
+    },
+    "files/kreon-latin-wght-normal.woff2": {
+      "sha256": "67c33557b074880839ca5dba1055d968852b7c59051f4a1a91c606efc9673075",
+      "size": 27592
+    }
+  }
+}

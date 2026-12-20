@@ -1,0 +1,120 @@
+{
+  "artifact": "6b590af369710ab23d7d6ff329c3d72dd30698ae078b003aa7b0d25cb24395e5",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "passero-one",
+    "family": "Passero One",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Sorkin Type Co (www.sorkintype.com eben@eyebytes.com) with Reserved Font Names \"Passero\"",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Passero One",
+    "sourceModified": "2026-11-18",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+127-129, U+132-135, U+137-138, U+140-144, U+154, U+156-159, U+2C7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "passero-one-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "passero-one-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+1-9, U+10-19, U+3BC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "passero-one-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/passero-one-extra-400-normal.woff2": {
+      "sha256": "e42ac2474bf627c27e18998b4186c037657d9acce1bad5f274165157f00b8b8d",
+      "size": 652
+    },
+    "files/passero-one-latin-400-normal.woff2": {
+      "sha256": "33f98844389221e0129dfa11eb7f3dc3980172da323cc32865b2f61d4ec0e4a8",
+      "size": 12448
+    },
+    "files/passero-one-latin-ext-400-normal.woff2": {
+      "sha256": "ebe90c8153795c9c3be5c45f513c2a212bbc8b687a34d6737b711b19739a1e83",
+      "size": 1932
+    }
+  }
+}

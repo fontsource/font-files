@@ -1,0 +1,92 @@
+{
+  "artifact": "033629d681b375e2d8ca2f6a16db928187609a35211693d81b77e4190d62e01f",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "gravitas-one",
+    "family": "Gravitas One",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Sorkin Type Co (www.sorkintype.com eben@eyebytes.com) with Reserved Font Name \"Gravitas\". This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Gravitas One",
+    "sourceModified": "2026-11-18",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2039-203A, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gravitas-one-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+127-129, U+133-135, U+137-138, U+140-144, U+154, U+156-159, U+2C7, U+3BC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gravitas-one-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/gravitas-one-extra-400-normal.woff2": {
+      "sha256": "88b9154b306e2f24d04a355a7aacf558a3628a60436fb6a3ffe85bbf78417226",
+      "size": 2280
+    },
+    "files/gravitas-one-latin-400-normal.woff2": {
+      "sha256": "6978699fb9b83259c1a82b59e5f034a39362742e648aa19769c755b3e23eeef6",
+      "size": 13276
+    }
+  }
+}

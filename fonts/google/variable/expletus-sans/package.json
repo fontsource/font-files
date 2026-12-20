@@ -1,0 +1,69 @@
+{
+  "name": "@fontsource-variable/expletus-sans",
+  "version": "6.0.0",
+  "description": "Self-host the Expletus Sans font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "google fonts",
+    "expletus-sans",
+    "Expletus Sans",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/expletus-sans",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/google/variable/expletus-sans"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "82eafc38eea2620fdbd1bf97080f2ee755eb67f7c6b7c57a7113e299c32fc5fb",
+  "publishHash": "87338601b0d4cfb24a316d405267d22819c9e685f3bbe209fe76d7815b6cdd12",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght-italic.css"
+    },
+    "./wght-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./wght-italic.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

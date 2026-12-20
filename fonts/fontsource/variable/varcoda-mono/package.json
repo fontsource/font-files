@@ -1,0 +1,68 @@
+{
+  "name": "@fontsource-variable/varcoda-mono",
+  "version": "6.0.0",
+  "description": "Self-host the Varcoda Mono font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "varcoda-mono",
+    "Varcoda Mono",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/varcoda-mono",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/fontsource/variable/varcoda-mono"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "cf4bf5413bb8d197ccc15316a34e31f299535e448bce6dcf577104cd2fefc9fb",
+  "publishHash": "1fe9490ad6715dc4fa669aaaa6b020e4dd0ad044dd8fad5008c8fb5752da6619",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght-italic.css"
+    },
+    "./wght-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./wght-italic.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

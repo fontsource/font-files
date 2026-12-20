@@ -1,0 +1,120 @@
+{
+  "artifact": "654a784c0158c684171a4f4b6c203404676c58e396683a3871c7fcebbbcc6444",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "glass-antiqua",
+    "family": "Glass Antiqua",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Denis Masharov <denis.masharov@gmail.com>.",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Glass Antiqua",
+    "sourceModified": "2026-09-04",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+100-130, U+134-137, U+139-151, U+154-17F, U+192, U+1FC-1FF, U+218-219, U+2C7, U+2DD, U+1E80-1E85, U+1EF2-1EF3, U+2020, U+20A3-20A4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "glass-antiqua-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A1-A3, U+A5-A9, U+AB, U+AE-B1, U+B4, U+B7-B8, U+BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "glass-antiqua-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+2021, U+2030, U+203C, U+2248, U+2260, U+2264-2265, U+F6C3, U+FB05",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "glass-antiqua-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/glass-antiqua-extra-400-normal.woff2": {
+      "sha256": "80c7652a056a739e807add7686cf65de8b41b59e4612a9855540e5ab719de7df",
+      "size": 1272
+    },
+    "files/glass-antiqua-latin-400-normal.woff2": {
+      "sha256": "d89cecc95e104841647e15b31266850c1a7c33e3147727db1c8b7c2fe7da18a5",
+      "size": 12656
+    },
+    "files/glass-antiqua-latin-ext-400-normal.woff2": {
+      "sha256": "254be4147bfc3a932bf044ae6898dbb6b2fec13561c27816f37296752e943e38",
+      "size": 7276
+    }
+  }
+}

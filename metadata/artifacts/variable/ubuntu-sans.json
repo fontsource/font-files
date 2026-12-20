@@ -1,0 +1,1447 @@
+{
+  "artifact": "4c961f0f3e9ead587c66738a4e0236ecd0b233b60b167e0549bd05daf7322965",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "ubuntu-sans",
+    "family": "Ubuntu Sans",
+    "provider": "google",
+    "attribution": "Copyright 2011, 2022, 2023 Canonical Ltd. Licensed under the Ubuntu Font Licence 1.0",
+    "category": "sans-serif",
+    "variable": true,
+    "weights": [
+      "100 800"
+    ],
+    "styles": [
+      "italic",
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "cyrillic-ext",
+      "extra",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Ubuntu Sans",
+    "sourceModified": "2025-09-05",
+    "faces": [
+      {
+        "subset": "cyrillic",
+        "weight": "100 800",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-cyrillic-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "100 800",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+462-463, U+472-475, U+48A-48F, U+492-4AF, U+4B2-4F9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-cyrillic-ext-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 800",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+384-386, U+388-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-greek-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": "100 800",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-greek-ext-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 800",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-24F, U+268, U+292, U+2BC, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308, U+323, U+329, U+1E2C-1E2D, U+1E6C-1E6D, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020, U+20AE, U+20B4, U+20B8-20B9, U+20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-latin-ext-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 800",
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+329, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-latin-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 800",
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+326-328, U+330-331, U+335, U+1ECA-1ECB, U+2015, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2117, U+2120, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+25CC, U+2713, U+274C, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-extra-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-cyrillic-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "100 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+462-463, U+472-475, U+48A-48F, U+492-4AF, U+4B2-4F9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-cyrillic-ext-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+384-386, U+388-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-greek-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": "100 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-greek-ext-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-24F, U+268, U+292, U+2BC, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308, U+323, U+329, U+1E2C-1E2D, U+1E6C-1E6D, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020, U+20AE, U+20B4, U+20B8-20B9, U+20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-latin-ext-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 800",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+329, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-latin-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 800",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+326-328, U+330-331, U+335, U+1ECA-1ECB, U+2015, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2117, U+2120, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+25CC, U+2713, U+274C, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-extra-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 800",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-cyrillic-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "100 800",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+462-463, U+472-475, U+48A-48F, U+492-4AF, U+4B2-4F9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-cyrillic-ext-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 800",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+384-386, U+388-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-greek-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": "100 800",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-greek-ext-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 800",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-24F, U+268, U+292, U+2BC, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308, U+323, U+329, U+1E2C-1E2D, U+1E6C-1E6D, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020, U+20AE, U+20B4, U+20B8-20B9, U+20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-latin-ext-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 800",
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+329, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-latin-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 800",
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+326-328, U+330-331, U+335, U+1ECA-1ECB, U+2015, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2117, U+2120, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+25CC, U+2713, U+274C, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-extra-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-cyrillic-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "100 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+462-463, U+472-475, U+48A-48F, U+492-4AF, U+4B2-4F9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-cyrillic-ext-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+384-386, U+388-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-greek-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": "100 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-greek-ext-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-24F, U+268, U+292, U+2BC, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308, U+323, U+329, U+1E2C-1E2D, U+1E6C-1E6D, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020, U+20AE, U+20B4, U+20B8-20B9, U+20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-latin-ext-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 800",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+329, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-latin-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 800",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+326-328, U+330-331, U+335, U+1ECA-1ECB, U+2015, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2117, U+2120, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+25CC, U+2713, U+274C, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 100,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 100%",
+        "sources": [
+          {
+            "filename": "ubuntu-sans-extra-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 800",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ubuntu-sans-cyrillic-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "100 800",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+462-463, U+472-475, U+48A-48F, U+492-4AF, U+4B2-4F9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ubuntu-sans-cyrillic-ext-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 800",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+384-386, U+388-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ubuntu-sans-greek-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": "100 800",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ubuntu-sans-greek-ext-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 800",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-24F, U+268, U+292, U+2BC, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308, U+323, U+329, U+1E2C-1E2D, U+1E6C-1E6D, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020, U+20AE, U+20B4, U+20B8-20B9, U+20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ubuntu-sans-latin-ext-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 800",
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+329, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ubuntu-sans-latin-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 800",
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+326-328, U+330-331, U+335, U+1ECA-1ECB, U+2015, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2117, U+2120, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+25CC, U+2713, U+274C, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ubuntu-sans-extra-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ubuntu-sans-cyrillic-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "100 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+462-463, U+472-475, U+48A-48F, U+492-4AF, U+4B2-4F9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ubuntu-sans-cyrillic-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+384-386, U+388-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ubuntu-sans-greek-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": "100 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ubuntu-sans-greek-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-24F, U+268, U+292, U+2BC, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308, U+323, U+329, U+1E2C-1E2D, U+1E6C-1E6D, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020, U+20AE, U+20B4, U+20B8-20B9, U+20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ubuntu-sans-latin-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 800",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+329, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ubuntu-sans-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 800",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+326-328, U+330-331, U+335, U+1ECA-1ECB, U+2015, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2117, U+2120, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+25CC, U+2713, U+274C, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ubuntu-sans-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "standard-italic.css": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "standard.css": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "wdth-italic.css": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "wdth.css": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "wght-italic.css": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "wght.css": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "index.css": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    }
+  },
+  "files": {
+    "files/ubuntu-sans-cyrillic-ext-standard-italic.woff2": {
+      "sha256": "8c28643edecc62c4831800ae605594da9b9dc613b012073ec8e066f466766ac5",
+      "size": 44880
+    },
+    "files/ubuntu-sans-cyrillic-ext-standard-normal.woff2": {
+      "sha256": "42a7268d64af87977dc00ab873b9e9c588da6c5130d43303a8702e4bd7ecbb0f",
+      "size": 40612
+    },
+    "files/ubuntu-sans-cyrillic-ext-wdth-italic.woff2": {
+      "sha256": "8c28643edecc62c4831800ae605594da9b9dc613b012073ec8e066f466766ac5",
+      "size": 44880
+    },
+    "files/ubuntu-sans-cyrillic-ext-wdth-normal.woff2": {
+      "sha256": "42a7268d64af87977dc00ab873b9e9c588da6c5130d43303a8702e4bd7ecbb0f",
+      "size": 40612
+    },
+    "files/ubuntu-sans-cyrillic-ext-wght-italic.woff2": {
+      "sha256": "de70219e2becf36b0be81f403d93eefa0f5b81e55c34acbd742302e832d8d987",
+      "size": 25248
+    },
+    "files/ubuntu-sans-cyrillic-ext-wght-normal.woff2": {
+      "sha256": "0c1567f48a84f5e0759e52a3c93a9d4ddae0b3271871af7c3c0110140a0b1478",
+      "size": 22844
+    },
+    "files/ubuntu-sans-cyrillic-standard-italic.woff2": {
+      "sha256": "fa8edeb0558f7bf353d7bf5bc113a782f27df26728d99ad36868da2f13ec0b91",
+      "size": 40172
+    },
+    "files/ubuntu-sans-cyrillic-standard-normal.woff2": {
+      "sha256": "1350ff90e910898c85b19b1b364ca8b3475c17dadc385249557651f0fb49a67c",
+      "size": 34304
+    },
+    "files/ubuntu-sans-cyrillic-wdth-italic.woff2": {
+      "sha256": "fa8edeb0558f7bf353d7bf5bc113a782f27df26728d99ad36868da2f13ec0b91",
+      "size": 40172
+    },
+    "files/ubuntu-sans-cyrillic-wdth-normal.woff2": {
+      "sha256": "1350ff90e910898c85b19b1b364ca8b3475c17dadc385249557651f0fb49a67c",
+      "size": 34304
+    },
+    "files/ubuntu-sans-cyrillic-wght-italic.woff2": {
+      "sha256": "e3daf095176d1f1553084804b2bf1712bcb3fd03dce887fc6c2d1032376310ab",
+      "size": 23208
+    },
+    "files/ubuntu-sans-cyrillic-wght-normal.woff2": {
+      "sha256": "6cd0e2c97311a26446c6fece12be7bf5c0855ee257e4f7f6442c393ab4dfb099",
+      "size": 19948
+    },
+    "files/ubuntu-sans-extra-standard-italic.woff2": {
+      "sha256": "b4dec216bcf072a5af22b8dafbef9dce6b0cb6715754307d6cc2021e4c101345",
+      "size": 18992
+    },
+    "files/ubuntu-sans-extra-standard-normal.woff2": {
+      "sha256": "e95f575ecb834918e0bb65345ee826175ce7cdded848836ce1c552f3033b2b04",
+      "size": 17364
+    },
+    "files/ubuntu-sans-extra-wdth-italic.woff2": {
+      "sha256": "b4dec216bcf072a5af22b8dafbef9dce6b0cb6715754307d6cc2021e4c101345",
+      "size": 18992
+    },
+    "files/ubuntu-sans-extra-wdth-normal.woff2": {
+      "sha256": "e95f575ecb834918e0bb65345ee826175ce7cdded848836ce1c552f3033b2b04",
+      "size": 17364
+    },
+    "files/ubuntu-sans-extra-wght-italic.woff2": {
+      "sha256": "16e7769dac8bcc320700b6d9d56fc0d6a7e9d306cd0fa9919dd677b142eb87e1",
+      "size": 11748
+    },
+    "files/ubuntu-sans-extra-wght-normal.woff2": {
+      "sha256": "036fcf8be0d1f3db24a67fc7d1d541ac155682165d1eb004b256d2ff5547ccbc",
+      "size": 10840
+    },
+    "files/ubuntu-sans-greek-ext-standard-italic.woff2": {
+      "sha256": "24e37eac42e993bbec453f170efca2cf591ab5e042f556b5f33476dd885f7423",
+      "size": 21192
+    },
+    "files/ubuntu-sans-greek-ext-standard-normal.woff2": {
+      "sha256": "2257b55948733e966124434a4c10a09a0f7634f0c49d050711f8f2568f85c8e0",
+      "size": 19300
+    },
+    "files/ubuntu-sans-greek-ext-wdth-italic.woff2": {
+      "sha256": "24e37eac42e993bbec453f170efca2cf591ab5e042f556b5f33476dd885f7423",
+      "size": 21192
+    },
+    "files/ubuntu-sans-greek-ext-wdth-normal.woff2": {
+      "sha256": "2257b55948733e966124434a4c10a09a0f7634f0c49d050711f8f2568f85c8e0",
+      "size": 19300
+    },
+    "files/ubuntu-sans-greek-ext-wght-italic.woff2": {
+      "sha256": "d968fa425a5c7d93a40cd07832d4094459a9192b388e6416ee287efff8c8b763",
+      "size": 12952
+    },
+    "files/ubuntu-sans-greek-ext-wght-normal.woff2": {
+      "sha256": "663b76f18ac9c0e9d2f72d1e36c06df47004794e546886588a453ed7563889cf",
+      "size": 11992
+    },
+    "files/ubuntu-sans-greek-standard-italic.woff2": {
+      "sha256": "34380cf1e18cab4852ad6c566075e9c7c7d0fbe32a3bdd0d8ffd75324f619785",
+      "size": 23928
+    },
+    "files/ubuntu-sans-greek-standard-normal.woff2": {
+      "sha256": "fd941169ffac35dfeaea4305a235bc89499e0ba587a1d790f51b26abf05b6ecc",
+      "size": 21776
+    },
+    "files/ubuntu-sans-greek-wdth-italic.woff2": {
+      "sha256": "34380cf1e18cab4852ad6c566075e9c7c7d0fbe32a3bdd0d8ffd75324f619785",
+      "size": 23928
+    },
+    "files/ubuntu-sans-greek-wdth-normal.woff2": {
+      "sha256": "fd941169ffac35dfeaea4305a235bc89499e0ba587a1d790f51b26abf05b6ecc",
+      "size": 21776
+    },
+    "files/ubuntu-sans-greek-wght-italic.woff2": {
+      "sha256": "2238d8a9f16d41e7c157bba07c8882115484b7f1f033c5d87a82a810be489221",
+      "size": 14172
+    },
+    "files/ubuntu-sans-greek-wght-normal.woff2": {
+      "sha256": "8b2b6f45bd7d8fd53036c5e5f5a959c61afc9f17f134e516b0a4198c5df4c7f2",
+      "size": 13216
+    },
+    "files/ubuntu-sans-latin-ext-standard-italic.woff2": {
+      "sha256": "d9ce0d9abc4bf70f534799cd674b968e06c590f2e812570a12acf89709d83081",
+      "size": 93284
+    },
+    "files/ubuntu-sans-latin-ext-standard-normal.woff2": {
+      "sha256": "52ec0e79ca08a8bd82c180ec6c49f30f8e6c2a98472aa33592946c8461ae5157",
+      "size": 81052
+    },
+    "files/ubuntu-sans-latin-ext-wdth-italic.woff2": {
+      "sha256": "d9ce0d9abc4bf70f534799cd674b968e06c590f2e812570a12acf89709d83081",
+      "size": 93284
+    },
+    "files/ubuntu-sans-latin-ext-wdth-normal.woff2": {
+      "sha256": "52ec0e79ca08a8bd82c180ec6c49f30f8e6c2a98472aa33592946c8461ae5157",
+      "size": 81052
+    },
+    "files/ubuntu-sans-latin-ext-wght-italic.woff2": {
+      "sha256": "29a0d67b991ad9738f0ff9dd51dfbe4117e465444adccde766b2144dc6eb788d",
+      "size": 53600
+    },
+    "files/ubuntu-sans-latin-ext-wght-normal.woff2": {
+      "sha256": "c389550ab3db9a679c950f5958b0a7c8936d1768f30d721f48a78e1695580f2b",
+      "size": 46020
+    },
+    "files/ubuntu-sans-latin-standard-italic.woff2": {
+      "sha256": "043359cd3d7adea71d35306226c880a43c340f436de8004e87f072e3954b0963",
+      "size": 71992
+    },
+    "files/ubuntu-sans-latin-standard-normal.woff2": {
+      "sha256": "0b43d8562b82f00f3fb929a5186b20e6afaec09ad2fbc2c533753825d6ebd901",
+      "size": 69128
+    },
+    "files/ubuntu-sans-latin-wdth-italic.woff2": {
+      "sha256": "043359cd3d7adea71d35306226c880a43c340f436de8004e87f072e3954b0963",
+      "size": 71992
+    },
+    "files/ubuntu-sans-latin-wdth-normal.woff2": {
+      "sha256": "0b43d8562b82f00f3fb929a5186b20e6afaec09ad2fbc2c533753825d6ebd901",
+      "size": 69128
+    },
+    "files/ubuntu-sans-latin-wght-italic.woff2": {
+      "sha256": "c70c6359d2d5efdc79c5e6c640d210637ec113b504f7a60f9dc45e6a92eacef1",
+      "size": 41860
+    },
+    "files/ubuntu-sans-latin-wght-normal.woff2": {
+      "sha256": "bd42592b0b94aea4866452ad60ac3e7a75f676a6eac226a80390db7bf674246a",
+      "size": 40192
+    }
+  }
+}

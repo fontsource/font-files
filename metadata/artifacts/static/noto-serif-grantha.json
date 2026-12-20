@@ -1,0 +1,148 @@
+{
+  "artifact": "5e9a568c47864d7e6e47c9c574524a54ced9446e22075a496e80d142f545bb01",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "noto-serif-grantha",
+    "family": "Noto Serif Grantha",
+    "provider": "google",
+    "attribution": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/grantha)",
+    "category": "serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "grantha",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Noto Serif Grantha",
+    "sourceModified": "2026-03-12",
+    "faces": [
+      {
+        "subset": "grantha",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+951-952, U+964-965, U+BAA, U+BB5, U+BE6-BF2, U+1CD0, U+1CD2-1CD3, U+1CF2-1CF4, U+1CF8-1CF9, U+200C-200D, U+20F0, U+25CC, U+11300-11303, U+11305-1130C, U+1130F-11310, U+11313-11328, U+1132A-11330, U+11332-11333, U+11335-11339, U+1133B-11344, U+11347-11348, U+1134B-1134D, U+11350, U+11357, U+1135D-11363, U+11366-1136C, U+11370-11374",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-serif-grantha-grantha-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+136-137, U+139-13E, U+141-148, U+150-151, U+154-155, U+158-15B, U+15E-161, U+164-165, U+16A-16B, U+16E-17E, U+218-21B, U+237, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-serif-grantha-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-serif-grantha-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-serif-grantha-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "grantha.css": [
+        0
+      ],
+      "grantha-400.css": [
+        0
+      ],
+      "latin-ext.css": [
+        1
+      ],
+      "latin-ext-400.css": [
+        1
+      ],
+      "latin.css": [
+        2
+      ],
+      "latin-400.css": [
+        2
+      ],
+      "extra.css": [
+        3
+      ],
+      "extra-400.css": [
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/noto-serif-grantha-extra-400-normal.woff2": {
+      "sha256": "3cec0513bfaf3501041d593108123df100049144d886f3d6a9b3dbc75dc20f43",
+      "size": 3236
+    },
+    "files/noto-serif-grantha-grantha-400-normal.woff2": {
+      "sha256": "f9c39bed6189c803c85c6aa45c7fe649d5262750d857e55a16674cb5b2d67443",
+      "size": 91652
+    },
+    "files/noto-serif-grantha-latin-400-normal.woff2": {
+      "sha256": "297ee51dbbd1085ca0344621f897e47478c0380e2a6615005f95419b56dc3f46",
+      "size": 17328
+    },
+    "files/noto-serif-grantha-latin-ext-400-normal.woff2": {
+      "sha256": "b421312ac5e5aa62f8d651bebf275adf073416025421b9e4d2489dbc049bcbba",
+      "size": 10024
+    }
+  }
+}

@@ -1,0 +1,1743 @@
+{
+  "artifact": "3286df5eb05016896438e38c6f5d818f59eb82ea3e17a724a2957374d0690eb9",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "playfair",
+    "family": "Playfair",
+    "provider": "google",
+    "attribution": "Copyright 2005 The Playfair Project Authors (https://github.com/clauseggers/Playfair)\nCopyright 2005 The Playfair Project Authors (https://github.com/googlefonts/Playfair)",
+    "category": "display",
+    "variable": true,
+    "weights": [
+      "300 900"
+    ],
+    "styles": [
+      "italic",
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "cyrillic-ext",
+      "extra",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Playfair",
+    "sourceModified": "2026-03-12",
+    "faces": [
+      {
+        "subset": "cyrillic",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 5,
+            "max": 1200,
+            "default": 5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playfair-cyrillic-opsz-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+492-493, U+496-497, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B2-4B3, U+4BA-4BB, U+4C9-4CA, U+4D8-4D9, U+4E8-4E9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 5,
+            "max": 1200,
+            "default": 5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playfair-cyrillic-ext-opsz-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-183, U+186-18A, U+18E-194, U+196-1A1, U+1A4-1A5, U+1A9, U+1AC-1B9, U+1C0-1C3, U+1CD-1F0, U+1F4-1F5, U+1F8-1F9, U+1FC-21B, U+21E-220, U+222-223, U+226-233, U+237, U+23A-23E, U+241-251, U+253-254, U+256-257, U+259, U+25B, U+260-261, U+263-266, U+268-26C, U+26F, U+272, U+275, U+27D-27E, U+283, U+288-28C, U+292, U+294-295, U+298, U+29D, U+2B0, U+2B7, U+2B9, U+2BC, U+2BE-2C0, U+2C7-2C8, U+2CA-2CB, U+2D7, U+2DD, U+2EE, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1D43, U+1D49, U+1D4B, U+1D52-1D53, U+1D58, U+1D5B, U+1D7D, U+1DA4-1DA5, U+1DB6, U+1DBB, U+1E00-1E96, U+1E9E, U+1EF2-1EF9, U+2020, U+20A2-20A3, U+20A6-20A7, U+20A9-20AB, U+20AD, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD-20BE, U+2C60-2C66, U+2C6D, U+2C6F, U+2C72-2C73, U+A726-A727, U+A740-A741, U+A789-A78D, U+A7A8-A7AA, U+A7AC-A7AE, U+A7B2-A7B9, U+A7C7-A7C8, U+A7CB, U+A7DA-A7DC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 5,
+            "max": 1200,
+            "default": 5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playfair-latin-ext-opsz-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 5,
+            "max": 1200,
+            "default": 5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playfair-vietnamese-opsz-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 5,
+            "max": 1200,
+            "default": 5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playfair-latin-opsz-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30D, U+30F-313, U+324-328, U+32D-332, U+334-335, U+358, U+35F, U+394, U+3A9, U+3BC, U+3C0, U+E3F, U+1DC4-1DC7, U+1DCA, U+2003-2007, U+200A, U+2010, U+2015, U+2021, U+202F-2030, U+2034, U+2052, U+2070-2071, U+2074-2079, U+207F-2089, U+2105, U+2126, U+212A-212B, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+22C5, U+24B6, U+24D0, U+25A0-25A1, U+25CA, U+AB53, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 5,
+            "max": 1200,
+            "default": 5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playfair-extra-opsz-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 5,
+            "max": 1200,
+            "default": 5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playfair-cyrillic-opsz-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+492-493, U+496-497, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B2-4B3, U+4BA-4BB, U+4C9-4CA, U+4D8-4D9, U+4E8-4E9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 5,
+            "max": 1200,
+            "default": 5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playfair-cyrillic-ext-opsz-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-183, U+186-18A, U+18E-194, U+196-1A1, U+1A4-1A5, U+1A9, U+1AC-1B9, U+1C0-1C3, U+1CD-1F0, U+1F4-1F5, U+1F8-1F9, U+1FC-21B, U+21E-220, U+222-223, U+226-233, U+237, U+23A-23E, U+241-251, U+253-254, U+256-257, U+259, U+25B, U+260-261, U+263-266, U+268-26C, U+26F, U+272, U+275, U+27D-27E, U+283, U+288-28C, U+292, U+294-295, U+298, U+29D, U+2B0, U+2B7, U+2B9, U+2BC, U+2BE-2C0, U+2C7-2C8, U+2CA-2CB, U+2D7, U+2DD, U+2EE, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1D43, U+1D49, U+1D4B, U+1D52-1D53, U+1D58, U+1D5B, U+1D7D, U+1DA4-1DA5, U+1DB6, U+1DBB, U+1E00-1E96, U+1E9E, U+1EF2-1EF9, U+2020, U+20A2-20A3, U+20A6-20A7, U+20A9-20AB, U+20AD, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD-20BE, U+2C60-2C66, U+2C6D, U+2C6F, U+2C72-2C73, U+A726-A727, U+A740-A741, U+A789-A78D, U+A7A8-A7AA, U+A7AC-A7AE, U+A7B2-A7B9, U+A7C7-A7C8, U+A7CB, U+A7DA-A7DC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 5,
+            "max": 1200,
+            "default": 5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playfair-latin-ext-opsz-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 5,
+            "max": 1200,
+            "default": 5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playfair-vietnamese-opsz-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 5,
+            "max": 1200,
+            "default": 5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playfair-latin-opsz-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30D, U+30F-313, U+324-328, U+32D-332, U+334-335, U+358, U+35F, U+394, U+3A9, U+3BC, U+3C0, U+E3F, U+1DC4-1DC7, U+1DCA, U+2003-2007, U+200A, U+2010, U+2015, U+2021, U+202F-2030, U+2034, U+2052, U+2070-2071, U+2074-2079, U+207F-2089, U+2105, U+2126, U+212A-212B, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+22C5, U+25A0-25A1, U+25CA, U+AB53, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 5,
+            "max": 1200,
+            "default": 5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playfair-extra-opsz-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 5,
+            "max": 1200,
+            "default": 5
+          },
+          {
+            "tag": "wdth",
+            "min": 87.5,
+            "max": 112.5,
+            "default": 112.5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": "87.5% 112.5%",
+        "sources": [
+          {
+            "filename": "playfair-cyrillic-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+492-493, U+496-497, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B2-4B3, U+4BA-4BB, U+4C9-4CA, U+4D8-4D9, U+4E8-4E9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 5,
+            "max": 1200,
+            "default": 5
+          },
+          {
+            "tag": "wdth",
+            "min": 87.5,
+            "max": 112.5,
+            "default": 112.5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": "87.5% 112.5%",
+        "sources": [
+          {
+            "filename": "playfair-cyrillic-ext-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-183, U+186-18A, U+18E-194, U+196-1A1, U+1A4-1A5, U+1A9, U+1AC-1B9, U+1C0-1C3, U+1CD-1F0, U+1F4-1F5, U+1F8-1F9, U+1FC-21B, U+21E-220, U+222-223, U+226-233, U+237, U+23A-23E, U+241-251, U+253-254, U+256-257, U+259, U+25B, U+260-261, U+263-266, U+268-26C, U+26F, U+272, U+275, U+27D-27E, U+283, U+288-28C, U+292, U+294-295, U+298, U+29D, U+2B0, U+2B7, U+2B9, U+2BC, U+2BE-2C0, U+2C7-2C8, U+2CA-2CB, U+2D7, U+2DD, U+2EE, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1D43, U+1D49, U+1D4B, U+1D52-1D53, U+1D58, U+1D5B, U+1D7D, U+1DA4-1DA5, U+1DB6, U+1DBB, U+1E00-1E96, U+1E9E, U+1EF2-1EF9, U+2020, U+20A2-20A3, U+20A6-20A7, U+20A9-20AB, U+20AD, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD-20BE, U+2C60-2C66, U+2C6D, U+2C6F, U+2C72-2C73, U+A726-A727, U+A740-A741, U+A789-A78D, U+A7A8-A7AA, U+A7AC-A7AE, U+A7B2-A7B9, U+A7C7-A7C8, U+A7CB, U+A7DA-A7DC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 5,
+            "max": 1200,
+            "default": 5
+          },
+          {
+            "tag": "wdth",
+            "min": 87.5,
+            "max": 112.5,
+            "default": 112.5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": "87.5% 112.5%",
+        "sources": [
+          {
+            "filename": "playfair-latin-ext-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 5,
+            "max": 1200,
+            "default": 5
+          },
+          {
+            "tag": "wdth",
+            "min": 87.5,
+            "max": 112.5,
+            "default": 112.5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": "87.5% 112.5%",
+        "sources": [
+          {
+            "filename": "playfair-vietnamese-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 5,
+            "max": 1200,
+            "default": 5
+          },
+          {
+            "tag": "wdth",
+            "min": 87.5,
+            "max": 112.5,
+            "default": 112.5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": "87.5% 112.5%",
+        "sources": [
+          {
+            "filename": "playfair-latin-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30D, U+30F-313, U+324-328, U+32D-332, U+334-335, U+358, U+35F, U+394, U+3A9, U+3BC, U+3C0, U+E3F, U+1DC4-1DC7, U+1DCA, U+2003-2007, U+200A, U+2010, U+2015, U+2021, U+202F-2030, U+2034, U+2052, U+2070-2071, U+2074-2079, U+207F-2089, U+2105, U+2126, U+212A-212B, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+22C5, U+24B6, U+24D0, U+25A0-25A1, U+25CA, U+AB53, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 5,
+            "max": 1200,
+            "default": 5
+          },
+          {
+            "tag": "wdth",
+            "min": 87.5,
+            "max": 112.5,
+            "default": 112.5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": "87.5% 112.5%",
+        "sources": [
+          {
+            "filename": "playfair-extra-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 5,
+            "max": 1200,
+            "default": 5
+          },
+          {
+            "tag": "wdth",
+            "min": 87.5,
+            "max": 112.5,
+            "default": 112.5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": "87.5% 112.5%",
+        "sources": [
+          {
+            "filename": "playfair-cyrillic-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+492-493, U+496-497, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B2-4B3, U+4BA-4BB, U+4C9-4CA, U+4D8-4D9, U+4E8-4E9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 5,
+            "max": 1200,
+            "default": 5
+          },
+          {
+            "tag": "wdth",
+            "min": 87.5,
+            "max": 112.5,
+            "default": 112.5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": "87.5% 112.5%",
+        "sources": [
+          {
+            "filename": "playfair-cyrillic-ext-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-183, U+186-18A, U+18E-194, U+196-1A1, U+1A4-1A5, U+1A9, U+1AC-1B9, U+1C0-1C3, U+1CD-1F0, U+1F4-1F5, U+1F8-1F9, U+1FC-21B, U+21E-220, U+222-223, U+226-233, U+237, U+23A-23E, U+241-251, U+253-254, U+256-257, U+259, U+25B, U+260-261, U+263-266, U+268-26C, U+26F, U+272, U+275, U+27D-27E, U+283, U+288-28C, U+292, U+294-295, U+298, U+29D, U+2B0, U+2B7, U+2B9, U+2BC, U+2BE-2C0, U+2C7-2C8, U+2CA-2CB, U+2D7, U+2DD, U+2EE, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1D43, U+1D49, U+1D4B, U+1D52-1D53, U+1D58, U+1D5B, U+1D7D, U+1DA4-1DA5, U+1DB6, U+1DBB, U+1E00-1E96, U+1E9E, U+1EF2-1EF9, U+2020, U+20A2-20A3, U+20A6-20A7, U+20A9-20AB, U+20AD, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD-20BE, U+2C60-2C66, U+2C6D, U+2C6F, U+2C72-2C73, U+A726-A727, U+A740-A741, U+A789-A78D, U+A7A8-A7AA, U+A7AC-A7AE, U+A7B2-A7B9, U+A7C7-A7C8, U+A7CB, U+A7DA-A7DC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 5,
+            "max": 1200,
+            "default": 5
+          },
+          {
+            "tag": "wdth",
+            "min": 87.5,
+            "max": 112.5,
+            "default": 112.5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": "87.5% 112.5%",
+        "sources": [
+          {
+            "filename": "playfair-latin-ext-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 5,
+            "max": 1200,
+            "default": 5
+          },
+          {
+            "tag": "wdth",
+            "min": 87.5,
+            "max": 112.5,
+            "default": 112.5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": "87.5% 112.5%",
+        "sources": [
+          {
+            "filename": "playfair-vietnamese-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 5,
+            "max": 1200,
+            "default": 5
+          },
+          {
+            "tag": "wdth",
+            "min": 87.5,
+            "max": 112.5,
+            "default": 112.5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": "87.5% 112.5%",
+        "sources": [
+          {
+            "filename": "playfair-latin-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30D, U+30F-313, U+324-328, U+32D-332, U+334-335, U+358, U+35F, U+394, U+3A9, U+3BC, U+3C0, U+E3F, U+1DC4-1DC7, U+1DCA, U+2003-2007, U+200A, U+2010, U+2015, U+2021, U+202F-2030, U+2034, U+2052, U+2070-2071, U+2074-2079, U+207F-2089, U+2105, U+2126, U+212A-212B, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+22C5, U+25A0-25A1, U+25CA, U+AB53, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 5,
+            "max": 1200,
+            "default": 5
+          },
+          {
+            "tag": "wdth",
+            "min": 87.5,
+            "max": 112.5,
+            "default": 112.5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": "87.5% 112.5%",
+        "sources": [
+          {
+            "filename": "playfair-extra-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 87.5,
+            "max": 112.5,
+            "default": 112.5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": "87.5% 112.5%",
+        "sources": [
+          {
+            "filename": "playfair-cyrillic-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+492-493, U+496-497, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B2-4B3, U+4BA-4BB, U+4C9-4CA, U+4D8-4D9, U+4E8-4E9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 87.5,
+            "max": 112.5,
+            "default": 112.5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": "87.5% 112.5%",
+        "sources": [
+          {
+            "filename": "playfair-cyrillic-ext-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-183, U+186-18A, U+18E-194, U+196-1A1, U+1A4-1A5, U+1A9, U+1AC-1B9, U+1C0-1C3, U+1CD-1F0, U+1F4-1F5, U+1F8-1F9, U+1FC-21B, U+21E-220, U+222-223, U+226-233, U+237, U+23A-23E, U+241-251, U+253-254, U+256-257, U+259, U+25B, U+260-261, U+263-266, U+268-26C, U+26F, U+272, U+275, U+27D-27E, U+283, U+288-28C, U+292, U+294-295, U+298, U+29D, U+2B0, U+2B7, U+2B9, U+2BC, U+2BE-2C0, U+2C7-2C8, U+2CA-2CB, U+2D7, U+2DD, U+2EE, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1D43, U+1D49, U+1D4B, U+1D52-1D53, U+1D58, U+1D5B, U+1D7D, U+1DA4-1DA5, U+1DB6, U+1DBB, U+1E00-1E96, U+1E9E, U+1EF2-1EF9, U+2020, U+20A2-20A3, U+20A6-20A7, U+20A9-20AB, U+20AD, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD-20BE, U+2C60-2C66, U+2C6D, U+2C6F, U+2C72-2C73, U+A726-A727, U+A740-A741, U+A789-A78D, U+A7A8-A7AA, U+A7AC-A7AE, U+A7B2-A7B9, U+A7C7-A7C8, U+A7CB, U+A7DA-A7DC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 87.5,
+            "max": 112.5,
+            "default": 112.5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": "87.5% 112.5%",
+        "sources": [
+          {
+            "filename": "playfair-latin-ext-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 87.5,
+            "max": 112.5,
+            "default": 112.5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": "87.5% 112.5%",
+        "sources": [
+          {
+            "filename": "playfair-vietnamese-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 87.5,
+            "max": 112.5,
+            "default": 112.5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": "87.5% 112.5%",
+        "sources": [
+          {
+            "filename": "playfair-latin-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30D, U+30F-313, U+324-328, U+32D-332, U+334-335, U+358, U+35F, U+394, U+3A9, U+3BC, U+3C0, U+E3F, U+1DC4-1DC7, U+1DCA, U+2003-2007, U+200A, U+2010, U+2015, U+2021, U+202F-2030, U+2034, U+2052, U+2070-2071, U+2074-2079, U+207F-2089, U+2105, U+2126, U+212A-212B, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+22C5, U+24B6, U+24D0, U+25A0-25A1, U+25CA, U+AB53, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 87.5,
+            "max": 112.5,
+            "default": 112.5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": "87.5% 112.5%",
+        "sources": [
+          {
+            "filename": "playfair-extra-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 87.5,
+            "max": 112.5,
+            "default": 112.5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": "87.5% 112.5%",
+        "sources": [
+          {
+            "filename": "playfair-cyrillic-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+492-493, U+496-497, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B2-4B3, U+4BA-4BB, U+4C9-4CA, U+4D8-4D9, U+4E8-4E9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 87.5,
+            "max": 112.5,
+            "default": 112.5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": "87.5% 112.5%",
+        "sources": [
+          {
+            "filename": "playfair-cyrillic-ext-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-183, U+186-18A, U+18E-194, U+196-1A1, U+1A4-1A5, U+1A9, U+1AC-1B9, U+1C0-1C3, U+1CD-1F0, U+1F4-1F5, U+1F8-1F9, U+1FC-21B, U+21E-220, U+222-223, U+226-233, U+237, U+23A-23E, U+241-251, U+253-254, U+256-257, U+259, U+25B, U+260-261, U+263-266, U+268-26C, U+26F, U+272, U+275, U+27D-27E, U+283, U+288-28C, U+292, U+294-295, U+298, U+29D, U+2B0, U+2B7, U+2B9, U+2BC, U+2BE-2C0, U+2C7-2C8, U+2CA-2CB, U+2D7, U+2DD, U+2EE, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1D43, U+1D49, U+1D4B, U+1D52-1D53, U+1D58, U+1D5B, U+1D7D, U+1DA4-1DA5, U+1DB6, U+1DBB, U+1E00-1E96, U+1E9E, U+1EF2-1EF9, U+2020, U+20A2-20A3, U+20A6-20A7, U+20A9-20AB, U+20AD, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD-20BE, U+2C60-2C66, U+2C6D, U+2C6F, U+2C72-2C73, U+A726-A727, U+A740-A741, U+A789-A78D, U+A7A8-A7AA, U+A7AC-A7AE, U+A7B2-A7B9, U+A7C7-A7C8, U+A7CB, U+A7DA-A7DC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 87.5,
+            "max": 112.5,
+            "default": 112.5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": "87.5% 112.5%",
+        "sources": [
+          {
+            "filename": "playfair-latin-ext-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 87.5,
+            "max": 112.5,
+            "default": 112.5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": "87.5% 112.5%",
+        "sources": [
+          {
+            "filename": "playfair-vietnamese-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 87.5,
+            "max": 112.5,
+            "default": 112.5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": "87.5% 112.5%",
+        "sources": [
+          {
+            "filename": "playfair-latin-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30D, U+30F-313, U+324-328, U+32D-332, U+334-335, U+358, U+35F, U+394, U+3A9, U+3BC, U+3C0, U+E3F, U+1DC4-1DC7, U+1DCA, U+2003-2007, U+200A, U+2010, U+2015, U+2021, U+202F-2030, U+2034, U+2052, U+2070-2071, U+2074-2079, U+207F-2089, U+2105, U+2126, U+212A-212B, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+22C5, U+25A0-25A1, U+25CA, U+AB53, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 87.5,
+            "max": 112.5,
+            "default": 112.5
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": "87.5% 112.5%",
+        "sources": [
+          {
+            "filename": "playfair-extra-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playfair-cyrillic-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+492-493, U+496-497, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B2-4B3, U+4BA-4BB, U+4C9-4CA, U+4D8-4D9, U+4E8-4E9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playfair-cyrillic-ext-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-183, U+186-18A, U+18E-194, U+196-1A1, U+1A4-1A5, U+1A9, U+1AC-1B9, U+1C0-1C3, U+1CD-1F0, U+1F4-1F5, U+1F8-1F9, U+1FC-21B, U+21E-220, U+222-223, U+226-233, U+237, U+23A-23E, U+241-251, U+253-254, U+256-257, U+259, U+25B, U+260-261, U+263-266, U+268-26C, U+26F, U+272, U+275, U+27D-27E, U+283, U+288-28C, U+292, U+294-295, U+298, U+29D, U+2B0, U+2B7, U+2B9, U+2BC, U+2BE-2C0, U+2C7-2C8, U+2CA-2CB, U+2D7, U+2DD, U+2EE, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1D43, U+1D49, U+1D4B, U+1D52-1D53, U+1D58, U+1D5B, U+1D7D, U+1DA4-1DA5, U+1DB6, U+1DBB, U+1E00-1E96, U+1E9E, U+1EF2-1EF9, U+2020, U+20A2-20A3, U+20A6-20A7, U+20A9-20AB, U+20AD, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD-20BE, U+2C60-2C66, U+2C6D, U+2C6F, U+2C72-2C73, U+A726-A727, U+A740-A741, U+A789-A78D, U+A7A8-A7AA, U+A7AC-A7AE, U+A7B2-A7B9, U+A7C7-A7C8, U+A7CB, U+A7DA-A7DC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playfair-latin-ext-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playfair-vietnamese-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playfair-latin-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30D, U+30F-313, U+324-328, U+32D-332, U+334-335, U+358, U+35F, U+394, U+3A9, U+3BC, U+3C0, U+E3F, U+1DC4-1DC7, U+1DCA, U+2003-2007, U+200A, U+2010, U+2015, U+2021, U+202F-2030, U+2034, U+2052, U+2070-2071, U+2074-2079, U+207F-2089, U+2105, U+2126, U+212A-212B, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+22C5, U+24B6, U+24D0, U+25A0-25A1, U+25CA, U+AB53, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playfair-extra-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playfair-cyrillic-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+492-493, U+496-497, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B2-4B3, U+4BA-4BB, U+4C9-4CA, U+4D8-4D9, U+4E8-4E9, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playfair-cyrillic-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-183, U+186-18A, U+18E-194, U+196-1A1, U+1A4-1A5, U+1A9, U+1AC-1B9, U+1C0-1C3, U+1CD-1F0, U+1F4-1F5, U+1F8-1F9, U+1FC-21B, U+21E-220, U+222-223, U+226-233, U+237, U+23A-23E, U+241-251, U+253-254, U+256-257, U+259, U+25B, U+260-261, U+263-266, U+268-26C, U+26F, U+272, U+275, U+27D-27E, U+283, U+288-28C, U+292, U+294-295, U+298, U+29D, U+2B0, U+2B7, U+2B9, U+2BC, U+2BE-2C0, U+2C7-2C8, U+2CA-2CB, U+2D7, U+2DD, U+2EE, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1D43, U+1D49, U+1D4B, U+1D52-1D53, U+1D58, U+1D5B, U+1D7D, U+1DA4-1DA5, U+1DB6, U+1DBB, U+1E00-1E96, U+1E9E, U+1EF2-1EF9, U+2020, U+20A2-20A3, U+20A6-20A7, U+20A9-20AB, U+20AD, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BD-20BE, U+2C60-2C66, U+2C6D, U+2C6F, U+2C72-2C73, U+A726-A727, U+A740-A741, U+A789-A78D, U+A7A8-A7AA, U+A7AC-A7AE, U+A7B2-A7B9, U+A7C7-A7C8, U+A7CB, U+A7DA-A7DC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playfair-latin-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playfair-vietnamese-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playfair-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30D, U+30F-313, U+324-328, U+32D-332, U+334-335, U+358, U+35F, U+394, U+3A9, U+3BC, U+3C0, U+E3F, U+1DC4-1DC7, U+1DCA, U+2003-2007, U+200A, U+2010, U+2015, U+2021, U+202F-2030, U+2034, U+2052, U+2070-2071, U+2074-2079, U+207F-2089, U+2105, U+2126, U+212A-212B, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+22C5, U+25A0-25A1, U+25CA, U+AB53, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playfair-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "opsz-italic.css": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "opsz.css": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "standard-italic.css": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "standard.css": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "wdth-italic.css": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "wdth.css": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "wght-italic.css": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "wght.css": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "index.css": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ]
+    }
+  },
+  "files": {
+    "files/playfair-cyrillic-ext-opsz-italic.woff2": {
+      "sha256": "7fc949cb148d6c2f6317b202aa450abdeb1aca42917059cd364d098861643479",
+      "size": 15948
+    },
+    "files/playfair-cyrillic-ext-opsz-normal.woff2": {
+      "sha256": "9296ec604fd9eb7a1a92a60031e5aee8c61c04d7325304a314f8964c9faff381",
+      "size": 15540
+    },
+    "files/playfair-cyrillic-ext-standard-italic.woff2": {
+      "sha256": "bc38289f6120b388ac8df81ad6a5f265b1b4b62b71fc6bf68f3e5cdf16c2535c",
+      "size": 27560
+    },
+    "files/playfair-cyrillic-ext-standard-normal.woff2": {
+      "sha256": "355cbce393a700f0103908e07e6c99f1e309080134dbd337949ce399c4d01547",
+      "size": 28112
+    },
+    "files/playfair-cyrillic-ext-wdth-italic.woff2": {
+      "sha256": "b0d2d776a561e1c9610f870bceb4523327d0ecf42b071d4de670947045bba20f",
+      "size": 14912
+    },
+    "files/playfair-cyrillic-ext-wdth-normal.woff2": {
+      "sha256": "526c2d8c2e26a50d88955ce9bb94c6e360cff6547a18e1226e042335803b9482",
+      "size": 14884
+    },
+    "files/playfair-cyrillic-ext-wght-italic.woff2": {
+      "sha256": "a8d25956ef4f421ef9303d47d6195104d6e6dec5e0fcea27a96865d54be612b7",
+      "size": 8812
+    },
+    "files/playfair-cyrillic-ext-wght-normal.woff2": {
+      "sha256": "763fad0f45bad239b64837fafe3db1124649e9db92c015398d75db9f38bc2e92",
+      "size": 8400
+    },
+    "files/playfair-cyrillic-opsz-italic.woff2": {
+      "sha256": "b279811ba3e0c71022d95631094c0396ed7caafc44c0307460855738bdc62582",
+      "size": 55308
+    },
+    "files/playfair-cyrillic-opsz-normal.woff2": {
+      "sha256": "2ab3e2969ff7df379ce7dd38d20d11a87ceaeaa48182714e62b56ae73adeb3b7",
+      "size": 60036
+    },
+    "files/playfair-cyrillic-standard-italic.woff2": {
+      "sha256": "1c9924e893b3098341acbf562d8978437205ad8b0c7294a2be675b04409521df",
+      "size": 93284
+    },
+    "files/playfair-cyrillic-standard-normal.woff2": {
+      "sha256": "3286f84e898dcfb9b16b842db95afe94b9132367a842c5f70ec078a9442cc09c",
+      "size": 105064
+    },
+    "files/playfair-cyrillic-wdth-italic.woff2": {
+      "sha256": "dc882a85744d51eebee57603408312eae088f6a457768f8f57a7f3e1d6195c2d",
+      "size": 52332
+    },
+    "files/playfair-cyrillic-wdth-normal.woff2": {
+      "sha256": "209e93dfe63076d8010d3a2d12794ecbbfc8388d801ae9c918277aa67c5d82c3",
+      "size": 57392
+    },
+    "files/playfair-cyrillic-wght-italic.woff2": {
+      "sha256": "78e8ca1b8a96bdcc77b4182af8048cfcdc8baf3f6c2ad7236f4af88afb83ab68",
+      "size": 28820
+    },
+    "files/playfair-cyrillic-wght-normal.woff2": {
+      "sha256": "b43aa76569f1bffe133e9daaf6245edd2fdf9571fb919fb90c085138af6219e4",
+      "size": 30620
+    },
+    "files/playfair-extra-opsz-italic.woff2": {
+      "sha256": "69a531d031d629aab9050d5c1e9364baa52baa9a6710946e308fe84ee29fa192",
+      "size": 31076
+    },
+    "files/playfair-extra-opsz-normal.woff2": {
+      "sha256": "23bd4480816fb7e5730f2c710a313f71b924ba283232c1584de74432d208156b",
+      "size": 28004
+    },
+    "files/playfair-extra-standard-italic.woff2": {
+      "sha256": "b06b4f6253c7725f8db54069b148883599a7c224643f42187656d4c9d46c1ea6",
+      "size": 51640
+    },
+    "files/playfair-extra-standard-normal.woff2": {
+      "sha256": "33236f7c4b95262815153d80e552281cfcfbb9a5b2414d7175403d09db996441",
+      "size": 46752
+    },
+    "files/playfair-extra-wdth-italic.woff2": {
+      "sha256": "5d50719a431e5d0b92d74405f98777a18efc0c890df073114f5dd2834a3f636a",
+      "size": 27988
+    },
+    "files/playfair-extra-wdth-normal.woff2": {
+      "sha256": "3eb354a61dade045c9295d1e22720d3dfd0afb559fd67e8b32f68495b117869a",
+      "size": 25136
+    },
+    "files/playfair-extra-wght-italic.woff2": {
+      "sha256": "144c3db4a0f56d6505cf2a54a52093581cde11e1f4850d3a32c9f93643ff888d",
+      "size": 17464
+    },
+    "files/playfair-extra-wght-normal.woff2": {
+      "sha256": "0174bdc6ca1c50cfceb11f4a76103fcd70e1ffa639fb619c6f7867b19d32d5d4",
+      "size": 15752
+    },
+    "files/playfair-latin-ext-opsz-italic.woff2": {
+      "sha256": "8cf86461a382584383f4e628c5200ce1fe70bb435ef4f31edc667f7f85982c7a",
+      "size": 119868
+    },
+    "files/playfair-latin-ext-opsz-normal.woff2": {
+      "sha256": "ac835a745412b2116291831b057c7a93cbb648dd18f51ff245db2c0cef76cf81",
+      "size": 106280
+    },
+    "files/playfair-latin-ext-standard-italic.woff2": {
+      "sha256": "c5b3c489e62d98c0cae3702ec4c2df49531a91202b4d7143f92d942081e406c8",
+      "size": 206168
+    },
+    "files/playfair-latin-ext-standard-normal.woff2": {
+      "sha256": "7db71e171b9241b5f3cc2cb4f5a3cd166e9b3f7ead9bdda93fee13c3bd7f95e6",
+      "size": 185212
+    },
+    "files/playfair-latin-ext-wdth-italic.woff2": {
+      "sha256": "16decdb24ed0ac3444d1559215b82a42e3ba5dcee79599a3bc7e164e6aba83df",
+      "size": 111772
+    },
+    "files/playfair-latin-ext-wdth-normal.woff2": {
+      "sha256": "045b48f87b268cee3193dab3fb77308002d362b99e881a2a7beab7c99d54048f",
+      "size": 101024
+    },
+    "files/playfair-latin-ext-wght-italic.woff2": {
+      "sha256": "2289ca775d44dd3affedcaa29b8b298adabe8c155553134e43157b288cbd63f2",
+      "size": 64512
+    },
+    "files/playfair-latin-ext-wght-normal.woff2": {
+      "sha256": "cf991d86a5a33212f575dc38f957a81c70040d535040b0bbe27ee1380ba6df53",
+      "size": 57568
+    },
+    "files/playfair-latin-opsz-italic.woff2": {
+      "sha256": "371ac66e1b22a17d19ead2dc89d7f88dcf459f8e9a4b63a29f571586bf523e9f",
+      "size": 128024
+    },
+    "files/playfair-latin-opsz-normal.woff2": {
+      "sha256": "6ccc82ce549d2ba1dfeef83e3749beb961860b0b8d78b021a686a222d0f10885",
+      "size": 109056
+    },
+    "files/playfair-latin-standard-italic.woff2": {
+      "sha256": "9aa02cea7af66dff15f15a0c79ecf854bedfd7e61f827b432415fb02f86822e5",
+      "size": 209152
+    },
+    "files/playfair-latin-standard-normal.woff2": {
+      "sha256": "1856d3f435a305cb320363b07fdb25cdd9ac82db8a9cd0cfa337d40e1f7f29a9",
+      "size": 181624
+    },
+    "files/playfair-latin-wdth-italic.woff2": {
+      "sha256": "47bfc6291a0770e52d291dbb27ddb75b1b2a31537ef61959b3aef7f550f794d0",
+      "size": 119192
+    },
+    "files/playfair-latin-wdth-normal.woff2": {
+      "sha256": "6a41cd62dea5369f05f2a85a8594313e070148f56ec23c680a3f17a789f1cd9c",
+      "size": 102640
+    },
+    "files/playfair-latin-wght-italic.woff2": {
+      "sha256": "7c7a41c69c2e66f482cd43777234fa300822754f6746d5b8da4513323cf7ce9b",
+      "size": 63872
+    },
+    "files/playfair-latin-wght-normal.woff2": {
+      "sha256": "540365cef79e142187b9968a47918950d55e5267cdb3e8f2a6305b4dbe5af7bf",
+      "size": 54168
+    },
+    "files/playfair-vietnamese-opsz-italic.woff2": {
+      "sha256": "5bf9a20efefc59e73395c6cd893a1796f147dfbe257ea83cee3e829f2f15e193",
+      "size": 19352
+    },
+    "files/playfair-vietnamese-opsz-normal.woff2": {
+      "sha256": "0f1932352233fca9224a6280142a872877185b1925cba7cc0e794701c0d31056",
+      "size": 18532
+    },
+    "files/playfair-vietnamese-standard-italic.woff2": {
+      "sha256": "921f48cc55b9bb1df6cadf14c2b2e861efa39bb877906f4831b712f60451c9dc",
+      "size": 31928
+    },
+    "files/playfair-vietnamese-standard-normal.woff2": {
+      "sha256": "fd2e84664666b22fab7947048c6e9d9a813c752f69296494d26c30bfb8d82dfd",
+      "size": 32096
+    },
+    "files/playfair-vietnamese-wdth-italic.woff2": {
+      "sha256": "3a3bc5318abbf24bf7a9b9eb7c06b6e6c2f1b933bd535ad2e90891429dcb6787",
+      "size": 18316
+    },
+    "files/playfair-vietnamese-wdth-normal.woff2": {
+      "sha256": "f96634416bc7062ddc8403d7412c2e2992883c2687d496bf98439f81bebbfa7f",
+      "size": 18008
+    },
+    "files/playfair-vietnamese-wght-italic.woff2": {
+      "sha256": "301f46b633ec2637aae9ecf98ca5d4b73c6776feaa6355159563d3f92e7322de",
+      "size": 11604
+    },
+    "files/playfair-vietnamese-wght-normal.woff2": {
+      "sha256": "86327ca3b41e415bdeb8bcbd9ca4092f69c2df2de7a20b9cd0f8cd4bd1e025a0",
+      "size": 10996
+    }
+  }
+}

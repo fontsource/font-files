@@ -1,0 +1,148 @@
+{
+  "artifact": "6263ff2688df3f8bed6de7ebcc29a9e4b3eff339592ae701de90ce3d9ebec2f1",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "marck-script",
+    "family": "Marck Script",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Denis Masharov <denis.masharov@gmail.com>, Marck Fogel, with Reserved Font Names \"Marck Script\".",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Marck Script",
+    "sourceModified": "2026-09-04",
+    "faces": [
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "marck-script-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+100-130, U+133-149, U+14C-151, U+154-17E, U+192, U+1FC-1FF, U+218-219, U+2C7, U+2DD, U+1E80-1E85, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "marck-script-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A1-A3, U+A5-A9, U+AB, U+AE-B1, U+B4-B5, U+B7-B8, U+BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "marck-script-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+2021, U+2030, U+2248, U+2264-2265",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "marck-script-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "cyrillic.css": [
+        0
+      ],
+      "cyrillic-400.css": [
+        0
+      ],
+      "latin-ext.css": [
+        1
+      ],
+      "latin-ext-400.css": [
+        1
+      ],
+      "latin.css": [
+        2
+      ],
+      "latin-400.css": [
+        2
+      ],
+      "extra.css": [
+        3
+      ],
+      "extra-400.css": [
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/marck-script-cyrillic-400-normal.woff2": {
+      "sha256": "396df311cdcdcbdb89a034648a8734cfd25779db5899964d1e75559a129dfd66",
+      "size": 10224
+    },
+    "files/marck-script-extra-400-normal.woff2": {
+      "sha256": "d792ea882eabc784fafaa140ebcecdef4ffacd0dad948b1f6b5f59a71941288f",
+      "size": 1064
+    },
+    "files/marck-script-latin-400-normal.woff2": {
+      "sha256": "407447f97385fe4814523e673fb7718b8e6c5aaeb1e22a75a48dc2621020d80c",
+      "size": 13116
+    },
+    "files/marck-script-latin-ext-400-normal.woff2": {
+      "sha256": "10dc76483e9493baf44aff8e13790a017c35944c334906c58fb1277e2f419293",
+      "size": 8092
+    }
+  }
+}

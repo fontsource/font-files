@@ -1,0 +1,1462 @@
+{
+  "artifact": "c331d4947a4947959504094032bdb66eef44efec0018d03666c9c21d888b59d3",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "handjet",
+    "family": "Handjet",
+    "provider": "google",
+    "attribution": "Copyright 2018 The Handjet Project Authors (https://github.com/rosettatype/Handjet/)",
+    "category": "display",
+    "variable": true,
+    "weights": [
+      "100 900"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "arabic",
+      "armenian",
+      "cyrillic",
+      "cyrillic-ext",
+      "extra",
+      "greek",
+      "hebrew",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Handjet",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "arabic",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+60C, U+610, U+61B, U+61F, U+621-63A, U+640-656, U+658, U+660-671, U+679, U+67E, U+686, U+688, U+691, U+698, U+6A1, U+6A4, U+6A9, U+6AF, U+6BA, U+6BE, U+6C0-6C3, U+6CC, U+6D2-6D4, U+6F0-6F9, U+760, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB51, U+FB57-FB59, U+FB67-FB69, U+FB6B-FB6D, U+FB7B-FB7D, U+FB89, U+FB8B, U+FB8D, U+FB8F-FB91, U+FB93-FB95, U+FB9F, U+FBA5, U+FBA7-FBA9, U+FBAB-FBAD, U+FBAF, U+FBB1-FBB6, U+FBB9, U+FBC0, U+FBFD-FBFF, U+FD3E-FD3F, U+FDF2, U+FDFC, U+FE82, U+FE84, U+FE86, U+FE88, U+FE8A-FE8C, U+FE8E, U+FE90-FE92, U+FE94, U+FE96-FE98, U+FE9A-FE9C, U+FE9E-FEA0, U+FEA2-FEA4, U+FEA6-FEA8, U+FEAA, U+FEAC, U+FEAE, U+FEB0, U+FEB2-FEB4, U+FEB6-FEB8, U+FEBA-FEBC, U+FEBE-FEC0, U+FEC2-FEC4, U+FEC6-FEC8, U+FECA-FECC, U+FECE-FED0, U+FED2-FED4, U+FED6-FED8, U+FEDA-FEDC, U+FEDE-FEE0, U+FEE2-FEE4, U+FEE6-FEEC, U+FEEE, U+FEF0, U+FEF2-FEFC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELGR",
+        "axes": [
+          {
+            "tag": "ELGR",
+            "min": 1,
+            "max": 2,
+            "default": 1
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-arabic-elgr-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+2D, U+A0, U+308, U+531-556, U+559-55F, U+561-587, U+589-58A, U+58D-58F, U+2010, U+25CC, U+FB13-FB15, U+FB17",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELGR",
+        "axes": [
+          {
+            "tag": "ELGR",
+            "min": 1,
+            "max": 2,
+            "default": 1
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-armenian-elgr-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELGR",
+        "axes": [
+          {
+            "tag": "ELGR",
+            "min": 1,
+            "max": 2,
+            "default": 1
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-cyrillic-elgr-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4BB, U+4C0-4C2, U+4CB-4CC, U+4CF-4D9, U+4DC-4DF, U+4E2-4E9, U+4EE-4F9, U+51A-51D, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELGR",
+        "axes": [
+          {
+            "tag": "ELGR",
+            "min": 1,
+            "max": 2,
+            "default": 1
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-cyrillic-ext-elgr-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELGR",
+        "axes": [
+          {
+            "tag": "ELGR",
+            "min": 1,
+            "max": 2,
+            "default": 1
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-greek-elgr-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+2D, U+A0, U+307-308, U+5B0-5BC, U+5BE-5C3, U+5C7, U+5D0-5EA, U+5F0-5F4, U+200C-2010, U+20AA, U+25CC, U+FB1D, U+FB1F, U+FB2A-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4E",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELGR",
+        "axes": [
+          {
+            "tag": "ELGR",
+            "min": 1,
+            "max": 2,
+            "default": 1
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-hebrew-elgr-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1CE, U+1E6-1E7, U+1EA-1EB, U+1F1-1F3, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2C7, U+2C9-2CB, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20AD, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELGR",
+        "axes": [
+          {
+            "tag": "ELGR",
+            "min": 1,
+            "max": 2,
+            "default": 1
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-latin-ext-elgr-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELGR",
+        "axes": [
+          {
+            "tag": "ELGR",
+            "min": 1,
+            "max": 2,
+            "default": 1
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-vietnamese-elgr-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELGR",
+        "axes": [
+          {
+            "tag": "ELGR",
+            "min": 1,
+            "max": 2,
+            "default": 1
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-latin-elgr-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306, U+30A-30C, U+30F, U+311-313, U+31B, U+324, U+326-328, U+32E, U+331, U+335, U+344, U+2003, U+2021, U+202A-2030, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+22C5, U+25CA, U+2603, U+2660, U+2663, U+2665-2666, U+2744, U+3008-3009, U+1F407-1F408, U+1F415, U+1F989, U+1F98C, U+F0100-F0109, U+FC000-FC001",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELGR",
+        "axes": [
+          {
+            "tag": "ELGR",
+            "min": 1,
+            "max": 2,
+            "default": 1
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-extra-elgr-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+60C, U+610, U+61B, U+61F, U+621-63A, U+640-656, U+658, U+660-671, U+679, U+67E, U+686, U+688, U+691, U+698, U+6A1, U+6A4, U+6A9, U+6AF, U+6BA, U+6BE, U+6C0-6C3, U+6CC, U+6D2-6D4, U+6F0-6F9, U+760, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB51, U+FB57-FB59, U+FB67-FB69, U+FB6B-FB6D, U+FB7B-FB7D, U+FB89, U+FB8B, U+FB8D, U+FB8F-FB91, U+FB93-FB95, U+FB9F, U+FBA5, U+FBA7-FBA9, U+FBAB-FBAD, U+FBAF, U+FBB1-FBB6, U+FBB9, U+FBC0, U+FBFD-FBFF, U+FD3E-FD3F, U+FDF2, U+FDFC, U+FE82, U+FE84, U+FE86, U+FE88, U+FE8A-FE8C, U+FE8E, U+FE90-FE92, U+FE94, U+FE96-FE98, U+FE9A-FE9C, U+FE9E-FEA0, U+FEA2-FEA4, U+FEA6-FEA8, U+FEAA, U+FEAC, U+FEAE, U+FEB0, U+FEB2-FEB4, U+FEB6-FEB8, U+FEBA-FEBC, U+FEBE-FEC0, U+FEC2-FEC4, U+FEC6-FEC8, U+FECA-FECC, U+FECE-FED0, U+FED2-FED4, U+FED6-FED8, U+FEDA-FEDC, U+FEDE-FEE0, U+FEE2-FEE4, U+FEE6-FEEC, U+FEEE, U+FEF0, U+FEF2-FEFC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELSH",
+        "axes": [
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 16,
+            "default": 2
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-arabic-elsh-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+2D, U+A0, U+308, U+531-556, U+559-55F, U+561-587, U+589-58A, U+58D-58F, U+2010, U+25CC, U+FB13-FB15, U+FB17",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELSH",
+        "axes": [
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 16,
+            "default": 2
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-armenian-elsh-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELSH",
+        "axes": [
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 16,
+            "default": 2
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-cyrillic-elsh-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4BB, U+4C0-4C2, U+4CB-4CC, U+4CF-4D9, U+4DC-4DF, U+4E2-4E9, U+4EE-4F9, U+51A-51D, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELSH",
+        "axes": [
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 16,
+            "default": 2
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-cyrillic-ext-elsh-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELSH",
+        "axes": [
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 16,
+            "default": 2
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-greek-elsh-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+2D, U+A0, U+307-308, U+5B0-5BC, U+5BE-5C3, U+5C7, U+5D0-5EA, U+5F0-5F4, U+200C-2010, U+20AA, U+25CC, U+FB1D, U+FB1F, U+FB2A-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4E",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELSH",
+        "axes": [
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 16,
+            "default": 2
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-hebrew-elsh-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1CE, U+1E6-1E7, U+1EA-1EB, U+1F1-1F3, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2C7, U+2C9-2CB, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20AD, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELSH",
+        "axes": [
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 16,
+            "default": 2
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-latin-ext-elsh-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELSH",
+        "axes": [
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 16,
+            "default": 2
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-vietnamese-elsh-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELSH",
+        "axes": [
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 16,
+            "default": 2
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-latin-elsh-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306, U+30A-30C, U+30F, U+311-313, U+31B, U+324, U+326-328, U+32E, U+331, U+335, U+344, U+2003, U+2021, U+202A-2030, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+22C5, U+25CA, U+2603, U+2660, U+2663, U+2665-2666, U+2744, U+3008-3009, U+1F407-1F408, U+1F415, U+1F989, U+1F98C, U+F0100-F0109, U+FC000-FC001",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "ELSH",
+        "axes": [
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 16,
+            "default": 2
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-extra-elsh-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+60C, U+610, U+61B, U+61F, U+621-63A, U+640-656, U+658, U+660-671, U+679, U+67E, U+686, U+688, U+691, U+698, U+6A1, U+6A4, U+6A9, U+6AF, U+6BA, U+6BE, U+6C0-6C3, U+6CC, U+6D2-6D4, U+6F0-6F9, U+760, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB51, U+FB57-FB59, U+FB67-FB69, U+FB6B-FB6D, U+FB7B-FB7D, U+FB89, U+FB8B, U+FB8D, U+FB8F-FB91, U+FB93-FB95, U+FB9F, U+FBA5, U+FBA7-FBA9, U+FBAB-FBAD, U+FBAF, U+FBB1-FBB6, U+FBB9, U+FBC0, U+FBFD-FBFF, U+FD3E-FD3F, U+FDF2, U+FDFC, U+FE82, U+FE84, U+FE86, U+FE88, U+FE8A-FE8C, U+FE8E, U+FE90-FE92, U+FE94, U+FE96-FE98, U+FE9A-FE9C, U+FE9E-FEA0, U+FEA2-FEA4, U+FEA6-FEA8, U+FEAA, U+FEAC, U+FEAE, U+FEB0, U+FEB2-FEB4, U+FEB6-FEB8, U+FEBA-FEBC, U+FEBE-FEC0, U+FEC2-FEC4, U+FEC6-FEC8, U+FECA-FECC, U+FECE-FED0, U+FED2-FED4, U+FED6-FED8, U+FEDA-FEDC, U+FEDE-FEE0, U+FEE2-FEE4, U+FEE6-FEEC, U+FEEE, U+FEF0, U+FEF2-FEFC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "ELGR",
+            "min": 1,
+            "max": 2,
+            "default": 1
+          },
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 16,
+            "default": 2
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-arabic-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+2D, U+A0, U+308, U+531-556, U+559-55F, U+561-587, U+589-58A, U+58D-58F, U+2010, U+25CC, U+FB13-FB15, U+FB17",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "ELGR",
+            "min": 1,
+            "max": 2,
+            "default": 1
+          },
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 16,
+            "default": 2
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-armenian-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "ELGR",
+            "min": 1,
+            "max": 2,
+            "default": 1
+          },
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 16,
+            "default": 2
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-cyrillic-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4BB, U+4C0-4C2, U+4CB-4CC, U+4CF-4D9, U+4DC-4DF, U+4E2-4E9, U+4EE-4F9, U+51A-51D, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "ELGR",
+            "min": 1,
+            "max": 2,
+            "default": 1
+          },
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 16,
+            "default": 2
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-cyrillic-ext-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "ELGR",
+            "min": 1,
+            "max": 2,
+            "default": 1
+          },
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 16,
+            "default": 2
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-greek-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+2D, U+A0, U+307-308, U+5B0-5BC, U+5BE-5C3, U+5C7, U+5D0-5EA, U+5F0-5F4, U+200C-2010, U+20AA, U+25CC, U+FB1D, U+FB1F, U+FB2A-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4E",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "ELGR",
+            "min": 1,
+            "max": 2,
+            "default": 1
+          },
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 16,
+            "default": 2
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-hebrew-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1CE, U+1E6-1E7, U+1EA-1EB, U+1F1-1F3, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2C7, U+2C9-2CB, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20AD, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "ELGR",
+            "min": 1,
+            "max": 2,
+            "default": 1
+          },
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 16,
+            "default": 2
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-latin-ext-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "ELGR",
+            "min": 1,
+            "max": 2,
+            "default": 1
+          },
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 16,
+            "default": 2
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-vietnamese-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "ELGR",
+            "min": 1,
+            "max": 2,
+            "default": 1
+          },
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 16,
+            "default": 2
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-latin-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306, U+30A-30C, U+30F, U+311-313, U+31B, U+324, U+326-328, U+32E, U+331, U+335, U+344, U+2003, U+2021, U+202A-2030, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+22C5, U+25CA, U+2603, U+2660, U+2663, U+2665-2666, U+2744, U+3008-3009, U+1F407-1F408, U+1F415, U+1F989, U+1F98C, U+F0100-F0109, U+FC000-FC001",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "ELGR",
+            "min": 1,
+            "max": 2,
+            "default": 1
+          },
+          {
+            "tag": "ELSH",
+            "min": 0,
+            "max": 16,
+            "default": 2
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-extra-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+60C, U+610, U+61B, U+61F, U+621-63A, U+640-656, U+658, U+660-671, U+679, U+67E, U+686, U+688, U+691, U+698, U+6A1, U+6A4, U+6A9, U+6AF, U+6BA, U+6BE, U+6C0-6C3, U+6CC, U+6D2-6D4, U+6F0-6F9, U+760, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB51, U+FB57-FB59, U+FB67-FB69, U+FB6B-FB6D, U+FB7B-FB7D, U+FB89, U+FB8B, U+FB8D, U+FB8F-FB91, U+FB93-FB95, U+FB9F, U+FBA5, U+FBA7-FBA9, U+FBAB-FBAD, U+FBAF, U+FBB1-FBB6, U+FBB9, U+FBC0, U+FBFD-FBFF, U+FD3E-FD3F, U+FDF2, U+FDFC, U+FE82, U+FE84, U+FE86, U+FE88, U+FE8A-FE8C, U+FE8E, U+FE90-FE92, U+FE94, U+FE96-FE98, U+FE9A-FE9C, U+FE9E-FEA0, U+FEA2-FEA4, U+FEA6-FEA8, U+FEAA, U+FEAC, U+FEAE, U+FEB0, U+FEB2-FEB4, U+FEB6-FEB8, U+FEBA-FEBC, U+FEBE-FEC0, U+FEC2-FEC4, U+FEC6-FEC8, U+FECA-FECC, U+FECE-FED0, U+FED2-FED4, U+FED6-FED8, U+FEDA-FEDC, U+FEDE-FEE0, U+FEE2-FEE4, U+FEE6-FEEC, U+FEEE, U+FEF0, U+FEF2-FEFC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-arabic-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+2D, U+A0, U+308, U+531-556, U+559-55F, U+561-587, U+589-58A, U+58D-58F, U+2010, U+25CC, U+FB13-FB15, U+FB17",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-armenian-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-cyrillic-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4BB, U+4C0-4C2, U+4CB-4CC, U+4CF-4D9, U+4DC-4DF, U+4E2-4E9, U+4EE-4F9, U+51A-51D, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-cyrillic-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-greek-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+2D, U+A0, U+307-308, U+5B0-5BC, U+5BE-5C3, U+5C7, U+5D0-5EA, U+5F0-5F4, U+200C-2010, U+20AA, U+25CC, U+FB1D, U+FB1F, U+FB2A-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4E",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-hebrew-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1CE, U+1E6-1E7, U+1EA-1EB, U+1F1-1F3, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2C7, U+2C9-2CB, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20AD, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-latin-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-vietnamese-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306, U+30A-30C, U+30F, U+311-313, U+31B, U+324, U+326-328, U+32E, U+331, U+335, U+344, U+2003, U+2021, U+202A-2030, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2150-2151, U+2153-215E, U+2190, U+2192, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+22C5, U+25CA, U+2603, U+2660, U+2663, U+2665-2666, U+2744, U+3008-3009, U+1F407-1F408, U+1F415, U+1F989, U+1F98C, U+F0100-F0109, U+FC000-FC001",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "handjet-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "elgr.css": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "elsh.css": [
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "full.css": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "wght.css": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "index.css": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    }
+  },
+  "files": {
+    "files/handjet-arabic-elgr-normal.woff2": {
+      "sha256": "2876dd8d8fffa380c437c38635f8bade7872c13727e1a6e7f6d9e9fcfc63fca9",
+      "size": 7464
+    },
+    "files/handjet-arabic-elsh-normal.woff2": {
+      "sha256": "749f15c7a5a17833ab03bd0f7634a55bfc451ec78d442a80b3d21ff6f09d2894",
+      "size": 13328
+    },
+    "files/handjet-arabic-full-normal.woff2": {
+      "sha256": "cee74c9213a492e15826bde4ec42884907d6053aa2205962a0b44768a42d243c",
+      "size": 18156
+    },
+    "files/handjet-arabic-wght-normal.woff2": {
+      "sha256": "74c2b3ecd5e31e9aca4eb99d617f9b811f4f21604a68b701b33bc8364c5838b5",
+      "size": 7232
+    },
+    "files/handjet-armenian-elgr-normal.woff2": {
+      "sha256": "be88bee18e84718b9c6ac8fab197c263b7be877187e11923cd96dcee13cf6c8a",
+      "size": 3456
+    },
+    "files/handjet-armenian-elsh-normal.woff2": {
+      "sha256": "b7e8fd96e69aa3a5766f4f14b8dc78ce59d5f0a2e7f9d90f7dfe4655c4c67bf3",
+      "size": 9464
+    },
+    "files/handjet-armenian-full-normal.woff2": {
+      "sha256": "174832bea0368cd573b7b4a1d02baa67291c9af473b4f066575b5a0812ddd059",
+      "size": 14176
+    },
+    "files/handjet-armenian-wght-normal.woff2": {
+      "sha256": "c6a700d5c4a4e68b132d35373e6f21619dab47cf4d433eae8f644843ede5a654",
+      "size": 3200
+    },
+    "files/handjet-cyrillic-elgr-normal.woff2": {
+      "sha256": "e608e926ff851b0594fe35918487e597860fbea8860b8086385eb73b390069ad",
+      "size": 4696
+    },
+    "files/handjet-cyrillic-elsh-normal.woff2": {
+      "sha256": "dbccf8285373024b9ccf7624125af9eeab209e3a2c051a1a5c996eaa5b441327",
+      "size": 10696
+    },
+    "files/handjet-cyrillic-ext-elgr-normal.woff2": {
+      "sha256": "917634f0ea5d253e51fdd4d43085c1a4f398f3f5055820ad6bc654bc2cfdb984",
+      "size": 3796
+    },
+    "files/handjet-cyrillic-ext-elsh-normal.woff2": {
+      "sha256": "f18df39948b9b262e52576f73c465192c555d446e0133e66393176e24cedf4a0",
+      "size": 9740
+    },
+    "files/handjet-cyrillic-ext-full-normal.woff2": {
+      "sha256": "27a4e949cf4edee7b49fa6e7255b3ab0fee95725c99978b18aa28b34d7ebd205",
+      "size": 14484
+    },
+    "files/handjet-cyrillic-ext-wght-normal.woff2": {
+      "sha256": "7cb7d7808b967729e49f653c0fa925c18d3ca442cbe75ca5f77a26ccc49419bb",
+      "size": 3572
+    },
+    "files/handjet-cyrillic-full-normal.woff2": {
+      "sha256": "fe505aa1ab61bfb605fe845be171e29d99a6f79115274b5a18cc94e97086354e",
+      "size": 15352
+    },
+    "files/handjet-cyrillic-wght-normal.woff2": {
+      "sha256": "a9b8f2f4161d56326a0e04232987971103a57d8bce25e42744a176fea346c100",
+      "size": 4484
+    },
+    "files/handjet-extra-elgr-normal.woff2": {
+      "sha256": "f6b3e1877fc61c3a3ff5e05e165fe020bfb15d72b4100c6ba223f8b0036bef2f",
+      "size": 4408
+    },
+    "files/handjet-extra-elsh-normal.woff2": {
+      "sha256": "87c1b3ee0e5f7f1b32cb308d6b63499180c94122f7f163d97c64211f9bb29cd9",
+      "size": 10316
+    },
+    "files/handjet-extra-full-normal.woff2": {
+      "sha256": "2e64e537e89bc94610d2a1802f54ede2c516e6050cc986261025805492cba1ed",
+      "size": 15108
+    },
+    "files/handjet-extra-wght-normal.woff2": {
+      "sha256": "67bfafc4e7efe28a5894aa69622126778baf860ff7a175600b74c1cbb2fb4c9e",
+      "size": 4276
+    },
+    "files/handjet-greek-elgr-normal.woff2": {
+      "sha256": "03e8b5b5255e3f8d0ab920cadc4751ccf7f0bc3a3131120990da19b701339384",
+      "size": 3064
+    },
+    "files/handjet-greek-elsh-normal.woff2": {
+      "sha256": "4d1d7bcd7bbec986f865ec9e13711f7475a824bdfa922a2885fc1ea4b6f32c14",
+      "size": 8988
+    },
+    "files/handjet-greek-full-normal.woff2": {
+      "sha256": "c694e0e04fdd1f3bdb96c80925f0dee27bb875143e55208e9d6e5c23302e86b4",
+      "size": 13724
+    },
+    "files/handjet-greek-wght-normal.woff2": {
+      "sha256": "e7ffab39598260b873a29e6cc2c73c9b73528b1ac8ed3d72cd4f1c0a53678ca6",
+      "size": 2820
+    },
+    "files/handjet-hebrew-elgr-normal.woff2": {
+      "sha256": "a60e822eecad7036f934fe37cae2f7c82c20de5530d0a793cd11221571431071",
+      "size": 3712
+    },
+    "files/handjet-hebrew-elsh-normal.woff2": {
+      "sha256": "d849906c29ff9447c7f01b666a956c46fabf9e51e3951d98752003240162cff8",
+      "size": 9556
+    },
+    "files/handjet-hebrew-full-normal.woff2": {
+      "sha256": "3bc45faa728a9a6a3689c35ccc08c539c307bbc796aa8fc49c2054b1ee70d656",
+      "size": 14348
+    },
+    "files/handjet-hebrew-wght-normal.woff2": {
+      "sha256": "566556bc0e4379fe81a74b383e1716b0426a08f2af81eda307de0a8e466779c2",
+      "size": 3468
+    },
+    "files/handjet-latin-elgr-normal.woff2": {
+      "sha256": "aa7c804b3e12cd4afcf37c411687d47fccd8b67360a1d77b7030f2a968fa2638",
+      "size": 7180
+    },
+    "files/handjet-latin-elsh-normal.woff2": {
+      "sha256": "457145f4d0db79c48da170cbbb661d0c1376ec368b6bc368829e227264f951cb",
+      "size": 13120
+    },
+    "files/handjet-latin-ext-elgr-normal.woff2": {
+      "sha256": "8f7a8fa782e72fca6d66a1797780c59ad0730d40ff1d0c05945c6391f5aee378",
+      "size": 6264
+    },
+    "files/handjet-latin-ext-elsh-normal.woff2": {
+      "sha256": "350ad924492dfdb66bfb2499005260f403a33e907513ed8b25849b7966511f20",
+      "size": 12232
+    },
+    "files/handjet-latin-ext-full-normal.woff2": {
+      "sha256": "5fca343ad06ab8dd7105c7695e17e2dab4fe402a0ed26d5fdee90c70b496b45a",
+      "size": 16836
+    },
+    "files/handjet-latin-ext-wght-normal.woff2": {
+      "sha256": "4bac245f9d8269c39c9e9ba1cf221ddc3f1d03a06ca862ab45001b96c31147cd",
+      "size": 6044
+    },
+    "files/handjet-latin-full-normal.woff2": {
+      "sha256": "83069a096c0d14e7ed186bfc4740bf05910ec6f644e6a79b553536695cadce65",
+      "size": 17816
+    },
+    "files/handjet-latin-wght-normal.woff2": {
+      "sha256": "f40790ae2157425e5cefa99bb0719b9f8d299b085bee761953120f7accd4477b",
+      "size": 6924
+    },
+    "files/handjet-vietnamese-elgr-normal.woff2": {
+      "sha256": "6e9e0fa997c8cda4e88a55bb338b2f05f9379e9f5ed5df924e501df5b67c16ff",
+      "size": 3160
+    },
+    "files/handjet-vietnamese-elsh-normal.woff2": {
+      "sha256": "2a37ce08c275b2b95a11b9cf3162f1151238c2b0a8c3f31fe21ac653d8d5de0d",
+      "size": 9152
+    },
+    "files/handjet-vietnamese-full-normal.woff2": {
+      "sha256": "4fd44a8c62e9e2b91875bf478fc62e7c47c9c7e8560f62c231797441db94c325",
+      "size": 13860
+    },
+    "files/handjet-vietnamese-wght-normal.woff2": {
+      "sha256": "4d0dd1485f74488bdbc86dbd78b5f3af1e7649881c7877e90bd8688e1529cbeb",
+      "size": 2968
+    }
+  }
+}

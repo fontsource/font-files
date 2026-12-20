@@ -1,0 +1,160 @@
+{
+  "artifact": "78c348c0482c311d2f1aa2245faeed1e903d00c44a731366650b01c74ba0065e",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "gemunu-libre",
+    "family": "Gemunu Libre",
+    "provider": "google",
+    "attribution": "Copyright 2021 The Gemunu Libre Project Authors (https://github.com/mooniak/gemunu-libre-font/)",
+    "category": "display",
+    "variable": true,
+    "weights": [
+      "200 800"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext",
+      "sinhala"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Gemunu Libre",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-107, U+10C-113, U+116-11B, U+11E-11F, U+122-123, U+12A-12B, U+12E-130, U+136-137, U+139-13E, U+141-148, U+14C-14D, U+150-151, U+154-15B, U+15E-165, U+16A-16B, U+16E-173, U+178-17E, U+192, U+218-21B, U+2C7, U+2C9, U+2DD, U+2020, U+20BA, U+20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 200
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gemunu-libre-latin-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "sinhala",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+D81-D83, U+D85-D8E, U+D90-D96, U+D9A-DB1, U+DB3-DBB, U+DBD, U+DC0-DC6, U+DCA, U+DCF-DD4, U+DD6, U+DD8-DDF, U+DE6-DEF, U+DF2-DF4, U+200C-200D, U+25CC, U+111E1-111F4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 200
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gemunu-libre-sinhala-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 200
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gemunu-libre-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+3C0, U+2021, U+2030, U+2074, U+2126, U+212E, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 200
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gemunu-libre-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/gemunu-libre-extra-wght-normal.woff2": {
+      "sha256": "79d72b84922ec1f8be4a31efd2f29d228a052dfabc058c254610ddd06c5a4cfd",
+      "size": 3464
+    },
+    "files/gemunu-libre-latin-ext-wght-normal.woff2": {
+      "sha256": "40a6f82dd77fae95747849816b657b888c2575d51f6bfd34f1dd1910c0d2741f",
+      "size": 7096
+    },
+    "files/gemunu-libre-latin-wght-normal.woff2": {
+      "sha256": "fe91591ea5727ea2f8846c11a7ee3c81645199842a801e841fdd7af59ea2a777",
+      "size": 15404
+    },
+    "files/gemunu-libre-sinhala-wght-normal.woff2": {
+      "sha256": "f86d176567e0922efebf0799dcfddd6477c69b8b99cd200de8b8171510668f28",
+      "size": 46348
+    }
+  }
+}

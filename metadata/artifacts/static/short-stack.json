@@ -1,0 +1,92 @@
+{
+  "artifact": "dbe6e5fe1b2c05b5baa3c7758584e47edc7486482a4955d17659fc46966f4dc7",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "short-stack",
+    "family": "Short Stack",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Sorkin Type Co (www.sorkintype.com eben@eyebytes.com) with Reserved Font Names \"Short Stack\" and \"Short Stack One\".",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Short Stack",
+    "sourceModified": "2026-11-20",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "short-stack-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+1-9, U+10-19, U+127-129, U+132-135, U+137-138, U+13F-144, U+154, U+156-159, U+178, U+237, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+3BC, U+2020-2021, U+2030, U+25CA, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "short-stack-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/short-stack-extra-400-normal.woff2": {
+      "sha256": "284b01e03933c514ca29934185bc7c950a092cdbb5430ff796b0b36f4dc3a879",
+      "size": 5784
+    },
+    "files/short-stack-latin-400-normal.woff2": {
+      "sha256": "fb26e55fc58057665e156319de11ff5230fa85198a285e846df3b1ae1b4c6b3b",
+      "size": 23652
+    }
+  }
+}

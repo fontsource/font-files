@@ -1,0 +1,120 @@
+{
+  "artifact": "77af363e0de95122d01ef009acbaccb88b961001e2b22edd9580d1094fbed2d9",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "galada",
+    "family": "Galada",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010 by Pablo Impallari (www.impallari.com). Copyright (c) 2015 by black foundry (www.black-foundry.com)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "bengali",
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Galada",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "bengali",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+964-965, U+981-983, U+985-98C, U+98F-990, U+993-9A8, U+9AA-9B0, U+9B2, U+9B6-9B9, U+9BC-9C4, U+9C7-9C8, U+9CB-9CE, U+9D7, U+9DC-9DD, U+9DF-9E3, U+9E6-9FA, U+200C-200D, U+20B9, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "galada-bengali-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A1-AE, U+B0-B4, U+B6-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "galada-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+104-107, U+10C-10D, U+118-119, U+141-144, U+15A-15B, U+160-161, U+178-17E, U+192, U+2C7, U+2DB, U+2020-2021, U+2030, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "galada-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "bengali.css": [
+        0
+      ],
+      "bengali-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/galada-bengali-400-normal.woff2": {
+      "sha256": "14452eaaa35f9d67b3c1d12f880b08339d58908bd0c2bdb58c96f6f24e4bf3f7",
+      "size": 45576
+    },
+    "files/galada-extra-400-normal.woff2": {
+      "sha256": "e1c0943a99dcc409f4984f050db3c120eb486a9557765dc2ba02a41ed3aaed68",
+      "size": 5904
+    },
+    "files/galada-latin-400-normal.woff2": {
+      "sha256": "f7f9bf67020f390a441d8563766466f722c0c64e14ecf0ba81c08c13d6aa7ba2",
+      "size": 19948
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "artifact": "2ffbc7b86d15e627e73c110ac373f2ac2824bff3db998085650841e421286347",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "amdal",
+    "family": "AMDAL",
+    "provider": "fontsource",
+    "attribution": "2022, Walid Bouchouchi — Akakir Studio",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      700
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "tifinagh"
+    ],
+    "defaultSubset": "tifinagh"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "AMDAL",
+    "sourceModified": "2026-12-06",
+    "faces": [
+      {
+        "subset": "tifinagh",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+2D30-2D67, U+2D6F-2D70, U+2D7F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "amdal-tifinagh-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+27-29, U+2C-2F, U+3A-3B, U+5C, U+B7, U+201C-201D, U+2022, U+2026",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "amdal-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "700.css": [
+        0,
+        1
+      ],
+      "tifinagh.css": [
+        0
+      ],
+      "tifinagh-700.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-700.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/amdal-extra-700-normal.woff2": {
+      "sha256": "e2b5b539b040ba0630bd9502faafa7ab34ec436209c6d6f6e280b14995313707",
+      "size": 1128
+    },
+    "files/amdal-tifinagh-700-normal.woff2": {
+      "sha256": "0d6098430bbd32815c67b105028cca9e20f6b230a2e45a49d26a5fd76472d9e1",
+      "size": 6104
+    }
+  }
+}

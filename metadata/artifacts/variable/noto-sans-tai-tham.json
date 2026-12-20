@@ -1,0 +1,160 @@
+{
+  "artifact": "247b48225d9b3b7ca9659a00d9920c1881524b8ecc970901fd2254aa967038a4",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "noto-sans-tai-tham",
+    "family": "Noto Sans Tai Tham",
+    "provider": "google",
+    "attribution": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/tai-tham)",
+    "category": "sans-serif",
+    "variable": true,
+    "weights": [
+      "400 700"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext",
+      "tai-tham"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Noto Sans Tai Tham",
+    "sourceModified": "2026-03-12",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-15B, U+15E-161, U+164-165, U+16A-17E, U+1CD-1CE, U+218-21B, U+237, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-tai-tham-latin-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "tai-tham",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+1A20-1A5E, U+1A60-1A7C, U+1A7F-1A89, U+1A90-1A99, U+1AA0-1AAD, U+200B-200D, U+2219",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-tai-tham-tai-tham-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-tai-tham-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+326-328",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-tai-tham-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/noto-sans-tai-tham-extra-wght-normal.woff2": {
+      "sha256": "1ee5750fa04f961adfaf14b734b43bb9551f39b53ac9eb86ae6539d10e32ef8b",
+      "size": 1964
+    },
+    "files/noto-sans-tai-tham-latin-ext-wght-normal.woff2": {
+      "sha256": "d7603f0667de199ddaf83874461c962f8700f80bdba5309892beec828883a8de",
+      "size": 8644
+    },
+    "files/noto-sans-tai-tham-latin-wght-normal.woff2": {
+      "sha256": "3fe9dc7704681369494a22b99bc0c2867770dfdf08e0d0bb63fc1caf6c5efc08",
+      "size": 15568
+    },
+    "files/noto-sans-tai-tham-tai-tham-wght-normal.woff2": {
+      "sha256": "ca7031459fb65c992d47299be8ca29d57a54e0f97c7194b98583df3d3e8ed70d",
+      "size": 45228
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "artifact": "27afd9e0f3f75fdeb0b7478b53d406d0bb88f38d42636cde8869e4c43d6bba8a",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "workbench",
+    "family": "Workbench",
+    "provider": "google",
+    "attribution": "Copyright 2021 The Workbench Project Authors (https://github.com/jenskutilek/homecomputer-fonts)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "latin",
+      "math",
+      "symbols"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Workbench",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "math",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0, U+A7, U+AC, U+B1, U+D7, U+F7, U+2032-2033, U+2074, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "workbench-math-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+23, U+2A, U+30-39, U+41-5A, U+61-7A, U+A0, U+2022",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "workbench-symbols-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "workbench-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "math.css": [
+        0
+      ],
+      "math-400.css": [
+        0
+      ],
+      "symbols.css": [
+        1
+      ],
+      "symbols-400.css": [
+        1
+      ],
+      "latin.css": [
+        2
+      ],
+      "latin-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/workbench-latin-400-normal.woff2": {
+      "sha256": "ac531895155dcb45cc033a8d2b3d720ee258f771c019ff2236b958200969d3eb",
+      "size": 2968
+    },
+    "files/workbench-math-400-normal.woff2": {
+      "sha256": "94905aa2b85e7058c2953d4317aae3cacdd1d3b6955bcc27aedeb1de489e071f",
+      "size": 1948
+    },
+    "files/workbench-symbols-400-normal.woff2": {
+      "sha256": "cac4787d3dbde667aeacd1133a56d92a76fd5633905165be62ea0239b91e4479",
+      "size": 1504
+    }
+  }
+}

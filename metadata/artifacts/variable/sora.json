@@ -1,0 +1,129 @@
+{
+  "artifact": "c999d18745b9a55dc76f40a3a52cec446a7084601ff9b65f1bbe9b94ffe90122",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "sora",
+    "family": "Sora",
+    "provider": "google",
+    "attribution": "Copyright 2019 The Sora Project Authors (https://github.com/sora-xor/sora-font)",
+    "category": "sans-serif",
+    "variable": true,
+    "weights": [
+      "100 800"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Sora",
+    "sourceModified": "2026-04-24",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": "100 800",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-123, U+126-130, U+134-137, U+139-13E, U+141-148, U+14A-151, U+154-17E, U+1FA, U+218-21B, U+237, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "sora-latin-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 800",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "sora-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 800",
+        "style": "normal",
+        "unicodeRange": "U+302, U+306-307, U+30A-30C, U+312, U+326-328, U+335-336, U+17DB, U+1EBC-1EBD, U+2021, U+2030, U+2074, U+2264-2265, U+E000, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 800,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "sora-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1,
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/sora-extra-wght-normal.woff2": {
+      "sha256": "de61d35559c9e0db1f53dea8eb503429bc57ec5bfbd3c259e1650d72e6bd5b03",
+      "size": 5976
+    },
+    "files/sora-latin-ext-wght-normal.woff2": {
+      "sha256": "df42127db7508bf37d4994e936b784417fe2fa877145039311b13dc12a3fadfa",
+      "size": 14420
+    },
+    "files/sora-latin-wght-normal.woff2": {
+      "sha256": "7e018998459673ff06b50c601d725dd4d3a75d7dab3bb3e2c27d429a92b7a94b",
+      "size": 32708
+    }
+  }
+}

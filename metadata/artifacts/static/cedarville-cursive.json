@@ -1,0 +1,92 @@
+{
+  "artifact": "fc7755dd0ef1e187450a3e1a17cdf5ad75e7fa891db3c0641a60572de6458c41",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "cedarville-cursive",
+    "family": "Cedarville Cursive",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010, Kimberly Geswein (kimberlygeswein.com kimberlygeswein@gmail.com)",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Cedarville Cursive",
+    "sourceModified": "2026-02-27",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cedarville-cursive-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-10E, U+112-122, U+124-130, U+134-137, U+139-13D, U+13F-149, U+14C-151, U+154-17E, U+192, U+1FC-1FF, U+218-219, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+1E80-1E85, U+1EF2-1EF3, U+2020-2021, U+F6C3, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cedarville-cursive-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/cedarville-cursive-extra-400-normal.woff2": {
+      "sha256": "4451c5c7eb9d83cac8cc6dcf504f0e3c20384d59e191170b869812fa22fa5f20",
+      "size": 13704
+    },
+    "files/cedarville-cursive-latin-400-normal.woff2": {
+      "sha256": "c7df4294be480e508e4669e3ed7ebfdb16eed16304b9fc45ef82a5a445741f21",
+      "size": 22828
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "artifact": "a3b3a8088a1c0db99eaba912653881606505f588fb701688dbca41e834d89c12",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "amethysta",
+    "family": "Amethysta",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Cyreal (www.cyreal.org) with Reserved Font Name \"Amethysta\".  This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+    "category": "serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Amethysta",
+    "sourceModified": "2026-11-13",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2039-203A, U+2044, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "amethysta-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2C7, U+2074",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "amethysta-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/amethysta-extra-400-normal.woff2": {
+      "sha256": "cc166be3c29d1246583420b35c6d841acdbbcb241d38e72f531021b45c6b5854",
+      "size": 3004
+    },
+    "files/amethysta-latin-400-normal.woff2": {
+      "sha256": "04675d5ab3efaf0cc008833ec1cd27a1e0d9e0df4d4f4db6292d4d1f0f0e06ae",
+      "size": 24276
+    }
+  }
+}

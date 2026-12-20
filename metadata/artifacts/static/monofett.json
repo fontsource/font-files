@@ -1,0 +1,120 @@
+{
+  "artifact": "468ffc0ae57a1e30ce96fed73d628cc31d79059c1e47b25852d84df8d87622f4",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "monofett",
+    "family": "Monofett",
+    "provider": "google",
+    "attribution": "Copyright 2010 The Monofett Project Authors (https://github.com/googlefonts/monofett), with Reserved Font Name Monofett.",
+    "category": "monospace",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Monofett",
+    "sourceModified": "2026-03-12",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+192, U+1CD-1D4, U+200-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E60-1E61, U+1E80-1E85, U+1E8E-1E8F, U+1E9E, U+1EF2-1EF3, U+1EF8-1EF9, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "monofett-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AB, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "monofett-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+326-328, U+3BC, U+3C0, U+1EBC-1EBD, U+2021, U+2030, U+220F, U+2260, U+2706, U+2708, U+FFFF2-FFFF6, U+FFFF8-FFFF9, U+FFFFB-FFFFF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "monofett-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/monofett-extra-400-normal.woff2": {
+      "sha256": "f2edd6798f207abd6348158a219e8db9ed408b1ccd441a371daab79b298ca987",
+      "size": 7344
+    },
+    "files/monofett-latin-400-normal.woff2": {
+      "sha256": "e00d89eaf7345ef552d0e82d5f6f4a4dcbb2d534ceb412a60683ffef4614c793",
+      "size": 13132
+    },
+    "files/monofett-latin-ext-400-normal.woff2": {
+      "sha256": "509e7edfa9b2028d813bb35cbca94950b617849b147f1c9b4f27dc90b95544a1",
+      "size": 8832
+    }
+  }
+}

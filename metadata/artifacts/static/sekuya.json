@@ -1,0 +1,120 @@
+{
+  "artifact": "20fd06b4248e5ae591db24156cc571a7b828d0ce3f98950bc3b235379defd2d7",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "sekuya",
+    "family": "Sekuya",
+    "provider": "google",
+    "attribution": "Copyright 2025 The Sekuya Project Authors (https://github.com/kevinnseptian/SEKUYA)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Sekuya",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+192, U+1FC-1FF, U+218-21B, U+237, U+2B0, U+2C7, U+2CB, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "sekuya-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "sekuya-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+394, U+3A9, U+3BC, U+3C0, U+2028-2029",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "sekuya-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/sekuya-extra-400-normal.woff2": {
+      "sha256": "22f7e43754792b4eb6b86bf5f3df8be2fffcbdb01444a0f5e743c1fcbc5a1bf9",
+      "size": 3500
+    },
+    "files/sekuya-latin-400-normal.woff2": {
+      "sha256": "309363b1f39a842aecf4b4a8eeaba9e16b53e77d41fe8c87bc2568f177cf8293",
+      "size": 33580
+    },
+    "files/sekuya-latin-ext-400-normal.woff2": {
+      "sha256": "eed616a90bdc06f210ff236df8787dc45278070995dfd100577a966cf28538c1",
+      "size": 13080
+    }
+  }
+}

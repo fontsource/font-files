@@ -1,0 +1,92 @@
+{
+  "artifact": "af28bfab53440391c75c14fbcf258c7fef438723b3570fa258a01109b12baa86",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "federo",
+    "family": "Federo",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 by Olexa M. Volochay | Cyreal.org (a@cyreal.org). All rights reserved.",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Federo",
+    "sourceModified": "2026-03-03",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2039-203A, U+2044, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "federo-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2C7, U+3BC, U+2074",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "federo-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/federo-extra-400-normal.woff2": {
+      "sha256": "5c55453924fee1ecff3414afbecec43c13d894488c896c4e539f9d53111eba55",
+      "size": 2036
+    },
+    "files/federo-latin-400-normal.woff2": {
+      "sha256": "cbfcadd16b08fe6d283ef4340e671f7516db5c040ba09acd4ac78e865cbca7a8",
+      "size": 26264
+    }
+  }
+}

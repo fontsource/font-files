@@ -1,0 +1,120 @@
+{
+  "artifact": "6b3f3093512f80c2865d00135d67620f420f133510e482d06d9742da087347b9",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "just-me-again-down-here",
+    "family": "Just Me Again Down Here",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 by Kimberly Geswein (kimberlygeswein@gmail.com). All rights reserved.",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Just Me Again Down Here",
+    "sourceModified": "2026-09-04",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-10E, U+112-129, U+12B-12C, U+12E-130, U+134-137, U+139-13C, U+13F-149, U+14C-151, U+154-164, U+166-17E, U+192, U+1FC-1FF, U+218-219, U+2C7, U+2DD, U+1E80-1E85, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "just-me-again-down-here-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "just-me-again-down-here-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+2021, U+F6C3, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "just-me-again-down-here-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/just-me-again-down-here-extra-400-normal.woff2": {
+      "sha256": "907c006cab26f8c1a836d48e244c46afd933c310b54860b5e3aca8caca4fd305",
+      "size": 1228
+    },
+    "files/just-me-again-down-here-latin-400-normal.woff2": {
+      "sha256": "32fef812ce629a715b0199fe72d88893ace179dd5d567d4fd47b14498527d527",
+      "size": 17252
+    },
+    "files/just-me-again-down-here-latin-ext-400-normal.woff2": {
+      "sha256": "bd76c4ba3a84c233b790a2eed476019a7c79f359b3166118e4a687dee3c4fc2a",
+      "size": 11308
+    }
+  }
+}

@@ -1,0 +1,49 @@
+# Fontsource Mikhak-FD
+
+[![npm version](https://img.shields.io/npm/v/@fontsource/mikhak-fd)](https://www.npmjs.com/package/@fontsource/mikhak-fd) [![Fontsource](https://img.shields.io/badge/fontsource-passing-brightgreen)](https://github.com/fontsource/fontsource) [![Monthly downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fmikhak-fd&query=%24.static.npmDownloadMonthly&label=downloads&suffix=%2Fmonth&color=brightgreen)](https://api.fontsource.org/v1/stats/mikhak-fd) [![Total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fmikhak-fd&query=%24.static.npmDownloadTotal&label=total%20downloads&color=brightgreen)](https://api.fontsource.org/v1/stats/mikhak-fd)
+
+Self-host [Mikhak-FD](https://fontsource.org/fonts/mikhak-fd) with the CSS and WOFF2 files in this package.
+
+## Quick Installation
+
+```sh
+npm install @fontsource/mikhak-fd
+```
+
+Import the font in your app’s entry file (default: 400 normal):
+
+```js
+import '@fontsource/mikhak-fd';
+```
+
+To choose a specific weight or style instead, import the stylesheet you need:
+
+```js
+import '@fontsource/mikhak-fd/400.css';
+```
+
+Then use the font in your CSS:
+
+```css
+body {
+  font-family: "Mikhak-FD";
+}
+```
+
+## Supported variants
+
+- Weights: 100, 200, 300, 400, 500, 600, 700, 800, 900
+- Styles: normal
+- Subsets: arabic, extra, latin
+
+See [all available variants](https://fontsource.org/fonts/mikhak-fd) or read the [installation guide](https://fontsource.org/docs/getting-started/install).
+
+## Licensing
+
+[License](./LICENSE): OFL-1.1
+
+    Amin Abedi
+
+## Other Notes
+
+Found a problem? [Open an issue](https://github.com/fontsource/font-files/issues) on GitHub.

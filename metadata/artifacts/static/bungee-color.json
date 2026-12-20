@@ -1,0 +1,148 @@
+{
+  "artifact": "0eb14dd77a5ae913bce38a3c97fa7665fa251085903b4c61daec9f7b4f34ed2a",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "bungee-color",
+    "family": "Bungee Color",
+    "provider": "google",
+    "attribution": "Copyright 2008 The Bungee Project Authors (david@djr.com)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Bungee Color",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+100-130, U+132-137, U+139-148, U+14A-151, U+154-17E, U+192, U+218-219, U+2C7, U+2DD, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bungee-color-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+102-103, U+110-111, U+128-129, U+168-169, U+1EF2-1EF3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bungee-color-vietnamese-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A1-AC, U+AE-B1, U+B4, U+B6-B8, U+BA-BB, U+BF-DE, U+E0-FF, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bungee-color-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+326, U+2021, U+2030, U+2117, U+2248, U+2260, U+2264-2265, U+E100-E135, U+E138-E13B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bungee-color-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "vietnamese.css": [
+        1
+      ],
+      "vietnamese-400.css": [
+        1
+      ],
+      "latin.css": [
+        2
+      ],
+      "latin-400.css": [
+        2
+      ],
+      "extra.css": [
+        3
+      ],
+      "extra-400.css": [
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/bungee-color-extra-400-normal.woff2": {
+      "sha256": "198345d436280494b2c2ae7cfe14bd38b8056e2deb3e4881fa71c5208c836379",
+      "size": 5644
+    },
+    "files/bungee-color-latin-400-normal.woff2": {
+      "sha256": "2e0c609e6212f08668877e26198ac89650f6b17f456de42d36bed7c0e2490693",
+      "size": 14132
+    },
+    "files/bungee-color-latin-ext-400-normal.woff2": {
+      "sha256": "91ab92f75e0bc56ff243d6d13b0c78530f98207991cbf033ef5ed4d69c7c8004",
+      "size": 6540
+    },
+    "files/bungee-color-vietnamese-400-normal.woff2": {
+      "sha256": "171b70de147c9f7fcdae915e7a96e8740a2a3578d9c908f016b2df8d9f9ae8fb",
+      "size": 1904
+    }
+  }
+}

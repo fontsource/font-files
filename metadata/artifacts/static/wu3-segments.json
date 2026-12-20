@@ -1,0 +1,92 @@
+{
+  "artifact": "c70de83efa233ed839f7ed3ca5e3221cd80f66a614dbbd414ff23665d762c4f2",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "wu3-segments",
+    "family": "WU3 Segments",
+    "provider": "fontsource",
+    "attribution": "SIL Open Font License (OFL); Copyright (c) 2024, Gabor Heja and contributors (https://github.com/gheja/wu3-segments).",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "WU3 Segments",
+    "sourceModified": "2026-12-16",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+C4, U+D6, U+DC, U+DF, U+E4, U+F6, U+FC, U+2013-2014, U+2018-2019, U+201C-201D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "wu3-segments-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+298, U+1E9E, U+2010-2012, U+2588",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "wu3-segments-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/wu3-segments-extra-400-normal.woff2": {
+      "sha256": "89ff13ef0357e94dfed01aa08d10d8e49f032341ce1f6e6b7f12a345bce13e25",
+      "size": 2664
+    },
+    "files/wu3-segments-latin-400-normal.woff2": {
+      "sha256": "4cb7f33faf655324903ecc1cf5e53c95c24987e5bd9bde2ec63482c0b06b02d7",
+      "size": 7076
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "artifact": "219e403cb36d1a31e58e1e7f7ee39309374b4f805c222c279cce4d54a6cc96b9",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "sail",
+    "family": "Sail",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 by LatinoType Limitada (luciano@latinotype.com), with Reserved Font Names \"Sail\"",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Sail",
+    "sourceModified": "2026-11-02",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+160-161, U+178, U+17D-17E, U+192, U+2C7, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "sail-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A1-AE, U+B0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "sail-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2021, U+2030",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "sail-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/sail-extra-400-normal.woff2": {
+      "sha256": "61c626126511650aa57e1b70789ae89d189928cd7f3f720c63636389c8969ba0",
+      "size": 708
+    },
+    "files/sail-latin-400-normal.woff2": {
+      "sha256": "d7c9edd97a978aff1241251186467c87894d454d8bab875735a5f7e388d1229b",
+      "size": 13352
+    },
+    "files/sail-latin-ext-400-normal.woff2": {
+      "sha256": "67fc9d3ced278823afc0efe8cb320f3bd788a0677e5f682480c8c7d6246ff7c6",
+      "size": 1540
+    }
+  }
+}

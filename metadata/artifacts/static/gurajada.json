@@ -1,0 +1,120 @@
+{
+  "artifact": "1856d5d2422972991c9303c73da9205542c5e477b787fd7ba421e8e71f1b6f3c",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "gurajada",
+    "family": "Gurajada",
+    "provider": "google",
+    "attribution": "Copyright (c) 2012 Silicon Andhra (fonts.siliconandhra.org)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "telugu"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Gurajada",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "telugu",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+951-952, U+964-965, U+C01-C03, U+C05-C0C, U+C0E-C10, U+C12-C28, U+C2A-C39, U+C3D-C44, U+C46-C48, U+C4A-C4D, U+C55-C56, U+C58-C59, U+C60-C63, U+C66-C6F, U+C78-C7F, U+200D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gurajada-telugu-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2DA, U+2DC, U+303, U+323",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gurajada-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-148, U+14A-151, U+154-17E, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1EA-1EB, U+1FA-1FF, U+218-21B, U+237, U+2C4-2C5, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+326, U+394, U+3A9, U+3BC, U+3C0, U+950, U+212E, U+215B-215E",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gurajada-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "telugu.css": [
+        0
+      ],
+      "telugu-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/gurajada-extra-400-normal.woff2": {
+      "sha256": "34ee216796866cc6658d70f6620da7ef36eb12d6357149c79cae99d406e9f4dc",
+      "size": 15056
+    },
+    "files/gurajada-latin-400-normal.woff2": {
+      "sha256": "1ee357c2182def96f5dff3cf6500b81cc8fd701f2e5cb046be2ddfadb1135cd9",
+      "size": 15132
+    },
+    "files/gurajada-telugu-400-normal.woff2": {
+      "sha256": "b57b562fe8acb6b6adf92ab811c327d5dd399e4a41d93d9986526f383a68618d",
+      "size": 89204
+    }
+  }
+}

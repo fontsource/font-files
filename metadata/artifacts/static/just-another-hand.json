@@ -1,0 +1,100 @@
+{
+  "artifact": "783bfffba06fbff9f577e308f79af1ab1bdbb98ab6d0cba9cb28126bab4dd769",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "just-another-hand",
+    "family": "Just Another Hand",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010 by Brian J. Bonislawsky DBA Astigmatic (AOETI). All rights reserved. Available under the Apache 2.0 licence. http://www.apache.org/licenses/LICENSE-2.0.html",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Just Another Hand",
+    "sourceModified": "2026-03-27",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "just-another-hand-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+8E, U+9E, U+100-130, U+132-151, U+154-17E, U+1FC-1FF, U+237, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+312, U+315, U+326, U+1E80-1E85, U+1EF2-1EF3, U+2020-2021, U+2030, U+2202, U+2248, U+2260, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "just-another-hand-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ],
+      "latin-ext-400.css": [
+        0,
+        1
+      ],
+      "latin-ext.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/just-another-hand-extra-400-normal.woff2": {
+      "sha256": "8a553cab82caf4c3d7f45734eff7a78b7973ca4a0ffd660fe9d890d9cb9342fc",
+      "size": 20876
+    },
+    "files/just-another-hand-latin-400-normal.woff2": {
+      "sha256": "c48c177016b856df3cefec2779790d7dd4775a90d2a5ecb4377cb14cf6d350c5",
+      "size": 35408
+    }
+  }
+}

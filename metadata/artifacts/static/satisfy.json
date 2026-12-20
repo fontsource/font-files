@@ -1,0 +1,92 @@
+{
+  "artifact": "9b2563d66085764aa1fb3739acb1aa46409f2f5f0a3ba8665d6252b3f1eac8a9",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "satisfy",
+    "family": "Satisfy",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 by Font Diner, Inc. All rights reserved.",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Satisfy",
+    "sourceModified": "2026-11-04",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-B0, U+B2-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "satisfy-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+141-142, U+160-161, U+178, U+17D-17E, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+2030, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "satisfy-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/satisfy-extra-400-normal.woff2": {
+      "sha256": "16e9ffb41c254daa7bb76a00ceb978042b1960ff71999191ab2c70acc02fe578",
+      "size": 3220
+    },
+    "files/satisfy-latin-400-normal.woff2": {
+      "sha256": "00667bfdadecfb305e305998d4b73422e1d824c6da079d48181268713cf70760",
+      "size": 21612
+    }
+  }
+}

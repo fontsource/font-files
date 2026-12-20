@@ -1,0 +1,92 @@
+{
+  "artifact": "f6913f5da0898b30a2627d17c2fdffa0ef83ad7fa42a5ff253bb53fb9b0ab58b",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "moul",
+    "family": "Moul",
+    "provider": "google",
+    "attribution": "Copyright 2020 The Moul Project Authors (https://github.com/danhhong/Moul)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "khmer",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Moul",
+    "sourceModified": "2026-03-27",
+    "faces": [
+      {
+        "subset": "khmer",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-5F, U+61-7E, U+A0, U+AB, U+BB, U+1780-17DD, U+17E0-17E9, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moul-khmer-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+AB, U+BB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "moul-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "khmer.css": [
+        0
+      ],
+      "khmer-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/moul-khmer-400-normal.woff2": {
+      "sha256": "c4df8e6a1c73da695a71c324333def7bb83b8148168089bf3ae830b450630d0a",
+      "size": 50392
+    },
+    "files/moul-latin-400-normal.woff2": {
+      "sha256": "cd2f61aaf5dae96a6c6e88a58e041a65975668cafbed02c1110f27f675d960d9",
+      "size": 12584
+    }
+  }
+}

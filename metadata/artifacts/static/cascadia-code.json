@@ -1,0 +1,3298 @@
+{
+  "artifact": "50432b3df39b0f56fad38d56184e5efd8dbf7f015e8ae653d82efcd54eed5ca3",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "cascadia-code",
+    "family": "Cascadia Code",
+    "provider": "google",
+    "attribution": "© 2021 Microsoft Corporation. All Rights Reserved.",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      200,
+      300,
+      400,
+      500,
+      600,
+      700
+    ],
+    "styles": [
+      "italic",
+      "normal"
+    ],
+    "subsets": [
+      "arabic",
+      "braille",
+      "cyrillic",
+      "cyrillic-ext",
+      "extra",
+      "greek",
+      "hebrew",
+      "latin",
+      "latin-ext",
+      "symbols2",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Cascadia Code",
+    "sourceModified": "2026-12-14",
+    "faces": [
+      {
+        "subset": "arabic",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+2010-2011",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-arabic-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "braille",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+2800-28FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-braille-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-cyrillic-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+492-493, U+496-497, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4C0, U+4CF, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-cyrillic-ext-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-greek-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+307-308, U+2010, U+20AA, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-hebrew-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+186, U+189, U+18E-192, U+194, U+196, U+19A-19B, U+19D, U+1A0-1A1, U+1A9, U+1AF-1B2, U+1B7, U+1CD-1CE, U+1DD, U+1E4-1E7, U+1EA-1EB, U+1F0, U+1FA-1FF, U+218-21B, U+21E-21F, U+232-233, U+237, U+23A-23B, U+23D-23E, U+245, U+251, U+254, U+256, U+259, U+25B, U+262-263, U+269-26C, U+272, U+283, U+28A-28C, U+292, U+294-295, U+29F, U+2A7, U+2B7-2B8, U+2BC, U+2C0, U+2C7, U+2C9, U+2D0, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1D00, U+1DBB, U+1DBF, U+1E24-1E25, U+1E30, U+1E32-1E37, U+1E3A-1E3B, U+1E48-1E49, U+1E50-1E53, U+1E5A-1E5B, U+1E62-1E63, U+1E6E, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A0-20A1, U+20A3-20A4, U+20A6-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BF, U+2113, U+2C62, U+2C6D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-latin-ext-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+2008, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-symbols2-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-vietnamese-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-latin-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306, U+30A-30C, U+312-313, U+315, U+31B, U+325-328, U+331-332, U+340-342, U+E3F, U+2015, U+2017, U+201B, U+2021, U+2024, U+2028, U+2030, U+203C, U+203E, U+2070, U+2074-2079, U+207F-2089, U+2105, U+2117, U+211E, U+2126, U+212E, U+215B-215E, U+2190, U+2192, U+2194-2195, U+21A8, U+21B2, U+21E1, U+21E3, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E-221F, U+2229, U+222B, U+2236, U+2248, U+2260-2265, U+2302, U+2310, U+2320-2321, U+23AF, U+23CE, U+2400-2429, U+25A0-25CB, U+25CD-25FF, U+2619, U+263A-263C, U+2640, U+2642, U+2660, U+2663, U+2665-2666, U+266A-266B, U+2713, U+2767, U+276C-2771, U+2A2F, U+2B12-2B2F, U+2BC5-2BC8, U+2BCA-2BCB, U+FB01-FB02, U+1CC21-1CC2F, U+1CD00-1CDE5, U+1CE1A-1CEAF, U+1FB00-1FB80, U+1FB82-1FB8B, U+1FB95-1FB97, U+1FB9A-1FB9B, U+1FBCE-1FBCF, U+1FBE4-1FBF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-extra-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+600-609, U+60B-60F, U+61B, U+61E-656, U+658, U+65A-65B, U+65F-6D5, U+6DD-6DE, U+6E2, U+6E8, U+6EE-6FF, U+750-77F, U+8A0-8AC, U+8AE-8B4, U+8B6-8B8, U+8BA, U+8BC-8BD, U+2010-2011, U+FBBC, U+FBC0, U+FC5B-FC5D, U+FC90, U+FCD9, U+FD3C-FD3F, U+FDF2",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-arabic-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "braille",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+2800-28FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-braille-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-cyrillic-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+492-493, U+496-497, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4C0, U+4CF, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-cyrillic-ext-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-greek-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+307-308, U+5B7-5BA, U+5BC, U+5BE, U+5C0-5C2, U+5C7, U+5D0-5EA, U+5F3-5F4, U+2010, U+20AA, U+25CC, U+FB2A-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-hebrew-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+186, U+189, U+18E-192, U+194, U+196, U+19A-19B, U+19D, U+1A0-1A1, U+1A9, U+1AF-1B2, U+1B7, U+1CD-1CE, U+1DD, U+1E4-1E7, U+1EA-1EB, U+1F0, U+1FA-1FF, U+218-21B, U+21E-21F, U+232-233, U+237, U+23A-23B, U+23D-23E, U+245, U+251, U+254, U+256, U+259, U+25B, U+262-263, U+269-26C, U+272, U+283, U+28A-28C, U+292, U+294-295, U+29F, U+2A7, U+2B7-2B8, U+2BC, U+2C0, U+2C7, U+2C9, U+2D0, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1D00, U+1DBB, U+1DBF, U+1E24-1E25, U+1E30, U+1E32-1E37, U+1E3A-1E3B, U+1E48-1E49, U+1E50-1E53, U+1E5A-1E5B, U+1E62-1E63, U+1E6E, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A0-20A1, U+20A3-20A4, U+20A6-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BF, U+2113, U+2C62, U+2C6D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-latin-ext-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+2008, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-symbols2-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-vietnamese-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-latin-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306, U+30A-30C, U+312-313, U+315, U+31B, U+325-328, U+331-332, U+340-342, U+E3F, U+2015, U+2017, U+201B, U+2021, U+2024, U+2028, U+2030, U+203C, U+203E, U+2070, U+2074-2079, U+207F-2089, U+2105, U+2117, U+211E, U+2126, U+212E, U+215B-215E, U+2190, U+2192, U+2194-2195, U+21A8, U+21B2, U+21E1, U+21E3, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E-221F, U+2229, U+222B, U+2236, U+2248, U+2260-2265, U+2302, U+2310, U+2320-2321, U+23AF, U+23CE, U+2400-2429, U+25A0-25CB, U+25CD-25FF, U+2619, U+263A-263C, U+2640, U+2642, U+2660, U+2663, U+2665-2666, U+266A-266B, U+2713, U+2767, U+276C-2771, U+2A2F, U+2B12-2B2F, U+2BC5-2BC8, U+2BCA-2BCB, U+FB01-FB02, U+1CC21-1CC2F, U+1CD00-1CDE5, U+1CE1A-1CEAF, U+1FB00-1FB80, U+1FB82-1FB8B, U+1FB95-1FB97, U+1FB9A-1FB9B, U+1FBCE-1FBCF, U+1FBE4-1FBF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-extra-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+2010-2011",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-arabic-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "braille",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+2800-28FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-braille-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-cyrillic-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+492-493, U+496-497, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4C0, U+4CF, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-cyrillic-ext-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-greek-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+307-308, U+2010, U+20AA, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-hebrew-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+186, U+189, U+18E-192, U+194, U+196, U+19A-19B, U+19D, U+1A0-1A1, U+1A9, U+1AF-1B2, U+1B7, U+1CD-1CE, U+1DD, U+1E4-1E7, U+1EA-1EB, U+1F0, U+1FA-1FF, U+218-21B, U+21E-21F, U+232-233, U+237, U+23A-23B, U+23D-23E, U+245, U+251, U+254, U+256, U+259, U+25B, U+262-263, U+269-26C, U+272, U+283, U+28A-28C, U+292, U+294-295, U+29F, U+2A7, U+2B7-2B8, U+2BC, U+2C0, U+2C7, U+2C9, U+2D0, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1D00, U+1DBB, U+1DBF, U+1E24-1E25, U+1E30, U+1E32-1E37, U+1E3A-1E3B, U+1E48-1E49, U+1E50-1E53, U+1E5A-1E5B, U+1E62-1E63, U+1E6E, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A0-20A1, U+20A3-20A4, U+20A6-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BF, U+2113, U+2C62, U+2C6D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-latin-ext-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+2008, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-symbols2-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-vietnamese-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-latin-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306, U+30A-30C, U+312-313, U+315, U+31B, U+325-328, U+331-332, U+340-342, U+E3F, U+2015, U+2017, U+201B, U+2021, U+2024, U+2028, U+2030, U+203C, U+203E, U+2070, U+2074-2079, U+207F-2089, U+2105, U+2117, U+211E, U+2126, U+212E, U+215B-215E, U+2190, U+2192, U+2194-2195, U+21A8, U+21B2, U+21E1, U+21E3, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E-221F, U+2229, U+222B, U+2236, U+2248, U+2260-2265, U+2302, U+2310, U+2320-2321, U+23AF, U+23CE, U+2400-2429, U+25A0-25CB, U+25CD-25FF, U+2619, U+263A-263C, U+2640, U+2642, U+2660, U+2663, U+2665-2666, U+266A-266B, U+2713, U+2767, U+276C-2771, U+2A2F, U+2B12-2B2F, U+2BC5-2BC8, U+2BCA-2BCB, U+FB01-FB02, U+1CC21-1CC2F, U+1CD00-1CDE5, U+1CE1A-1CEAF, U+1FB00-1FB80, U+1FB82-1FB8B, U+1FB95-1FB97, U+1FB9A-1FB9B, U+1FBCE-1FBCF, U+1FBE4-1FBF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-extra-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+600-609, U+60B-60F, U+61B, U+61E-656, U+658, U+65A-65B, U+65F-6D5, U+6DD-6DE, U+6E2, U+6E8, U+6EE-6FF, U+750-77F, U+8A0-8AC, U+8AE-8B4, U+8B6-8B8, U+8BA, U+8BC-8BD, U+2010-2011, U+FBBC, U+FBC0, U+FC5B-FC5D, U+FC90, U+FCD9, U+FD3C-FD3F, U+FDF2",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-arabic-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "braille",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+2800-28FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-braille-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-cyrillic-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+492-493, U+496-497, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4C0, U+4CF, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-cyrillic-ext-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-greek-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+307-308, U+5B7-5BA, U+5BC, U+5BE, U+5C0-5C2, U+5C7, U+5D0-5EA, U+5F3-5F4, U+2010, U+20AA, U+25CC, U+FB2A-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-hebrew-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+186, U+189, U+18E-192, U+194, U+196, U+19A-19B, U+19D, U+1A0-1A1, U+1A9, U+1AF-1B2, U+1B7, U+1CD-1CE, U+1DD, U+1E4-1E7, U+1EA-1EB, U+1F0, U+1FA-1FF, U+218-21B, U+21E-21F, U+232-233, U+237, U+23A-23B, U+23D-23E, U+245, U+251, U+254, U+256, U+259, U+25B, U+262-263, U+269-26C, U+272, U+283, U+28A-28C, U+292, U+294-295, U+29F, U+2A7, U+2B7-2B8, U+2BC, U+2C0, U+2C7, U+2C9, U+2D0, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1D00, U+1DBB, U+1DBF, U+1E24-1E25, U+1E30, U+1E32-1E37, U+1E3A-1E3B, U+1E48-1E49, U+1E50-1E53, U+1E5A-1E5B, U+1E62-1E63, U+1E6E, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A0-20A1, U+20A3-20A4, U+20A6-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BF, U+2113, U+2C62, U+2C6D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-latin-ext-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+2008, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-symbols2-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-vietnamese-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-latin-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306, U+30A-30C, U+312-313, U+315, U+31B, U+325-328, U+331-332, U+340-342, U+E3F, U+2015, U+2017, U+201B, U+2021, U+2024, U+2028, U+2030, U+203C, U+203E, U+2070, U+2074-2079, U+207F-2089, U+2105, U+2117, U+211E, U+2126, U+212E, U+215B-215E, U+2190, U+2192, U+2194-2195, U+21A8, U+21B2, U+21E1, U+21E3, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E-221F, U+2229, U+222B, U+2236, U+2248, U+2260-2265, U+2302, U+2310, U+2320-2321, U+23AF, U+23CE, U+2400-2429, U+25A0-25CB, U+25CD-25FF, U+2619, U+263A-263C, U+2640, U+2642, U+2660, U+2663, U+2665-2666, U+266A-266B, U+2713, U+2767, U+276C-2771, U+2A2F, U+2B12-2B2F, U+2BC5-2BC8, U+2BCA-2BCB, U+FB01-FB02, U+1CC21-1CC2F, U+1CD00-1CDE5, U+1CE1A-1CEAF, U+1FB00-1FB80, U+1FB82-1FB8B, U+1FB95-1FB97, U+1FB9A-1FB9B, U+1FBCE-1FBCF, U+1FBE4-1FBF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-extra-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+2010-2011",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-arabic-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "braille",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+2800-28FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-braille-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-cyrillic-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+492-493, U+496-497, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4C0, U+4CF, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-cyrillic-ext-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-greek-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+307-308, U+2010, U+20AA, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-hebrew-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+186, U+189, U+18E-192, U+194, U+196, U+19A-19B, U+19D, U+1A0-1A1, U+1A9, U+1AF-1B2, U+1B7, U+1CD-1CE, U+1DD, U+1E4-1E7, U+1EA-1EB, U+1F0, U+1FA-1FF, U+218-21B, U+21E-21F, U+232-233, U+237, U+23A-23B, U+23D-23E, U+245, U+251, U+254, U+256, U+259, U+25B, U+262-263, U+269-26C, U+272, U+283, U+28A-28C, U+292, U+294-295, U+29F, U+2A7, U+2B7-2B8, U+2BC, U+2C0, U+2C7, U+2C9, U+2D0, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1D00, U+1DBB, U+1DBF, U+1E24-1E25, U+1E30, U+1E32-1E37, U+1E3A-1E3B, U+1E48-1E49, U+1E50-1E53, U+1E5A-1E5B, U+1E62-1E63, U+1E6E, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A0-20A1, U+20A3-20A4, U+20A6-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BF, U+2113, U+2C62, U+2C6D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-latin-ext-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+2008, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-symbols2-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-vietnamese-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-latin-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306, U+30A-30C, U+312-313, U+315, U+31B, U+325-328, U+331-332, U+340-342, U+E3F, U+2015, U+2017, U+201B, U+2021, U+2024, U+2028, U+2030, U+203C, U+203E, U+2070, U+2074-2079, U+207F-2089, U+2105, U+2117, U+211E, U+2126, U+212E, U+215B-215E, U+2190, U+2192, U+2194-2195, U+21A8, U+21B2, U+21E1, U+21E3, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E-221F, U+2229, U+222B, U+2236, U+2248, U+2260-2265, U+2302, U+2310, U+2320-2321, U+23AF, U+23CE, U+2400-2429, U+25A0-25CB, U+25CD-25FF, U+2619, U+263A-263C, U+2640, U+2642, U+2660, U+2663, U+2665-2666, U+266A-266B, U+2713, U+2767, U+276C-2771, U+2A2F, U+2B12-2B2F, U+2BC5-2BC8, U+2BCA-2BCB, U+FB01-FB02, U+1CC21-1CC2F, U+1CD00-1CDE5, U+1CE1A-1CEAF, U+1FB00-1FB80, U+1FB82-1FB8B, U+1FB95-1FB97, U+1FB9A-1FB9B, U+1FBCE-1FBCF, U+1FBE4-1FBF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-extra-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+600-609, U+60B-60F, U+61B, U+61E-656, U+658, U+65A-65B, U+65F-6D5, U+6DD-6DE, U+6E2, U+6E8, U+6EE-6FF, U+750-77F, U+8A0-8AC, U+8AE-8B4, U+8B6-8B8, U+8BA, U+8BC-8BD, U+2010-2011, U+FBBC, U+FBC0, U+FC5B-FC5D, U+FC90, U+FCD9, U+FD3C-FD3F, U+FDF2",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-arabic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "braille",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+2800-28FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-braille-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+492-493, U+496-497, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4C0, U+4CF, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-cyrillic-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-greek-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+307-308, U+5B7-5BA, U+5BC, U+5BE, U+5C0-5C2, U+5C7, U+5D0-5EA, U+5F3-5F4, U+2010, U+20AA, U+25CC, U+FB2A-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-hebrew-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+186, U+189, U+18E-192, U+194, U+196, U+19A-19B, U+19D, U+1A0-1A1, U+1A9, U+1AF-1B2, U+1B7, U+1CD-1CE, U+1DD, U+1E4-1E7, U+1EA-1EB, U+1F0, U+1FA-1FF, U+218-21B, U+21E-21F, U+232-233, U+237, U+23A-23B, U+23D-23E, U+245, U+251, U+254, U+256, U+259, U+25B, U+262-263, U+269-26C, U+272, U+283, U+28A-28C, U+292, U+294-295, U+29F, U+2A7, U+2B7-2B8, U+2BC, U+2C0, U+2C7, U+2C9, U+2D0, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1D00, U+1DBB, U+1DBF, U+1E24-1E25, U+1E30, U+1E32-1E37, U+1E3A-1E3B, U+1E48-1E49, U+1E50-1E53, U+1E5A-1E5B, U+1E62-1E63, U+1E6E, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A0-20A1, U+20A3-20A4, U+20A6-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BF, U+2113, U+2C62, U+2C6D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+2008, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-symbols2-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-vietnamese-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306, U+30A-30C, U+312-313, U+315, U+31B, U+325-328, U+331-332, U+340-342, U+E3F, U+2015, U+2017, U+201B, U+2021, U+2024, U+2028, U+2030, U+203C, U+203E, U+2070, U+2074-2079, U+207F-2089, U+2105, U+2117, U+211E, U+2126, U+212E, U+215B-215E, U+2190, U+2192, U+2194-2195, U+21A8, U+21B2, U+21E1, U+21E3, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E-221F, U+2229, U+222B, U+2236, U+2248, U+2260-2265, U+2302, U+2310, U+2320-2321, U+23AF, U+23CE, U+2400-2429, U+25A0-25CB, U+25CD-25FF, U+2619, U+263A-263C, U+2640, U+2642, U+2660, U+2663, U+2665-2666, U+266A-266B, U+2713, U+2767, U+276C-2771, U+2A2F, U+2B12-2B2F, U+2BC5-2BC8, U+2BCA-2BCB, U+FB01-FB02, U+1CC21-1CC2F, U+1CD00-1CDE5, U+1CE1A-1CEAF, U+1FB00-1FB80, U+1FB82-1FB8B, U+1FB95-1FB97, U+1FB9A-1FB9B, U+1FBCE-1FBCF, U+1FBE4-1FBF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+2010-2011",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-arabic-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "braille",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+2800-28FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-braille-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-cyrillic-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+492-493, U+496-497, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4C0, U+4CF, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-cyrillic-ext-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-greek-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+307-308, U+2010, U+20AA, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-hebrew-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+186, U+189, U+18E-192, U+194, U+196, U+19A-19B, U+19D, U+1A0-1A1, U+1A9, U+1AF-1B2, U+1B7, U+1CD-1CE, U+1DD, U+1E4-1E7, U+1EA-1EB, U+1F0, U+1FA-1FF, U+218-21B, U+21E-21F, U+232-233, U+237, U+23A-23B, U+23D-23E, U+245, U+251, U+254, U+256, U+259, U+25B, U+262-263, U+269-26C, U+272, U+283, U+28A-28C, U+292, U+294-295, U+29F, U+2A7, U+2B7-2B8, U+2BC, U+2C0, U+2C7, U+2C9, U+2D0, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1D00, U+1DBB, U+1DBF, U+1E24-1E25, U+1E30, U+1E32-1E37, U+1E3A-1E3B, U+1E48-1E49, U+1E50-1E53, U+1E5A-1E5B, U+1E62-1E63, U+1E6E, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A0-20A1, U+20A3-20A4, U+20A6-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BF, U+2113, U+2C62, U+2C6D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-latin-ext-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+2008, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-symbols2-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-vietnamese-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-latin-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306, U+30A-30C, U+312-313, U+315, U+31B, U+325-328, U+331-332, U+340-342, U+E3F, U+2015, U+2017, U+201B, U+2021, U+2024, U+2028, U+2030, U+203C, U+203E, U+2070, U+2074-2079, U+207F-2089, U+2105, U+2117, U+211E, U+2126, U+212E, U+215B-215E, U+2190, U+2192, U+2194-2195, U+21A8, U+21B2, U+21E1, U+21E3, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E-221F, U+2229, U+222B, U+2236, U+2248, U+2260-2265, U+2302, U+2310, U+2320-2321, U+23AF, U+23CE, U+2400-2429, U+25A0-25CB, U+25CD-25FF, U+2619, U+263A-263C, U+2640, U+2642, U+2660, U+2663, U+2665-2666, U+266A-266B, U+2713, U+2767, U+276C-2771, U+2A2F, U+2B12-2B2F, U+2BC5-2BC8, U+2BCA-2BCB, U+FB01-FB02, U+1CC21-1CC2F, U+1CD00-1CDE5, U+1CE1A-1CEAF, U+1FB00-1FB80, U+1FB82-1FB8B, U+1FB95-1FB97, U+1FB9A-1FB9B, U+1FBCE-1FBCF, U+1FBE4-1FBF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-extra-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+600-609, U+60B-60F, U+61B, U+61E-656, U+658, U+65A-65B, U+65F-6D5, U+6DD-6DE, U+6E2, U+6E8, U+6EE-6FF, U+750-77F, U+8A0-8AC, U+8AE-8B4, U+8B6-8B8, U+8BA, U+8BC-8BD, U+2010-2011, U+FBBC, U+FBC0, U+FC5B-FC5D, U+FC90, U+FCD9, U+FD3C-FD3F, U+FDF2",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-arabic-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "braille",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+2800-28FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-braille-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-cyrillic-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+492-493, U+496-497, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4C0, U+4CF, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-cyrillic-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-greek-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+307-308, U+5B7-5BA, U+5BC, U+5BE, U+5C0-5C2, U+5C7, U+5D0-5EA, U+5F3-5F4, U+2010, U+20AA, U+25CC, U+FB2A-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-hebrew-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+186, U+189, U+18E-192, U+194, U+196, U+19A-19B, U+19D, U+1A0-1A1, U+1A9, U+1AF-1B2, U+1B7, U+1CD-1CE, U+1DD, U+1E4-1E7, U+1EA-1EB, U+1F0, U+1FA-1FF, U+218-21B, U+21E-21F, U+232-233, U+237, U+23A-23B, U+23D-23E, U+245, U+251, U+254, U+256, U+259, U+25B, U+262-263, U+269-26C, U+272, U+283, U+28A-28C, U+292, U+294-295, U+29F, U+2A7, U+2B7-2B8, U+2BC, U+2C0, U+2C7, U+2C9, U+2D0, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1D00, U+1DBB, U+1DBF, U+1E24-1E25, U+1E30, U+1E32-1E37, U+1E3A-1E3B, U+1E48-1E49, U+1E50-1E53, U+1E5A-1E5B, U+1E62-1E63, U+1E6E, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A0-20A1, U+20A3-20A4, U+20A6-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BF, U+2113, U+2C62, U+2C6D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-latin-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+2008, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-symbols2-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-vietnamese-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306, U+30A-30C, U+312-313, U+315, U+31B, U+325-328, U+331-332, U+340-342, U+E3F, U+2015, U+2017, U+201B, U+2021, U+2024, U+2028, U+2030, U+203C, U+203E, U+2070, U+2074-2079, U+207F-2089, U+2105, U+2117, U+211E, U+2126, U+212E, U+215B-215E, U+2190, U+2192, U+2194-2195, U+21A8, U+21B2, U+21E1, U+21E3, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E-221F, U+2229, U+222B, U+2236, U+2248, U+2260-2265, U+2302, U+2310, U+2320-2321, U+23AF, U+23CE, U+2400-2429, U+25A0-25CB, U+25CD-25FF, U+2619, U+263A-263C, U+2640, U+2642, U+2660, U+2663, U+2665-2666, U+266A-266B, U+2713, U+2767, U+276C-2771, U+2A2F, U+2B12-2B2F, U+2BC5-2BC8, U+2BCA-2BCB, U+FB01-FB02, U+1CC21-1CC2F, U+1CD00-1CDE5, U+1CE1A-1CEAF, U+1FB00-1FB80, U+1FB82-1FB8B, U+1FB95-1FB97, U+1FB9A-1FB9B, U+1FBCE-1FBCF, U+1FBE4-1FBF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+2010-2011",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-arabic-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "braille",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+2800-28FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-braille-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-cyrillic-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+492-493, U+496-497, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4C0, U+4CF, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-cyrillic-ext-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-greek-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+307-308, U+2010, U+20AA, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-hebrew-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+186, U+189, U+18E-192, U+194, U+196, U+19A-19B, U+19D, U+1A0-1A1, U+1A9, U+1AF-1B2, U+1B7, U+1CD-1CE, U+1DD, U+1E4-1E7, U+1EA-1EB, U+1F0, U+1FA-1FF, U+218-21B, U+21E-21F, U+232-233, U+237, U+23A-23B, U+23D-23E, U+245, U+251, U+254, U+256, U+259, U+25B, U+262-263, U+269-26C, U+272, U+283, U+28A-28C, U+292, U+294-295, U+29F, U+2A7, U+2B7-2B8, U+2BC, U+2C0, U+2C7, U+2C9, U+2D0, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1D00, U+1DBB, U+1DBF, U+1E24-1E25, U+1E30, U+1E32-1E37, U+1E3A-1E3B, U+1E48-1E49, U+1E50-1E53, U+1E5A-1E5B, U+1E62-1E63, U+1E6E, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A0-20A1, U+20A3-20A4, U+20A6-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BF, U+2113, U+2C62, U+2C6D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-latin-ext-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+2008, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-symbols2-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-vietnamese-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-latin-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306, U+30A-30C, U+312-313, U+315, U+31B, U+325-328, U+331-332, U+340-342, U+E3F, U+2015, U+2017, U+201B, U+2021, U+2024, U+2028, U+2030, U+203C, U+203E, U+2070, U+2074-2079, U+207F-2089, U+2105, U+2117, U+211E, U+2126, U+212E, U+215B-215E, U+2190, U+2192, U+2194-2195, U+21A8, U+21B2, U+21E1, U+21E3, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E-221F, U+2229, U+222B, U+2236, U+2248, U+2260-2265, U+2302, U+2310, U+2320-2321, U+23AF, U+23CE, U+2400-2429, U+25A0-25CB, U+25CD-25FF, U+2619, U+263A-263C, U+2640, U+2642, U+2660, U+2663, U+2665-2666, U+266A-266B, U+2713, U+2767, U+276C-2771, U+2A2F, U+2B12-2B2F, U+2BC5-2BC8, U+2BCA-2BCB, U+FB01-FB02, U+1CC21-1CC2F, U+1CD00-1CDE5, U+1CE1A-1CEAF, U+1FB00-1FB80, U+1FB82-1FB8B, U+1FB95-1FB97, U+1FB9A-1FB9B, U+1FBCE-1FBCF, U+1FBE4-1FBF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-extra-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+600-609, U+60B-60F, U+61B, U+61E-656, U+658, U+65A-65B, U+65F-6D5, U+6DD-6DE, U+6E2, U+6E8, U+6EE-6FF, U+750-77F, U+8A0-8AC, U+8AE-8B4, U+8B6-8B8, U+8BA, U+8BC-8BD, U+2010-2011, U+FBBC, U+FBC0, U+FC5B-FC5D, U+FC90, U+FCD9, U+FD3C-FD3F, U+FDF2",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-arabic-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "braille",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+2800-28FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-braille-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-cyrillic-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+492-493, U+496-497, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4C0, U+4CF, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-cyrillic-ext-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-greek-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+307-308, U+5B7-5BA, U+5BC, U+5BE, U+5C0-5C2, U+5C7, U+5D0-5EA, U+5F3-5F4, U+2010, U+20AA, U+25CC, U+FB2A-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-hebrew-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+186, U+189, U+18E-192, U+194, U+196, U+19A-19B, U+19D, U+1A0-1A1, U+1A9, U+1AF-1B2, U+1B7, U+1CD-1CE, U+1DD, U+1E4-1E7, U+1EA-1EB, U+1F0, U+1FA-1FF, U+218-21B, U+21E-21F, U+232-233, U+237, U+23A-23B, U+23D-23E, U+245, U+251, U+254, U+256, U+259, U+25B, U+262-263, U+269-26C, U+272, U+283, U+28A-28C, U+292, U+294-295, U+29F, U+2A7, U+2B7-2B8, U+2BC, U+2C0, U+2C7, U+2C9, U+2D0, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1D00, U+1DBB, U+1DBF, U+1E24-1E25, U+1E30, U+1E32-1E37, U+1E3A-1E3B, U+1E48-1E49, U+1E50-1E53, U+1E5A-1E5B, U+1E62-1E63, U+1E6E, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A0-20A1, U+20A3-20A4, U+20A6-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BF, U+2113, U+2C62, U+2C6D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-latin-ext-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+2008, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-symbols2-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-vietnamese-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-latin-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306, U+30A-30C, U+312-313, U+315, U+31B, U+325-328, U+331-332, U+340-342, U+E3F, U+2015, U+2017, U+201B, U+2021, U+2024, U+2028, U+2030, U+203C, U+203E, U+2070, U+2074-2079, U+207F-2089, U+2105, U+2117, U+211E, U+2126, U+212E, U+215B-215E, U+2190, U+2192, U+2194-2195, U+21A8, U+21B2, U+21E1, U+21E3, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E-221F, U+2229, U+222B, U+2236, U+2248, U+2260-2265, U+2302, U+2310, U+2320-2321, U+23AF, U+23CE, U+2400-2429, U+25A0-25CB, U+25CD-25FF, U+2619, U+263A-263C, U+2640, U+2642, U+2660, U+2663, U+2665-2666, U+266A-266B, U+2713, U+2767, U+276C-2771, U+2A2F, U+2B12-2B2F, U+2BC5-2BC8, U+2BCA-2BCB, U+FB01-FB02, U+1CC21-1CC2F, U+1CD00-1CDE5, U+1CE1A-1CEAF, U+1FB00-1FB80, U+1FB82-1FB8B, U+1FB95-1FB97, U+1FB9A-1FB9B, U+1FBCE-1FBCF, U+1FBE4-1FBF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-extra-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+2010-2011",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-arabic-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "braille",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+2800-28FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-braille-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-cyrillic-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+492-493, U+496-497, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4C0, U+4CF, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-cyrillic-ext-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-greek-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+307-308, U+2010, U+20AA, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-hebrew-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+186, U+189, U+18E-192, U+194, U+196, U+19A-19B, U+19D, U+1A0-1A1, U+1A9, U+1AF-1B2, U+1B7, U+1CD-1CE, U+1DD, U+1E4-1E7, U+1EA-1EB, U+1F0, U+1FA-1FF, U+218-21B, U+21E-21F, U+232-233, U+237, U+23A-23B, U+23D-23E, U+245, U+251, U+254, U+256, U+259, U+25B, U+262-263, U+269-26C, U+272, U+283, U+28A-28C, U+292, U+294-295, U+29F, U+2A7, U+2B7-2B8, U+2BC, U+2C0, U+2C7, U+2C9, U+2D0, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1D00, U+1DBB, U+1DBF, U+1E24-1E25, U+1E30, U+1E32-1E37, U+1E3A-1E3B, U+1E48-1E49, U+1E50-1E53, U+1E5A-1E5B, U+1E62-1E63, U+1E6E, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A0-20A1, U+20A3-20A4, U+20A6-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BF, U+2113, U+2C62, U+2C6D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-latin-ext-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+2008, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-symbols2-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-vietnamese-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-latin-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306, U+30A-30C, U+312-313, U+315, U+31B, U+325-328, U+331-332, U+340-342, U+E3F, U+2015, U+2017, U+201B, U+2021, U+2024, U+2028, U+2030, U+203C, U+203E, U+2070, U+2074-2079, U+207F-2089, U+2105, U+2117, U+211E, U+2126, U+212E, U+215B-215E, U+2190, U+2192, U+2194-2195, U+21A8, U+21B2, U+21E1, U+21E3, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E-221F, U+2229, U+222B, U+2236, U+2248, U+2260-2265, U+2302, U+2310, U+2320-2321, U+23AF, U+23CE, U+2400-2429, U+25A0-25CB, U+25CD-25FF, U+2619, U+263A-263C, U+2640, U+2642, U+2660, U+2663, U+2665-2666, U+266A-266B, U+2713, U+2767, U+276C-2771, U+2A2F, U+2B12-2B2F, U+2BC5-2BC8, U+2BCA-2BCB, U+FB01-FB02, U+1CC21-1CC2F, U+1CD00-1CDE5, U+1CE1A-1CEAF, U+1FB00-1FB80, U+1FB82-1FB8B, U+1FB95-1FB97, U+1FB9A-1FB9B, U+1FBCE-1FBCF, U+1FBE4-1FBF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-extra-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+600-609, U+60B-60F, U+61B, U+61E-656, U+658, U+65A-65B, U+65F-6D5, U+6DD-6DE, U+6E2, U+6E8, U+6EE-6FF, U+750-77F, U+8A0-8AC, U+8AE-8B4, U+8B6-8B8, U+8BA, U+8BC-8BD, U+2010-2011, U+FBBC, U+FBC0, U+FC5B-FC5D, U+FC90, U+FCD9, U+FD3C-FD3F, U+FDF2",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-arabic-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "braille",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+2800-28FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-braille-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-cyrillic-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+492-493, U+496-497, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4C0, U+4CF, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-cyrillic-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-greek-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+307-308, U+5B7-5BA, U+5BC, U+5BE, U+5C0-5C2, U+5C7, U+5D0-5EA, U+5F3-5F4, U+2010, U+20AA, U+25CC, U+FB2A-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-hebrew-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+186, U+189, U+18E-192, U+194, U+196, U+19A-19B, U+19D, U+1A0-1A1, U+1A9, U+1AF-1B2, U+1B7, U+1CD-1CE, U+1DD, U+1E4-1E7, U+1EA-1EB, U+1F0, U+1FA-1FF, U+218-21B, U+21E-21F, U+232-233, U+237, U+23A-23B, U+23D-23E, U+245, U+251, U+254, U+256, U+259, U+25B, U+262-263, U+269-26C, U+272, U+283, U+28A-28C, U+292, U+294-295, U+29F, U+2A7, U+2B7-2B8, U+2BC, U+2C0, U+2C7, U+2C9, U+2D0, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1D00, U+1DBB, U+1DBF, U+1E24-1E25, U+1E30, U+1E32-1E37, U+1E3A-1E3B, U+1E48-1E49, U+1E50-1E53, U+1E5A-1E5B, U+1E62-1E63, U+1E6E, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A0-20A1, U+20A3-20A4, U+20A6-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BF, U+2113, U+2C62, U+2C6D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-latin-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols2",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+2008, U+2500-259F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-symbols2-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-vietnamese-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306, U+30A-30C, U+312-313, U+315, U+31B, U+325-328, U+331-332, U+340-342, U+E3F, U+2015, U+2017, U+201B, U+2021, U+2024, U+2028, U+2030, U+203C, U+203E, U+2070, U+2074-2079, U+207F-2089, U+2105, U+2117, U+211E, U+2126, U+212E, U+215B-215E, U+2190, U+2192, U+2194-2195, U+21A8, U+21B2, U+21E1, U+21E3, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E-221F, U+2229, U+222B, U+2236, U+2248, U+2260-2265, U+2302, U+2310, U+2320-2321, U+23AF, U+23CE, U+2400-2429, U+25A0-25CB, U+25CD-25FF, U+2619, U+263A-263C, U+2640, U+2642, U+2660, U+2663, U+2665-2666, U+266A-266B, U+2713, U+2767, U+276C-2771, U+2A2F, U+2B12-2B2F, U+2BC5-2BC8, U+2BCA-2BCB, U+FB01-FB02, U+1CC21-1CC2F, U+1CD00-1CDE5, U+1CE1A-1CEAF, U+1FB00-1FB80, U+1FB82-1FB8B, U+1FB95-1FB97, U+1FB9A-1FB9B, U+1FBCE-1FBCF, U+1FBE4-1FBF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cascadia-code-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "200-italic.css": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "arabic-italic.css": [
+        0,
+        22,
+        44,
+        66,
+        88,
+        110
+      ],
+      "arabic-200-italic.css": [
+        0
+      ],
+      "braille-italic.css": [
+        1,
+        23,
+        45,
+        67,
+        89,
+        111
+      ],
+      "braille-200-italic.css": [
+        1
+      ],
+      "cyrillic-italic.css": [
+        2,
+        24,
+        46,
+        68,
+        90,
+        112
+      ],
+      "cyrillic-200-italic.css": [
+        2
+      ],
+      "cyrillic-ext-italic.css": [
+        3,
+        25,
+        47,
+        69,
+        91,
+        113
+      ],
+      "cyrillic-ext-200-italic.css": [
+        3
+      ],
+      "greek-italic.css": [
+        4,
+        26,
+        48,
+        70,
+        92,
+        114
+      ],
+      "greek-200-italic.css": [
+        4
+      ],
+      "hebrew-italic.css": [
+        5,
+        27,
+        49,
+        71,
+        93,
+        115
+      ],
+      "hebrew-200-italic.css": [
+        5
+      ],
+      "latin-ext-italic.css": [
+        6,
+        28,
+        50,
+        72,
+        94,
+        116
+      ],
+      "latin-ext-200-italic.css": [
+        6
+      ],
+      "symbols2-italic.css": [
+        7,
+        29,
+        51,
+        73,
+        95,
+        117
+      ],
+      "symbols2-200-italic.css": [
+        7
+      ],
+      "vietnamese-italic.css": [
+        8,
+        30,
+        52,
+        74,
+        96,
+        118
+      ],
+      "vietnamese-200-italic.css": [
+        8
+      ],
+      "latin-italic.css": [
+        9,
+        31,
+        53,
+        75,
+        97,
+        119
+      ],
+      "latin-200-italic.css": [
+        9
+      ],
+      "extra-italic.css": [
+        10,
+        32,
+        54,
+        76,
+        98,
+        120
+      ],
+      "extra-200-italic.css": [
+        10
+      ],
+      "200.css": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "arabic.css": [
+        11,
+        33,
+        55,
+        77,
+        99,
+        121
+      ],
+      "arabic-200.css": [
+        11
+      ],
+      "braille.css": [
+        12,
+        34,
+        56,
+        78,
+        100,
+        122
+      ],
+      "braille-200.css": [
+        12
+      ],
+      "cyrillic.css": [
+        13,
+        35,
+        57,
+        79,
+        101,
+        123
+      ],
+      "cyrillic-200.css": [
+        13
+      ],
+      "cyrillic-ext.css": [
+        14,
+        36,
+        58,
+        80,
+        102,
+        124
+      ],
+      "cyrillic-ext-200.css": [
+        14
+      ],
+      "greek.css": [
+        15,
+        37,
+        59,
+        81,
+        103,
+        125
+      ],
+      "greek-200.css": [
+        15
+      ],
+      "hebrew.css": [
+        16,
+        38,
+        60,
+        82,
+        104,
+        126
+      ],
+      "hebrew-200.css": [
+        16
+      ],
+      "latin-ext.css": [
+        17,
+        39,
+        61,
+        83,
+        105,
+        127
+      ],
+      "latin-ext-200.css": [
+        17
+      ],
+      "symbols2.css": [
+        18,
+        40,
+        62,
+        84,
+        106,
+        128
+      ],
+      "symbols2-200.css": [
+        18
+      ],
+      "vietnamese.css": [
+        19,
+        41,
+        63,
+        85,
+        107,
+        129
+      ],
+      "vietnamese-200.css": [
+        19
+      ],
+      "latin.css": [
+        20,
+        42,
+        64,
+        86,
+        108,
+        130
+      ],
+      "latin-200.css": [
+        20
+      ],
+      "extra.css": [
+        21,
+        43,
+        65,
+        87,
+        109,
+        131
+      ],
+      "extra-200.css": [
+        21
+      ],
+      "300-italic.css": [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ],
+      "arabic-300-italic.css": [
+        22
+      ],
+      "braille-300-italic.css": [
+        23
+      ],
+      "cyrillic-300-italic.css": [
+        24
+      ],
+      "cyrillic-ext-300-italic.css": [
+        25
+      ],
+      "greek-300-italic.css": [
+        26
+      ],
+      "hebrew-300-italic.css": [
+        27
+      ],
+      "latin-ext-300-italic.css": [
+        28
+      ],
+      "symbols2-300-italic.css": [
+        29
+      ],
+      "vietnamese-300-italic.css": [
+        30
+      ],
+      "latin-300-italic.css": [
+        31
+      ],
+      "extra-300-italic.css": [
+        32
+      ],
+      "300.css": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "arabic-300.css": [
+        33
+      ],
+      "braille-300.css": [
+        34
+      ],
+      "cyrillic-300.css": [
+        35
+      ],
+      "cyrillic-ext-300.css": [
+        36
+      ],
+      "greek-300.css": [
+        37
+      ],
+      "hebrew-300.css": [
+        38
+      ],
+      "latin-ext-300.css": [
+        39
+      ],
+      "symbols2-300.css": [
+        40
+      ],
+      "vietnamese-300.css": [
+        41
+      ],
+      "latin-300.css": [
+        42
+      ],
+      "extra-300.css": [
+        43
+      ],
+      "400-italic.css": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "arabic-400-italic.css": [
+        44
+      ],
+      "braille-400-italic.css": [
+        45
+      ],
+      "cyrillic-400-italic.css": [
+        46
+      ],
+      "cyrillic-ext-400-italic.css": [
+        47
+      ],
+      "greek-400-italic.css": [
+        48
+      ],
+      "hebrew-400-italic.css": [
+        49
+      ],
+      "latin-ext-400-italic.css": [
+        50
+      ],
+      "symbols2-400-italic.css": [
+        51
+      ],
+      "vietnamese-400-italic.css": [
+        52
+      ],
+      "latin-400-italic.css": [
+        53
+      ],
+      "extra-400-italic.css": [
+        54
+      ],
+      "400.css": [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ],
+      "arabic-400.css": [
+        55
+      ],
+      "braille-400.css": [
+        56
+      ],
+      "cyrillic-400.css": [
+        57
+      ],
+      "cyrillic-ext-400.css": [
+        58
+      ],
+      "greek-400.css": [
+        59
+      ],
+      "hebrew-400.css": [
+        60
+      ],
+      "latin-ext-400.css": [
+        61
+      ],
+      "symbols2-400.css": [
+        62
+      ],
+      "vietnamese-400.css": [
+        63
+      ],
+      "latin-400.css": [
+        64
+      ],
+      "extra-400.css": [
+        65
+      ],
+      "500-italic.css": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ],
+      "arabic-500-italic.css": [
+        66
+      ],
+      "braille-500-italic.css": [
+        67
+      ],
+      "cyrillic-500-italic.css": [
+        68
+      ],
+      "cyrillic-ext-500-italic.css": [
+        69
+      ],
+      "greek-500-italic.css": [
+        70
+      ],
+      "hebrew-500-italic.css": [
+        71
+      ],
+      "latin-ext-500-italic.css": [
+        72
+      ],
+      "symbols2-500-italic.css": [
+        73
+      ],
+      "vietnamese-500-italic.css": [
+        74
+      ],
+      "latin-500-italic.css": [
+        75
+      ],
+      "extra-500-italic.css": [
+        76
+      ],
+      "500.css": [
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87
+      ],
+      "arabic-500.css": [
+        77
+      ],
+      "braille-500.css": [
+        78
+      ],
+      "cyrillic-500.css": [
+        79
+      ],
+      "cyrillic-ext-500.css": [
+        80
+      ],
+      "greek-500.css": [
+        81
+      ],
+      "hebrew-500.css": [
+        82
+      ],
+      "latin-ext-500.css": [
+        83
+      ],
+      "symbols2-500.css": [
+        84
+      ],
+      "vietnamese-500.css": [
+        85
+      ],
+      "latin-500.css": [
+        86
+      ],
+      "extra-500.css": [
+        87
+      ],
+      "600-italic.css": [
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98
+      ],
+      "arabic-600-italic.css": [
+        88
+      ],
+      "braille-600-italic.css": [
+        89
+      ],
+      "cyrillic-600-italic.css": [
+        90
+      ],
+      "cyrillic-ext-600-italic.css": [
+        91
+      ],
+      "greek-600-italic.css": [
+        92
+      ],
+      "hebrew-600-italic.css": [
+        93
+      ],
+      "latin-ext-600-italic.css": [
+        94
+      ],
+      "symbols2-600-italic.css": [
+        95
+      ],
+      "vietnamese-600-italic.css": [
+        96
+      ],
+      "latin-600-italic.css": [
+        97
+      ],
+      "extra-600-italic.css": [
+        98
+      ],
+      "600.css": [
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109
+      ],
+      "arabic-600.css": [
+        99
+      ],
+      "braille-600.css": [
+        100
+      ],
+      "cyrillic-600.css": [
+        101
+      ],
+      "cyrillic-ext-600.css": [
+        102
+      ],
+      "greek-600.css": [
+        103
+      ],
+      "hebrew-600.css": [
+        104
+      ],
+      "latin-ext-600.css": [
+        105
+      ],
+      "symbols2-600.css": [
+        106
+      ],
+      "vietnamese-600.css": [
+        107
+      ],
+      "latin-600.css": [
+        108
+      ],
+      "extra-600.css": [
+        109
+      ],
+      "700-italic.css": [
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "arabic-700-italic.css": [
+        110
+      ],
+      "braille-700-italic.css": [
+        111
+      ],
+      "cyrillic-700-italic.css": [
+        112
+      ],
+      "cyrillic-ext-700-italic.css": [
+        113
+      ],
+      "greek-700-italic.css": [
+        114
+      ],
+      "hebrew-700-italic.css": [
+        115
+      ],
+      "latin-ext-700-italic.css": [
+        116
+      ],
+      "symbols2-700-italic.css": [
+        117
+      ],
+      "vietnamese-700-italic.css": [
+        118
+      ],
+      "latin-700-italic.css": [
+        119
+      ],
+      "extra-700-italic.css": [
+        120
+      ],
+      "700.css": [
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131
+      ],
+      "arabic-700.css": [
+        121
+      ],
+      "braille-700.css": [
+        122
+      ],
+      "cyrillic-700.css": [
+        123
+      ],
+      "cyrillic-ext-700.css": [
+        124
+      ],
+      "greek-700.css": [
+        125
+      ],
+      "hebrew-700.css": [
+        126
+      ],
+      "latin-ext-700.css": [
+        127
+      ],
+      "symbols2-700.css": [
+        128
+      ],
+      "vietnamese-700.css": [
+        129
+      ],
+      "latin-700.css": [
+        130
+      ],
+      "extra-700.css": [
+        131
+      ],
+      "index.css": [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65
+      ]
+    }
+  },
+  "files": {
+    "files/cascadia-code-arabic-200-italic.woff2": {
+      "sha256": "fa18030d3ce283eceb48e5686d86c81ca39cb22b78e6733638e0b89c82aae54d",
+      "size": 3324
+    },
+    "files/cascadia-code-arabic-200-normal.woff2": {
+      "sha256": "686aead06bc0f60b04f205a23ab63e4e881bee81d8d5237c52bcdcfc895f9e0a",
+      "size": 36276
+    },
+    "files/cascadia-code-arabic-300-italic.woff2": {
+      "sha256": "e4e7e3f9ede6feeb534c7a6d6908bb76844e8bfd77abc5eea39bae202769281c",
+      "size": 3336
+    },
+    "files/cascadia-code-arabic-300-normal.woff2": {
+      "sha256": "be303f503e419daef810bedc045e4db70da627e6741ae2aa4e84839100158b49",
+      "size": 37412
+    },
+    "files/cascadia-code-arabic-400-italic.woff2": {
+      "sha256": "2a0b6d4e998d778119064b2af5fb98b0b4981dad0b648cf8ef030990e5c2025c",
+      "size": 3312
+    },
+    "files/cascadia-code-arabic-400-normal.woff2": {
+      "sha256": "c07a006581cf91657780a3979538208e64b1683a21333f61fb02f4f6432509f3",
+      "size": 36404
+    },
+    "files/cascadia-code-arabic-500-italic.woff2": {
+      "sha256": "80b09c66cce7b9bd641a7604fd8bdb78ac18f3fccd88c90c3277469e585b38b7",
+      "size": 3340
+    },
+    "files/cascadia-code-arabic-500-normal.woff2": {
+      "sha256": "b30845aa3a5e087b601f47920a6979a8151956e09a9a3204e0ec44c0b84314bd",
+      "size": 37532
+    },
+    "files/cascadia-code-arabic-600-italic.woff2": {
+      "sha256": "b0aa30a373f9c9d761deaee04ac30b1afbf9570f243eef2405026c38a703c7b0",
+      "size": 3324
+    },
+    "files/cascadia-code-arabic-600-normal.woff2": {
+      "sha256": "c02dda8b1d4208111489c8983e1e786fa49bc1bb0486879c8c01032ecfd19d6d",
+      "size": 37440
+    },
+    "files/cascadia-code-arabic-700-italic.woff2": {
+      "sha256": "9d139326914a9cdee51d89ae196aa6cd203435438d0680286b43693e19030919",
+      "size": 3348
+    },
+    "files/cascadia-code-arabic-700-normal.woff2": {
+      "sha256": "8703b06b9562964f170246aaf0327349c97118a55dc0e44933bb57adeebbff9e",
+      "size": 36580
+    },
+    "files/cascadia-code-braille-200-italic.woff2": {
+      "sha256": "210c586de07ed9619705076cf5279f1c9e48041f87e16aaf8c02614214ff7390",
+      "size": 4916
+    },
+    "files/cascadia-code-braille-200-normal.woff2": {
+      "sha256": "29df8e856d16b3620fe29a7b986d4ef726e936919de114e98de1a015986e102f",
+      "size": 5040
+    },
+    "files/cascadia-code-braille-300-italic.woff2": {
+      "sha256": "52097f311f1464da6f7766e9c6bbbc38578c62055920a8f415397c3d8268893d",
+      "size": 4940
+    },
+    "files/cascadia-code-braille-300-normal.woff2": {
+      "sha256": "2b7d42dc6dde1a5624169d1af435d6892aafca764978dfc706cbf6e9c83fd57f",
+      "size": 5064
+    },
+    "files/cascadia-code-braille-400-italic.woff2": {
+      "sha256": "cf532e882fb672cb0e4424791b0e398a6b85c7ad37f881eb0c0736977de06864",
+      "size": 4976
+    },
+    "files/cascadia-code-braille-400-normal.woff2": {
+      "sha256": "16ed03c562958a9de8217443f6016e452fbd1ed2f5e1878bd89cac3c74c7a9a1",
+      "size": 5144
+    },
+    "files/cascadia-code-braille-500-italic.woff2": {
+      "sha256": "d17f59d5f8cce39bc3c56a95c1ea5dcda9eb6fc949abf601b63c2036e733938b",
+      "size": 4944
+    },
+    "files/cascadia-code-braille-500-normal.woff2": {
+      "sha256": "d776bb80a59586997b86c03d37165b7e01953dd97295802799acbb73250d8ff9",
+      "size": 5064
+    },
+    "files/cascadia-code-braille-600-italic.woff2": {
+      "sha256": "1c34abf2ff76a2e2b3a34f01d0b5e83f3a09ce951260dba91e092d46e698c62f",
+      "size": 5072
+    },
+    "files/cascadia-code-braille-600-normal.woff2": {
+      "sha256": "60a7adec8e7dae40af7de73d9a0116e2efb5a744403e57c4b8bc4fca6f4c1e33",
+      "size": 5160
+    },
+    "files/cascadia-code-braille-700-italic.woff2": {
+      "sha256": "bbf3e41aadbbf70dfbe21e2773d02697570314bc228097c1a24abf3fe9da9d62",
+      "size": 5068
+    },
+    "files/cascadia-code-braille-700-normal.woff2": {
+      "sha256": "05ee9839b2618634fa3cde502634b0b27bd2747503c1b7fafd3f0e6aee8056bb",
+      "size": 5144
+    },
+    "files/cascadia-code-cyrillic-200-italic.woff2": {
+      "sha256": "9da2b48aad38717600c4377b6ad05a5408a8914f5f304df7c7396d40665e20c0",
+      "size": 13988
+    },
+    "files/cascadia-code-cyrillic-200-normal.woff2": {
+      "sha256": "68c6876b5059127d81b182fb4e70b2fd538abc41f10195f85801eab6cbedf1ec",
+      "size": 12248
+    },
+    "files/cascadia-code-cyrillic-300-italic.woff2": {
+      "sha256": "4494ff1fe4d0a39c5d44498f4b39894b06b7ef8d55e647b6c4777ebcf9b9d6de",
+      "size": 14336
+    },
+    "files/cascadia-code-cyrillic-300-normal.woff2": {
+      "sha256": "b4ea02004a1b33613cd341e2eff4459e83b2980f32da24b28066af2348e92987",
+      "size": 12444
+    },
+    "files/cascadia-code-cyrillic-400-italic.woff2": {
+      "sha256": "9e17929a609c89e9dadf3d3cb85676cbbb73d1f507f6e2086dc32d53aaf25839",
+      "size": 14156
+    },
+    "files/cascadia-code-cyrillic-400-normal.woff2": {
+      "sha256": "b4577f3238875bc42d7ef1521abe55bdd7997eb4e596a3ed9b7874e119287d1e",
+      "size": 12252
+    },
+    "files/cascadia-code-cyrillic-500-italic.woff2": {
+      "sha256": "f5e929a530eaad90b19e6f0e27ee35167a879479cdd7cd7d3696d2ce419973ae",
+      "size": 14432
+    },
+    "files/cascadia-code-cyrillic-500-normal.woff2": {
+      "sha256": "3c22ca6de57809bffd1b27f36f572a340b007f22b42aa0728a9373fd9fdaf44e",
+      "size": 12380
+    },
+    "files/cascadia-code-cyrillic-600-italic.woff2": {
+      "sha256": "e6310514f7f3132ad0982c1fa84b3418cd5242da04347ad48cb6898a6c1b75a1",
+      "size": 14484
+    },
+    "files/cascadia-code-cyrillic-600-normal.woff2": {
+      "sha256": "8eeabefc185e3cabaad9bb424f96f60f457cabaa18f136ed27bc47a4f7a331d3",
+      "size": 12492
+    },
+    "files/cascadia-code-cyrillic-700-italic.woff2": {
+      "sha256": "97aa8c0acabfa8ec110bbd1a298f509dfe50c32638c6f006927ea9fd871d76a9",
+      "size": 14216
+    },
+    "files/cascadia-code-cyrillic-700-normal.woff2": {
+      "sha256": "0fc63880fc14c20ef87e9d8ad0b3a4cfc60f690647997df831ac6209254d0999",
+      "size": 12432
+    },
+    "files/cascadia-code-cyrillic-ext-200-italic.woff2": {
+      "sha256": "be1305938cac58f2bc65ca29b7d7ef63578a0f7bf098568e78857aa6404792f7",
+      "size": 6620
+    },
+    "files/cascadia-code-cyrillic-ext-200-normal.woff2": {
+      "sha256": "8d968892a753e45f88c01fe9ad02484dd590f1f73eedada18392f6ecf591a394",
+      "size": 5932
+    },
+    "files/cascadia-code-cyrillic-ext-300-italic.woff2": {
+      "sha256": "b521076fb4c75c14931acc46332fb2d398499fd573ded6d7eaee74ce7005eacf",
+      "size": 6672
+    },
+    "files/cascadia-code-cyrillic-ext-300-normal.woff2": {
+      "sha256": "898e5b93c9d537d14ac2e0065fc625b437139473fd0dc93c520200fb7e13c86e",
+      "size": 5988
+    },
+    "files/cascadia-code-cyrillic-ext-400-italic.woff2": {
+      "sha256": "f122371deb582811cb63c839b6d7b73139790d9fdc4fde9d38a03908cdc6dcef",
+      "size": 6560
+    },
+    "files/cascadia-code-cyrillic-ext-400-normal.woff2": {
+      "sha256": "a677bf3bf2f54b9da9337ddf992deb941383f79dc40d934d164bf75df1b15afe",
+      "size": 5900
+    },
+    "files/cascadia-code-cyrillic-ext-500-italic.woff2": {
+      "sha256": "72ec06259818fd5d54d4ac1b548683642ac943f7d03e4432b53a3892fad5cd0e",
+      "size": 6620
+    },
+    "files/cascadia-code-cyrillic-ext-500-normal.woff2": {
+      "sha256": "1e0a68e6ab73ac7c207866615e06d8a724307ba5d7f47ac0599652f440579177",
+      "size": 5908
+    },
+    "files/cascadia-code-cyrillic-ext-600-italic.woff2": {
+      "sha256": "3447885cc0019125a5aefcf957e0c27d4b84820fb07b803389fc19713beeaab6",
+      "size": 6656
+    },
+    "files/cascadia-code-cyrillic-ext-600-normal.woff2": {
+      "sha256": "daf38181f1bed055dfbc2aa8b8cf1f4fc733ba8e40d4034e81a46d3c90498d88",
+      "size": 5976
+    },
+    "files/cascadia-code-cyrillic-ext-700-italic.woff2": {
+      "sha256": "41087b309d49cc1cd96cf20925481a6e24c94306a266ba7364680757b6fba6b3",
+      "size": 6588
+    },
+    "files/cascadia-code-cyrillic-ext-700-normal.woff2": {
+      "sha256": "6d8dcc84eae83d24c3a61282be89d8a4310cbcc51278ed0d447ed2fb1e83cff6",
+      "size": 5956
+    },
+    "files/cascadia-code-extra-200-italic.woff2": {
+      "sha256": "ead5184dfb50ab1bf1c19fa8178a1eaece89f2d017cc068b098bc5016b8b9f7c",
+      "size": 25776
+    },
+    "files/cascadia-code-extra-200-normal.woff2": {
+      "sha256": "707b138a6dbd39e03978fa83faa5002ba50c48ecc4dfbea156030ddd1464771c",
+      "size": 25224
+    },
+    "files/cascadia-code-extra-300-italic.woff2": {
+      "sha256": "79e2212d35afc13f09349332be16cf6dad218a642d30c72c201f9224de736cce",
+      "size": 25916
+    },
+    "files/cascadia-code-extra-300-normal.woff2": {
+      "sha256": "090e7f5709de88751601ce7314553ce2e2996a0a6baa67394aa8a5f61058529d",
+      "size": 25340
+    },
+    "files/cascadia-code-extra-400-italic.woff2": {
+      "sha256": "0faed47e87a1bca058d467f9e7983732068397cf3dbe38d96ce6565a652a9737",
+      "size": 26132
+    },
+    "files/cascadia-code-extra-400-normal.woff2": {
+      "sha256": "b4d0e5ce45e4dd1fa3bad4ae428af4737ca52f6e19ed88cf9211ed8430ccc8dc",
+      "size": 25336
+    },
+    "files/cascadia-code-extra-500-italic.woff2": {
+      "sha256": "bf4636381eda72f46f3b723092b755259e619a0147826e8ac9e90a34a6d21d8b",
+      "size": 26400
+    },
+    "files/cascadia-code-extra-500-normal.woff2": {
+      "sha256": "16c1dd430d078b80449824a769a3c330683caa92c20d7bc98dba37c43e64ca5e",
+      "size": 25620
+    },
+    "files/cascadia-code-extra-600-italic.woff2": {
+      "sha256": "4a74cf5a08ac069c8b3707e2f567ac760b51b7237338cdab7979a4be02ab41e5",
+      "size": 26492
+    },
+    "files/cascadia-code-extra-600-normal.woff2": {
+      "sha256": "212e01d307647ffc4d9236b73dd03b61ac70b502effe3fc90b2b98408d496eaa",
+      "size": 25620
+    },
+    "files/cascadia-code-extra-700-italic.woff2": {
+      "sha256": "6fafcbb800e2e794a3ab1940ffed96835877877e35402c5de5634d5402ac309e",
+      "size": 26388
+    },
+    "files/cascadia-code-extra-700-normal.woff2": {
+      "sha256": "9c1f93ff73a4d3bba36c4b7e1d2468261fb935b0954249174d6e251f2ee00f0d",
+      "size": 25864
+    },
+    "files/cascadia-code-greek-200-italic.woff2": {
+      "sha256": "3a5d0c83a6fd0a7a92e1499ffdb072b114b6c5994dcbbc11c77cf0c57a4d80bb",
+      "size": 8948
+    },
+    "files/cascadia-code-greek-200-normal.woff2": {
+      "sha256": "81b87099d375139c9c919c93b03a6e0020a734fea53ea6ea29370c5ea0a57124",
+      "size": 8236
+    },
+    "files/cascadia-code-greek-300-italic.woff2": {
+      "sha256": "78eccdb7c18daba875de7bf4d762c1dec8cabf0df1d64212e8406009df1dbd37",
+      "size": 9064
+    },
+    "files/cascadia-code-greek-300-normal.woff2": {
+      "sha256": "13c6314c8f15b92755c290bf2d7e442885da4f19aa976b16bc9e56efd550db85",
+      "size": 8300
+    },
+    "files/cascadia-code-greek-400-italic.woff2": {
+      "sha256": "4df4c74b5f0de50c6a7b68c1d08ce1f754130b605022b00893f796c13b0bb271",
+      "size": 9008
+    },
+    "files/cascadia-code-greek-400-normal.woff2": {
+      "sha256": "b6e6c90edab32f0ae9ed6007963df7c85ad172919ef657b2665c3b53f3402410",
+      "size": 8208
+    },
+    "files/cascadia-code-greek-500-italic.woff2": {
+      "sha256": "a5c19315fc64400e7418457b9efec2b37aa49eb87311177343ce489f46661a8a",
+      "size": 9096
+    },
+    "files/cascadia-code-greek-500-normal.woff2": {
+      "sha256": "4a2339e71aa49b8bb0b23ec02cee75977f4102f29102578752db88cda40b5681",
+      "size": 8272
+    },
+    "files/cascadia-code-greek-600-italic.woff2": {
+      "sha256": "f58b32c1e2e2f7774ae60b95c15528bb2b17d03174179231512e4fd8d1cdcd62",
+      "size": 9072
+    },
+    "files/cascadia-code-greek-600-normal.woff2": {
+      "sha256": "80040aa283810cdbc5bbf918833db55909864d6d412ada449c54b42e5e316525",
+      "size": 8348
+    },
+    "files/cascadia-code-greek-700-italic.woff2": {
+      "sha256": "65a3e3eb1676f64aaad4cfc051cc96a2c1712444a918a7deb711339ee5599d7f",
+      "size": 9048
+    },
+    "files/cascadia-code-greek-700-normal.woff2": {
+      "sha256": "9939330b788fbcb82b6d0666f5bca4942e3d5d6121aa82c95df693a366fdf720",
+      "size": 8276
+    },
+    "files/cascadia-code-hebrew-200-italic.woff2": {
+      "sha256": "4177302b6e053f3c4c1ee77c7ee5c5f8751c0d31ebdffa0774dc4cdb89b8ddef",
+      "size": 3984
+    },
+    "files/cascadia-code-hebrew-200-normal.woff2": {
+      "sha256": "d661a964e844f209b59fd99adf3218da67b19370a6a3c372c91a44b0e8e628b1",
+      "size": 7136
+    },
+    "files/cascadia-code-hebrew-300-italic.woff2": {
+      "sha256": "aecc8b036de3e1364b3cb949cb63a5b90df9df764f62724867c08a0f9b1f5581",
+      "size": 3980
+    },
+    "files/cascadia-code-hebrew-300-normal.woff2": {
+      "sha256": "5fcf83bd7469592ccd96233caeb9f50c8a756a889fac9e44cfab654f9d689554",
+      "size": 7196
+    },
+    "files/cascadia-code-hebrew-400-italic.woff2": {
+      "sha256": "8a1665616a26bef387be51f5ae4397205ecd784eef946503e940db2e89b2cb7c",
+      "size": 3972
+    },
+    "files/cascadia-code-hebrew-400-normal.woff2": {
+      "sha256": "442debec611695a0280ce2c9f29c786df4fd859d3df10fb45faa11ceaa523b63",
+      "size": 7368
+    },
+    "files/cascadia-code-hebrew-500-italic.woff2": {
+      "sha256": "3c0b72679f1fe0eef7cf888b1e1fb122ad25f55cac5cd0b006e3738e203d6803",
+      "size": 4044
+    },
+    "files/cascadia-code-hebrew-500-normal.woff2": {
+      "sha256": "76aa3c950bec3071de903436c933b40505fa935ae1d96964ac3094d4d68df1d8",
+      "size": 7472
+    },
+    "files/cascadia-code-hebrew-600-italic.woff2": {
+      "sha256": "e3823922b2143c2447ebf2b3c8ff087799c65491fa714b0fcb1032fd35e634fc",
+      "size": 4032
+    },
+    "files/cascadia-code-hebrew-600-normal.woff2": {
+      "sha256": "b1a0559e544328a52d61069d86225d1e6fbfd96476968725ffc9e6052a23c2fd",
+      "size": 7508
+    },
+    "files/cascadia-code-hebrew-700-italic.woff2": {
+      "sha256": "7a5f527186126bffda6e19f85a08852588a8b8eb78c569e5f88f3cae1cbe53cf",
+      "size": 4008
+    },
+    "files/cascadia-code-hebrew-700-normal.woff2": {
+      "sha256": "85f503a794c0b70dc93196c13b4049d3582881f664bea6db96a5f02912117312",
+      "size": 7468
+    },
+    "files/cascadia-code-latin-200-italic.woff2": {
+      "sha256": "1dda288e7a3b2b5da16ee05eeea5f1170530c972b15ccb06b83f7e0b710796e8",
+      "size": 28940
+    },
+    "files/cascadia-code-latin-200-normal.woff2": {
+      "sha256": "ea2d01f301408c16ddacaeeaeb33588f002172877e0a9dd3d9aa27a0be6f11e8",
+      "size": 27456
+    },
+    "files/cascadia-code-latin-300-italic.woff2": {
+      "sha256": "62eabf2a934bdbcabbd3dfc9784f34396a701701d78afda23fe395151c81bfdc",
+      "size": 29496
+    },
+    "files/cascadia-code-latin-300-normal.woff2": {
+      "sha256": "5e46ede911e0297b7b5eac856f7c6d8e8ce9099df793dd4d7197959512edb35f",
+      "size": 27876
+    },
+    "files/cascadia-code-latin-400-italic.woff2": {
+      "sha256": "1da9313a0fc2ca823be166a9d6c84c474c80937d371602373931472e1b9963ad",
+      "size": 29104
+    },
+    "files/cascadia-code-latin-400-normal.woff2": {
+      "sha256": "1a5191ca9f3d790cbd6a401420e5c959e4a401303f0c12c99d22084e44736531",
+      "size": 27696
+    },
+    "files/cascadia-code-latin-500-italic.woff2": {
+      "sha256": "f187ce39394afd86590bf489f6c26f415b449d8d3cf6f60d2ecf329d9a49c685",
+      "size": 29792
+    },
+    "files/cascadia-code-latin-500-normal.woff2": {
+      "sha256": "4a4c5024e602db7959d08cc1fed0dec7d09d69240b9c0c961321f821a6f416df",
+      "size": 28052
+    },
+    "files/cascadia-code-latin-600-italic.woff2": {
+      "sha256": "27d64fcc6dc5802e7a6dfc92736d69020c4b1d321574e37d8d48610a32ad8f5b",
+      "size": 30472
+    },
+    "files/cascadia-code-latin-600-normal.woff2": {
+      "sha256": "43f9ba2b47dad9b742f07ef158aa87ef6bf6dee519cefce8eb12a24ae2ef8259",
+      "size": 28544
+    },
+    "files/cascadia-code-latin-700-italic.woff2": {
+      "sha256": "e0908bc47c70143723e33d8f1c711a4a7279b9d6e6cfe83447f8539dda507e17",
+      "size": 29868
+    },
+    "files/cascadia-code-latin-700-normal.woff2": {
+      "sha256": "3c91d7081026f927a5c2b7781092972b90f839176a8b33bca52063bfd13ad215",
+      "size": 28464
+    },
+    "files/cascadia-code-latin-ext-200-italic.woff2": {
+      "sha256": "a0c46d74200ec6c9dbb6bc92c116caf2c00c041048b0acff1c12497122e64b19",
+      "size": 20104
+    },
+    "files/cascadia-code-latin-ext-200-normal.woff2": {
+      "sha256": "b65ac62cdcbbc6469ba34c1ffd44fafedf4b1214af3697d9eab318ebe2b573ba",
+      "size": 19012
+    },
+    "files/cascadia-code-latin-ext-300-italic.woff2": {
+      "sha256": "21fd769c4120c1fc62e36477fc867925747cb9f5879a041baf7a9c81ecd4f363",
+      "size": 20428
+    },
+    "files/cascadia-code-latin-ext-300-normal.woff2": {
+      "sha256": "8bc0e5e56b1f36c5a5e0a4e550da177ab0ad53c770cbe8c92b24d7c716d053dc",
+      "size": 19184
+    },
+    "files/cascadia-code-latin-ext-400-italic.woff2": {
+      "sha256": "be2ef12096ae77e4cb68334c5f469e066e6c3b362e838dd261b1f7b4a6ca3479",
+      "size": 20180
+    },
+    "files/cascadia-code-latin-ext-400-normal.woff2": {
+      "sha256": "752bbbe748d23f699ec312b3b987fd62043c229071065ad63e09469a4b3f8495",
+      "size": 18928
+    },
+    "files/cascadia-code-latin-ext-500-italic.woff2": {
+      "sha256": "43c8a68088296c2efbb2fd8bbea9b0e90da10618508bb523fd3cc374b39118c2",
+      "size": 20552
+    },
+    "files/cascadia-code-latin-ext-500-normal.woff2": {
+      "sha256": "f4e0cf670ee4d8d594d4d45364510ad0ff7a3fa146ba60cb524682de317e0a09",
+      "size": 19264
+    },
+    "files/cascadia-code-latin-ext-600-italic.woff2": {
+      "sha256": "0a7215745321762541e1463f1c2bdc835d83f74990db373a6b478d958ab8d1b4",
+      "size": 20604
+    },
+    "files/cascadia-code-latin-ext-600-normal.woff2": {
+      "sha256": "f8ab73cff3f095e2ec5c695efc828f63c4cd581fda9e3d8104ebc6109307c6fd",
+      "size": 19268
+    },
+    "files/cascadia-code-latin-ext-700-italic.woff2": {
+      "sha256": "aa59c34680781e277152a839e7fde10013cbcd64b29464e54762281aeb6d0a62",
+      "size": 20376
+    },
+    "files/cascadia-code-latin-ext-700-normal.woff2": {
+      "sha256": "86fc0388d1bb8117b761975ff8c1ae4fe9132f0843b636c6fb7fdae23cbb68c3",
+      "size": 19228
+    },
+    "files/cascadia-code-symbols2-200-italic.woff2": {
+      "sha256": "c4770aaa30449905c9897d04b6d67d254d933b8feb38ac59cd97c75373da7799",
+      "size": 6732
+    },
+    "files/cascadia-code-symbols2-200-normal.woff2": {
+      "sha256": "471d49058f625c16de75ee77135b8ee02a05f35b3573b85d7470e4f1059d4ca0",
+      "size": 6708
+    },
+    "files/cascadia-code-symbols2-300-italic.woff2": {
+      "sha256": "d046034096486d5f22c2189ab816432a5ca6996ac2e36921323dfde7494a4f0e",
+      "size": 6732
+    },
+    "files/cascadia-code-symbols2-300-normal.woff2": {
+      "sha256": "aa0a29c6a0437a091abe6f404b25eda29a4877ffc24eebbb5b30f397ae210282",
+      "size": 6844
+    },
+    "files/cascadia-code-symbols2-400-italic.woff2": {
+      "sha256": "30c39d4895458fa2a7a0f8869af49e5374ed8292926e735d4ae74ef082e6df0a",
+      "size": 6732
+    },
+    "files/cascadia-code-symbols2-400-normal.woff2": {
+      "sha256": "4758c24c90f0b39baf732331192360c93e37802fa4abafa579eef452a917bcc7",
+      "size": 6804
+    },
+    "files/cascadia-code-symbols2-500-italic.woff2": {
+      "sha256": "b97625dfe1be9e5fc80b743cc69e5ee959d38fdc405373ab472668c980b5024a",
+      "size": 6756
+    },
+    "files/cascadia-code-symbols2-500-normal.woff2": {
+      "sha256": "d2303c0b825389be1e54b9b966adc8145611ae7729b14e71aa8856f8e7f9c92f",
+      "size": 6868
+    },
+    "files/cascadia-code-symbols2-600-italic.woff2": {
+      "sha256": "835ba988af953a2507d2f4fab1e1813bcca5d9abbb939552e63e203187517aa7",
+      "size": 6820
+    },
+    "files/cascadia-code-symbols2-600-normal.woff2": {
+      "sha256": "8a223d8102df4e7db983e553b544d731754b73567e885a9a7721b0dce52c0941",
+      "size": 6884
+    },
+    "files/cascadia-code-symbols2-700-italic.woff2": {
+      "sha256": "60c5c58c608044dec90b613b9ab14418e70efa651db7bd474747dd149b1d0bff",
+      "size": 6832
+    },
+    "files/cascadia-code-symbols2-700-normal.woff2": {
+      "sha256": "9d74cc3bb64fceb6e125244f24b051888f11deedad86d207cde7fd17da09be22",
+      "size": 6896
+    },
+    "files/cascadia-code-vietnamese-200-italic.woff2": {
+      "sha256": "d7a8918c0170777b297c5b587648f5f98d87470df9e59d4d0976a2273c6ffb52",
+      "size": 7752
+    },
+    "files/cascadia-code-vietnamese-200-normal.woff2": {
+      "sha256": "527da3f9ae3b157630a301604002b615d21bbe8184a802038f2365716116e170",
+      "size": 7544
+    },
+    "files/cascadia-code-vietnamese-300-italic.woff2": {
+      "sha256": "c1c6e396fe613cc2934ddc38e985f317cc68816336304074b28e647993752d03",
+      "size": 7764
+    },
+    "files/cascadia-code-vietnamese-300-normal.woff2": {
+      "sha256": "bb1b1b935ab2a821fd6ef1d3f0946b4d3e42932c0eaa015483b0097802648d4e",
+      "size": 7540
+    },
+    "files/cascadia-code-vietnamese-400-italic.woff2": {
+      "sha256": "2f577d330477049d437576ac78b8b63117180df5a469159b03e1fd524e638cf6",
+      "size": 7804
+    },
+    "files/cascadia-code-vietnamese-400-normal.woff2": {
+      "sha256": "1a57d7f5353b18d9c2ac8eceae7d62e84a23e51ca51308ad6d5959eaa64801f7",
+      "size": 7568
+    },
+    "files/cascadia-code-vietnamese-500-italic.woff2": {
+      "sha256": "f921d472860db9e91781a6147143471f1a65e385150a6204b8633a86989b7465",
+      "size": 7712
+    },
+    "files/cascadia-code-vietnamese-500-normal.woff2": {
+      "sha256": "df2eaa9f0a4b1deaaf6dbd4ff43fa7ea77291b923c9b42f9a239ef32a1049115",
+      "size": 7592
+    },
+    "files/cascadia-code-vietnamese-600-italic.woff2": {
+      "sha256": "a29359589571a2a7ca318d376aef55854332a5df2e2757ae4d05a3918c93a75d",
+      "size": 7844
+    },
+    "files/cascadia-code-vietnamese-600-normal.woff2": {
+      "sha256": "9f61ac85e015dd24e9380870aacdd7fa6f6340f199e495485d8dc86e5b875b52",
+      "size": 7572
+    },
+    "files/cascadia-code-vietnamese-700-italic.woff2": {
+      "sha256": "514c18b6180946729d6a42f3c62f531081b639b37e7af0f6bf35649bd686dc47",
+      "size": 7796
+    },
+    "files/cascadia-code-vietnamese-700-normal.woff2": {
+      "sha256": "3911e13705c04561481fabe4f6659bdef54d8028cac6cc9c8808ceb17204812e",
+      "size": 7568
+    }
+  }
+}

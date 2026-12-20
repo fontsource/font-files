@@ -1,0 +1,92 @@
+{
+  "artifact": "760b26f563a133858b7e55b612df4c503090bcf67d0a66116e690d194726cd7e",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "odor-mean-chey",
+    "family": "Odor Mean Chey",
+    "provider": "google",
+    "attribution": "Copyright 2019 The Odor Mean Chey Project Authors (https://github.com/danhhong/OdorMeanChey)",
+    "category": "serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "khmer",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Odor Mean Chey",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "khmer",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-5F, U+61-7E, U+A0, U+AB, U+BB, U+1780-17DD, U+17E0-17E9, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "odor-mean-chey-khmer-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+AB, U+BB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "odor-mean-chey-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "khmer.css": [
+        0
+      ],
+      "khmer-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/odor-mean-chey-khmer-400-normal.woff2": {
+      "sha256": "fb6e21eff247b2caa4075e550b700545b716dafe563f3e0255645168afc4a993",
+      "size": 37060
+    },
+    "files/odor-mean-chey-latin-400-normal.woff2": {
+      "sha256": "508f8996fb3097227a32ef4b8ed7a87212f8b825fb62a37dacca6044b2d21f40",
+      "size": 11756
+    }
+  }
+}

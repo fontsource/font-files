@@ -1,0 +1,92 @@
+{
+  "artifact": "771a5bcc22acf7d0149e3a8a339cb314088b8279b7f75054904c014ca8e09015",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "sue-ellen-francisco",
+    "family": "Sue Ellen Francisco",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010, Kimberly Geswein (kimberlygeswein.com kimberlygeswein@gmail.com)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Sue Ellen Francisco",
+    "sourceModified": "2026-03-25",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "sue-ellen-francisco-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100, U+102, U+104, U+106, U+108, U+10A, U+10C, U+10E, U+112, U+114, U+116, U+118, U+11A, U+11C, U+11E, U+120, U+122, U+124, U+128, U+12C, U+12E, U+130, U+134, U+136, U+139, U+13B, U+13F, U+141-143, U+145, U+147, U+14C, U+14E, U+150, U+154, U+156, U+158, U+15A, U+15C, U+15E, U+160-162, U+164, U+168, U+16A, U+16C, U+16E, U+170, U+172, U+174, U+176, U+178-179, U+17B, U+17D-17E, U+192, U+1FC, U+1FE, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+1E80, U+1E82, U+1E84, U+1EF2, U+2020-2021, U+F6C3, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "sue-ellen-francisco-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/sue-ellen-francisco-extra-400-normal.woff2": {
+      "sha256": "b2a9cc1ee3d7bb6836ef49ba57a8e0b7986ce413237451311ca0c4c7a13c15bd",
+      "size": 6416
+    },
+    "files/sue-ellen-francisco-latin-400-normal.woff2": {
+      "sha256": "c2545740537915dbfd1cf78eee7211bef85e59ab1ac50d1557361bcd483ad726",
+      "size": 14220
+    }
+  }
+}

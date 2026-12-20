@@ -1,0 +1,92 @@
+{
+  "artifact": "72d9791303f796ad6b2622f0cd0ad9960f00b4bc6ad58322865567ba02179e85",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "federant",
+    "family": "Federant",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Cyreal (www.cyreal.org), with Reserved Font Name 'Federant'.",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Federant",
+    "sourceModified": "2026-03-27",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2039-203A, U+2044, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "federant-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2C7, U+2074",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "federant-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/federant-extra-400-normal.woff2": {
+      "sha256": "cb47e15dde1f9b2e457c274f07c63cc3ba15c18a7d2dc4a57b113b18fc141b32",
+      "size": 2184
+    },
+    "files/federant-latin-400-normal.woff2": {
+      "sha256": "23204bf0d96d90936306ccbfb3849ff9970fc2b15d983c0bcd1ccde99a7e68c3",
+      "size": 18016
+    }
+  }
+}

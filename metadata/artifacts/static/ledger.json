@@ -1,0 +1,148 @@
+{
+  "artifact": "7bfd1133b534ecc50ebb2515865fabbf6d172e9ef6eb24cf96e9e1586a66f7e9",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "ledger",
+    "family": "Ledger",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Denis Masharov <denis.masharov@gmail.com>.",
+    "category": "serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Ledger",
+    "sourceModified": "2026-11-02",
+    "faces": [
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ledger-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+134-137, U+139-149, U+14C-151, U+154-166, U+168-17E, U+1FC-1FF, U+218-21B, U+2C7, U+2DD, U+1E80-1E85, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ledger-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-A9, U+AB-B1, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ledger-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+2021, U+2030, U+2206, U+2248, U+2260, U+2264-2265, U+25CA, U+F6C3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ledger-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "cyrillic.css": [
+        0
+      ],
+      "cyrillic-400.css": [
+        0
+      ],
+      "latin-ext.css": [
+        1
+      ],
+      "latin-ext-400.css": [
+        1
+      ],
+      "latin.css": [
+        2
+      ],
+      "latin-400.css": [
+        2
+      ],
+      "extra.css": [
+        3
+      ],
+      "extra-400.css": [
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/ledger-cyrillic-400-normal.woff2": {
+      "sha256": "d0a231bc0cc2317bafc843ed15f901ffa70c4510458007f7d4d38e6e297457b9",
+      "size": 4936
+    },
+    "files/ledger-extra-400-normal.woff2": {
+      "sha256": "7e6884d79c7dd886f1e7c0dcc2326392cd423b21b89f3a8b2926058b62f89322",
+      "size": 1064
+    },
+    "files/ledger-latin-400-normal.woff2": {
+      "sha256": "4651c198b167e1a7a10aac547180321c29dced8f2d85e875619d9879dfc810e7",
+      "size": 10648
+    },
+    "files/ledger-latin-ext-400-normal.woff2": {
+      "sha256": "eea892773bcb499dded9c0abf2890ee30b4cffb33d18187437e0e4eb1f3c06df",
+      "size": 5020
+    }
+  }
+}

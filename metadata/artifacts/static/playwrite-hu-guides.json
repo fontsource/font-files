@@ -1,0 +1,92 @@
+{
+  "artifact": "fb3ae8cb910e113e17623748d91e705934c4b10eba362327d2adf48c5472adfa",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "playwrite-hu-guides",
+    "family": "Playwrite HU Guides",
+    "provider": "google",
+    "attribution": "Copyright 2023 The Playwrite Project Authors (https://github.com/TypeTogether/Playwrite)",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Playwrite HU Guides",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-A3, U+A5, U+A7-AC, U+AE-B1, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playwrite-hu-guides-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-137, U+139-148, U+14A-151, U+154-17E, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1FC-1FD, U+218-21B, U+237, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+302, U+306-307, U+30A-30C, U+312, U+31B, U+326-328, U+335-338, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+220F, U+222B, U+2248, U+2260, U+2264-2265, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playwrite-hu-guides-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/playwrite-hu-guides-extra-400-normal.woff2": {
+      "sha256": "190d5a841e2a23b5491006494480118751ae4ce9de963d167c63bb2826ae9637",
+      "size": 30732
+    },
+    "files/playwrite-hu-guides-latin-400-normal.woff2": {
+      "sha256": "313ff9f48a83a41ba07143d2de97671b5853ea00235c8426d0ea65c5bb286a92",
+      "size": 34224
+    }
+  }
+}

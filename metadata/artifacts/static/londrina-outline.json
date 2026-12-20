@@ -1,0 +1,92 @@
+{
+  "artifact": "6bd6b86b3c9b7e6c2f428aa5b5cbfc0094daab7f4aeaa820e609fd16a1264f65",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "londrina-outline",
+    "family": "Londrina Outline",
+    "provider": "google",
+    "attribution": "Copyright 2011 The Londrina Outline Authors (https://github.com/marcelommp/Londrina-Typeface), with Reserved Font Name \"Londrina Outline\"",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Londrina Outline",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-AE, U+B0-FF, U+152-153, U+2C6, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "londrina-outline-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+133, U+160-161, U+178, U+17D-17E, U+192, U+2020-2021, U+2030, U+215B-215E, U+25CF, U+FB00-FB04",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "londrina-outline-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/londrina-outline-extra-400-normal.woff2": {
+      "sha256": "11f9c8092c34f64d0ffc47c21691bad7fa7a14f215ba456b7b64a1082c21ce03",
+      "size": 11812
+    },
+    "files/londrina-outline-latin-400-normal.woff2": {
+      "sha256": "abce032a6b15fe18e959019d3b2f9732ec93c27aa306d368b361d1e674a56ff4",
+      "size": 62740
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "artifact": "c61392f789e5e89982c9be91a7e9bb87b4c3d787d4e9e12d541a3eed57c8edac",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "ponnala",
+    "family": "Ponnala",
+    "provider": "google",
+    "attribution": "Copyright (c) 2012 Silicon Andhra (fonts.siliconandhra.org)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "telugu"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Ponnala",
+    "sourceModified": "2026-03-26",
+    "faces": [
+      {
+        "subset": "telugu",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+20, U+A0, U+964-965, U+C01-C03, U+C05-C0C, U+C0E-C10, U+C12-C28, U+C2A-C33, U+C35-C39, U+C3D-C44, U+C46-C48, U+C4A-C4D, U+C55-C56, U+C58-C59, U+C60-C63, U+C66-C6F, U+C78-C7F, U+200C-200D, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ponnala-telugu-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+20-21, U+28-29, U+2B-3B, U+3D, U+3F, U+5C, U+5F, U+7C, U+A0, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ponnala-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+C, U+20B9, U+FFBC-FFE3, U+FFE7-FFF2",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ponnala-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "telugu.css": [
+        0
+      ],
+      "telugu-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/ponnala-extra-400-normal.woff2": {
+      "sha256": "cb3e615ec08867c691c1cfa38af643362f50e9b7cec6226478308e9031956670",
+      "size": 1804
+    },
+    "files/ponnala-latin-400-normal.woff2": {
+      "sha256": "3540d09094f906879e48572765a49f1612f6b2e288d99cd2a5125b7f70eabd39",
+      "size": 4464
+    },
+    "files/ponnala-telugu-400-normal.woff2": {
+      "sha256": "80e721a5e0daf120101fdc1f5d90c441d0dcc17e32fe64a7fe98614bf5373e87",
+      "size": 105860
+    }
+  }
+}

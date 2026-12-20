@@ -1,0 +1,120 @@
+{
+  "artifact": "fdc3f0cbb11cd6282c150a50a169f5f17e1cd817ab16060e2bd7bbace6db9f3c",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "pomorsky",
+    "family": "Pomorsky",
+    "provider": "fontsource",
+    "attribution": "Copyright 2025 The Pomorsky Project Authors (https://github.com/slavonic/Pomorsky.git); Copyright 2025 The Pomorsky Project Authors (<https://github.com/slavonic/Pomorsky>)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "cyrillic"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Pomorsky",
+    "sourceModified": "2026-12-15",
+    "faces": [
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-42F, U+43A, U+440",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "pomorsky-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0, U+A4, U+A7, U+AB-AD, U+B0, U+B4, U+B6-B7, U+BB, U+300-301, U+308, U+2002, U+2009, U+200B, U+2013-2014, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "pomorsky-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+1-C, U+E-1F, U+7F, U+306-307, U+30F, U+311, U+33E, U+34F, U+460, U+462, U+464, U+466, U+468, U+46A, U+46C, U+46E, U+470, U+472, U+474, U+476, U+478, U+47A, U+47C, U+47E, U+480-487, U+2000-2001, U+2003-2008, U+200A, U+200C-2012, U+2015, U+2028-2029, U+202F, U+20DD, U+25CC, U+2DE2-2DE5, U+2DE8, U+2DED-2DEF, U+2E2F, U+A64A, U+A64C, U+A656, U+A66F, U+A673, U+A675, U+A67C-A67F, U+E001, U+E003, U+E005, U+E016, U+E92A, U+F42C, U+F440, U+F450-F451, U+F480, U+F4E2, U+F4ED, U+F500-F507, U+F510-F52B, U+F52E, U+F53A-F53B, U+F560, U+F562, U+F566, U+F56E, U+F570, U+F572, U+F574, U+F576, U+F578, U+F57A, U+F57C, U+F57E, U+F74D, U+F756, U+FE2E-FE2F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "pomorsky-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "cyrillic.css": [
+        0
+      ],
+      "cyrillic-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/pomorsky-cyrillic-400-normal.woff2": {
+      "sha256": "2ba1de8c7b81192ebbfae38f8fa343e68bf962ff818081a2bad94a24e1f8b782",
+      "size": 16536
+    },
+    "files/pomorsky-extra-400-normal.woff2": {
+      "sha256": "559beb7479c4f170bb1b80aabb3c42e3c33aa6c42976894b50922255c17f1c63",
+      "size": 28180
+    },
+    "files/pomorsky-latin-400-normal.woff2": {
+      "sha256": "e9c75cfe9a8bc62776264477c57b85da6388aab8fbac1bc5fdbc56a2df096833",
+      "size": 14620
+    }
+  }
+}

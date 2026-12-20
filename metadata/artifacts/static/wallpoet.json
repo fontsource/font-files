@@ -1,0 +1,92 @@
+{
+  "artifact": "d5b360b5079d0e56693b51724ebf4fcb56704f5be39430837c56e70a3e121b28",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "wallpoet",
+    "family": "Wallpoet",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 by Lars Berggren (punktlars@gmail.com). All rights reserved.",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Wallpoet",
+    "sourceModified": "2026-11-02",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-2019, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "wallpoet-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+141-142, U+160-162, U+173, U+178, U+17D-17E, U+192, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+3BC, U+2020-2021, U+2030, U+2264-2265, U+E000-E002, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "wallpoet-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/wallpoet-extra-400-normal.woff2": {
+      "sha256": "81ed2afd1c18e439428a4f59c05a0dc6194836fd29fa5c4930f0cca231a96aee",
+      "size": 2932
+    },
+    "files/wallpoet-latin-400-normal.woff2": {
+      "sha256": "ba360c64db945f02f14bfb3594f47297ff688da769c73c0c466c60633fc6699a",
+      "size": 10580
+    }
+  }
+}

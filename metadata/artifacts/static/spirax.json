@@ -1,0 +1,92 @@
+{
+  "artifact": "a10a35eaaa403da8c4b0151826c5aa1269ffde077915721c2f03ef5d237b105f",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "spirax",
+    "family": "Spirax",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 by Brenda Gallo (gbrenda1987@gmail.com), with Reserved Font Name Spirax.",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Spirax",
+    "sourceModified": "2026-11-18",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A1-AE, U+B0-FF, U+152-153, U+2C6, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "spirax-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+160-161, U+178, U+17D-17E, U+192, U+2020-2021, U+2030",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "spirax-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/spirax-extra-400-normal.woff2": {
+      "sha256": "8f0b65204da9658b8c6372450f265e7f31a7cb6e854d46b5f516b2e88e19b629",
+      "size": 1524
+    },
+    "files/spirax-latin-400-normal.woff2": {
+      "sha256": "1ef3369c41539aa5851c5f2334747c805f37894f63e038691ecf873ac8c72f99",
+      "size": 15664
+    }
+  }
+}

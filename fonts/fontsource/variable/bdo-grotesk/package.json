@@ -1,0 +1,60 @@
+{
+  "name": "@fontsource-variable/bdo-grotesk",
+  "version": "6.0.0",
+  "description": "Self-host the BDO Grotesk font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "bdo-grotesk",
+    "BDO Grotesk",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/bdo-grotesk",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/fontsource/variable/bdo-grotesk"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "fc77961b44fed8126e8f6c4f5f1e85e340e73d17ff5ced6f11dfec4f71128161",
+  "publishHash": "c442fb2ab8189682d99bb4698de37a2a1804571b2403cd0fc25869e2c4f9f5e6",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

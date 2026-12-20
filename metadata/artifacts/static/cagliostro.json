@@ -1,0 +1,120 @@
+{
+  "artifact": "504bc38a469a7836e8010ab0b875e0ce9012115ef99ddf9e451a0e51ed2b119b",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "cagliostro",
+    "family": "Cagliostro",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 Matthew Desmond (http://www.madtype.com | mattdesmond@gmail.com), with Reserved Font Name \"Cagliostro\"",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Cagliostro",
+    "sourceModified": "2026-09-04",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+127-129, U+132-135, U+137-138, U+13F-144, U+154, U+156-159, U+160-161, U+178, U+17D-17E, U+192, U+2C7, U+2DD, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cagliostro-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cagliostro-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+307, U+2021, U+2030, U+221E, U+2248, U+2260, U+F6C3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cagliostro-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/cagliostro-extra-400-normal.woff2": {
+      "sha256": "680c10e9b8de88e973905b556994a69d3b3fd91ad03a5ae5ff6a7d1fd23434ed",
+      "size": 1324
+    },
+    "files/cagliostro-latin-400-normal.woff2": {
+      "sha256": "d63540cc7966cb56f021b8b3312b5011847f6ea735cd278b9513b77a2e2698ac",
+      "size": 13556
+    },
+    "files/cagliostro-latin-ext-400-normal.woff2": {
+      "sha256": "1511c25e1a4d532854013a00fd38e0f0a5f8bd538ac9d177908949ac0f15a411",
+      "size": 3188
+    }
+  }
+}

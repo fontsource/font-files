@@ -1,0 +1,120 @@
+{
+  "artifact": "6f30c69d324660b0b8661bcb076710e9d9e8efccc8b4e4cef7dd4d8f8adc7fca",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "sirivennela",
+    "family": "Sirivennela",
+    "provider": "google",
+    "attribution": "Copyright 2021 The Sirivennela Font Project Authors (https://github.com/appajid/Sirivennela)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "telugu"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Sirivennela",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "telugu",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+951-952, U+964-965, U+C00-C0C, U+C0E-C10, U+C12-C28, U+C2A-C39, U+C3D-C44, U+C46-C48, U+C4A-C4D, U+C55-C56, U+C58-C5A, U+C60-C63, U+C66-C6F, U+C77-C7F, U+1CDA, U+200C-200D, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "sirivennela-telugu-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+A2-A3, U+A5, U+A9, U+AE, U+B0, U+B7, U+BC-BE, U+D7, U+F7, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "sirivennela-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+950, U+1CDD, U+20B9, U+2103, U+2109, U+2153, U+2190, U+2192, U+1F334",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "sirivennela-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "telugu.css": [
+        0
+      ],
+      "telugu-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/sirivennela-extra-400-normal.woff2": {
+      "sha256": "2c59754b0f0bb021a7d4a704ca4604099399791e013134de8faed4d01f0f2e80",
+      "size": 6640
+    },
+    "files/sirivennela-latin-400-normal.woff2": {
+      "sha256": "4870b22166dc706b3f32d5bd234785f0fc5f84c842612bdffc71c7c41eb3d50a",
+      "size": 15628
+    },
+    "files/sirivennela-telugu-400-normal.woff2": {
+      "sha256": "6e46040ef155fd82602fa953c8e7e3270399e55b106456a2d9e87b6da74368b9",
+      "size": 193544
+    }
+  }
+}

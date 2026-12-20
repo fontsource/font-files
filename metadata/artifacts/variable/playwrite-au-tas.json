@@ -1,0 +1,98 @@
+{
+  "artifact": "ad23e86645b386b714703ef3c608b49b94c775ae065135a3051d9be0c4245be2",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "playwrite-au-tas",
+    "family": "Playwrite AU TAS",
+    "provider": "google",
+    "attribution": "Copyright 2023 The Playwrite Project Authors (https://github.com/TypeTogether/Playwrite)",
+    "category": "handwriting",
+    "variable": true,
+    "weights": [
+      "100 400"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Playwrite AU TAS",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "100 400",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-A3, U+A5, U+A7-AC, U+AE-B1, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 400,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playwrite-au-tas-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 400",
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-137, U+139-148, U+14A-151, U+154-17E, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1FC-1FD, U+218-21B, U+237, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+302, U+306-307, U+30A-30C, U+312, U+31B, U+326-328, U+335-338, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+220F, U+222B, U+2248, U+2260, U+2264-2265, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 400,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playwrite-au-tas-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/playwrite-au-tas-extra-wght-normal.woff2": {
+      "sha256": "d9f9dccc3899c45f3bc151fa922f791da8c8127687a68658ee366a763b2cda70",
+      "size": 29428
+    },
+    "files/playwrite-au-tas-latin-wght-normal.woff2": {
+      "sha256": "4064997b5dee035c74601944f0aac15ae553f0881f9870ac3b80b7719d084c21",
+      "size": 35492
+    }
+  }
+}

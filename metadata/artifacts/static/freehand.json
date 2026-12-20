@@ -1,0 +1,92 @@
+{
+  "artifact": "a0700b3ecf39ba4539537b1e8cf711522ac6dce0a1b4e6e45ac23d8d101a51f5",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "freehand",
+    "family": "Freehand",
+    "provider": "google",
+    "attribution": "Copyright 2020 The Freehand Project Authors (https://github.com/danhhong/Freehand)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "khmer",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Freehand",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "khmer",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-5F, U+61-7E, U+A0, U+AB, U+BB, U+1780-17DD, U+17E0-17E9, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "freehand-khmer-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+AB, U+BB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "freehand-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "khmer.css": [
+        0
+      ],
+      "khmer-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/freehand-khmer-400-normal.woff2": {
+      "sha256": "7958117c636ff997a2e38e711f0ca9877fd80bfecc7c5bac3dd2299c07f24a84",
+      "size": 85832
+    },
+    "files/freehand-latin-400-normal.woff2": {
+      "sha256": "7bd48455fbc6d7f420c19e962371810340bbb5697b8018cb23871c6837ff686a",
+      "size": 49900
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "artifact": "1bce79149bf12a2f4c32c48666e3c6b9fb5dec453c904a357711b4159e062313",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "gveret-levin",
+    "family": "Gveret Levin",
+    "provider": "google",
+    "attribution": "Copyright 2024 The Gveret Levin Project Authors (https://github.com/AlefAlefAlef/gveret-levin)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "hebrew",
+      "latin"
+    ],
+    "defaultSubset": "hebrew"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Gveret Levin",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+A2-A3, U+A5, U+A9, U+AE, U+B0, U+B7, U+D7, U+F7, U+2C6, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gveret-levin-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+2D, U+A0, U+5B0-5BC, U+5BE-5C3, U+5C6-5C7, U+5D0-5EA, U+5F0-5F4, U+20AA, U+FB1D-FB20, U+FB29-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gveret-levin-hebrew-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+201B, U+201F, U+2028-2029, U+2135, U+2E17",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gveret-levin-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "hebrew.css": [
+        1
+      ],
+      "hebrew-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/gveret-levin-extra-400-normal.woff2": {
+      "sha256": "364f04c7f2ecc34d31398d454355f4fe75818e9e3e44f6e248440cc3d359c635",
+      "size": 3204
+    },
+    "files/gveret-levin-hebrew-400-normal.woff2": {
+      "sha256": "856b529e945fc3000342f973af71a324de413ebde183ca1c8c75a4b7af053c1f",
+      "size": 10400
+    },
+    "files/gveret-levin-latin-400-normal.woff2": {
+      "sha256": "0ef3ae4d5caacd5913de294b51761e01dddac90a8406c4c76c63c1fcf1f3667d",
+      "size": 17024
+    }
+  }
+}

@@ -1,0 +1,3583 @@
+{
+  "artifact": "bd7d1a23a0e09362c5128a178f2395c0cb9f9d6ab85e1ce7d396760d96f64a21",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "piazzolla",
+    "family": "Piazzolla",
+    "provider": "google",
+    "attribution": "Copyright 2018 The Piazzolla Project Authors (https://github.com/huertatipografica/piazzolla)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
+    "styles": [
+      "italic",
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "cyrillic-ext",
+      "extra",
+      "greek",
+      "greek-ext",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Piazzolla",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "cyrillic",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+48A-48F, U+492-4AF, U+4B2-513, U+51A-51D, U+524-529, U+52E-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-ext-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37A, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-ext-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+20BF, U+2113, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-ext-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-vietnamese-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+345, U+58F, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+201B, U+2021, U+2024-2025, U+2030, U+203C, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2100-2101, U+2105, U+2117, U+2120, U+2126, U+212E, U+2150-2156, U+2158-215E, U+2160, U+2164, U+2169, U+216C-2170, U+2174, U+2179, U+217C-217F, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CA, U+25FC, U+26AB, U+2B1B, U+2B24, U+E700, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-extra-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+48A-48F, U+492-4AF, U+4B2-513, U+51A-51D, U+524-529, U+52E-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-ext-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37A, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-ext-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+20BF, U+2113, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-ext-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-vietnamese-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+345, U+58F, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+201B, U+2021, U+2024-2025, U+2030, U+203C, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2100-2101, U+2105, U+2117, U+2120, U+2126, U+212E, U+2150-2156, U+2158-215E, U+2160, U+2164, U+2169, U+216C-2170, U+2174, U+2179, U+217C-217F, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CA, U+25FC, U+26AB, U+2B1B, U+2B24, U+E700, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-extra-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+48A-48F, U+492-4AF, U+4B2-513, U+51A-51D, U+524-529, U+52E-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-ext-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37A, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-ext-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+20BF, U+2113, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-ext-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-vietnamese-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+345, U+58F, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+201B, U+2021, U+2024-2025, U+2030, U+203C, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2100-2101, U+2105, U+2117, U+2120, U+2126, U+212E, U+2150-2156, U+2158-215E, U+2160, U+2164, U+2169, U+216C-2170, U+2174, U+2179, U+217C-217F, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CA, U+25FC, U+26AB, U+2B1B, U+2B24, U+E700, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-extra-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+48A-48F, U+492-4AF, U+4B2-513, U+51A-51D, U+524-529, U+52E-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-ext-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37A, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-ext-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+20BF, U+2113, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-ext-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-vietnamese-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+345, U+58F, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+201B, U+2021, U+2024-2025, U+2030, U+203C, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2100-2101, U+2105, U+2117, U+2120, U+2126, U+212E, U+2150-2156, U+2158-215E, U+2160, U+2164, U+2169, U+216C-2170, U+2174, U+2179, U+217C-217F, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CA, U+25FC, U+26AB, U+2B1B, U+2B24, U+E700, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-extra-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+48A-48F, U+492-4AF, U+4B2-513, U+51A-51D, U+524-529, U+52E-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-ext-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37A, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-ext-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+20BF, U+2113, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-ext-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-vietnamese-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+345, U+58F, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+201B, U+2021, U+2024-2025, U+2030, U+203C, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2100-2101, U+2105, U+2117, U+2120, U+2126, U+212E, U+2150-2156, U+2158-215E, U+2160, U+2164, U+2169, U+216C-2170, U+2174, U+2179, U+217C-217F, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CA, U+25FC, U+26AB, U+2B1B, U+2B24, U+E700, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-extra-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+48A-48F, U+492-4AF, U+4B2-513, U+51A-51D, U+524-529, U+52E-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-ext-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37A, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-ext-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+20BF, U+2113, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-ext-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-vietnamese-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+345, U+58F, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+201B, U+2021, U+2024-2025, U+2030, U+203C, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2100-2101, U+2105, U+2117, U+2120, U+2126, U+212E, U+2150-2156, U+2158-215E, U+2160, U+2164, U+2169, U+216C-2170, U+2174, U+2179, U+217C-217F, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CA, U+25FC, U+26AB, U+2B1B, U+2B24, U+E700, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-extra-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+48A-48F, U+492-4AF, U+4B2-513, U+51A-51D, U+524-529, U+52E-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-ext-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37A, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-ext-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+20BF, U+2113, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-ext-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-vietnamese-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+345, U+58F, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+201B, U+2021, U+2024-2025, U+2030, U+203C, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2100-2101, U+2105, U+2117, U+2120, U+2126, U+212E, U+2150-2156, U+2158-215E, U+2160, U+2164, U+2169, U+216C-2170, U+2174, U+2179, U+217C-217F, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CA, U+25FC, U+26AB, U+2B1B, U+2B24, U+E700, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-extra-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+48A-48F, U+492-4AF, U+4B2-513, U+51A-51D, U+524-529, U+52E-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37A, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+20BF, U+2113, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-vietnamese-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+345, U+58F, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+201B, U+2021, U+2024-2025, U+2030, U+203C, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2100-2101, U+2105, U+2117, U+2120, U+2126, U+212E, U+2150-2156, U+2158-215E, U+2160, U+2164, U+2169, U+216C-2170, U+2174, U+2179, U+217C-217F, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CA, U+25FC, U+26AB, U+2B1B, U+2B24, U+E700, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+48A-48F, U+492-4AF, U+4B2-513, U+51A-51D, U+524-529, U+52E-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-ext-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37A, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-ext-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+20BF, U+2113, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-ext-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-vietnamese-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+345, U+58F, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+201B, U+2021, U+2024-2025, U+2030, U+203C, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2100-2101, U+2105, U+2117, U+2120, U+2126, U+212E, U+2150-2156, U+2158-215E, U+2160, U+2164, U+2169, U+216C-2170, U+2174, U+2179, U+217C-217F, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CA, U+25FC, U+26AB, U+2B1B, U+2B24, U+E700, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-extra-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+48A-48F, U+492-4AF, U+4B2-513, U+51A-51D, U+524-529, U+52E-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37A, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+20BF, U+2113, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-vietnamese-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+345, U+58F, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+201B, U+2021, U+2024-2025, U+2030, U+203C, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2100-2101, U+2105, U+2117, U+2120, U+2126, U+212E, U+2150-2156, U+2158-215E, U+2160, U+2164, U+2169, U+216C-2170, U+2174, U+2179, U+217C-217F, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CA, U+25FC, U+26AB, U+2B1B, U+2B24, U+E700, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+48A-48F, U+492-4AF, U+4B2-513, U+51A-51D, U+524-529, U+52E-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-ext-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37A, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-ext-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+20BF, U+2113, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-ext-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-vietnamese-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+345, U+58F, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+201B, U+2021, U+2024-2025, U+2030, U+203C, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2100-2101, U+2105, U+2117, U+2120, U+2126, U+212E, U+2150-2156, U+2158-215E, U+2160, U+2164, U+2169, U+216C-2170, U+2174, U+2179, U+217C-217F, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CA, U+25FC, U+26AB, U+2B1B, U+2B24, U+E700, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-extra-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+48A-48F, U+492-4AF, U+4B2-513, U+51A-51D, U+524-529, U+52E-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-ext-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37A, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-ext-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+20BF, U+2113, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-ext-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-vietnamese-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+345, U+58F, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+201B, U+2021, U+2024-2025, U+2030, U+203C, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2100-2101, U+2105, U+2117, U+2120, U+2126, U+212E, U+2150-2156, U+2158-215E, U+2160, U+2164, U+2169, U+216C-2170, U+2174, U+2179, U+217C-217F, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CA, U+25FC, U+26AB, U+2B1B, U+2B24, U+E700, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-extra-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+48A-48F, U+492-4AF, U+4B2-513, U+51A-51D, U+524-529, U+52E-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-ext-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37A, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-ext-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+20BF, U+2113, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-ext-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-vietnamese-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+345, U+58F, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+201B, U+2021, U+2024-2025, U+2030, U+203C, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2100-2101, U+2105, U+2117, U+2120, U+2126, U+212E, U+2150-2156, U+2158-215E, U+2160, U+2164, U+2169, U+216C-2170, U+2174, U+2179, U+217C-217F, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CA, U+25FC, U+26AB, U+2B1B, U+2B24, U+E700, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-extra-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+48A-48F, U+492-4AF, U+4B2-513, U+51A-51D, U+524-529, U+52E-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37A, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+20BF, U+2113, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-vietnamese-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+345, U+58F, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+201B, U+2021, U+2024-2025, U+2030, U+203C, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2100-2101, U+2105, U+2117, U+2120, U+2126, U+212E, U+2150-2156, U+2158-215E, U+2160, U+2164, U+2169, U+216C-2170, U+2174, U+2179, U+217C-217F, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CA, U+25FC, U+26AB, U+2B1B, U+2B24, U+E700, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+48A-48F, U+492-4AF, U+4B2-513, U+51A-51D, U+524-529, U+52E-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-ext-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37A, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-ext-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+20BF, U+2113, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-ext-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-vietnamese-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+345, U+58F, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+201B, U+2021, U+2024-2025, U+2030, U+203C, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2100-2101, U+2105, U+2117, U+2120, U+2126, U+212E, U+2150-2156, U+2158-215E, U+2160, U+2164, U+2169, U+216C-2170, U+2174, U+2179, U+217C-217F, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CA, U+25FC, U+26AB, U+2B1B, U+2B24, U+E700, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-extra-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+48A-48F, U+492-4AF, U+4B2-513, U+51A-51D, U+524-529, U+52E-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-ext-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37A, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-ext-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+20BF, U+2113, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-ext-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-vietnamese-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+345, U+58F, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+201B, U+2021, U+2024-2025, U+2030, U+203C, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2100-2101, U+2105, U+2117, U+2120, U+2126, U+212E, U+2150-2156, U+2158-215E, U+2160, U+2164, U+2169, U+216C-2170, U+2174, U+2179, U+217C-217F, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CA, U+25FC, U+26AB, U+2B1B, U+2B24, U+E700, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-extra-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 900,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-900-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 900,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+48A-48F, U+492-4AF, U+4B2-513, U+51A-51D, U+524-529, U+52E-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-ext-900-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 900,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37A, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-900-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 900,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-ext-900-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 900,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+20BF, U+2113, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-ext-900-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 900,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-vietnamese-900-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 900,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-900-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 900,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+345, U+58F, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+201B, U+2021, U+2024-2025, U+2030, U+203C, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2100-2101, U+2105, U+2117, U+2120, U+2126, U+212E, U+2150-2156, U+2158-215E, U+2160, U+2164, U+2169, U+216C-2170, U+2174, U+2179, U+217C-217F, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CA, U+25FC, U+26AB, U+2B1B, U+2B24, U+E700, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-extra-900-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+48A-48F, U+492-4AF, U+4B2-513, U+51A-51D, U+524-529, U+52E-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-cyrillic-ext-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37A, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek-ext",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-greek-ext-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2B9-2BA, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+20BF, U+2113, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-ext-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-vietnamese-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-latin-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+345, U+58F, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+201B, U+2021, U+2024-2025, U+2030, U+203C, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2100-2101, U+2105, U+2117, U+2120, U+2126, U+212E, U+2150-2156, U+2158-215E, U+2160, U+2164, U+2169, U+216C-2170, U+2174, U+2179, U+217C-217F, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CA, U+25FC, U+26AB, U+2B1B, U+2B24, U+E700, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "piazzolla-extra-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "100-italic.css": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "cyrillic-italic.css": [
+        0,
+        16,
+        32,
+        48,
+        64,
+        80,
+        96,
+        112,
+        128
+      ],
+      "cyrillic-100-italic.css": [
+        0
+      ],
+      "cyrillic-ext-italic.css": [
+        1,
+        17,
+        33,
+        49,
+        65,
+        81,
+        97,
+        113,
+        129
+      ],
+      "cyrillic-ext-100-italic.css": [
+        1
+      ],
+      "greek-italic.css": [
+        2,
+        18,
+        34,
+        50,
+        66,
+        82,
+        98,
+        114,
+        130
+      ],
+      "greek-100-italic.css": [
+        2
+      ],
+      "greek-ext-italic.css": [
+        3,
+        19,
+        35,
+        51,
+        67,
+        83,
+        99,
+        115,
+        131
+      ],
+      "greek-ext-100-italic.css": [
+        3
+      ],
+      "latin-ext-italic.css": [
+        4,
+        20,
+        36,
+        52,
+        68,
+        84,
+        100,
+        116,
+        132
+      ],
+      "latin-ext-100-italic.css": [
+        4
+      ],
+      "vietnamese-italic.css": [
+        5,
+        21,
+        37,
+        53,
+        69,
+        85,
+        101,
+        117,
+        133
+      ],
+      "vietnamese-100-italic.css": [
+        5
+      ],
+      "latin-italic.css": [
+        6,
+        22,
+        38,
+        54,
+        70,
+        86,
+        102,
+        118,
+        134
+      ],
+      "latin-100-italic.css": [
+        6
+      ],
+      "extra-italic.css": [
+        7,
+        23,
+        39,
+        55,
+        71,
+        87,
+        103,
+        119,
+        135
+      ],
+      "extra-100-italic.css": [
+        7
+      ],
+      "100.css": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "cyrillic.css": [
+        8,
+        24,
+        40,
+        56,
+        72,
+        88,
+        104,
+        120,
+        136
+      ],
+      "cyrillic-100.css": [
+        8
+      ],
+      "cyrillic-ext.css": [
+        9,
+        25,
+        41,
+        57,
+        73,
+        89,
+        105,
+        121,
+        137
+      ],
+      "cyrillic-ext-100.css": [
+        9
+      ],
+      "greek.css": [
+        10,
+        26,
+        42,
+        58,
+        74,
+        90,
+        106,
+        122,
+        138
+      ],
+      "greek-100.css": [
+        10
+      ],
+      "greek-ext.css": [
+        11,
+        27,
+        43,
+        59,
+        75,
+        91,
+        107,
+        123,
+        139
+      ],
+      "greek-ext-100.css": [
+        11
+      ],
+      "latin-ext.css": [
+        12,
+        28,
+        44,
+        60,
+        76,
+        92,
+        108,
+        124,
+        140
+      ],
+      "latin-ext-100.css": [
+        12
+      ],
+      "vietnamese.css": [
+        13,
+        29,
+        45,
+        61,
+        77,
+        93,
+        109,
+        125,
+        141
+      ],
+      "vietnamese-100.css": [
+        13
+      ],
+      "latin.css": [
+        14,
+        30,
+        46,
+        62,
+        78,
+        94,
+        110,
+        126,
+        142
+      ],
+      "latin-100.css": [
+        14
+      ],
+      "extra.css": [
+        15,
+        31,
+        47,
+        63,
+        79,
+        95,
+        111,
+        127,
+        143
+      ],
+      "extra-100.css": [
+        15
+      ],
+      "200-italic.css": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "cyrillic-200-italic.css": [
+        16
+      ],
+      "cyrillic-ext-200-italic.css": [
+        17
+      ],
+      "greek-200-italic.css": [
+        18
+      ],
+      "greek-ext-200-italic.css": [
+        19
+      ],
+      "latin-ext-200-italic.css": [
+        20
+      ],
+      "vietnamese-200-italic.css": [
+        21
+      ],
+      "latin-200-italic.css": [
+        22
+      ],
+      "extra-200-italic.css": [
+        23
+      ],
+      "200.css": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "cyrillic-200.css": [
+        24
+      ],
+      "cyrillic-ext-200.css": [
+        25
+      ],
+      "greek-200.css": [
+        26
+      ],
+      "greek-ext-200.css": [
+        27
+      ],
+      "latin-ext-200.css": [
+        28
+      ],
+      "vietnamese-200.css": [
+        29
+      ],
+      "latin-200.css": [
+        30
+      ],
+      "extra-200.css": [
+        31
+      ],
+      "300-italic.css": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "cyrillic-300-italic.css": [
+        32
+      ],
+      "cyrillic-ext-300-italic.css": [
+        33
+      ],
+      "greek-300-italic.css": [
+        34
+      ],
+      "greek-ext-300-italic.css": [
+        35
+      ],
+      "latin-ext-300-italic.css": [
+        36
+      ],
+      "vietnamese-300-italic.css": [
+        37
+      ],
+      "latin-300-italic.css": [
+        38
+      ],
+      "extra-300-italic.css": [
+        39
+      ],
+      "300.css": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "cyrillic-300.css": [
+        40
+      ],
+      "cyrillic-ext-300.css": [
+        41
+      ],
+      "greek-300.css": [
+        42
+      ],
+      "greek-ext-300.css": [
+        43
+      ],
+      "latin-ext-300.css": [
+        44
+      ],
+      "vietnamese-300.css": [
+        45
+      ],
+      "latin-300.css": [
+        46
+      ],
+      "extra-300.css": [
+        47
+      ],
+      "400-italic.css": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "cyrillic-400-italic.css": [
+        48
+      ],
+      "cyrillic-ext-400-italic.css": [
+        49
+      ],
+      "greek-400-italic.css": [
+        50
+      ],
+      "greek-ext-400-italic.css": [
+        51
+      ],
+      "latin-ext-400-italic.css": [
+        52
+      ],
+      "vietnamese-400-italic.css": [
+        53
+      ],
+      "latin-400-italic.css": [
+        54
+      ],
+      "extra-400-italic.css": [
+        55
+      ],
+      "400.css": [
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "cyrillic-400.css": [
+        56
+      ],
+      "cyrillic-ext-400.css": [
+        57
+      ],
+      "greek-400.css": [
+        58
+      ],
+      "greek-ext-400.css": [
+        59
+      ],
+      "latin-ext-400.css": [
+        60
+      ],
+      "vietnamese-400.css": [
+        61
+      ],
+      "latin-400.css": [
+        62
+      ],
+      "extra-400.css": [
+        63
+      ],
+      "500-italic.css": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "cyrillic-500-italic.css": [
+        64
+      ],
+      "cyrillic-ext-500-italic.css": [
+        65
+      ],
+      "greek-500-italic.css": [
+        66
+      ],
+      "greek-ext-500-italic.css": [
+        67
+      ],
+      "latin-ext-500-italic.css": [
+        68
+      ],
+      "vietnamese-500-italic.css": [
+        69
+      ],
+      "latin-500-italic.css": [
+        70
+      ],
+      "extra-500-italic.css": [
+        71
+      ],
+      "500.css": [
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "cyrillic-500.css": [
+        72
+      ],
+      "cyrillic-ext-500.css": [
+        73
+      ],
+      "greek-500.css": [
+        74
+      ],
+      "greek-ext-500.css": [
+        75
+      ],
+      "latin-ext-500.css": [
+        76
+      ],
+      "vietnamese-500.css": [
+        77
+      ],
+      "latin-500.css": [
+        78
+      ],
+      "extra-500.css": [
+        79
+      ],
+      "600-italic.css": [
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87
+      ],
+      "cyrillic-600-italic.css": [
+        80
+      ],
+      "cyrillic-ext-600-italic.css": [
+        81
+      ],
+      "greek-600-italic.css": [
+        82
+      ],
+      "greek-ext-600-italic.css": [
+        83
+      ],
+      "latin-ext-600-italic.css": [
+        84
+      ],
+      "vietnamese-600-italic.css": [
+        85
+      ],
+      "latin-600-italic.css": [
+        86
+      ],
+      "extra-600-italic.css": [
+        87
+      ],
+      "600.css": [
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "cyrillic-600.css": [
+        88
+      ],
+      "cyrillic-ext-600.css": [
+        89
+      ],
+      "greek-600.css": [
+        90
+      ],
+      "greek-ext-600.css": [
+        91
+      ],
+      "latin-ext-600.css": [
+        92
+      ],
+      "vietnamese-600.css": [
+        93
+      ],
+      "latin-600.css": [
+        94
+      ],
+      "extra-600.css": [
+        95
+      ],
+      "700-italic.css": [
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103
+      ],
+      "cyrillic-700-italic.css": [
+        96
+      ],
+      "cyrillic-ext-700-italic.css": [
+        97
+      ],
+      "greek-700-italic.css": [
+        98
+      ],
+      "greek-ext-700-italic.css": [
+        99
+      ],
+      "latin-ext-700-italic.css": [
+        100
+      ],
+      "vietnamese-700-italic.css": [
+        101
+      ],
+      "latin-700-italic.css": [
+        102
+      ],
+      "extra-700-italic.css": [
+        103
+      ],
+      "700.css": [
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111
+      ],
+      "cyrillic-700.css": [
+        104
+      ],
+      "cyrillic-ext-700.css": [
+        105
+      ],
+      "greek-700.css": [
+        106
+      ],
+      "greek-ext-700.css": [
+        107
+      ],
+      "latin-ext-700.css": [
+        108
+      ],
+      "vietnamese-700.css": [
+        109
+      ],
+      "latin-700.css": [
+        110
+      ],
+      "extra-700.css": [
+        111
+      ],
+      "800-italic.css": [
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119
+      ],
+      "cyrillic-800-italic.css": [
+        112
+      ],
+      "cyrillic-ext-800-italic.css": [
+        113
+      ],
+      "greek-800-italic.css": [
+        114
+      ],
+      "greek-ext-800-italic.css": [
+        115
+      ],
+      "latin-ext-800-italic.css": [
+        116
+      ],
+      "vietnamese-800-italic.css": [
+        117
+      ],
+      "latin-800-italic.css": [
+        118
+      ],
+      "extra-800-italic.css": [
+        119
+      ],
+      "800.css": [
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127
+      ],
+      "cyrillic-800.css": [
+        120
+      ],
+      "cyrillic-ext-800.css": [
+        121
+      ],
+      "greek-800.css": [
+        122
+      ],
+      "greek-ext-800.css": [
+        123
+      ],
+      "latin-ext-800.css": [
+        124
+      ],
+      "vietnamese-800.css": [
+        125
+      ],
+      "latin-800.css": [
+        126
+      ],
+      "extra-800.css": [
+        127
+      ],
+      "900-italic.css": [
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135
+      ],
+      "cyrillic-900-italic.css": [
+        128
+      ],
+      "cyrillic-ext-900-italic.css": [
+        129
+      ],
+      "greek-900-italic.css": [
+        130
+      ],
+      "greek-ext-900-italic.css": [
+        131
+      ],
+      "latin-ext-900-italic.css": [
+        132
+      ],
+      "vietnamese-900-italic.css": [
+        133
+      ],
+      "latin-900-italic.css": [
+        134
+      ],
+      "extra-900-italic.css": [
+        135
+      ],
+      "900.css": [
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143
+      ],
+      "cyrillic-900.css": [
+        136
+      ],
+      "cyrillic-ext-900.css": [
+        137
+      ],
+      "greek-900.css": [
+        138
+      ],
+      "greek-ext-900.css": [
+        139
+      ],
+      "latin-ext-900.css": [
+        140
+      ],
+      "vietnamese-900.css": [
+        141
+      ],
+      "latin-900.css": [
+        142
+      ],
+      "extra-900.css": [
+        143
+      ],
+      "index.css": [
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ]
+    }
+  },
+  "files": {
+    "files/piazzolla-cyrillic-100-italic.woff2": {
+      "sha256": "4a40126da1dfc9565d5a7a88c5576c1780196e76bcfbf28cc86dfa7b208d081c",
+      "size": 10052
+    },
+    "files/piazzolla-cyrillic-100-normal.woff2": {
+      "sha256": "c73e938fa0360e850ba9f64a7018fb3b004e6de9ca385893e0389ab2c6de73fe",
+      "size": 9356
+    },
+    "files/piazzolla-cyrillic-200-italic.woff2": {
+      "sha256": "aceac98e740486dce6af4b7bda026b82b0f7aaed1bd4bbd10e37a1f5ad2e77a8",
+      "size": 10716
+    },
+    "files/piazzolla-cyrillic-200-normal.woff2": {
+      "sha256": "484ee6ebc497cd1ecc95f2b5fbe210c9da68c9263dd6b9b2c456488b4ec99616",
+      "size": 10068
+    },
+    "files/piazzolla-cyrillic-300-italic.woff2": {
+      "sha256": "d503201e08fa76b8b1b003cda80b6784eed389cce712f7117e376c33283de410",
+      "size": 10672
+    },
+    "files/piazzolla-cyrillic-300-normal.woff2": {
+      "sha256": "eded95b8217dc56a121f2fb74f37596bc33a411da9e85c3a7cc282532db882f8",
+      "size": 10084
+    },
+    "files/piazzolla-cyrillic-400-italic.woff2": {
+      "sha256": "0a3974f94d5963467ad4a8acde42deaa31068747ca1e432f90ed81cb3fc71fd8",
+      "size": 10720
+    },
+    "files/piazzolla-cyrillic-400-normal.woff2": {
+      "sha256": "30902f5c47bd1cd93ee0da50c344ad81435fc6df451828a2936ad76e906b3c3b",
+      "size": 10124
+    },
+    "files/piazzolla-cyrillic-500-italic.woff2": {
+      "sha256": "7f3213ba94076bb87ff3ba5ec76ff779517159db4dd9ebef1f241e6e00bab749",
+      "size": 10812
+    },
+    "files/piazzolla-cyrillic-500-normal.woff2": {
+      "sha256": "cbcc82c4f98f49f722941eae3b72fc14ecdf945f9b2dde37a98c6b21c2306556",
+      "size": 10228
+    },
+    "files/piazzolla-cyrillic-600-italic.woff2": {
+      "sha256": "c13c918446a74d0067f7895c17e9ca8412b71c7233a6bb796bbc979256f6a770",
+      "size": 10784
+    },
+    "files/piazzolla-cyrillic-600-normal.woff2": {
+      "sha256": "68cd00c7cd91dc77d58d434dae559c76a53ac00acca23a7adf00fe0975425bbf",
+      "size": 10260
+    },
+    "files/piazzolla-cyrillic-700-italic.woff2": {
+      "sha256": "2d54d699cc964984b57383bf03480434f1a567a0c90713a5c2ab78a7e7f167b6",
+      "size": 10980
+    },
+    "files/piazzolla-cyrillic-700-normal.woff2": {
+      "sha256": "6b208e918895deb74d1f3cc9794a4451f10ed58c5861d1c6447c4ff30650d9fe",
+      "size": 10288
+    },
+    "files/piazzolla-cyrillic-800-italic.woff2": {
+      "sha256": "9be66b9d11ff03065d5afaa5789f9452ceb6f87631d7039f8baa2e2c56348429",
+      "size": 11008
+    },
+    "files/piazzolla-cyrillic-800-normal.woff2": {
+      "sha256": "99f6ac3f5f605309608df2dac72aee66685cee4b170809561f419ac210d54f5f",
+      "size": 10360
+    },
+    "files/piazzolla-cyrillic-900-italic.woff2": {
+      "sha256": "657e2802020676b4ea086fbc123428374d2d288d303543a768f1cd576759250c",
+      "size": 10584
+    },
+    "files/piazzolla-cyrillic-900-normal.woff2": {
+      "sha256": "0cdc111288c271cbf251a10290e4c1617a8ecf23f459644961c3d8dc9f10c8b7",
+      "size": 9916
+    },
+    "files/piazzolla-cyrillic-ext-100-italic.woff2": {
+      "sha256": "dadd54e0a761359cd68868bbf2dce1012adeb7c45a3d2cb52b753adf7104f9bb",
+      "size": 12832
+    },
+    "files/piazzolla-cyrillic-ext-100-normal.woff2": {
+      "sha256": "c495dde6947d3eb6b483a9ae93388e50128fe76af409aac08732b3222285cf20",
+      "size": 12112
+    },
+    "files/piazzolla-cyrillic-ext-200-italic.woff2": {
+      "sha256": "b0cd475d89651fda91182132d48824ca77252271db2d8bd04cd7cf0213def511",
+      "size": 13928
+    },
+    "files/piazzolla-cyrillic-ext-200-normal.woff2": {
+      "sha256": "1a708bebcd9a53f30f546e5d7367a91a0d84db1a9d10d2d0398617aafe43bebb",
+      "size": 12980
+    },
+    "files/piazzolla-cyrillic-ext-300-italic.woff2": {
+      "sha256": "785dea0a0360e4bed7289771486b252358f3c78f00b5639d7ae8432ac15a3f3e",
+      "size": 13932
+    },
+    "files/piazzolla-cyrillic-ext-300-normal.woff2": {
+      "sha256": "6f49ce4413be7a38980f5ba867ec40db853a2902fccad7229c460ff2811220e7",
+      "size": 13100
+    },
+    "files/piazzolla-cyrillic-ext-400-italic.woff2": {
+      "sha256": "d19b01b60e39d51e5a7482acc9418a89b6757c18ddffaa761c4894be0d705497",
+      "size": 14056
+    },
+    "files/piazzolla-cyrillic-ext-400-normal.woff2": {
+      "sha256": "77dbe119570a6ac49af32220b418d502c9b2575b2949700707a20ebbc41a8438",
+      "size": 13180
+    },
+    "files/piazzolla-cyrillic-ext-500-italic.woff2": {
+      "sha256": "6cf637f9a6bcaea39646a7e68ed7aaa9e6bf4b6353dcf054ec0e7a65befd13df",
+      "size": 14168
+    },
+    "files/piazzolla-cyrillic-ext-500-normal.woff2": {
+      "sha256": "87e63f94b1034c71cbb2e6d5b7feb12f113979ceede490678e51c5b3c948a22e",
+      "size": 13388
+    },
+    "files/piazzolla-cyrillic-ext-600-italic.woff2": {
+      "sha256": "791ac7679264c11397229e25dd217640bfa7ca783c1ecb48aab05025319e1693",
+      "size": 14256
+    },
+    "files/piazzolla-cyrillic-ext-600-normal.woff2": {
+      "sha256": "3bace4cc6c5e282f1a71357c0ce740c17319d3cd656c952530823aa9c99dbf42",
+      "size": 13304
+    },
+    "files/piazzolla-cyrillic-ext-700-italic.woff2": {
+      "sha256": "0c55cce5f94a345c24b831e5bd9c10b0b25abfa68b338a5e37325cbcd94abb6e",
+      "size": 14512
+    },
+    "files/piazzolla-cyrillic-ext-700-normal.woff2": {
+      "sha256": "96737927b4047f596ecabf29ebdfdb319f618892db8d7fad9783399d3a508b8d",
+      "size": 13536
+    },
+    "files/piazzolla-cyrillic-ext-800-italic.woff2": {
+      "sha256": "5d87a7701fd8a089148f9b586d1d2fe8ffcb63425c32521f37eb5b33ef90df6d",
+      "size": 14612
+    },
+    "files/piazzolla-cyrillic-ext-800-normal.woff2": {
+      "sha256": "80c38adb2e88d01a76b3001a2821995bc9005e3ccf76c52b76498d28ee9e3da4",
+      "size": 13476
+    },
+    "files/piazzolla-cyrillic-ext-900-italic.woff2": {
+      "sha256": "5de7160b1f82758eac3687b526c8a4458d7d04628e8a5014161be725314fab47",
+      "size": 13812
+    },
+    "files/piazzolla-cyrillic-ext-900-normal.woff2": {
+      "sha256": "b30f438855262485bb81fba228d6585311a728d7386ad745f48fcbb8f9c7fdb0",
+      "size": 12852
+    },
+    "files/piazzolla-extra-100-italic.woff2": {
+      "sha256": "658c2ab7058a0fd3942e3ea8dead493096a23428ae9f7d6e580865251321ea10",
+      "size": 7860
+    },
+    "files/piazzolla-extra-100-normal.woff2": {
+      "sha256": "f93e34254b8d634cf6155c14e4b4280a8d6b236ace9c8849edc4ed4d3de20574",
+      "size": 7296
+    },
+    "files/piazzolla-extra-200-italic.woff2": {
+      "sha256": "8996f611d38352918477cc58d55d5dfc6060e3641048798f57acbae5f6603f7e",
+      "size": 8052
+    },
+    "files/piazzolla-extra-200-normal.woff2": {
+      "sha256": "823ff2a794715ff72093a47055e37fa802c6e8ba8aa5bde58666d4858443842a",
+      "size": 7480
+    },
+    "files/piazzolla-extra-300-italic.woff2": {
+      "sha256": "6b2c044aea4d50d38b2e372e3b5354cc1385a881d37c4b6464a00adb363271bb",
+      "size": 8152
+    },
+    "files/piazzolla-extra-300-normal.woff2": {
+      "sha256": "fc8213c5628e703e798f2f14623e1de7f1266ae21a2fff53fea28768228f42d5",
+      "size": 7516
+    },
+    "files/piazzolla-extra-400-italic.woff2": {
+      "sha256": "01d5758a4881a5f6e46f25ed41bbf72f745c3cc4728510c6c3e0e46e7cfe7994",
+      "size": 8060
+    },
+    "files/piazzolla-extra-400-normal.woff2": {
+      "sha256": "3482e9a08764a04d501714695307252ef453bbe8b4e4e29a5c8bddbbc25b2d98",
+      "size": 7552
+    },
+    "files/piazzolla-extra-500-italic.woff2": {
+      "sha256": "b48ba9b37922d762a35cfa32ca75c13734398940ab925acae55c42be376c8a30",
+      "size": 8152
+    },
+    "files/piazzolla-extra-500-normal.woff2": {
+      "sha256": "08b151884aa66cd6b05bd9d99ec890a589785ca93d9ed7979d0d2a1fd73b1e57",
+      "size": 7600
+    },
+    "files/piazzolla-extra-600-italic.woff2": {
+      "sha256": "97f0258d0fb51d835202a7136f975fc350f110dbc0f42c09188d9c946ed40b52",
+      "size": 8172
+    },
+    "files/piazzolla-extra-600-normal.woff2": {
+      "sha256": "fa01ee6fde932d186f6493088569cd970909afdc2f29985228d5847c36490885",
+      "size": 7556
+    },
+    "files/piazzolla-extra-700-italic.woff2": {
+      "sha256": "bfe592db50e873a810fa43d00a2fc21b9cab9d1402cc16713da1477eba17039c",
+      "size": 8200
+    },
+    "files/piazzolla-extra-700-normal.woff2": {
+      "sha256": "c9f60e3ab4850ea09c4c9aff443cc1f6016b12e2fe960bae8579f3acffec6065",
+      "size": 7624
+    },
+    "files/piazzolla-extra-800-italic.woff2": {
+      "sha256": "28800a279385d4b3ad6f17ecae769685d3db13b585198c220e10dd27d8d48b31",
+      "size": 8188
+    },
+    "files/piazzolla-extra-800-normal.woff2": {
+      "sha256": "1310517b92f435995f4a791eab0d4b3c3e9ea1cfd5004e226dbdfe5ddf2ac810",
+      "size": 7596
+    },
+    "files/piazzolla-extra-900-italic.woff2": {
+      "sha256": "d6106c36f2db20203c03a97a08099c782d55b2cc5bf99f674a7507fb4ac47cbc",
+      "size": 8172
+    },
+    "files/piazzolla-extra-900-normal.woff2": {
+      "sha256": "62fb1877882baf12e6d45a0059d46d79845ec3faaae4e6690f1462d4d9565650",
+      "size": 7600
+    },
+    "files/piazzolla-greek-100-italic.woff2": {
+      "sha256": "e263d7152353956ff2cd0264795d31ef78fd3af88b19722c7c3d793e0a7509cf",
+      "size": 6220
+    },
+    "files/piazzolla-greek-100-normal.woff2": {
+      "sha256": "8e0e3059c83cb37576228f1f2e70e0d992799610c85009d4690e0932945604dc",
+      "size": 5984
+    },
+    "files/piazzolla-greek-200-italic.woff2": {
+      "sha256": "648fbb550e2fcf403b8706820e2fd10234b5dde778f3b97e0ea70aa4548e86ba",
+      "size": 6416
+    },
+    "files/piazzolla-greek-200-normal.woff2": {
+      "sha256": "b7aa57144f4f2c805fa73995559871cef99079bebf90a3e5758357105a3bb9f4",
+      "size": 6168
+    },
+    "files/piazzolla-greek-300-italic.woff2": {
+      "sha256": "fc0434fe5b92473e0ddf73d3a3d454f09a72d6964e752757a82bfce2fca4f2bc",
+      "size": 6468
+    },
+    "files/piazzolla-greek-300-normal.woff2": {
+      "sha256": "f53fe359d2ab7552a5f560265506c06abe7fbe766c491441bc012f8d08bb0531",
+      "size": 6200
+    },
+    "files/piazzolla-greek-400-italic.woff2": {
+      "sha256": "deca5e36c130a8c1c45f276aaa4081b83411b3259f23b3dfc4a3ba38353eb9b6",
+      "size": 6456
+    },
+    "files/piazzolla-greek-400-normal.woff2": {
+      "sha256": "52b29fe79048c9f9b61d6ad5bb7be4843b932e13e67723f895c5fbb4a15dad93",
+      "size": 6160
+    },
+    "files/piazzolla-greek-500-italic.woff2": {
+      "sha256": "adf0e1d591b391d4840611967bc742c03cc6c9e752a9cf38367527880eddfb8f",
+      "size": 6488
+    },
+    "files/piazzolla-greek-500-normal.woff2": {
+      "sha256": "c1fe68503b24232db7aeddd9e346f3b62fef5c4e37cb0897cacebff86a75405e",
+      "size": 6236
+    },
+    "files/piazzolla-greek-600-italic.woff2": {
+      "sha256": "e6214ded85b0674f295186f57fb570589c303da9585c6e800833984533c7a0a5",
+      "size": 6480
+    },
+    "files/piazzolla-greek-600-normal.woff2": {
+      "sha256": "4040e75869439f6208ca5779145870d3682fe1289e35e1366efb6eb8bb64d238",
+      "size": 6204
+    },
+    "files/piazzolla-greek-700-italic.woff2": {
+      "sha256": "98faad757e9ae7080083adad82c982c46dc7a1a4492ed88eb7318b9b77a959df",
+      "size": 6596
+    },
+    "files/piazzolla-greek-700-normal.woff2": {
+      "sha256": "31d098b92495fad02aea151123a2c77355d12e9eb626842d174e5bd546acfcba",
+      "size": 6244
+    },
+    "files/piazzolla-greek-800-italic.woff2": {
+      "sha256": "c17477af7393db989d0e6b12e94f66737d3e33147f4b1b683cb89c1d6f743ba6",
+      "size": 6624
+    },
+    "files/piazzolla-greek-800-normal.woff2": {
+      "sha256": "50dfd856be5272bb42747f21b8f9d35edc55a7316e1e3e31ee332e35c545649b",
+      "size": 6280
+    },
+    "files/piazzolla-greek-900-italic.woff2": {
+      "sha256": "fae838ab388ec2d5a040e4719f9a7883d86efe2e173dfae860c6b179b9978336",
+      "size": 6472
+    },
+    "files/piazzolla-greek-900-normal.woff2": {
+      "sha256": "15961b519c7add2ee479f66a25751a3ea7b1a1983b4d0982de11f704de7a8bce",
+      "size": 6140
+    },
+    "files/piazzolla-greek-ext-100-italic.woff2": {
+      "sha256": "e187667ebb2d058909d803c1ece5eb184025e998c0938e9e5f54e5c574356c4d",
+      "size": 5300
+    },
+    "files/piazzolla-greek-ext-100-normal.woff2": {
+      "sha256": "1fdd8f45758a383c14cdfb072ca012f2b18e9b03e454dc4418c05fa6dba47af6",
+      "size": 5212
+    },
+    "files/piazzolla-greek-ext-200-italic.woff2": {
+      "sha256": "687413d96d7bc0c4661c6c2055eccf9949a51bae78926be743aebd62ba3ae1d4",
+      "size": 5408
+    },
+    "files/piazzolla-greek-ext-200-normal.woff2": {
+      "sha256": "1b683f2413fd7de1735b780c265c0b220a6eb4a8110b7340e60013d638ef7300",
+      "size": 5320
+    },
+    "files/piazzolla-greek-ext-300-italic.woff2": {
+      "sha256": "d38a0ad5d7b72401be1ed101525fd98f0f823546a3185229e17c216fd8ea6493",
+      "size": 5524
+    },
+    "files/piazzolla-greek-ext-300-normal.woff2": {
+      "sha256": "b96118f60601848f4d93227d524d369de63bd4962d2abbff8ccaaa02beb8c29f",
+      "size": 5340
+    },
+    "files/piazzolla-greek-ext-400-italic.woff2": {
+      "sha256": "ae7f36e975066d9b32ff87e7479cd31b5a368816cfc2392da88ad46247a3c8e6",
+      "size": 5528
+    },
+    "files/piazzolla-greek-ext-400-normal.woff2": {
+      "sha256": "bcf0a12a824ccce883b7c2b9aab5e7bfe5ed8a9366192c38177fe8bcd25bcaba",
+      "size": 5364
+    },
+    "files/piazzolla-greek-ext-500-italic.woff2": {
+      "sha256": "7bc3134190f8014ea515018a3e23acb2a1a774be5a5ae938067baebc67cb0bfe",
+      "size": 5576
+    },
+    "files/piazzolla-greek-ext-500-normal.woff2": {
+      "sha256": "83a93382c7d5369908c9a60cd99bae4e31b543883c59a1bc4f3960320450c1ae",
+      "size": 5400
+    },
+    "files/piazzolla-greek-ext-600-italic.woff2": {
+      "sha256": "f2e98280387f640f4929b71afbc46e8e38a96f93a9f19d6a43532e0f23f4626b",
+      "size": 5620
+    },
+    "files/piazzolla-greek-ext-600-normal.woff2": {
+      "sha256": "a513473ead307541d7127387046d122155f1aaf3cda737614e17a1610b59a49f",
+      "size": 5344
+    },
+    "files/piazzolla-greek-ext-700-italic.woff2": {
+      "sha256": "0a18154b8aec37197112531dd6951195f29c25f509a982b2bcb99dddfe67c7cb",
+      "size": 5624
+    },
+    "files/piazzolla-greek-ext-700-normal.woff2": {
+      "sha256": "23dfcdf176d6376e0a199cac1ad4f8aafe05fec54c5f545408ffd196cf0c1b6f",
+      "size": 5316
+    },
+    "files/piazzolla-greek-ext-800-italic.woff2": {
+      "sha256": "3395466643b20ff49029edc77c9a1fa5ec34c554ca2160807e09c4d322b46abb",
+      "size": 5664
+    },
+    "files/piazzolla-greek-ext-800-normal.woff2": {
+      "sha256": "d7fad506ee54213ebf2db3c2f4be4695c01cc515ab0a9e2969a7f1105c9b2389",
+      "size": 5356
+    },
+    "files/piazzolla-greek-ext-900-italic.woff2": {
+      "sha256": "5ceb7b7bb44a529f7d873b1ca8f2ce8c11d26cd4bc55690e5e688617288c73f9",
+      "size": 5644
+    },
+    "files/piazzolla-greek-ext-900-normal.woff2": {
+      "sha256": "3f49c97393c164fdbe3e99aab53286f950e32ea2f4f2e07aec6e8bef01c6cae5",
+      "size": 5284
+    },
+    "files/piazzolla-latin-100-italic.woff2": {
+      "sha256": "85d6a78ec2a6c4011dc821a263f317014044ba55932534d18240d1132ee893a5",
+      "size": 17660
+    },
+    "files/piazzolla-latin-100-normal.woff2": {
+      "sha256": "85de4f23c4f93556c5dfb0da6113af7d73e7104f8691f513090e9da1b6e5e001",
+      "size": 16704
+    },
+    "files/piazzolla-latin-200-italic.woff2": {
+      "sha256": "2462f03a6bb662922823488fc63786bfdb6f14b356d9c617e1e08362bdce3b62",
+      "size": 18532
+    },
+    "files/piazzolla-latin-200-normal.woff2": {
+      "sha256": "1f42b356c7c48d5855f2d57f9e5f5d58f0602807e27fba10a178f78444ee0012",
+      "size": 17504
+    },
+    "files/piazzolla-latin-300-italic.woff2": {
+      "sha256": "b19f879c5a038d2132043640a5bea3680e19b9013035b3b55a922a7cf257d71c",
+      "size": 18572
+    },
+    "files/piazzolla-latin-300-normal.woff2": {
+      "sha256": "c225851dfec2d9ef17be1e825ae12d21ed997e27a3d0785673ce1895159a9c75",
+      "size": 17652
+    },
+    "files/piazzolla-latin-400-italic.woff2": {
+      "sha256": "475b411888ccaf43d324e8de33626fb3962b2d2f5ae11e3dcb763c0392c16a82",
+      "size": 18596
+    },
+    "files/piazzolla-latin-400-normal.woff2": {
+      "sha256": "bd6a80d449be20283178a1b65c3e6d187fbd635443e00e5661e6bcbdbe389802",
+      "size": 17556
+    },
+    "files/piazzolla-latin-500-italic.woff2": {
+      "sha256": "1cd85a24ef9944c66ea5124ac7fa7a79848aa6729082cb36b1915086b2b4326d",
+      "size": 18804
+    },
+    "files/piazzolla-latin-500-normal.woff2": {
+      "sha256": "73586f6d2cba34db6aa2069410e86610db028d85cceb65942a2d1a1f1da7f9b2",
+      "size": 17736
+    },
+    "files/piazzolla-latin-600-italic.woff2": {
+      "sha256": "764e3457da0e34cab563126f1ea913fa135561fe09bd9960dd56aac63f29f09d",
+      "size": 18888
+    },
+    "files/piazzolla-latin-600-normal.woff2": {
+      "sha256": "3465cdea4499bfe516e844059e16129bad02a98515a3aea3522af5e9d89f40a6",
+      "size": 17720
+    },
+    "files/piazzolla-latin-700-italic.woff2": {
+      "sha256": "02d5bd3b5688ea7886be179240953b64286117bccc997ab09f498a418ad813f5",
+      "size": 19256
+    },
+    "files/piazzolla-latin-700-normal.woff2": {
+      "sha256": "f9ac132799c7341f86e65b6c2ec53c9a65b2edb3e6f068a215d2c15240fa602f",
+      "size": 18152
+    },
+    "files/piazzolla-latin-800-italic.woff2": {
+      "sha256": "0b7cec57bd21ae303013aa7c7d10d787c320f515d2c228be36d486c37392cec3",
+      "size": 19364
+    },
+    "files/piazzolla-latin-800-normal.woff2": {
+      "sha256": "fa0c1b8afa8cae5c030dad35323ffb0b341bb4f5e66e79873545e257c295c923",
+      "size": 18196
+    },
+    "files/piazzolla-latin-900-italic.woff2": {
+      "sha256": "66cb23f753d60d198a763b0262ef86cc3d633cb993b28721ee3673076f29948e",
+      "size": 18576
+    },
+    "files/piazzolla-latin-900-normal.woff2": {
+      "sha256": "60fa0b4a8500244a6bdc3a67805f8fe3047c1b8228d9dfbcee5f5ef4df8821f9",
+      "size": 17224
+    },
+    "files/piazzolla-latin-ext-100-italic.woff2": {
+      "sha256": "4af43a6ce062e0540929d8a48ebf51682096dd6d6a0f7f369cc3bce693b58bdc",
+      "size": 12372
+    },
+    "files/piazzolla-latin-ext-100-normal.woff2": {
+      "sha256": "25c37c26b2f164090394a735d5c6788914dc108a1225f4a93328cc6c611a7529",
+      "size": 11748
+    },
+    "files/piazzolla-latin-ext-200-italic.woff2": {
+      "sha256": "946f87915a83cd92045b3ce4a3a8bd036859c719630ef05ba815548f6700788c",
+      "size": 12876
+    },
+    "files/piazzolla-latin-ext-200-normal.woff2": {
+      "sha256": "fb12242b05cbeb09d64255f752100fd961bdb98783dfae3a78228af8cda74718",
+      "size": 12308
+    },
+    "files/piazzolla-latin-ext-300-italic.woff2": {
+      "sha256": "bff25c16e8c0e9fe1cd2df7f0d6090ba30e6a3b5ca842babff148ce5b2052aea",
+      "size": 12932
+    },
+    "files/piazzolla-latin-ext-300-normal.woff2": {
+      "sha256": "9d6c5ddbd65fb85a8f89b1d5e1eefb54362cf9b07d63a9ead1c89b11ae759455",
+      "size": 12324
+    },
+    "files/piazzolla-latin-ext-400-italic.woff2": {
+      "sha256": "8ef83f2fc1ab7a06cb58aa63eccc9eed63cab9c677d5d1a34e11c5d54772831d",
+      "size": 13060
+    },
+    "files/piazzolla-latin-ext-400-normal.woff2": {
+      "sha256": "575a0a83261289bc0de4182ca30f8f5582fbf547b726a38b8533e9a95d7b0dfe",
+      "size": 12516
+    },
+    "files/piazzolla-latin-ext-500-italic.woff2": {
+      "sha256": "2fab5424a44412dacd4e942d848f9901ec48fd63ee2f9cd07bfb04ae3ffbabc3",
+      "size": 13140
+    },
+    "files/piazzolla-latin-ext-500-normal.woff2": {
+      "sha256": "18b4019ef90624aaf7beead87c405416c18489b66478c644a7a217f46dfc32ce",
+      "size": 12540
+    },
+    "files/piazzolla-latin-ext-600-italic.woff2": {
+      "sha256": "55b82ec5e4f2b690b99656f9a03a15ec67e53686ae3915251ed5f48995353235",
+      "size": 13108
+    },
+    "files/piazzolla-latin-ext-600-normal.woff2": {
+      "sha256": "7dff48dd830fe8e26c4e02d1e6899c97fe12c9d05f6e203e019062aa48ab4093",
+      "size": 12588
+    },
+    "files/piazzolla-latin-ext-700-italic.woff2": {
+      "sha256": "4ce04be3164bd66d105a8a56c8142da7db51f1f20cf656877d90aa9e6e2239f0",
+      "size": 13620
+    },
+    "files/piazzolla-latin-ext-700-normal.woff2": {
+      "sha256": "98a892bfc8e72241e903be568dd9c0f17b6b2ade3999b8a93f6b41de13401ec4",
+      "size": 13028
+    },
+    "files/piazzolla-latin-ext-800-italic.woff2": {
+      "sha256": "8c04825abaae323f9701c7c92d4a8d49137bf7fd5e99397c639a7220dd1f2008",
+      "size": 13812
+    },
+    "files/piazzolla-latin-ext-800-normal.woff2": {
+      "sha256": "f9202a4c18763abbafc067bdd8632ac750c34a50bc402db475a19d5d9e43e185",
+      "size": 13164
+    },
+    "files/piazzolla-latin-ext-900-italic.woff2": {
+      "sha256": "b3abdf7a870e9d794f8c77806cfa03fe4576088eb034f052ae29a029b7b73837",
+      "size": 13484
+    },
+    "files/piazzolla-latin-ext-900-normal.woff2": {
+      "sha256": "90ddf1eabac0771e3c334ff573a60a9ec49e434042703806f4b145b95a196c01",
+      "size": 12756
+    },
+    "files/piazzolla-vietnamese-100-italic.woff2": {
+      "sha256": "e95702f298ac8bbd19074bd4b211b8533f606acf99430a90c79116a472789a34",
+      "size": 4664
+    },
+    "files/piazzolla-vietnamese-100-normal.woff2": {
+      "sha256": "605b2867c5c39d0df47c2e93be7b4af46adc7add7f1b8875f91289630f520aaf",
+      "size": 4488
+    },
+    "files/piazzolla-vietnamese-200-italic.woff2": {
+      "sha256": "38b457bca3cfbacc1a887149396843ef488cb32fdf76087ab85e2d5b36cd3ee2",
+      "size": 4840
+    },
+    "files/piazzolla-vietnamese-200-normal.woff2": {
+      "sha256": "0dcf46f356ed003dc79987be7a484d031c4cafdfdaa9872dcb15d1d3ccedf080",
+      "size": 4712
+    },
+    "files/piazzolla-vietnamese-300-italic.woff2": {
+      "sha256": "6e05ff69da4939dc6d2a1cc0e505d805e07732fce320e6b21ccb22e32e6189cb",
+      "size": 4840
+    },
+    "files/piazzolla-vietnamese-300-normal.woff2": {
+      "sha256": "a6d5bc936195b86283bd08726c7319f33507b557469d5fd83260c60156c26ae7",
+      "size": 4748
+    },
+    "files/piazzolla-vietnamese-400-italic.woff2": {
+      "sha256": "bd7def446eaadcb3148994a1fe9d77c51402e162def21964147a0e8370ad9d60",
+      "size": 4896
+    },
+    "files/piazzolla-vietnamese-400-normal.woff2": {
+      "sha256": "90300d4837e2ae8b511397b8daf50011d872a20097c9a49fecf165f26f2fdaa9",
+      "size": 4744
+    },
+    "files/piazzolla-vietnamese-500-italic.woff2": {
+      "sha256": "0dad17f3825bef23bc3793fd0a0f24e6aa813f5106beb8f01642b29bc89b6a7c",
+      "size": 4912
+    },
+    "files/piazzolla-vietnamese-500-normal.woff2": {
+      "sha256": "64768ad1b0cb1ea6da0cc11b10714b6c9498b606af0d90cde8fd7a1741d34ba1",
+      "size": 4800
+    },
+    "files/piazzolla-vietnamese-600-italic.woff2": {
+      "sha256": "7120c72775c490382f3e4bb06279d87227d8a49e01821da2a0970f53ba09d389",
+      "size": 4904
+    },
+    "files/piazzolla-vietnamese-600-normal.woff2": {
+      "sha256": "2b19ea2a9175b32fbd43078f99a94d60480ef339cbcef852dc256f2b93836be9",
+      "size": 4784
+    },
+    "files/piazzolla-vietnamese-700-italic.woff2": {
+      "sha256": "86055348173ff25aac5a9193bd1b938268ece96696c08c0bf45e347b81206f1b",
+      "size": 4888
+    },
+    "files/piazzolla-vietnamese-700-normal.woff2": {
+      "sha256": "6fad6155a1e6ad56ef3da47e5eff465b87afb25698e8325ecf17f0e42dd79d4d",
+      "size": 4812
+    },
+    "files/piazzolla-vietnamese-800-italic.woff2": {
+      "sha256": "c80ed1e99c2cf69585dd5e5568095de7a53c2345b443b0580ad67ca9a7dcf06f",
+      "size": 4992
+    },
+    "files/piazzolla-vietnamese-800-normal.woff2": {
+      "sha256": "c5c599a04a10f7af4694b602aa451187e0e8b92f46597765c971697f59ba7791",
+      "size": 4828
+    },
+    "files/piazzolla-vietnamese-900-italic.woff2": {
+      "sha256": "82d8f2e3d7109b505525f9715e2a909a0a6d41735bb92c7610db5d1099464a80",
+      "size": 4884
+    },
+    "files/piazzolla-vietnamese-900-normal.woff2": {
+      "sha256": "e3f7290370ef2dc0f7f4eb5a70ba03ef76cebb135dd6467b393d4c57ecfbf2d0",
+      "size": 4772
+    }
+  }
+}

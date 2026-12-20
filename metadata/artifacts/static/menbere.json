@@ -1,0 +1,914 @@
+{
+  "artifact": "9bd7afb4dabfe90767dacb65c60eedd320dcefbb5a83ee7581825d9fed319155",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "menbere",
+    "family": "Menbere",
+    "provider": "google",
+    "attribution": "Copyright 2022 The Menbere Project Authors (https://github.com/SorkinType/Menbere/)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "ethiopic",
+      "extra",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Menbere",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "ethiopic",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+1200-1248, U+124A-124D, U+1250-1256, U+1258, U+125A-125D, U+1260-1288, U+128A-128D, U+1290-12B0, U+12B2-12B5, U+12B8-12BE, U+12C0, U+12C2-12C5, U+12C8-12D6, U+12D8-1310, U+1312-1315, U+1318-135A, U+135D-137C, U+1380-1399, U+2D80-2D96, U+2DA0-2DA6, U+2DA8-2DAE, U+2DB0-2DB6, U+2DB8-2DBE, U+2DC0-2DC6, U+2DC8-2DCE, U+2DD0-2DD6, U+2DD8-2DDE, U+AB01-AB06, U+AB09-AB0E, U+AB11-AB16, U+AB20-AB26, U+AB28-AB2E, U+1E7E0-1E7E6, U+1E7E8-1E7EB, U+1E7ED-1E7EE, U+1E7F0-1E7FE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-ethiopic-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-113, U+116-12B, U+12E-130, U+132-148, U+14A-14D, U+150-151, U+154-165, U+168-17E, U+181, U+186, U+18A, U+18E-190, U+192, U+198-199, U+19C-19D, U+1A0-1A1, U+1AF-1B0, U+1B3-1B4, U+1C0-1C3, U+1CD-1D4, U+1D7-1D8, U+1DD-1DF, U+1E2-1E3, U+1E6-1ED, U+1F0, U+1F8-1F9, U+1FC-201, U+204-205, U+208-209, U+20C-20D, U+212-215, U+218-21B, U+226-22B, U+232-233, U+237, U+245, U+250, U+253-254, U+257, U+259, U+25B, U+265, U+26F, U+272, U+28C, U+298, U+2BC, U+2C7-2C8, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1E04-1E07, U+1E0A-1E0F, U+1E12-1E17, U+1E1A-1E1B, U+1E20-1E25, U+1E2C-1E37, U+1E3C-1E3F, U+1E42-1E55, U+1E5A-1E5B, U+1E60-1E63, U+1E6A-1E75, U+1E78-1E79, U+1E7C-1E85, U+1E8A-1E8B, U+1E90-1E96, U+1E9E, U+1EF2-1EF9, U+2020, U+20AD, U+2C6F, U+A78B-A78D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-latin-ext-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-vietnamese-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-latin-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30D, U+30F, U+311-312, U+31B, U+324-328, U+32D, U+32F-331, U+E3F, U+2000-2001, U+2003-2008, U+200A, U+2021, U+202F-2030, U+205F, U+2070, U+2074-2079, U+2080-2089, U+2116, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+221A, U+221E, U+222B, U+2248, U+2260, U+25CA, U+25CC, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-extra-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "ethiopic",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+1200-1248, U+124A-124D, U+1250-1256, U+1258, U+125A-125D, U+1260-1288, U+128A-128D, U+1290-12B0, U+12B2-12B5, U+12B8-12BE, U+12C0, U+12C2-12C5, U+12C8-12D6, U+12D8-1310, U+1312-1315, U+1318-135A, U+135D-137C, U+1380-1399, U+2D80-2D96, U+2DA0-2DA6, U+2DA8-2DAE, U+2DB0-2DB6, U+2DB8-2DBE, U+2DC0-2DC6, U+2DC8-2DCE, U+2DD0-2DD6, U+2DD8-2DDE, U+AB01-AB06, U+AB09-AB0E, U+AB11-AB16, U+AB20-AB26, U+AB28-AB2E, U+1E7E0-1E7E6, U+1E7E8-1E7EB, U+1E7ED-1E7EE, U+1E7F0-1E7FE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-ethiopic-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-113, U+116-12B, U+12E-130, U+132-148, U+14A-14D, U+150-151, U+154-165, U+168-17E, U+181, U+186, U+18A, U+18E-190, U+192, U+198-199, U+19C-19D, U+1A0-1A1, U+1AF-1B0, U+1B3-1B4, U+1C0-1C3, U+1CD-1D4, U+1D7-1D8, U+1DD-1DF, U+1E2-1E3, U+1E6-1ED, U+1F0, U+1F8-1F9, U+1FC-201, U+204-205, U+208-209, U+20C-20D, U+212-215, U+218-21B, U+226-22B, U+232-233, U+237, U+245, U+250, U+253-254, U+257, U+259, U+25B, U+265, U+26F, U+272, U+28C, U+298, U+2BC, U+2C7-2C8, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1E04-1E07, U+1E0A-1E0F, U+1E12-1E17, U+1E1A-1E1B, U+1E20-1E25, U+1E2C-1E37, U+1E3C-1E3F, U+1E42-1E55, U+1E5A-1E5B, U+1E60-1E63, U+1E6A-1E75, U+1E78-1E79, U+1E7C-1E85, U+1E8A-1E8B, U+1E90-1E96, U+1E9E, U+1EF2-1EF9, U+2020, U+20AD, U+2C6F, U+A78B-A78D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-latin-ext-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-vietnamese-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-latin-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30D, U+30F, U+311-312, U+31B, U+324-328, U+32D, U+32F-331, U+E3F, U+2000-2001, U+2003-2008, U+200A, U+2021, U+202F-2030, U+205F, U+2070, U+2074-2079, U+2080-2089, U+2116, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+221A, U+221E, U+222B, U+2248, U+2260, U+25CA, U+25CC, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-extra-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "ethiopic",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+1200-1248, U+124A-124D, U+1250-1256, U+1258, U+125A-125D, U+1260-1288, U+128A-128D, U+1290-12B0, U+12B2-12B5, U+12B8-12BE, U+12C0, U+12C2-12C5, U+12C8-12D6, U+12D8-1310, U+1312-1315, U+1318-135A, U+135D-137C, U+1380-1399, U+2D80-2D96, U+2DA0-2DA6, U+2DA8-2DAE, U+2DB0-2DB6, U+2DB8-2DBE, U+2DC0-2DC6, U+2DC8-2DCE, U+2DD0-2DD6, U+2DD8-2DDE, U+AB01-AB06, U+AB09-AB0E, U+AB11-AB16, U+AB20-AB26, U+AB28-AB2E, U+1E7E0-1E7E6, U+1E7E8-1E7EB, U+1E7ED-1E7EE, U+1E7F0-1E7FE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-ethiopic-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-113, U+116-12B, U+12E-130, U+132-148, U+14A-14D, U+150-151, U+154-165, U+168-17E, U+181, U+186, U+18A, U+18E-190, U+192, U+198-199, U+19C-19D, U+1A0-1A1, U+1AF-1B0, U+1B3-1B4, U+1C0-1C3, U+1CD-1D4, U+1D7-1D8, U+1DD-1DF, U+1E2-1E3, U+1E6-1ED, U+1F0, U+1F8-1F9, U+1FC-201, U+204-205, U+208-209, U+20C-20D, U+212-215, U+218-21B, U+226-22B, U+232-233, U+237, U+245, U+250, U+253-254, U+257, U+259, U+25B, U+265, U+26F, U+272, U+28C, U+298, U+2BC, U+2C7-2C8, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1E04-1E07, U+1E0A-1E0F, U+1E12-1E17, U+1E1A-1E1B, U+1E20-1E25, U+1E2C-1E37, U+1E3C-1E3F, U+1E42-1E55, U+1E5A-1E5B, U+1E60-1E63, U+1E6A-1E75, U+1E78-1E79, U+1E7C-1E85, U+1E8A-1E8B, U+1E90-1E96, U+1E9E, U+1EF2-1EF9, U+2020, U+20AD, U+2C6F, U+A78B-A78D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-latin-ext-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-vietnamese-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-latin-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30D, U+30F, U+311-312, U+31B, U+324-328, U+32D, U+32F-331, U+E3F, U+2000-2001, U+2003-2008, U+200A, U+2021, U+202F-2030, U+205F, U+2070, U+2074-2079, U+2080-2089, U+2116, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+221A, U+221E, U+222B, U+2248, U+2260, U+25CA, U+25CC, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-extra-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "ethiopic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+1200-1248, U+124A-124D, U+1250-1256, U+1258, U+125A-125D, U+1260-1288, U+128A-128D, U+1290-12B0, U+12B2-12B5, U+12B8-12BE, U+12C0, U+12C2-12C5, U+12C8-12D6, U+12D8-1310, U+1312-1315, U+1318-135A, U+135D-137C, U+1380-1399, U+2D80-2D96, U+2DA0-2DA6, U+2DA8-2DAE, U+2DB0-2DB6, U+2DB8-2DBE, U+2DC0-2DC6, U+2DC8-2DCE, U+2DD0-2DD6, U+2DD8-2DDE, U+AB01-AB06, U+AB09-AB0E, U+AB11-AB16, U+AB20-AB26, U+AB28-AB2E, U+1E7E0-1E7E6, U+1E7E8-1E7EB, U+1E7ED-1E7EE, U+1E7F0-1E7FE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-ethiopic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-113, U+116-12B, U+12E-130, U+132-148, U+14A-14D, U+150-151, U+154-165, U+168-17E, U+181, U+186, U+18A, U+18E-190, U+192, U+198-199, U+19C-19D, U+1A0-1A1, U+1AF-1B0, U+1B3-1B4, U+1C0-1C3, U+1CD-1D4, U+1D7-1D8, U+1DD-1DF, U+1E2-1E3, U+1E6-1ED, U+1F0, U+1F8-1F9, U+1FC-201, U+204-205, U+208-209, U+20C-20D, U+212-215, U+218-21B, U+226-22B, U+232-233, U+237, U+245, U+250, U+253-254, U+257, U+259, U+25B, U+265, U+26F, U+272, U+28C, U+298, U+2BC, U+2C7-2C8, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1E04-1E07, U+1E0A-1E0F, U+1E12-1E17, U+1E1A-1E1B, U+1E20-1E25, U+1E2C-1E37, U+1E3C-1E3F, U+1E42-1E55, U+1E5A-1E5B, U+1E60-1E63, U+1E6A-1E75, U+1E78-1E79, U+1E7C-1E85, U+1E8A-1E8B, U+1E90-1E96, U+1E9E, U+1EF2-1EF9, U+2020, U+20AD, U+2C6F, U+A78B-A78D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-vietnamese-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30D, U+30F, U+311-312, U+31B, U+324-328, U+32D, U+32F-331, U+E3F, U+2000-2001, U+2003-2008, U+200A, U+2021, U+202F-2030, U+205F, U+2070, U+2074-2079, U+2080-2089, U+2116, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+221A, U+221E, U+222B, U+2248, U+2260, U+25CA, U+25CC, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "ethiopic",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+1200-1248, U+124A-124D, U+1250-1256, U+1258, U+125A-125D, U+1260-1288, U+128A-128D, U+1290-12B0, U+12B2-12B5, U+12B8-12BE, U+12C0, U+12C2-12C5, U+12C8-12D6, U+12D8-1310, U+1312-1315, U+1318-135A, U+135D-137C, U+1380-1399, U+2D80-2D96, U+2DA0-2DA6, U+2DA8-2DAE, U+2DB0-2DB6, U+2DB8-2DBE, U+2DC0-2DC6, U+2DC8-2DCE, U+2DD0-2DD6, U+2DD8-2DDE, U+AB01-AB06, U+AB09-AB0E, U+AB11-AB16, U+AB20-AB26, U+AB28-AB2E, U+1E7E0-1E7E6, U+1E7E8-1E7EB, U+1E7ED-1E7EE, U+1E7F0-1E7FE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-ethiopic-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-113, U+116-12B, U+12E-130, U+132-148, U+14A-14D, U+150-151, U+154-165, U+168-17E, U+181, U+186, U+18A, U+18E-190, U+192, U+198-199, U+19C-19D, U+1A0-1A1, U+1AF-1B0, U+1B3-1B4, U+1C0-1C3, U+1CD-1D4, U+1D7-1D8, U+1DD-1DF, U+1E2-1E3, U+1E6-1ED, U+1F0, U+1F8-1F9, U+1FC-201, U+204-205, U+208-209, U+20C-20D, U+212-215, U+218-21B, U+226-22B, U+232-233, U+237, U+245, U+250, U+253-254, U+257, U+259, U+25B, U+265, U+26F, U+272, U+28C, U+298, U+2BC, U+2C7-2C8, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1E04-1E07, U+1E0A-1E0F, U+1E12-1E17, U+1E1A-1E1B, U+1E20-1E25, U+1E2C-1E37, U+1E3C-1E3F, U+1E42-1E55, U+1E5A-1E5B, U+1E60-1E63, U+1E6A-1E75, U+1E78-1E79, U+1E7C-1E85, U+1E8A-1E8B, U+1E90-1E96, U+1E9E, U+1EF2-1EF9, U+2020, U+20AD, U+2C6F, U+A78B-A78D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-latin-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-vietnamese-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30D, U+30F, U+311-312, U+31B, U+324-328, U+32D, U+32F-331, U+E3F, U+2000-2001, U+2003-2008, U+200A, U+2021, U+202F-2030, U+205F, U+2070, U+2074-2079, U+2080-2089, U+2116, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+221A, U+221E, U+222B, U+2248, U+2260, U+25CA, U+25CC, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "ethiopic",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+1200-1248, U+124A-124D, U+1250-1256, U+1258, U+125A-125D, U+1260-1288, U+128A-128D, U+1290-12B0, U+12B2-12B5, U+12B8-12BE, U+12C0, U+12C2-12C5, U+12C8-12D6, U+12D8-1310, U+1312-1315, U+1318-135A, U+135D-137C, U+1380-1399, U+2D80-2D96, U+2DA0-2DA6, U+2DA8-2DAE, U+2DB0-2DB6, U+2DB8-2DBE, U+2DC0-2DC6, U+2DC8-2DCE, U+2DD0-2DD6, U+2DD8-2DDE, U+AB01-AB06, U+AB09-AB0E, U+AB11-AB16, U+AB20-AB26, U+AB28-AB2E, U+1E7E0-1E7E6, U+1E7E8-1E7EB, U+1E7ED-1E7EE, U+1E7F0-1E7FE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-ethiopic-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-113, U+116-12B, U+12E-130, U+132-148, U+14A-14D, U+150-151, U+154-165, U+168-17E, U+181, U+186, U+18A, U+18E-190, U+192, U+198-199, U+19C-19D, U+1A0-1A1, U+1AF-1B0, U+1B3-1B4, U+1C0-1C3, U+1CD-1D4, U+1D7-1D8, U+1DD-1DF, U+1E2-1E3, U+1E6-1ED, U+1F0, U+1F8-1F9, U+1FC-201, U+204-205, U+208-209, U+20C-20D, U+212-215, U+218-21B, U+226-22B, U+232-233, U+237, U+245, U+250, U+253-254, U+257, U+259, U+25B, U+265, U+26F, U+272, U+28C, U+298, U+2BC, U+2C7-2C8, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1E04-1E07, U+1E0A-1E0F, U+1E12-1E17, U+1E1A-1E1B, U+1E20-1E25, U+1E2C-1E37, U+1E3C-1E3F, U+1E42-1E55, U+1E5A-1E5B, U+1E60-1E63, U+1E6A-1E75, U+1E78-1E79, U+1E7C-1E85, U+1E8A-1E8B, U+1E90-1E96, U+1E9E, U+1EF2-1EF9, U+2020, U+20AD, U+2C6F, U+A78B-A78D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-latin-ext-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-vietnamese-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-latin-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30D, U+30F, U+311-312, U+31B, U+324-328, U+32D, U+32F-331, U+E3F, U+2000-2001, U+2003-2008, U+200A, U+2021, U+202F-2030, U+205F, U+2070, U+2074-2079, U+2080-2089, U+2116, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+221A, U+221E, U+222B, U+2248, U+2260, U+25CA, U+25CC, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-extra-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "ethiopic",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+1200-1248, U+124A-124D, U+1250-1256, U+1258, U+125A-125D, U+1260-1288, U+128A-128D, U+1290-12B0, U+12B2-12B5, U+12B8-12BE, U+12C0, U+12C2-12C5, U+12C8-12D6, U+12D8-1310, U+1312-1315, U+1318-135A, U+135D-137C, U+1380-1399, U+2D80-2D96, U+2DA0-2DA6, U+2DA8-2DAE, U+2DB0-2DB6, U+2DB8-2DBE, U+2DC0-2DC6, U+2DC8-2DCE, U+2DD0-2DD6, U+2DD8-2DDE, U+AB01-AB06, U+AB09-AB0E, U+AB11-AB16, U+AB20-AB26, U+AB28-AB2E, U+1E7E0-1E7E6, U+1E7E8-1E7EB, U+1E7ED-1E7EE, U+1E7F0-1E7FE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-ethiopic-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-113, U+116-12B, U+12E-130, U+132-148, U+14A-14D, U+150-151, U+154-165, U+168-17E, U+181, U+186, U+18A, U+18E-190, U+192, U+198-199, U+19C-19D, U+1A0-1A1, U+1AF-1B0, U+1B3-1B4, U+1C0-1C3, U+1CD-1D4, U+1D7-1D8, U+1DD-1DF, U+1E2-1E3, U+1E6-1ED, U+1F0, U+1F8-1F9, U+1FC-201, U+204-205, U+208-209, U+20C-20D, U+212-215, U+218-21B, U+226-22B, U+232-233, U+237, U+245, U+250, U+253-254, U+257, U+259, U+25B, U+265, U+26F, U+272, U+28C, U+298, U+2BC, U+2C7-2C8, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1E04-1E07, U+1E0A-1E0F, U+1E12-1E17, U+1E1A-1E1B, U+1E20-1E25, U+1E2C-1E37, U+1E3C-1E3F, U+1E42-1E55, U+1E5A-1E5B, U+1E60-1E63, U+1E6A-1E75, U+1E78-1E79, U+1E7C-1E85, U+1E8A-1E8B, U+1E90-1E96, U+1E9E, U+1EF2-1EF9, U+2020, U+20AD, U+2C6F, U+A78B-A78D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-latin-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-vietnamese-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30D, U+30F, U+311-312, U+31B, U+324-328, U+32D, U+32F-331, U+E3F, U+2000-2001, U+2003-2008, U+200A, U+2021, U+202F-2030, U+205F, U+2070, U+2074-2079, U+2080-2089, U+2116, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+221A, U+221E, U+222B, U+2248, U+2260, U+25CA, U+25CC, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "menbere-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "100.css": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "ethiopic.css": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "ethiopic-100.css": [
+        0
+      ],
+      "latin-ext.css": [
+        1,
+        6,
+        11,
+        16,
+        21,
+        26,
+        31
+      ],
+      "latin-ext-100.css": [
+        1
+      ],
+      "vietnamese.css": [
+        2,
+        7,
+        12,
+        17,
+        22,
+        27,
+        32
+      ],
+      "vietnamese-100.css": [
+        2
+      ],
+      "latin.css": [
+        3,
+        8,
+        13,
+        18,
+        23,
+        28,
+        33
+      ],
+      "latin-100.css": [
+        3
+      ],
+      "extra.css": [
+        4,
+        9,
+        14,
+        19,
+        24,
+        29,
+        34
+      ],
+      "extra-100.css": [
+        4
+      ],
+      "200.css": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "ethiopic-200.css": [
+        5
+      ],
+      "latin-ext-200.css": [
+        6
+      ],
+      "vietnamese-200.css": [
+        7
+      ],
+      "latin-200.css": [
+        8
+      ],
+      "extra-200.css": [
+        9
+      ],
+      "300.css": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "ethiopic-300.css": [
+        10
+      ],
+      "latin-ext-300.css": [
+        11
+      ],
+      "vietnamese-300.css": [
+        12
+      ],
+      "latin-300.css": [
+        13
+      ],
+      "extra-300.css": [
+        14
+      ],
+      "400.css": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "ethiopic-400.css": [
+        15
+      ],
+      "latin-ext-400.css": [
+        16
+      ],
+      "vietnamese-400.css": [
+        17
+      ],
+      "latin-400.css": [
+        18
+      ],
+      "extra-400.css": [
+        19
+      ],
+      "500.css": [
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "ethiopic-500.css": [
+        20
+      ],
+      "latin-ext-500.css": [
+        21
+      ],
+      "vietnamese-500.css": [
+        22
+      ],
+      "latin-500.css": [
+        23
+      ],
+      "extra-500.css": [
+        24
+      ],
+      "600.css": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "ethiopic-600.css": [
+        25
+      ],
+      "latin-ext-600.css": [
+        26
+      ],
+      "vietnamese-600.css": [
+        27
+      ],
+      "latin-600.css": [
+        28
+      ],
+      "extra-600.css": [
+        29
+      ],
+      "700.css": [
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "ethiopic-700.css": [
+        30
+      ],
+      "latin-ext-700.css": [
+        31
+      ],
+      "vietnamese-700.css": [
+        32
+      ],
+      "latin-700.css": [
+        33
+      ],
+      "extra-700.css": [
+        34
+      ],
+      "index.css": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ]
+    }
+  },
+  "files": {
+    "files/menbere-ethiopic-100-normal.woff2": {
+      "sha256": "1058e9b4944fec46a77b8c696878088ac8921581ba69e05d7d6b91d65712ffb5",
+      "size": 246592
+    },
+    "files/menbere-ethiopic-200-normal.woff2": {
+      "sha256": "d0d007bba234992898729fd340126808dc276e9ed3cc594ef1433eb175e4a3bc",
+      "size": 245620
+    },
+    "files/menbere-ethiopic-300-normal.woff2": {
+      "sha256": "f1958cac7b5e7b9db6116995e3f617832a76a901c6aae5ffda24dbf0cd6b4b9f",
+      "size": 242728
+    },
+    "files/menbere-ethiopic-400-normal.woff2": {
+      "sha256": "a15542407fbfa3d968a933cd92df282b515c9ffd63337ed196bdf14bef689220",
+      "size": 229404
+    },
+    "files/menbere-ethiopic-500-normal.woff2": {
+      "sha256": "fafb689407d48150e98f94bf6b7fd2fa8c02c5ccdfbd10a61c9c5c2cd29c7b79",
+      "size": 233620
+    },
+    "files/menbere-ethiopic-600-normal.woff2": {
+      "sha256": "ffa2c459e6f531efd6f9c40c9a725402d72a264a08a3ba5b7683156bc69741fb",
+      "size": 232888
+    },
+    "files/menbere-ethiopic-700-normal.woff2": {
+      "sha256": "7cd7b926fa3fd842db43314e3acdf4846a24aca85eb9ba466c8a1c13babf1806",
+      "size": 226700
+    },
+    "files/menbere-extra-100-normal.woff2": {
+      "sha256": "4b45a9097dd81a4ac45ae3b84933728f59b6cbcac74ed05c54beffab54fb528e",
+      "size": 5604
+    },
+    "files/menbere-extra-200-normal.woff2": {
+      "sha256": "56a7dcbb3a1ab3716a1f04bd18e6760544f41d3de5a17b32bef0706a3f348299",
+      "size": 5540
+    },
+    "files/menbere-extra-300-normal.woff2": {
+      "sha256": "0dd56d8eebe3511304707ab36160acdb128251fa8964abb898528cf24f9ebe1c",
+      "size": 5632
+    },
+    "files/menbere-extra-400-normal.woff2": {
+      "sha256": "e5ac934ab8bdabb73f42558f6a0998ef67382fbe64ff380cb85649280258e26b",
+      "size": 5564
+    },
+    "files/menbere-extra-500-normal.woff2": {
+      "sha256": "4d389c48f48e8b39311e9219691f2399af34b2fc439e4906e1bdf1a3c794d1dd",
+      "size": 5592
+    },
+    "files/menbere-extra-600-normal.woff2": {
+      "sha256": "e9b0211ea13211343161326ec15619b3a07407ff8c0c16142b2939a43fe6bb3a",
+      "size": 5640
+    },
+    "files/menbere-extra-700-normal.woff2": {
+      "sha256": "228bd5d3d28b88c83138b5766437e9ca7c0ee04064570c6f46aa8147abc92d59",
+      "size": 5604
+    },
+    "files/menbere-latin-100-normal.woff2": {
+      "sha256": "022a0b4a1597ca35b82ab2d379b68d5a287667a690be918125dda2f93175aa09",
+      "size": 39744
+    },
+    "files/menbere-latin-200-normal.woff2": {
+      "sha256": "236d1602b3134cf182a6358219fceb6ed4fc37ed4f9aa869cb7f40792f161b8a",
+      "size": 40204
+    },
+    "files/menbere-latin-300-normal.woff2": {
+      "sha256": "80bb47462354a5ca762f693ef613a9c3b8aa4af985f6adea772012855ebb448d",
+      "size": 39960
+    },
+    "files/menbere-latin-400-normal.woff2": {
+      "sha256": "6ce3095f101e2c5ef249f113e73f62cb5a15a9f0d0e81f6ced5e7d08ea164278",
+      "size": 38612
+    },
+    "files/menbere-latin-500-normal.woff2": {
+      "sha256": "3152c19dbd4ada5b4039069e0e332896c2f045e92ceeaf9a158ef9549e7b0d60",
+      "size": 39496
+    },
+    "files/menbere-latin-600-normal.woff2": {
+      "sha256": "1636f60920ef91aeeab7ff4bbe0e4a4ab85fcf9c619912418da9dad0612ad4d5",
+      "size": 39472
+    },
+    "files/menbere-latin-700-normal.woff2": {
+      "sha256": "f8cf475dd3b2116291b23262b87ba3e0c7b3e092069c9a707ad8b8bac5dc36f1",
+      "size": 38608
+    },
+    "files/menbere-latin-ext-100-normal.woff2": {
+      "sha256": "4ea5aad135d4c48170a12cf1c65e6bfaa117f3913ef3d3dbf6864ff6738bdb45",
+      "size": 20364
+    },
+    "files/menbere-latin-ext-200-normal.woff2": {
+      "sha256": "15595946ba07a97942e887ea84429e06c215cc7ee0dd04782a3af384c0958f5a",
+      "size": 20488
+    },
+    "files/menbere-latin-ext-300-normal.woff2": {
+      "sha256": "9fa34a4b0bdda876c9e1652cd818240832ebabf420b5f2a1f90948705b214b7f",
+      "size": 20376
+    },
+    "files/menbere-latin-ext-400-normal.woff2": {
+      "sha256": "44bcb3326c9ec658da627fd4b07dbc185027aa0ce1f7611bfa9a0b42375f68cf",
+      "size": 20192
+    },
+    "files/menbere-latin-ext-500-normal.woff2": {
+      "sha256": "90df596e6624ea500ecbee310a3f109372e6117edfe29aa8b449b2a7bdf0135d",
+      "size": 20424
+    },
+    "files/menbere-latin-ext-600-normal.woff2": {
+      "sha256": "fe0dc0c795aa88bfd54b7f017721996f0e31af540db04e7e03c223a0954a9edc",
+      "size": 20432
+    },
+    "files/menbere-latin-ext-700-normal.woff2": {
+      "sha256": "e4542c0214fe24b3e49ba72626c49347beee0da1affcb1e1070f9a7c5b5cbee5",
+      "size": 20188
+    },
+    "files/menbere-vietnamese-100-normal.woff2": {
+      "sha256": "b89bb4530e112d37a2739063a30d49a28f63bf3a9b122046263677402c0fcba7",
+      "size": 5172
+    },
+    "files/menbere-vietnamese-200-normal.woff2": {
+      "sha256": "afd6c2cedca94a2162ee7f7ff2885be32d67467354409c1c728521d0392c211a",
+      "size": 5412
+    },
+    "files/menbere-vietnamese-300-normal.woff2": {
+      "sha256": "eb76331178a279397edf6d8fad9e57793990237992322a078806e4645a08c6b7",
+      "size": 5396
+    },
+    "files/menbere-vietnamese-400-normal.woff2": {
+      "sha256": "e1bf68f70e3eb915c50f9989cb956171d6b1c4050f64d68e830524f28ba9bdd4",
+      "size": 5328
+    },
+    "files/menbere-vietnamese-500-normal.woff2": {
+      "sha256": "77585ccac2646608042910e815d0e0b66b42f92f5031f06b838107dca7ad1d20",
+      "size": 5476
+    },
+    "files/menbere-vietnamese-600-normal.woff2": {
+      "sha256": "e837be6ed548842c89aad62850fcff1e6a114b5be5818f5d56a77228a2819b92",
+      "size": 5396
+    },
+    "files/menbere-vietnamese-700-normal.woff2": {
+      "sha256": "d16a01333c8e20998738143c69565937ab3950963678dc2243b0caa572d81604",
+      "size": 5216
+    }
+  }
+}

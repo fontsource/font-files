@@ -1,0 +1,120 @@
+{
+  "artifact": "ac2c3b89f940d70b3984748bb85dcba2ec109706a04c405250371872ec1dde62",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "telex",
+    "family": "Telex",
+    "provider": "google",
+    "attribution": "Copyright 2011 The Telex Project Authors (andres.torresi@htfonts.com), with Reserved Font Name Telex.",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Telex",
+    "sourceModified": "2026-05-27",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+127-129, U+132-135, U+137-138, U+140-144, U+154, U+156-159, U+160-161, U+178, U+17D-17E, U+192, U+2C7, U+2DD, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "telex-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-B4, U+B6-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "telex-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+307, U+326, U+394, U+3A9, U+3BC, U+3C0, U+2021, U+2030, U+2202, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "telex-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/telex-extra-400-normal.woff2": {
+      "sha256": "9d5b64a1a489e8157db100232bc45a6decde6fdcd058543ceee3039269fffae6",
+      "size": 3864
+    },
+    "files/telex-latin-400-normal.woff2": {
+      "sha256": "71785459c2986565cd277c0f59b88920ad995c770e7c448c749c485524295542",
+      "size": 13980
+    },
+    "files/telex-latin-ext-400-normal.woff2": {
+      "sha256": "a2deebacb313df8371b8066b5139cc3566af40413d088b4ee93b533a90b1c77c",
+      "size": 4436
+    }
+  }
+}

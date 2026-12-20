@@ -1,0 +1,120 @@
+{
+  "artifact": "1cef101bbd1afc186fd7693db5ccae1a508d0b3e7ba63f511284f86e05d95381",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "oxygen-mono",
+    "family": "Oxygen Mono",
+    "provider": "google",
+    "attribution": "Copyright (c) 2012, vernon adams (vern@newtypography.co.uk), with Reserved Font Names 'Oxygen'",
+    "category": "monospace",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Oxygen Mono",
+    "sourceModified": "2026-11-18",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+20, U+A0, U+100-113, U+116-130, U+132-148, U+14A-151, U+154-17E, U+192, U+218-219, U+2C7, U+2DD, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "oxygen-mono-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "oxygen-mono-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+2015, U+2021, U+2030, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "oxygen-mono-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/oxygen-mono-extra-400-normal.woff2": {
+      "sha256": "66b9796f517aae01e6c159bc99bdd49d0a55043a429ee8e21ec8fc43145954dd",
+      "size": 3012
+    },
+    "files/oxygen-mono-latin-400-normal.woff2": {
+      "sha256": "fa0f2533f7d2c706c981a12a5835fec3e1689a9ce52a4bb444d152aa10389828",
+      "size": 16372
+    },
+    "files/oxygen-mono-latin-ext-400-normal.woff2": {
+      "sha256": "e2ee52462235a835acfefe26e4a0af9a2b743e57cd1e949fdfa1bdf3f4f7064a",
+      "size": 12424
+    }
+  }
+}

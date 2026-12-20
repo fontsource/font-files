@@ -1,0 +1,92 @@
+{
+  "artifact": "4b22666db6bfccbd0e8db327f04270cf1ec8e3303d8968270c54128a26473f80",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "bbh-bartle",
+    "family": "BBH Bartle",
+    "provider": "google",
+    "attribution": "Copyright 2025 The BBH Project Authors (https://github.com/Studio-DRAMA/BBH)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "BBH Bartle",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+A2-A3, U+A5, U+A9, U+AE, U+B0, U+B7, U+D7, U+F7, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bbh-bartle-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2000-2001, U+2003-2008, U+200A, U+2028-2029, U+202F, U+205F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bbh-bartle-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/bbh-bartle-extra-400-normal.woff2": {
+      "sha256": "b1e39ea9ed9e22f7100ca0dc2c52b93c3812c37b68c208d66663b3800ee09211",
+      "size": 560
+    },
+    "files/bbh-bartle-latin-400-normal.woff2": {
+      "sha256": "dfa8bf97f2ae1ce9f20461c845d121f9b4ea65eb3c97f0c6fd79ec4781539dd3",
+      "size": 7780
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "artifact": "00203581229cd372c8f4a627046607d03b4b826f990448c757468a94afae446d",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "joscelyn",
+    "family": "Joscelyn",
+    "provider": "fontsource",
+    "attribution": "Copyright 2020-2025 by Peter S. Baker; Copyright 2020 The Elstob Project Authors (b.tarde@gmail.com)",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Joscelyn",
+    "sourceModified": "2026-12-15",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+153, U+300-301, U+303-304, U+308, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2026",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "joscelyn-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-101, U+112-113, U+118-119, U+127, U+12A-12B, U+141-142, U+14C-14D, U+16A-16B, U+17F, U+1E2-1E3, U+232-233, U+237, U+2B3, U+302, U+305, U+30A, U+327-328, U+363-366, U+36B-36C, U+2000-2001, U+2003-2008, U+200A, U+200C-200D, U+2010-2012, U+2015, U+201B, U+201F, U+2024-2025, U+A751, U+A759, U+A75D, U+A76B, U+FB00, U+FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "joscelyn-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/joscelyn-extra-400-normal.woff2": {
+      "sha256": "c60ae738c7de88c0601725d96e39e46a4800d8e1030a79fe0644dd7591dcc58e",
+      "size": 15628
+    },
+    "files/joscelyn-latin-400-normal.woff2": {
+      "sha256": "d873b6fad1a7e816a18d037ed60af4cd96b554c699620dcac4d70791d58a40a7",
+      "size": 66092
+    }
+  }
+}

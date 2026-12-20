@@ -1,0 +1,92 @@
+{
+  "artifact": "cee3eda7d3761863f3ea71b19174aea3e98917862f9c2379561042e69676ebb9",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "bbh-sans-bartle",
+    "family": "BBH Sans Bartle",
+    "provider": "google",
+    "attribution": "Copyright 2025 The BBHSans Project Authors (https://github.com/Studio-DRAMA/BBHSans)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "BBH Sans Bartle",
+    "sourceModified": "2025-09-25",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+A2-A3, U+A5, U+A9, U+AE, U+B0, U+B7, U+D7, U+F7, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bbh-sans-bartle-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2000-2001, U+2003-2008, U+200A, U+2028-2029, U+202F, U+205F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bbh-sans-bartle-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/bbh-sans-bartle-extra-400-normal.woff2": {
+      "sha256": "81998e09ad2358db43e5b1446e8d76392ac73d115247dd1b396d856b24d31a8d",
+      "size": 564
+    },
+    "files/bbh-sans-bartle-latin-400-normal.woff2": {
+      "sha256": "bf2c583d2c730e92e9eee7c2471263e5a53add608299e57c9bdd9662e70ca966",
+      "size": 7868
+    }
+  }
+}

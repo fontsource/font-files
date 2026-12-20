@@ -1,0 +1,92 @@
+{
+  "artifact": "085c454c6c1f6f3d2e67435d02147edd2f43ee89bbeedcd4a69c232a08c070e6",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "allerta",
+    "family": "Allerta",
+    "provider": "google",
+    "attribution": "Copyright (c) 2009, Matt McInerney <matt@pixelspread.com>",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Allerta",
+    "sourceModified": "2026-11-18",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-22, U+24-5D, U+60-7A, U+7C, U+A0-A5, U+A8, U+AB, U+B4, U+B8, U+BB, U+BF-C5, U+C7-D7, U+D9-E5, U+E7-F7, U+F9-FF, U+131, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-2019, U+201C-201D, U+2039-203A, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "allerta-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+141-142, U+160-161, U+178, U+17D-17E, U+2C7, U+2D8-2D9, U+2DB, U+2DD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "allerta-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/allerta-extra-400-normal.woff2": {
+      "sha256": "c5842a52b5334ec482bfaa2a11acfe073cc8ff872cea072292a325cc5267ea12",
+      "size": 1744
+    },
+    "files/allerta-latin-400-normal.woff2": {
+      "sha256": "328ef1bb1dbdf2e87a54d284d8a60f92e4d2289d08bfb92565f23a25786606cf",
+      "size": 7588
+    }
+  }
+}

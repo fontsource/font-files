@@ -1,0 +1,92 @@
+{
+  "artifact": "1810aeffb6199cad6fc61a116c4a6cbba6bf438d2279f68ff5decc175a23cab1",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "pompiere",
+    "family": "Pompiere",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Sorkin Type Co (www.sorkintype.com eben@eyebytes.com) with Reserved Font Name \"Pompiere\".",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Pompiere",
+    "sourceModified": "2026-11-20",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "pompiere-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+1-9, U+10-19, U+127-129, U+132-135, U+137-138, U+13F-144, U+154, U+156-159, U+237, U+2C7, U+307, U+34F, U+3BC, U+2020-2021, U+2030, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "pompiere-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/pompiere-extra-400-normal.woff2": {
+      "sha256": "6824790dbd5b1239169b2ee06e8e29fbc9336acde9e62f4943a701aea5e2b1a0",
+      "size": 3884
+    },
+    "files/pompiere-latin-400-normal.woff2": {
+      "sha256": "f651c4660b4bf011a8fcca031b92dd5080c1a9bb750838a1ebf2c4a47df20af6",
+      "size": 18176
+    }
+  }
+}

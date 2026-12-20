@@ -1,0 +1,120 @@
+{
+  "artifact": "2b4aaed5c24981f4f659da95048a385e20549c475afc4ebd90da2522b4846c42",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "revalia",
+    "family": "Revalia",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Johan Kallas (johankallas@gmail.com), Copyright (c) 2011, Mihkel Virkus (mihkelvirkus@gmail.com), with Reserved Font Name Revalia.",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Revalia",
+    "sourceModified": "2026-11-04",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+10C-10D, U+178, U+2C7, U+2DD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "revalia-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-2019, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "revalia-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+2074, U+2082, U+2084",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "revalia-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/revalia-extra-400-normal.woff2": {
+      "sha256": "2eba819aab98c9dc5413ed0933678251d9429ed318806d542d5e10d77322f297",
+      "size": 1624
+    },
+    "files/revalia-latin-400-normal.woff2": {
+      "sha256": "1a8520323c42814497912678fe1e4ae79ea37f4d4a23efa82f882cdca4db8eb9",
+      "size": 22504
+    },
+    "files/revalia-latin-ext-400-normal.woff2": {
+      "sha256": "2aaa87f2ac6aa9e57f9b7baa6d5d5b44d92b957f09e4489e6b55622698532ad0",
+      "size": 2028
+    }
+  }
+}

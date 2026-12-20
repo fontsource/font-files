@@ -1,0 +1,92 @@
+{
+  "artifact": "49b6f6b8354bf8f04314aab932b312ffec4847322dd002d69e3188bee3bc0b77",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "cotham-sans",
+    "family": "Cotham Sans",
+    "provider": "fontsource",
+    "attribution": "SIL Open Font License (OFL); Copyright (c) 2015 Sebastien Sanfilippo (www.love-letters.be)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Cotham Sans",
+    "sourceModified": "2026-12-15",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-21, U+26, U+28-29, U+2C-3B, U+3F-5D, U+5F-7E, U+A8, U+AB, U+B4, U+B8, U+BB, U+2C6, U+2DC, U+2013-2014, U+2018-2019, U+201C-201D, U+2026, U+2039-203A, U+2044",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cotham-sans-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cotham-sans-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/cotham-sans-extra-400-normal.woff2": {
+      "sha256": "cc906f0fbbf8bd2749437b3aa26ede8ae358ba01f8b0ab2d3f3edf52e10a2bf0",
+      "size": 740
+    },
+    "files/cotham-sans-latin-400-normal.woff2": {
+      "sha256": "d83975e93e5a65b8adf15edbbd8c02e8bc4a913457a374902f39ca1d2372b346",
+      "size": 7152
+    }
+  }
+}

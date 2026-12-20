@@ -1,0 +1,92 @@
+{
+  "artifact": "61191a438761602f771d2f3fbe8f0040afba4345faa44916ffcc6919e0554911",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "antic",
+    "family": "Antic",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010, 2011, Santiago Orozco <hi@typemade.mx>, with Reserved Font Name \"Antic\"",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Antic",
+    "sourceModified": "2026-07-09",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A4, U+A6-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "antic-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+178, U+2D8-2D9, U+2030",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "antic-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/antic-extra-400-normal.woff2": {
+      "sha256": "d3ddc1f01b54909c2df7d5a9102e4e47f3dafea1e4f9afe6300d8bd74fc6fa30",
+      "size": 792
+    },
+    "files/antic-latin-400-normal.woff2": {
+      "sha256": "baab9bc4af2d8448ca82986c8e5425d5502b4d11cefa1d3da2244a6075fccb1c",
+      "size": 13180
+    }
+  }
+}

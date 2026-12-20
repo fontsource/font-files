@@ -1,0 +1,160 @@
+{
+  "artifact": "7b05489925dea9a8cd09a99b9dd7b23958f3f67ab29f15d5930be392bdbc43e7",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "noto-serif-hentaigana",
+    "family": "Noto Serif Hentaigana",
+    "provider": "google",
+    "attribution": "Copyright 2023 The Noto Project Authors (https://github.com/notofonts/hentaigana)",
+    "category": "serif",
+    "variable": true,
+    "weights": [
+      "200 900"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "kana-extended",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Noto Serif Hentaigana",
+    "sourceModified": "2026-03-12",
+    "faces": [
+      {
+        "subset": "kana-extended",
+        "weight": "200 900",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+3099-309A, U+1B000-1B11E, U+1B120-1B122",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 900,
+            "default": 200
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-serif-hentaigana-kana-extended-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "200 900",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+136-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-15B, U+15E-161, U+164-165, U+16A-17E, U+218-21B, U+237, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 900,
+            "default": 200
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-serif-hentaigana-latin-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "200 900",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 900,
+            "default": 200
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-serif-hentaigana-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "200 900",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+326-328",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 900,
+            "default": 200
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-serif-hentaigana-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/noto-serif-hentaigana-extra-wght-normal.woff2": {
+      "sha256": "9dd2f902f93a8324f705d486016ccfea7c276ab09e74094915f0deb9484f0bd9",
+      "size": 2480
+    },
+    "files/noto-serif-hentaigana-kana-extended-wght-normal.woff2": {
+      "sha256": "868251339ab4df0038a2c6605e55e5597e310502e9f3ea35a790d027eac34df9",
+      "size": 217996
+    },
+    "files/noto-serif-hentaigana-latin-ext-wght-normal.woff2": {
+      "sha256": "463d3eac5e0da47e3c89b117840efeebd0516123939d2617c71e4759012d3a17",
+      "size": 15748
+    },
+    "files/noto-serif-hentaigana-latin-wght-normal.woff2": {
+      "sha256": "2e9157140bc485873af645dd071726ec01b14ca0b286c32fa501b9d815117007",
+      "size": 29948
+    }
+  }
+}

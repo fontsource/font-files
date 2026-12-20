@@ -1,0 +1,92 @@
+{
+  "artifact": "cd162120f61895555d2e7229e2b99f580ca133561ce21ed2abbce5d450058724",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "finger-paint",
+    "family": "Finger Paint",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 by Ralph du Carrois, with Reserved Font Name 'Finger Paint'",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Finger Paint",
+    "sourceModified": "2026-11-04",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2039-203A, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "finger-paint-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+1-9, U+10-19, U+127-129, U+132-135, U+137-138, U+13F-144, U+154, U+156-159, U+237, U+2C7, U+307, U+F6C3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "finger-paint-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/finger-paint-extra-400-normal.woff2": {
+      "sha256": "d5216acb7eaba90c05d864426feeb7dd3be864a8f8992d9ea4dee49e15155baa",
+      "size": 7628
+    },
+    "files/finger-paint-latin-400-normal.woff2": {
+      "sha256": "6accbc28d7d5251cb69c69d892b5df912db0ce39b9b0fbe7792fb60790760edf",
+      "size": 52788
+    }
+  }
+}
