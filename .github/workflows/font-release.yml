@@ -5,8 +5,9 @@ on:
     inputs:
       operation:
         type: choice
-        options: [rc, stable, confirm]
-        description: Publish under rc or staged, or confirm after separate latest promotion
+        options: [confirm, stable, rc]
+        default: confirm
+        description: Stable publishes directly to npm latest; rc publishes to rc; confirm only checks results
         required: true
       preparation:
         description: Fontsource Catalog Update or Font Package Dry Run (run_id:attempt)
@@ -52,7 +53,9 @@ jobs:
           sparse-checkout: |
             /font-publish.json
             /FONTLIST.json
-            /metadata/
+            /metadata/published.json
+            /metadata/fontsource.json
+            /metadata/artifacts/
             /fonts/*/*/package.json
             /fonts/*/*/*/package.json
             /scripts/v6-release.sh
