@@ -5,9 +5,9 @@ on:
     inputs:
       operation:
         type: choice
-        options: [confirm, stable, rc]
+        options: [confirm, publish]
         default: confirm
-        description: Stable publishes directly to npm latest; rc publishes to rc; confirm only checks results
+        description: Publish to npm latest or confirm a previous upload
         required: true
       preparation:
         description: Fontsource Catalog Update or Font Package Dry Run (run_id:attempt)
@@ -22,7 +22,7 @@ on:
         type: string
         required: true
       receipt:
-        description: Successful stable publication (run_id:attempt, confirm only)
+        description: Successful publication (run_id:attempt, confirm only)
         type: string
 
 permissions:
@@ -96,12 +96,12 @@ jobs:
           gh run download "$run" -R fontsource/fontsource -n "font-release-attempt-$attempt" -D "$RUNNER_TEMP/release"
 
       - name: Publish the sealed archives
-        if: inputs.operation != 'confirm'
+        if: inputs.operation == 'publish'
         env:
           NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: bash scripts/v6-release.sh
       - name: Preserve the publication receipt even on partial failure
-        if: always() && inputs.operation != 'confirm'
+        if: always() && inputs.operation == 'publish'
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: publication-${{ github.run_attempt }}

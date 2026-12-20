@@ -12,7 +12,7 @@ approval=(--approve-selection "$SELECTION" --approve-release "$RELEASE")
 }
 
 case "$OPERATION" in
-  rc|stable)
+  publish)
     [[ -z "$RECEIPT" ]]
     baseline=$(node --input-type=module -e '
       import { loadBaseline } from "./.fontsource/tooling/packages/publish/src/baseline.ts";
@@ -22,13 +22,12 @@ case "$OPERATION" in
       .baseline == $baseline and .registry.registryRevision == $revision and any(.scopes[]; .status == "ready")
     ' "$manifest" >/dev/null || { echo 'Stale or empty release; prepare again.' >&2; exit 1; }
 
-    if [[ "$OPERATION" == stable ]]; then approval+=(--allow-stable); fi
     export NPM_CONFIG_USERCONFIG="$RUNNER_TEMP/npmrc"
     trap 'rm -f "$NPM_CONFIG_USERCONFIG"' EXIT
     # npm interpolates the token; keep the actual credential out of the file.
     # shellcheck disable=SC2016
     echo '//registry.npmjs.org/:_authToken=${NPM_TOKEN}' > "$NPM_CONFIG_USERCONFIG"
-    node "$tooling/cli.ts" --from "$root" --channel "$OPERATION" "${approval[@]}"
+    node "$tooling/cli.ts" --from "$root" "${approval[@]}"
     exit 0
     ;;
   confirm)

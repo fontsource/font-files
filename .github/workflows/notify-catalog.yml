@@ -52,6 +52,6 @@ jobs:
         run: |
           args=(-f update="$UPDATE")
           if [[ -n "$FONTS" ]]; then
-            args+=(-f packages=stable -f package_fonts="$FONTS")
+            args+=(-f packages=true -f package_fonts="$FONTS")
           fi
           gh workflow run catalog.yml --repo fontsource/fontsource --ref main "${args[@]}"
