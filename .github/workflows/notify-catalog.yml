@@ -21,19 +21,13 @@ jobs:
           git fetch --depth=1 --filter=blob:none origin "$BEFORE" "$GITHUB_SHA"
 
           changed=$(git diff --no-renames --name-only "$BEFORE" "$GITHUB_SHA" -- \
-            sources/ metadata/fontsource.json metadata/published.json)
-
-          if [[ "$changed" == *sources/* ]]; then
-            echo 'update=font-files' >> "$GITHUB_OUTPUT"
-            fonts=$(git diff --no-renames --diff-filter=A --name-only "$BEFORE" "$GITHUB_SHA" -- \
-              ':(glob)sources/*/metadata.json' | cut -d/ -f2 | paste -sd, -)
-            echo "fonts=$fonts" >> "$GITHUB_OUTPUT"
-          elif [[ -n "$changed" ]]; then
-            echo 'update=search' >> "$GITHUB_OUTPUT"
+            sources/ metadata/published.json font-publish.json)
+          if [[ -n "$changed" ]]; then
+            echo 'changed=true' >> "$GITHUB_OUTPUT"
           fi
 
       - name: Create catalog dispatch token
-        if: &notify steps.changes.outputs.update
+        if: &notify steps.changes.outputs.changed == 'true'
         id: app-token
         uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         with:
@@ -47,11 +41,4 @@ jobs:
         if: *notify
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
-          UPDATE: ${{ steps.changes.outputs.update }}
-          FONTS: ${{ steps.changes.outputs.fonts }}
-        run: |
-          args=(-f update="$UPDATE")
-          if [[ -n "$FONTS" ]]; then
-            args+=(-f packages=true -f package_fonts="$FONTS")
-          fi
-          gh workflow run catalog.yml --repo fontsource/fontsource --ref main "${args[@]}"
+        run: gh workflow run catalog.yml --repo fontsource/fontsource --ref main
