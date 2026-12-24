@@ -1,0 +1,92 @@
+{
+  "artifact": "cf133b389c7f30efacb83590639086ec387731eb546b014db79d71b007797462",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "fis",
+    "family": "Fis",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 The Fis Project Authors (https://github.com/serkankosemek-maker/fis); Copyright 2026 The Modul Project Authors (https://github.com/serkankosemek-maker/modul)",
+    "category": "monospace",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Fis",
+    "sourceModified": "2026-12-15",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "fis-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-148, U+14A-151, U+154-17F, U+218-21B, U+237, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+302, U+306-307, U+30A-30C, U+326-328, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2010-2011, U+2020-2021, U+2030, U+20BA, U+2190, U+2192",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "fis-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/fis-extra-400-normal.woff2": {
+      "sha256": "e64db8d9b0d5ed2a003a69cf1dd179d7c4eaf65fdbfd600f88c47a0c8bb3431d",
+      "size": 3712
+    },
+    "files/fis-latin-400-normal.woff2": {
+      "sha256": "36a33b8f216de5511290af0a4da7eaef64774779bf67bef1cace45200dbe50a8",
+      "size": 4800
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "artifact": "75c319791bf1691d70a58d4477fb752b4411c43d433375363eeba31fcefbdc07",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "libre-barcode-128",
+    "family": "Libre Barcode 128",
+    "provider": "google",
+    "attribution": "Copyright 2017-2020 The Libre Barcode Project Authors (https://github.com/graphicore/librebarcode)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Libre Barcode 128",
+    "sourceModified": "2026-03-27",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0, U+C2-CE, U+200B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "libre-barcode-128-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+200C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "libre-barcode-128-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/libre-barcode-128-extra-400-normal.woff2": {
+      "sha256": "295c8ec70c309ce0c16253aa8f0c91e0fcde44d118dde75c7ed351269b8d11ae",
+      "size": 2276
+    },
+    "files/libre-barcode-128-latin-400-normal.woff2": {
+      "sha256": "31b8236dd58271eb2877123cdc83befe501798a83fba05566fdedbc17d0386f7",
+      "size": 3044
+    }
+  }
+}

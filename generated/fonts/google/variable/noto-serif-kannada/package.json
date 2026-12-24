@@ -1,0 +1,61 @@
+{
+  "name": "@fontsource-variable/noto-serif-kannada",
+  "version": "6.0.0",
+  "description": "Self-host the Noto Serif Kannada font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "google fonts",
+    "noto-serif-kannada",
+    "Noto Serif Kannada",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/noto-serif-kannada",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/google/variable/noto-serif-kannada"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "4f329d966768137cbde0b6cf8d8091ed0fc04363375d7ca3f37eabfa549b1704",
+  "publishHash": "8382f4b09b9b63627769b0e718ed0f51970e1b613e99bc536fe650015f10e232",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

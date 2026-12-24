@@ -1,0 +1,656 @@
+{
+  "artifact": "5d350627dd006d708575125fd123692fd9ce236125a10fda40384a80ee64c43f",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "philosopher",
+    "family": "Philosopher",
+    "provider": "google",
+    "attribution": "Copyright 2011 The Philosopher Project Authors (https://github.com/alexeiva/philosopher)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400,
+      700
+    ],
+    "styles": [
+      "italic",
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "cyrillic-ext",
+      "extra",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Philosopher",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "philosopher-cyrillic-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B6-4BB, U+4C0-4C2, U+4CB-4CC, U+4CF-4D9, U+4DC-4DF, U+4E2-4E9, U+4EE-4F9, U+51A-51D, U+524-525, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "philosopher-cyrillic-ext-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+11E-11F, U+128-129, U+130, U+15E-161, U+168-169, U+178, U+17D-17E, U+192, U+1A0-1A1, U+1AF-1B0, U+2BC, U+2C7, U+300-301, U+303-304, U+308-309, U+323, U+1EF2-1EF9, U+2020, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "philosopher-latin-ext-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "philosopher-vietnamese-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "philosopher-latin-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+2D8, U+302, U+306, U+30A-30C, U+31B, U+326-327, U+335, U+2021, U+2030, U+2074",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "philosopher-extra-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "philosopher-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B6-4BB, U+4C0-4C2, U+4CB-4CC, U+4CF-4D9, U+4DC-4DF, U+4E2-4E9, U+4EE-4F9, U+51A-51D, U+524-525, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "philosopher-cyrillic-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+11E-11F, U+128-129, U+130, U+15E-161, U+168-169, U+178, U+17D-17E, U+192, U+1A0-1A1, U+1AF-1B0, U+2BC, U+2C7, U+300-301, U+303-304, U+308-309, U+323, U+1EF2-1EF9, U+2020, U+20AE, U+20B4, U+20B8, U+20BD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "philosopher-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "philosopher-vietnamese-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "philosopher-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8, U+302, U+306, U+30A-30C, U+31B, U+326-327, U+335, U+2021, U+2030, U+2074",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "philosopher-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "philosopher-cyrillic-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B6-4BB, U+4C0-4C2, U+4CB-4CC, U+4CF-4D9, U+4DC-4DF, U+4E2-4E9, U+4EE-4F9, U+51A-51D, U+524-525, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "philosopher-cyrillic-ext-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+11E-11F, U+128-129, U+130, U+15E-161, U+168-169, U+178, U+17D-17E, U+192, U+1A0-1A1, U+1AF-1B0, U+2BC, U+2C7, U+300-301, U+303-304, U+308-309, U+323, U+1EF2-1EF9, U+2020, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "philosopher-latin-ext-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "philosopher-vietnamese-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "philosopher-latin-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+2D8, U+302, U+306, U+30A-30C, U+31B, U+326-327, U+335, U+2021, U+2030, U+2074",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "philosopher-extra-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "philosopher-cyrillic-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+492-49D, U+4A0-4A5, U+4AA-4AB, U+4AE-4AF, U+4B6-4BB, U+4C0-4C2, U+4CB-4CC, U+4CF-4D9, U+4DC-4DF, U+4E2-4E9, U+4EE-4F9, U+51A-51D, U+524-525, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "philosopher-cyrillic-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+11E-11F, U+128-129, U+130, U+15E-161, U+168-169, U+178, U+17D-17E, U+192, U+1A0-1A1, U+1AF-1B0, U+2BC, U+2C7, U+300-301, U+303-304, U+308-309, U+323, U+1EF2-1EF9, U+2020, U+20AE, U+20B4, U+20B8, U+20BD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "philosopher-latin-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "philosopher-vietnamese-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "philosopher-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+2D8, U+302, U+306, U+30A-30C, U+31B, U+326-327, U+335, U+2021, U+2030, U+2074",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "philosopher-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400-italic.css": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cyrillic-italic.css": [
+        0,
+        12
+      ],
+      "cyrillic-400-italic.css": [
+        0
+      ],
+      "cyrillic-ext-italic.css": [
+        1,
+        13
+      ],
+      "cyrillic-ext-400-italic.css": [
+        1
+      ],
+      "latin-ext-italic.css": [
+        2,
+        14
+      ],
+      "latin-ext-400-italic.css": [
+        2
+      ],
+      "vietnamese-italic.css": [
+        3,
+        15
+      ],
+      "vietnamese-400-italic.css": [
+        3
+      ],
+      "latin-italic.css": [
+        4,
+        16
+      ],
+      "latin-400-italic.css": [
+        4
+      ],
+      "extra-italic.css": [
+        5,
+        17
+      ],
+      "extra-400-italic.css": [
+        5
+      ],
+      "400.css": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cyrillic.css": [
+        6,
+        18
+      ],
+      "cyrillic-400.css": [
+        6
+      ],
+      "cyrillic-ext.css": [
+        7,
+        19
+      ],
+      "cyrillic-ext-400.css": [
+        7
+      ],
+      "latin-ext.css": [
+        8,
+        20
+      ],
+      "latin-ext-400.css": [
+        8
+      ],
+      "vietnamese.css": [
+        9,
+        21
+      ],
+      "vietnamese-400.css": [
+        9
+      ],
+      "latin.css": [
+        10,
+        22
+      ],
+      "latin-400.css": [
+        10
+      ],
+      "extra.css": [
+        11,
+        23
+      ],
+      "extra-400.css": [
+        11
+      ],
+      "700-italic.css": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "cyrillic-700-italic.css": [
+        12
+      ],
+      "cyrillic-ext-700-italic.css": [
+        13
+      ],
+      "latin-ext-700-italic.css": [
+        14
+      ],
+      "vietnamese-700-italic.css": [
+        15
+      ],
+      "latin-700-italic.css": [
+        16
+      ],
+      "extra-700-italic.css": [
+        17
+      ],
+      "700.css": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "cyrillic-700.css": [
+        18
+      ],
+      "cyrillic-ext-700.css": [
+        19
+      ],
+      "latin-ext-700.css": [
+        20
+      ],
+      "vietnamese-700.css": [
+        21
+      ],
+      "latin-700.css": [
+        22
+      ],
+      "extra-700.css": [
+        23
+      ],
+      "index.css": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    }
+  },
+  "files": {
+    "files/philosopher-cyrillic-400-italic.woff2": {
+      "sha256": "60c0ad0f349a0164120325fae43fd9c138b65d1cce56f910c44267493686d061",
+      "size": 14488
+    },
+    "files/philosopher-cyrillic-400-normal.woff2": {
+      "sha256": "c5b682f04ce6966349e8496c945d8a6248539a590db086e8bd8a58d021631cb4",
+      "size": 12984
+    },
+    "files/philosopher-cyrillic-700-italic.woff2": {
+      "sha256": "53ceab54733658aece47a1241d2ab81f7766aac0642e75c7e16847e27ef856bd",
+      "size": 14400
+    },
+    "files/philosopher-cyrillic-700-normal.woff2": {
+      "sha256": "01c48364166737909c03d0f7a41932009311fd96d7a777a2e647cf53842d6466",
+      "size": 12560
+    },
+    "files/philosopher-cyrillic-ext-400-italic.woff2": {
+      "sha256": "609c3e8e9ea6c5d74071ebbb8f59671852575c4ca07fdfdff9460a3145355aa0",
+      "size": 10820
+    },
+    "files/philosopher-cyrillic-ext-400-normal.woff2": {
+      "sha256": "e2274a85a87129792a56dd4519f445f7d863aed24a9fc8358a0adfb904bfeea5",
+      "size": 10420
+    },
+    "files/philosopher-cyrillic-ext-700-italic.woff2": {
+      "sha256": "2152a173d6d83ec648d9a5e381f9dd2fbf1bb239d4e761f7a99bf44c09fd68b4",
+      "size": 10796
+    },
+    "files/philosopher-cyrillic-ext-700-normal.woff2": {
+      "sha256": "b0be33023959ee96c01adda1e307410026224748c82a9cbf7cfa94cfb12ce017",
+      "size": 10336
+    },
+    "files/philosopher-extra-400-italic.woff2": {
+      "sha256": "2641a6297574ab7eaf9cc2a10e69ca2d4bdcf028ac04cc25951299ee9e0229a3",
+      "size": 3792
+    },
+    "files/philosopher-extra-400-normal.woff2": {
+      "sha256": "02f80d2d29d39f76453bbefc0a6411d7817518bc278f88c9f777ad90dd7253bf",
+      "size": 3668
+    },
+    "files/philosopher-extra-700-italic.woff2": {
+      "sha256": "d9314b2032fb1b4a4777ac732fe972567d2d31315c8e9e5fccc0bd94549a4549",
+      "size": 3784
+    },
+    "files/philosopher-extra-700-normal.woff2": {
+      "sha256": "2c32cfcf0b5b0cf1c2655f8c4cee0419de74c50741db5b9a984794991c341017",
+      "size": 3724
+    },
+    "files/philosopher-latin-400-italic.woff2": {
+      "sha256": "ae2e897f9ef504add6b74e9e10bc3d80d80b44c5374b8aa3380e922246026d8c",
+      "size": 22764
+    },
+    "files/philosopher-latin-400-normal.woff2": {
+      "sha256": "2996c0b3e128f9f45e710b3df5f7b58b3b56d2274e62a9c8fc9137572c4612a6",
+      "size": 21612
+    },
+    "files/philosopher-latin-700-italic.woff2": {
+      "sha256": "578c8ab5cbebaac7c932b3dc05e28bd01e33c65d328bd4f3897293d0527455be",
+      "size": 23044
+    },
+    "files/philosopher-latin-700-normal.woff2": {
+      "sha256": "a389e4cd24a43f5559ccb965759aba63f7178a098d04e6a5027886318592130a",
+      "size": 21664
+    },
+    "files/philosopher-latin-ext-400-italic.woff2": {
+      "sha256": "56b3d69e8015b5453997a4c94f2fb4237e34777447e818f483e7112ba77c4ec7",
+      "size": 6980
+    },
+    "files/philosopher-latin-ext-400-normal.woff2": {
+      "sha256": "531eddd03912a9d5fcc8c1c01b4f68c00758cc8bab106e89e0ee6d0198791bf2",
+      "size": 6956
+    },
+    "files/philosopher-latin-ext-700-italic.woff2": {
+      "sha256": "df292a66a7b434cb231f2ebbf366500b153152d17ac54c4b5ba033e0b29e8166",
+      "size": 6988
+    },
+    "files/philosopher-latin-ext-700-normal.woff2": {
+      "sha256": "100802e5981d2e901d25ba4f7f8a63cf224faae7e3a46ebb0abeebd7bff1d732",
+      "size": 6880
+    },
+    "files/philosopher-vietnamese-400-italic.woff2": {
+      "sha256": "f2f9ea648c6a8bf9d601944ab1a114689f5c8b3961451f3a43a3e1f79979a5ea",
+      "size": 6788
+    },
+    "files/philosopher-vietnamese-400-normal.woff2": {
+      "sha256": "18abe7fd6c3e4841eef094f028fa545235f7f4a3d2690500b99dd83bfa3e9386",
+      "size": 6068
+    },
+    "files/philosopher-vietnamese-700-italic.woff2": {
+      "sha256": "3173e7e9646bdc36fd7e6c295d59be1f61872d440d4e2360dea8d536a1820dcc",
+      "size": 6772
+    },
+    "files/philosopher-vietnamese-700-normal.woff2": {
+      "sha256": "f627576de984590b6fa3f7ee7a7ea61c4a66ed39179dc0b80528aeb43083a358",
+      "size": 6048
+    }
+  }
+}

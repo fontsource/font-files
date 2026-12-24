@@ -1,0 +1,92 @@
+{
+  "artifact": "1923fd45528266907d9b30492b5d1b19aeaec0b891d9d254785c9a46cc0a7a4e",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "frijole",
+    "family": "Frijole",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 by Font Diner, Inc DBA Sideshow (diner@fontdiner.com) with Reserved Font Name \"Frijole\"",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Frijole",
+    "sourceModified": "2026-12-03",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-B0, U+B2-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "frijole-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+141-142, U+160-161, U+178, U+17D-17E, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+2030, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "frijole-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/frijole-extra-400-normal.woff2": {
+      "sha256": "ea2e60af7007263e2fdd93d538896e6908c0b19472d040d9af8754e1d115e060",
+      "size": 10516
+    },
+    "files/frijole-latin-400-normal.woff2": {
+      "sha256": "af571d5362242137b680816bf1ca0a498bab842cc2887040b0e5061af87f1060",
+      "size": 91212
+    }
+  }
+}

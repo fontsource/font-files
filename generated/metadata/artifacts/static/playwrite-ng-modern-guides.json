@@ -1,0 +1,92 @@
+{
+  "artifact": "00d4dc5c558d49d2b911b088d8b7233589029a90c19fea2dde2f44e0de09f198",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "playwrite-ng-modern-guides",
+    "family": "Playwrite NG Modern Guides",
+    "provider": "google",
+    "attribution": "Copyright 2023 The Playwrite Project Authors (https://github.com/TypeTogether/Playwrite)",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Playwrite NG Modern Guides",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-A3, U+A5, U+A7-AC, U+AE-B1, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playwrite-ng-modern-guides-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-137, U+139-148, U+14A-151, U+154-17E, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1FC-1FD, U+218-21B, U+237, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+302, U+306-307, U+30A-30C, U+312, U+31B, U+326-328, U+335-338, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+220F, U+222B, U+2248, U+2260, U+2264-2265, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "playwrite-ng-modern-guides-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/playwrite-ng-modern-guides-extra-400-normal.woff2": {
+      "sha256": "3ce15155ff84073275fe18824aa25374a8108d506f0f42f1e50a140bb738ff4c",
+      "size": 23104
+    },
+    "files/playwrite-ng-modern-guides-latin-400-normal.woff2": {
+      "sha256": "5cb2d24a43803b6ed4864dfc427492b6b16df231f1b14fe8e3174e1593ce1ded",
+      "size": 23508
+    }
+  }
+}

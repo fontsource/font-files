@@ -1,0 +1,92 @@
+{
+  "artifact": "0d5dbeca801c0f5e195d5f88628fae3fcc1a3673fe945d61277d76b908638da3",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "angkor",
+    "family": "Angkor",
+    "provider": "google",
+    "attribution": "Copyright 2020 The Angkor Project Authors (https://github.com/danhhong/Angkor)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "khmer",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Angkor",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "khmer",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-5F, U+61-7E, U+A0, U+AB, U+BB, U+1780-17DD, U+17E0-17E9, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "angkor-khmer-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+AB, U+BB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "angkor-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "khmer.css": [
+        0
+      ],
+      "khmer-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/angkor-khmer-400-normal.woff2": {
+      "sha256": "b1bde7f29fbd69b6e352444623f64d7500c470b7e8a0ae515c51bd74d1d5f713",
+      "size": 28120
+    },
+    "files/angkor-latin-400-normal.woff2": {
+      "sha256": "b027894996b2bca992fe522cbf86d50a15c7caa17e88799e6a42907b30760c74",
+      "size": 12564
+    }
+  }
+}

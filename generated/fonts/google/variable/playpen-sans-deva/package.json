@@ -1,0 +1,61 @@
+{
+  "name": "@fontsource-variable/playpen-sans-deva",
+  "version": "6.0.0",
+  "description": "Self-host the Playpen Sans Deva font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "google fonts",
+    "playpen-sans-deva",
+    "Playpen Sans Deva",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/playpen-sans-deva",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/google/variable/playpen-sans-deva"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "28b473322029391cf4f0b90bebb0609a18d3084b28f8ecab88e914e9685d1a6b",
+  "publishHash": "63b1e5711982e6499f945ccd57beb69eb4f465dce544d93a5fa1f4082222cb12",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

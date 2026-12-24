@@ -1,0 +1,148 @@
+{
+  "artifact": "8b2345f534f26353cf84c7d721c6ae4eff343fc7ec575a36948bbeb060d4da0f",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "alkalami",
+    "family": "Alkalami",
+    "provider": "google",
+    "attribution": "Copyright (c) SIL International, 2015-2023",
+    "category": "serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "arabic",
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Alkalami",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "arabic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+600, U+60C, U+61B-61C, U+61E-61F, U+621-63A, U+63F-658, U+65A-65D, U+660-670, U+674, U+67B, U+67D-67E, U+683-684, U+698, U+69F-6A2, U+6A4-6A5, U+6A7-6AA, U+6AD, U+6AF, U+6BA, U+6C6, U+6C8-6C9, U+6CC, U+6D0-6D3, U+6DD, U+6E5, U+6E7, U+751-752, U+755-756, U+75D, U+760-761, U+763, U+767, U+870, U+872, U+874, U+8A0-8A3, U+8A8-8A9, U+8BB-8BD, U+8C3-8C4, U+8F4-8FD, U+200C-200E, U+2010-2011, U+FD3E-FD3F, U+FDF2, U+FDFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alkalami-arabic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+160-161, U+178, U+17D-17E, U+192, U+2C7, U+2C9, U+2D0, U+2DD, U+2020, U+20A6",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alkalami-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alkalami-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+34F, U+3C0, U+2000-2001, U+2003-2008, U+200A, U+200F, U+2012, U+2015, U+2021, U+2027-2030, U+2060, U+2066-2069, U+206C-206D, U+2074, U+2126, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+2423, U+25CA, U+25CC, U+29F5, U+F130-F131, U+FB01-FB02, U+FE00-FE0F, U+FFFC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alkalami-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "arabic.css": [
+        0
+      ],
+      "arabic-400.css": [
+        0
+      ],
+      "latin-ext.css": [
+        1
+      ],
+      "latin-ext-400.css": [
+        1
+      ],
+      "latin.css": [
+        2
+      ],
+      "latin-400.css": [
+        2
+      ],
+      "extra.css": [
+        3
+      ],
+      "extra-400.css": [
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/alkalami-arabic-400-normal.woff2": {
+      "sha256": "9b5146e84ee17485eb6593d8e59348111da5ecf010392aca3b40e5265d3cca53",
+      "size": 26140
+    },
+    "files/alkalami-extra-400-normal.woff2": {
+      "sha256": "a7f3a15a6df910a76e87947be177e6701496d3dac4dd9202763b8d1aa94e6a3a",
+      "size": 3628
+    },
+    "files/alkalami-latin-400-normal.woff2": {
+      "sha256": "3f1eb9d37d496a81496f3c1252634472d2f4020f022d869341bacae4692ccca3",
+      "size": 13752
+    },
+    "files/alkalami-latin-ext-400-normal.woff2": {
+      "sha256": "42e5031e224f9bb7a5660c9afcbe2b1ff360900f196d91acfd74b73236413100",
+      "size": 1832
+    }
+  }
+}

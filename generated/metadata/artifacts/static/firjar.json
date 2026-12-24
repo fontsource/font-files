@@ -1,0 +1,841 @@
+{
+  "artifact": "92b6135911c897774392e180fcee504cd165b1e24d41ca3ae7dfdf5f601d953b",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "firjar",
+    "family": "Firjar",
+    "provider": "google",
+    "attribution": "Copyright 2025 The Firjar Project Authors (https://github.com/Mestaratype/Firjar)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "arabic",
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Firjar",
+    "sourceModified": "2026-11-14",
+    "faces": [
+      {
+        "subset": "arabic",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+609, U+60C-60D, U+615, U+61B, U+61F, U+621-63A, U+640-658, U+660-671, U+679-67E, U+686, U+688, U+68E, U+691, U+698, U+69C, U+6A1-6A2, U+6A4-6A5, U+6A7-6A9, U+6AF, U+6BA, U+6BE, U+6C1-6C3, U+6CA, U+6CC, U+6CF, U+6D2-6D5, U+6F0-6F9, U+763, U+200C-200D, U+FBB2-FBB9, U+FBBD-FBBE, U+FD3E-FD3F, U+FDF2, U+FDFA-FDFC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-arabic-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+150-151, U+154-155, U+158-15B, U+15E-161, U+164-165, U+16A-16B, U+16E-17E, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+20B9, U+20C1",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-latin-ext-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-latin-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+200F, U+2028-2029, U+2030, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-extra-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+609, U+60C-60D, U+615, U+61B, U+61F, U+621-63A, U+640-658, U+660-671, U+679-67E, U+686, U+688, U+68E, U+691, U+698, U+69C, U+6A1-6A2, U+6A4-6A5, U+6A7-6A9, U+6AF, U+6BA, U+6BE, U+6C1-6C3, U+6CA, U+6CC, U+6CF, U+6D2-6D5, U+6F0-6F9, U+763, U+200C-200D, U+FBB2-FBB9, U+FBBD-FBBE, U+FD3E-FD3F, U+FDF2, U+FDFA-FDFC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-arabic-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+150-151, U+154-155, U+158-15B, U+15E-161, U+164-165, U+16A-16B, U+16E-17E, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+20B9, U+20C1",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-latin-ext-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-latin-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+200F, U+2028-2029, U+2030, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-extra-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+609, U+60C-60D, U+615, U+61B, U+61F, U+621-63A, U+640-658, U+660-671, U+679-67E, U+686, U+688, U+68E, U+691, U+698, U+69C, U+6A1-6A2, U+6A4-6A5, U+6A7-6A9, U+6AF, U+6BA, U+6BE, U+6C1-6C3, U+6CA, U+6CC, U+6CF, U+6D2-6D5, U+6F0-6F9, U+763, U+200C-200D, U+FBB2-FBB9, U+FBBD-FBBE, U+FD3E-FD3F, U+FDF2, U+FDFA-FDFC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-arabic-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+150-151, U+154-155, U+158-15B, U+15E-161, U+164-165, U+16A-16B, U+16E-17E, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+20B9, U+20C1",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-latin-ext-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-latin-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+200F, U+2028-2029, U+2030, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-extra-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+609, U+60C-60D, U+615, U+61B, U+61F, U+621-63A, U+640-658, U+660-671, U+679-67E, U+686, U+688, U+68E, U+691, U+698, U+69C, U+6A1-6A2, U+6A4-6A5, U+6A7-6A9, U+6AF, U+6BA, U+6BE, U+6C1-6C3, U+6CA, U+6CC, U+6CF, U+6D2-6D5, U+6F0-6F9, U+763, U+200C-200D, U+FBB2-FBB9, U+FBBD-FBBE, U+FD3E-FD3F, U+FDF2, U+FDFA-FDFC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-arabic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+150-151, U+154-155, U+158-15B, U+15E-161, U+164-165, U+16A-16B, U+16E-17E, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+20B9, U+20C1",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+200F, U+2028-2029, U+2030, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+609, U+60C-60D, U+615, U+61B, U+61F, U+621-63A, U+640-658, U+660-671, U+679-67E, U+686, U+688, U+68E, U+691, U+698, U+69C, U+6A1-6A2, U+6A4-6A5, U+6A7-6A9, U+6AF, U+6BA, U+6BE, U+6C1-6C3, U+6CA, U+6CC, U+6CF, U+6D2-6D5, U+6F0-6F9, U+763, U+200C-200D, U+FBB2-FBB9, U+FBBD-FBBE, U+FD3E-FD3F, U+FDF2, U+FDFA-FDFC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-arabic-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+150-151, U+154-155, U+158-15B, U+15E-161, U+164-165, U+16A-16B, U+16E-17E, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+20B9, U+20C1",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-latin-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+200F, U+2028-2029, U+2030, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+609, U+60C-60D, U+615, U+61B, U+61F, U+621-63A, U+640-658, U+660-671, U+679-67E, U+686, U+688, U+68E, U+691, U+698, U+69C, U+6A1-6A2, U+6A4-6A5, U+6A7-6A9, U+6AF, U+6BA, U+6BE, U+6C1-6C3, U+6CA, U+6CC, U+6CF, U+6D2-6D5, U+6F0-6F9, U+763, U+200C-200D, U+FBB2-FBB9, U+FBBD-FBBE, U+FD3E-FD3F, U+FDF2, U+FDFA-FDFC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-arabic-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+150-151, U+154-155, U+158-15B, U+15E-161, U+164-165, U+16A-16B, U+16E-17E, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+20B9, U+20C1",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-latin-ext-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-latin-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+200F, U+2028-2029, U+2030, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-extra-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+609, U+60C-60D, U+615, U+61B, U+61F, U+621-63A, U+640-658, U+660-671, U+679-67E, U+686, U+688, U+68E, U+691, U+698, U+69C, U+6A1-6A2, U+6A4-6A5, U+6A7-6A9, U+6AF, U+6BA, U+6BE, U+6C1-6C3, U+6CA, U+6CC, U+6CF, U+6D2-6D5, U+6F0-6F9, U+763, U+200C-200D, U+FBB2-FBB9, U+FBBD-FBBE, U+FD3E-FD3F, U+FDF2, U+FDFA-FDFC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-arabic-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+150-151, U+154-155, U+158-15B, U+15E-161, U+164-165, U+16A-16B, U+16E-17E, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+20B9, U+20C1",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-latin-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+200F, U+2028-2029, U+2030, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+609, U+60C-60D, U+615, U+61B, U+61F, U+621-63A, U+640-658, U+660-671, U+679-67E, U+686, U+688, U+68E, U+691, U+698, U+69C, U+6A1-6A2, U+6A4-6A5, U+6A7-6A9, U+6AF, U+6BA, U+6BE, U+6C1-6C3, U+6CA, U+6CC, U+6CF, U+6D2-6D5, U+6F0-6F9, U+763, U+200C-200D, U+FBB2-FBB9, U+FBBD-FBBE, U+FD3E-FD3F, U+FDF2, U+FDFA-FDFC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-arabic-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+150-151, U+154-155, U+158-15B, U+15E-161, U+164-165, U+16A-16B, U+16E-17E, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+20B9, U+20C1",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-latin-ext-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-latin-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+200F, U+2028-2029, U+2030, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "firjar-extra-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "100.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "arabic.css": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28
+      ],
+      "arabic-100.css": [
+        0
+      ],
+      "latin-ext.css": [
+        1,
+        5,
+        9,
+        13,
+        17,
+        21,
+        25,
+        29
+      ],
+      "latin-ext-100.css": [
+        1
+      ],
+      "latin.css": [
+        2,
+        6,
+        10,
+        14,
+        18,
+        22,
+        26,
+        30
+      ],
+      "latin-100.css": [
+        2
+      ],
+      "extra.css": [
+        3,
+        7,
+        11,
+        15,
+        19,
+        23,
+        27,
+        31
+      ],
+      "extra-100.css": [
+        3
+      ],
+      "200.css": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "arabic-200.css": [
+        4
+      ],
+      "latin-ext-200.css": [
+        5
+      ],
+      "latin-200.css": [
+        6
+      ],
+      "extra-200.css": [
+        7
+      ],
+      "300.css": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "arabic-300.css": [
+        8
+      ],
+      "latin-ext-300.css": [
+        9
+      ],
+      "latin-300.css": [
+        10
+      ],
+      "extra-300.css": [
+        11
+      ],
+      "400.css": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "arabic-400.css": [
+        12
+      ],
+      "latin-ext-400.css": [
+        13
+      ],
+      "latin-400.css": [
+        14
+      ],
+      "extra-400.css": [
+        15
+      ],
+      "500.css": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "arabic-500.css": [
+        16
+      ],
+      "latin-ext-500.css": [
+        17
+      ],
+      "latin-500.css": [
+        18
+      ],
+      "extra-500.css": [
+        19
+      ],
+      "600.css": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "arabic-600.css": [
+        20
+      ],
+      "latin-ext-600.css": [
+        21
+      ],
+      "latin-600.css": [
+        22
+      ],
+      "extra-600.css": [
+        23
+      ],
+      "700.css": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "arabic-700.css": [
+        24
+      ],
+      "latin-ext-700.css": [
+        25
+      ],
+      "latin-700.css": [
+        26
+      ],
+      "extra-700.css": [
+        27
+      ],
+      "800.css": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "arabic-800.css": [
+        28
+      ],
+      "latin-ext-800.css": [
+        29
+      ],
+      "latin-800.css": [
+        30
+      ],
+      "extra-800.css": [
+        31
+      ],
+      "index.css": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  },
+  "files": {
+    "files/firjar-arabic-100-normal.woff2": {
+      "sha256": "3e969281b9fe0e263566d5ade6e7ba530066c9e1c5829fae3f78d63cf27d4771",
+      "size": 8176
+    },
+    "files/firjar-arabic-200-normal.woff2": {
+      "sha256": "613d5a04bb28cb0eb12d63bf66ae7192201788861299ee772a8576d4407ea706",
+      "size": 8612
+    },
+    "files/firjar-arabic-300-normal.woff2": {
+      "sha256": "f7cdebf3f28564caf072fa9fdb96566831ed26b951cd2ad95e0eb4b90125b13e",
+      "size": 8512
+    },
+    "files/firjar-arabic-400-normal.woff2": {
+      "sha256": "797aeeeb6c2a252e382e7ea58a90749491fb4fa6bed0bdee67316eaa65c7a972",
+      "size": 8536
+    },
+    "files/firjar-arabic-500-normal.woff2": {
+      "sha256": "3794b85ea186cd686eb25d32bda414d60e56bf0c695982ee1d0d8e252857a266",
+      "size": 8556
+    },
+    "files/firjar-arabic-600-normal.woff2": {
+      "sha256": "f31464558de2c3026d2062fe71f0414ae2fb7f90853545acfe77b6dd1cb33483",
+      "size": 8648
+    },
+    "files/firjar-arabic-700-normal.woff2": {
+      "sha256": "45a136d22bd055cab526e0ba814ad4db6ad5897bf8e4cbf03b27a5cf338082fb",
+      "size": 8632
+    },
+    "files/firjar-arabic-800-normal.woff2": {
+      "sha256": "67471026551841da757bb2c3ca067bb322a7a8dd5d270ad2feb71556aeb9ad35",
+      "size": 8236
+    },
+    "files/firjar-extra-100-normal.woff2": {
+      "sha256": "a044c8b913d472834ee42a0dc4433d73aab00850b6271315f71a03f018dcb956",
+      "size": 1440
+    },
+    "files/firjar-extra-200-normal.woff2": {
+      "sha256": "70b0be3ec0234933aabb85ef695882675146fe653505d1a6d34d98f0ad826d38",
+      "size": 1472
+    },
+    "files/firjar-extra-300-normal.woff2": {
+      "sha256": "bf56676f3727e9912752a1afab57de90e8a39ada7950577ead68bf23813fba1c",
+      "size": 1472
+    },
+    "files/firjar-extra-400-normal.woff2": {
+      "sha256": "7900a3433864b7b919cacceeeaa1634469f540e5b3f7b66c7e4f6769e61bc19b",
+      "size": 1460
+    },
+    "files/firjar-extra-500-normal.woff2": {
+      "sha256": "590829647bdf85627125eb1475483010af607e7d6f888006198b9bd0655e2a06",
+      "size": 1448
+    },
+    "files/firjar-extra-600-normal.woff2": {
+      "sha256": "8a96ea5e021a74afe28c3e20ff1abc7e90d2bef839a233a97a47e021fd146cf5",
+      "size": 1460
+    },
+    "files/firjar-extra-700-normal.woff2": {
+      "sha256": "c1368d8773c134089a477c9f603e3e6caf023fcd7ba93501288cbbe9fd127d0a",
+      "size": 1468
+    },
+    "files/firjar-extra-800-normal.woff2": {
+      "sha256": "c7d3841d5c0d6588b089423312f5f1c4efd8a016288905e12fe75c90005bd1ea",
+      "size": 1448
+    },
+    "files/firjar-latin-100-normal.woff2": {
+      "sha256": "8c4ae6c7e45ce320180f57bb7dd54fca118f736734df6c6f448e2504fcb7a570",
+      "size": 8964
+    },
+    "files/firjar-latin-200-normal.woff2": {
+      "sha256": "66b2c36062a69eb4e1ccc10aad3a2760fff4648c32497e04248fe15597099e3f",
+      "size": 9540
+    },
+    "files/firjar-latin-300-normal.woff2": {
+      "sha256": "5034a1dfe0471e2dcfd705dcced0dfd965d01cf3eb3316442eb94fb8031c2623",
+      "size": 9576
+    },
+    "files/firjar-latin-400-normal.woff2": {
+      "sha256": "bba2625955f5bf03cd418d31669d9c507bfad35636accfd6e8ccf115beeebc30",
+      "size": 9628
+    },
+    "files/firjar-latin-500-normal.woff2": {
+      "sha256": "4fdc7eb4ef603a8b43ba83d0a6fc01c36205bbbe204f394c70bf381c4c70497d",
+      "size": 9524
+    },
+    "files/firjar-latin-600-normal.woff2": {
+      "sha256": "4f5aa5f5261c636cf05157ce177322f7b4c4c0df11b6c3fe0cee9fdf58d14e06",
+      "size": 9616
+    },
+    "files/firjar-latin-700-normal.woff2": {
+      "sha256": "50e910f93f3cf5a4a792f45c201d5a10ac83f9c39af38ecf8fd114deaf1c2618",
+      "size": 9588
+    },
+    "files/firjar-latin-800-normal.woff2": {
+      "sha256": "d3c27bc4fe45fa4ae39defabdd2b0c1a1c660d6136cd45e855ee8f459646b19b",
+      "size": 8960
+    },
+    "files/firjar-latin-ext-100-normal.woff2": {
+      "sha256": "b6e48a95ebc5f115a83213d71c357ce7355899455a3a27b6bf0c3b943e6e63a7",
+      "size": 4712
+    },
+    "files/firjar-latin-ext-200-normal.woff2": {
+      "sha256": "25a55c8189eb0f480daa60d618a6be1d58537a6be7f94ffe03d2b5f68555c9da",
+      "size": 4820
+    },
+    "files/firjar-latin-ext-300-normal.woff2": {
+      "sha256": "fc807340e9e866915e81db2c2d96774a11655e24f3779f6ee907e94789f379fd",
+      "size": 4820
+    },
+    "files/firjar-latin-ext-400-normal.woff2": {
+      "sha256": "21d2cf6f23d85f96edbcd59449bf5497ee238fbda53df8f95fe9922222d002fd",
+      "size": 4828
+    },
+    "files/firjar-latin-ext-500-normal.woff2": {
+      "sha256": "7b40854bf655d8f368ec23e90a4d2cd85e4cfb978d8747bc6ca8fe314f4b86e2",
+      "size": 4876
+    },
+    "files/firjar-latin-ext-600-normal.woff2": {
+      "sha256": "aa27b6569d8f3094fd98a313812e5af02388a8317cbf2c3dd170d2e24e1df5f0",
+      "size": 4820
+    },
+    "files/firjar-latin-ext-700-normal.woff2": {
+      "sha256": "adf5a5138b6a26a7f220432933a6301ac83eef9e3cfd8cb096af88a80fa7ce57",
+      "size": 4872
+    },
+    "files/firjar-latin-ext-800-normal.woff2": {
+      "sha256": "42b91fac2c63e6e125283e2dfc23b638907bb1ef1024438ec37cc06aedf20791",
+      "size": 4664
+    }
+  }
+}

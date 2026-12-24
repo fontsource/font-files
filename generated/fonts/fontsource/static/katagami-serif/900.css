@@ -1,0 +1,197 @@
+@font-face {
+  font-family: 'Katagami Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(./files/katagami-serif-latin-900-normal.woff2) format(woff2);
+  unicode-range: U+0, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+FEFF;
+}
+
+@font-face {
+  font-family: 'Katagami Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(./files/katagami-serif-cyrillic-900-normal.woff2) format(woff2);
+  unicode-range: U+0, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116;
+}
+
+@font-face {
+  font-family: 'Katagami Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(./files/katagami-serif-greek-900-normal.woff2) format(woff2);
+  unicode-range: U+0, U+20, U+A0, U+374-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3D7, U+3DC-3DD, U+3E2-3F6, U+3F9-3FF;
+}
+
+@font-face {
+  font-family: 'Katagami Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(./files/katagami-serif-arabic-900-normal.woff2) format(woff2);
+  unicode-range: U+0, U+20, U+A0, U+600-6FF, U+750-77F, U+870-88E, U+890-891, U+898-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+FB50-FBC2, U+FBD3-FD8F, U+FD92-FDC7, U+FDCF, U+FDF0-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB;
+}
+
+@font-face {
+  font-family: 'Katagami Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(./files/katagami-serif-hebrew-900-normal.woff2) format(woff2);
+  unicode-range: U+0, U+20, U+2D, U+A0, U+307-308, U+591-5C7, U+5D0-5EA, U+5EF-5F4, U+200B-2010, U+20AA, U+25CC, U+FB1D-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4F;
+}
+
+@font-face {
+  font-family: 'Katagami Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(./files/katagami-serif-devanagari-900-normal.woff2) format(woff2);
+  unicode-range: U+0, U+20, U+A0, U+2BC, U+900-97F, U+1CD0-1CF4, U+1CF8-1CF9, U+200B-200D, U+2044, U+20A8, U+20B9, U+20F0, U+25CC, U+A8E0-A8FF;
+}
+
+@font-face {
+  font-family: 'Katagami Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(./files/katagami-serif-thai-900-normal.woff2) format(woff2);
+  unicode-range: U+0, U+20, U+A0, U+2BC, U+2D7, U+303, U+331, U+E01-E3A, U+E3F-E5B, U+200B-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Katagami Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(./files/katagami-serif-tamil-900-normal.woff2) format(woff2);
+  unicode-range: U+0, U+20, U+A0, U+964-965, U+B82-B83, U+B85-B8A, U+B8E-B90, U+B92-B95, U+B99-B9A, U+B9C, U+B9E-B9F, U+BA3-BA4, U+BA8-BAA, U+BAE-BB9, U+BBE-BC2, U+BC6-BC8, U+BCA-BCD, U+BD0, U+BD7, U+BE6-BFA, U+200B-200D, U+20B9, U+25CC;
+}
+
+@font-face {
+  font-family: 'Katagami Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(./files/katagami-serif-sinhala-900-normal.woff2) format(woff2);
+  unicode-range: U+0, U+20, U+A0, U+964-965, U+D81-D83, U+D85-D96, U+D9A-DB1, U+DB3-DBB, U+DBD, U+DC0-DC6, U+DCA, U+DCF-DD4, U+DD6, U+DD8-DDF, U+DE6-DEF, U+DF2-DF4, U+1CF2, U+200B-200D, U+25CC, U+111E1-111F4;
+}
+
+@font-face {
+  font-family: 'Katagami Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(./files/katagami-serif-malayalam-900-normal.woff2) format(woff2);
+  unicode-range: U+0, U+20, U+A0, U+307, U+323, U+951-952, U+964-965, U+B83, U+D00-D0C, U+D0E-D10, U+D12-D44, U+D46-D48, U+D4A-D4F, U+D54-D63, U+D66-D7F, U+1CDA, U+1CF2, U+200B-200D, U+20B9, U+25CC;
+}
+
+@font-face {
+  font-family: 'Katagami Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(./files/katagami-serif-khmer-900-normal.woff2) format(woff2);
+  unicode-range: U+0, U+20-5F, U+61-7E, U+A0, U+AB, U+BB, U+1780-17DD, U+17E0-17E9, U+17F0-17F9, U+19E0-19FF, U+200B-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Katagami Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(./files/katagami-serif-bengali-900-normal.woff2) format(woff2);
+  unicode-range: U+0, U+20, U+A0, U+2BC, U+951-952, U+964-965, U+980-983, U+985-98C, U+98F-990, U+993-9A8, U+9AA-9B0, U+9B2, U+9B6-9B9, U+9BC-9C4, U+9C7-9C8, U+9CB-9CE, U+9D7, U+9DC-9DD, U+9DF-9E3, U+9E6-9FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF6, U+200B-200D, U+20B9, U+25CC, U+A8F1;
+}
+
+@font-face {
+  font-family: 'Katagami Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(./files/katagami-serif-gurmukhi-900-normal.woff2) format(woff2);
+  unicode-range: U+0, U+20, U+A0, U+951-952, U+964-965, U+A01-A03, U+A05-A0A, U+A0F-A10, U+A13-A28, U+A2A-A30, U+A32-A33, U+A35-A36, U+A38-A39, U+A3C, U+A3E-A42, U+A47-A48, U+A4B-A4D, U+A51, U+A59-A5C, U+A5E, U+A66-A76, U+200B-200D, U+20B9, U+25CC;
+}
+
+@font-face {
+  font-family: 'Katagami Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(./files/katagami-serif-kannada-900-normal.woff2) format(woff2);
+  unicode-range: U+0, U+20, U+A0, U+951-952, U+964-965, U+B83, U+C80-C8C, U+C8E-C90, U+C92-CA8, U+CAA-CB3, U+CB5-CB9, U+CBC-CC4, U+CC6-CC8, U+CCA-CCD, U+CD5-CD6, U+CDD-CDE, U+CE0-CE3, U+CE6-CEF, U+CF1-CF3, U+1CD0, U+1CD2-1CD3, U+1CDA, U+1CF2, U+1CF4, U+200B-200D, U+20B9, U+25CC;
+}
+
+@font-face {
+  font-family: 'Katagami Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(./files/katagami-serif-gujarati-900-normal.woff2) format(woff2);
+  unicode-range: U+0, U+20, U+A0, U+951-952, U+964-965, U+A81-A83, U+A85-A8D, U+A8F-A91, U+A93-AA8, U+AAA-AB0, U+AB2-AB3, U+AB5-AB9, U+ABC-AC5, U+AC7-AC9, U+ACB-ACD, U+AD0, U+AE0-AE3, U+AE6-AF1, U+AF9-AFF, U+200B-200D, U+20B9, U+25CC;
+}
+
+@font-face {
+  font-family: 'Katagami Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(./files/katagami-serif-telugu-900-normal.woff2) format(woff2);
+  unicode-range: U+0, U+20, U+A0, U+951-952, U+964-965, U+B83, U+C00-C0C, U+C0E-C10, U+C12-C28, U+C2A-C39, U+C3C-C44, U+C46-C48, U+C4A-C4D, U+C55-C56, U+C58-C5A, U+C5D, U+C60-C63, U+C66-C6F, U+C77-C7F, U+1CD5-1CD6, U+1CD8, U+1CDA, U+1CF2, U+200B-200D, U+25CC;
+}
+
+@font-face {
+  font-family: 'Katagami Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(./files/katagami-serif-armenian-900-normal.woff2) format(woff2);
+  unicode-range: U+0, U+20, U+2D, U+A0, U+308, U+531-556, U+559-58A, U+58D-58F, U+2010, U+2024, U+25CC, U+FB13-FB17;
+}
+
+@font-face {
+  font-family: 'Katagami Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(./files/katagami-serif-georgian-900-normal.woff2) format(woff2);
+  unicode-range: U+0, U+20, U+A0, U+B7, U+589, U+10A0-10C5, U+10C7, U+10CD, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF, U+2D00-2D25, U+2D27, U+2D2D;
+}
+
+@font-face {
+  font-family: 'Katagami Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(./files/katagami-serif-thaana-900-normal.woff2) format(woff2);
+  unicode-range: U+0, U+20-21, U+28-29, U+2C, U+2E, U+3A-3B, U+A0, U+60C, U+61B-61C, U+61F, U+660-66C, U+780-7B1, U+200B-200F, U+2018-2019, U+201C-201D, U+25CC, U+FDF2, U+FDFD;
+}
+
+@font-face {
+  font-family: 'Katagami Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(./files/katagami-serif-tifinagh-900-normal.woff2) format(woff2);
+  unicode-range: U+0, U+20, U+A0, U+2C7, U+301-302, U+304, U+306-309, U+323, U+331, U+200B-200D, U+25CC, U+2D30-2D67, U+2D6F-2D70, U+2D7F;
+}
+
+@font-face {
+  font-family: 'Katagami Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(./files/katagami-serif-coptic-900-normal.woff2) format(woff2);
+  unicode-range: U+0, U+20, U+2C-2E, U+3A-3B, U+A0, U+B7, U+300-302, U+304, U+307-308, U+311, U+323, U+35E, U+361, U+374-375, U+3E2-3EF, U+1DCD, U+2010, U+2053, U+25CC, U+2C80-2CF3, U+2CF9-2CFF, U+102E0-102FB;
+}
+
+@font-face {
+  font-family: 'Katagami Serif';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 900;
+  src: url(./files/katagami-serif-extra-900-normal.woff2) format(woff2);
+  unicode-range: U+100-130, U+132-148, U+14A-151, U+154-254, U+256-27B, U+27D-284, U+286-290, U+292-2A4, U+2A6-2BA, U+2BD-2C5, U+2C8-2D6, U+2D8-2D9, U+2DB, U+2DD-2FF, U+30A-30D, U+30F, U+313, U+315, U+31B, U+324-328, U+32C-330, U+332, U+337-338, U+342-343, U+346-35D, U+35F-360, U+362-36F, U+460-48F, U+492-49D, U+4A0-4AF, U+4B2-4FF, U+52E-52F, U+7C0-7FA, U+7FD-7FF, U+8E2, U+B01-B03, U+B05-B0C, U+B0F-B10, U+B13-B28, U+B2A-B30, U+B32-B33, U+B35-B39, U+B3C-B44, U+B47-B48, U+B4B-B4D, U+B55-B57, U+B5C-B5D, U+B5F-B63, U+B66-B77, U+E81-E82, U+E84, U+E86-E8A, U+E8C-EA3, U+EA5, U+EA7-EBD, U+EC0-EC4, U+EC6, U+EC8-ECE, U+ED0-ED9, U+EDC-EDF, U+F00-F47, U+F49-F6C, U+F71-F97, U+F99-FBC, U+FBE-FCC, U+FCE-FDA, U+1000-109F, U+1200-1248, U+124A-124D, U+1250-1256, U+1258, U+125A-125D, U+1260-1288, U+128A-128D, U+1290-12B0, U+12B2-12B5, U+12B8-12BE, U+12C0, U+12C2-12C5, U+12C8-12D6, U+12D8-1310, U+1312-1315, U+1318-135A, U+135D-137C, U+1380-1399, U+1400-167F, U+18B0-18F5, U+1C50-1C7F, U+1D00, U+1D0D, U+1D1B, U+1D43, U+1D47-1D49, U+1D4B, U+1D4D, U+1D4F-1D50, U+1D52-1D53, U+1D56-1D58, U+1D5B, U+1D62-1D65, U+1D7D, U+1D9C, U+1DA0, U+1DA4, U+1DB6, U+1DBB, U+1DBF-1DCC, U+1DCE-1DF5, U+1DFC-1E9B, U+1E9D-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE, U+2000-2001, U+2003-2008, U+200A, U+2012, U+2015-2017, U+201B, U+201F-2021, U+2023, U+2025, U+2027, U+202F-2031, U+2034-2038, U+203B-2043, U+2045-204E, U+2050-2052, U+2054-2055, U+2057, U+205F, U+2070-2071, U+2074-208E, U+2090-209C, U+20A0-20A7, U+20A9, U+20AB, U+20AD-20AF, U+20B1-20B5, U+20B8, U+20BA, U+20BC-20C0, U+20DB-20DE, U+20E8, U+2100-2101, U+2103, U+2105-2106, U+2109, U+2113, U+2117, U+211E-2121, U+2126, U+212A-212B, U+212E, U+2132, U+213B, U+214D-214E, U+2150-217F, U+2183-2186, U+2189, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B1, U+21B3-21B5, U+21BA-21BB, U+21D0, U+21D2, U+21D4, U+21DE-21DF, U+21E4-21E5, U+21E7, U+21EA, U+2202, U+2205-2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2236, U+2248, U+2260, U+2264-2265, U+2295-2298, U+2303-2305, U+2318, U+2325-2327, U+232B, U+2380, U+2387, U+238B, U+23CE-23CF, U+2423, U+2460-2468, U+24B6-24EA, U+25A0-25A2, U+25AA, U+25B2-25B3, U+25B6-25B7, U+25BA-25BD, U+25C0-25C1, U+25C4-25C7, U+25CA-25CB, U+25CF, U+25E6, U+25EF, U+2600, U+2605-2606, U+263C, U+2661, U+2665, U+266A-266B, U+26A0, U+2713, U+2717, U+2756, U+2764, U+2780-2788, U+27EF, U+27F5-27FA, U+2913, U+2A38, U+2B06, U+2B12-2B13, U+2B1C, U+2B24, U+2C63-2C66, U+2C6D, U+2C6F, U+2C72-2C73, U+2C7C, U+2C7F, U+2D80-2D96, U+2DA0-2DA6, U+2DA8-2DAE, U+2DB0-2DB6, U+2DB8-2DBE, U+2DC0-2DC6, U+2DC8-2DCE, U+2DD0-2DD6, U+2DD8-2DDE, U+2DFF, U+2E18, U+A500-A62B, U+A640-A643, U+A64A-A64D, U+A656-A657, U+A69F, U+A789-A78D, U+A7AA, U+A7AD-A7AE, U+A7B2, U+A7B4-A7B7, U+A7C7-A7C8, U+A7CB, U+A7DC, U+A7FF, U+A92E, U+A9E0-A9FE, U+AA60-AA7F, U+AB01-AB06, U+AB09-AB0E, U+AB11-AB16, U+AB20-AB26, U+AB28-AB2E, U+E000, U+E002-E05E, U+E06A-E0BD, U+E0C8-E0CC, U+E0DC-E0E6, U+E0F3-E0F5, U+E106, U+E109-E10A, U+E10C-E10F, U+E111-E113, U+E117-E118, U+E121-E122, U+E124, U+E12A-E15E, U+E163, U+E1C3, U+E1D2-E1DF, U+E1E1-E2DC, U+EE01-EE07, U+EE09-EE0A, U+EE0C-EE12, U+EE14, U+EE17, U+EE1D-EE45, U+EE47-EE84, U+EE87-EED6, U+EED8-EEE1, U+F6C3, U+10D00-10D27, U+10D30-10D39, U+11AB0-11ABF, U+1E7E0-1E7E6, U+1E7E8-1E7EB, U+1E7ED-1E7EE, U+1E7F0-1E7FE, U+1F12F-1F149, U+1F16A-1F16B, U+1F850, U+1F852;
+}

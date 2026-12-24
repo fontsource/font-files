@@ -1,0 +1,61 @@
+{
+  "name": "@fontsource-variable/playwrite-it-moderna",
+  "version": "6.0.0",
+  "description": "Self-host the Playwrite IT Moderna font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "google fonts",
+    "playwrite-it-moderna",
+    "Playwrite IT Moderna",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/playwrite-it-moderna",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/google/variable/playwrite-it-moderna"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "da29cc6a56f0e26b32d9d65c39b79e89b67d55866cac8c6851deeda8c58c4d80",
+  "publishHash": "a044bba4439da3ea5f1f8143791714ec4dd2bfd0fc6121c1e1ec319c5c04db7d",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

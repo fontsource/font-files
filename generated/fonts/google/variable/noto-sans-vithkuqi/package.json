@@ -1,0 +1,61 @@
+{
+  "name": "@fontsource-variable/noto-sans-vithkuqi",
+  "version": "6.0.0",
+  "description": "Self-host the Noto Sans Vithkuqi font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "google fonts",
+    "noto-sans-vithkuqi",
+    "Noto Sans Vithkuqi",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/noto-sans-vithkuqi",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/google/variable/noto-sans-vithkuqi"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "dba5ff0cf8616de34d4741a491ea0781868a9b1e9fdf9e67dfbe305dabe65bc0",
+  "publishHash": "ca2e42916eb92aa2366a648f4d3165ae8c6932b3e8f40847b039f6fe5d210bae",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

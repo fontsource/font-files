@@ -1,0 +1,27 @@
+$metadata: (
+  'id': 'ponomar',
+  'family': 'Ponomar',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('cyrillic', 'cyrillic-ext', 'latin', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'cyrillic', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491', 'sources': (('filename': 'ponomar-cyrillic-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'cyrillic-ext', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+D, U+20, U+A0, U+460-489, U+494-495, U+4A4-4A5, U+4AE-4AF, U+4BA-4BB, U+4E8-4E9, U+51E-51F, U+52A-52B, U+1C80-1C88, U+2DE0-2DF7, U+2DF9-2DFD, U+A640-A643, U+A64A-A64D, U+A656-A657, U+A65E-A65F, U+A662-A67F, U+A698-A69B, U+A69E-A69F, U+FE2E-FE2F', 'sources': (('filename': 'ponomar-cyrillic-ext-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2212, U+2215, U+FFFD', 'sources': (('filename': 'ponomar-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+7F, U+17F, U+302, U+305-307, U+30B, U+30F, U+311, U+327, U+32E, U+332, U+33E, U+34F, U+358, U+10FB, U+1DC0-1DC1, U+1DF6-1DF9, U+2000-2001, U+2003-2008, U+200A, U+200C-2011, U+2020, U+2024-2025, U+2027, U+202F, U+203B, U+2052-2053, U+2056, U+2058-2059, U+205C-205E, U+2060, U+2074, U+20DD, U+2219, U+223B-223D, U+2241, U+25CC, U+2626, U+263D-263E, U+271A, U+2720, U+2734, U+29DF, U+2E2A-2E2D, U+2E2F, U+2E34, U+2E43, U+2E45-2E49, U+E000-E005, U+E016, U+E0E0-E0EF, U+E0F5, U+E1A5, U+E2EA, U+E3BE-E3C0, U+E5D0-E5D7, U+E612, U+E714, U+E800, U+E8E5, U+E901, U+E903-E904, U+E926, U+E928, U+E92D-E92E, U+EC45-EC4D, U+EC50, U+EF00-EF0B, U+EF10-EF17, U+EF20-EF37, U+F400-F405, U+F410-F414, U+F420-F423, U+F430-F439, U+F441-F45A, U+F461-F47A, U+F4DE, U+F4FE, U+F57F, U+F600-F606, U+FB00-FB02, U+FB05, U+FE00-FE03, U+FE26, U+FFF9-FFFC, U+1F311-1F319, U+1F347, U+1F377, U+1F41F, U+1F540-1F545, U+1F900-1F90B, U+F0023, U+F0030', 'sources': (('filename': 'ponomar-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1, 2, 3,),
+    'cyrillic.css': (0,),
+    'cyrillic-400.css': (0,),
+    'cyrillic-ext.css': (1,),
+    'cyrillic-ext-400.css': (1,),
+    'latin.css': (2,),
+    'latin-400.css': (2,),
+    'extra.css': (3,),
+    'extra-400.css': (3,),
+    'index.css': (0, 1, 2, 3,),
+  ),
+) !default;

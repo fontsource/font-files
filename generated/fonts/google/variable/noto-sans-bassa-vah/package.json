@@ -1,0 +1,61 @@
+{
+  "name": "@fontsource-variable/noto-sans-bassa-vah",
+  "version": "6.0.0",
+  "description": "Self-host the Noto Sans Bassa Vah font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "google fonts",
+    "noto-sans-bassa-vah",
+    "Noto Sans Bassa Vah",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/noto-sans-bassa-vah",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/google/variable/noto-sans-bassa-vah"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "9507863de5bb28cfda041a61dd907813c92c3264fae6eff6c6db55c3e067a7a8",
+  "publishHash": "9382b3a8dd112f31c685fdeb619b601b42c48869c7d7052d1ae0e1623cb7adec",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

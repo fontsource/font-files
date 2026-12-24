@@ -1,0 +1,148 @@
+{
+  "artifact": "0a331e2089117436c8ea901c7fddd8f56e81ba558844abc8a20090f4b4a64367",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "noto-sans-hatran",
+    "family": "Noto Sans Hatran",
+    "provider": "google",
+    "attribution": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/hatran)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "hatran",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Noto Sans Hatran",
+    "sourceModified": "2026-03-12",
+    "faces": [
+      {
+        "subset": "hatran",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+200C, U+108E0-108F2, U+108F4-108F5, U+108FB-108FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-hatran-hatran-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-15B, U+15E-161, U+164-165, U+16A-17E, U+1CD-1CE, U+218-21B, U+237, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-hatran-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-hatran-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+326-328",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-hatran-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "hatran.css": [
+        0
+      ],
+      "hatran-400.css": [
+        0
+      ],
+      "latin-ext.css": [
+        1
+      ],
+      "latin-ext-400.css": [
+        1
+      ],
+      "latin.css": [
+        2
+      ],
+      "latin-400.css": [
+        2
+      ],
+      "extra.css": [
+        3
+      ],
+      "extra-400.css": [
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/noto-sans-hatran-extra-400-normal.woff2": {
+      "sha256": "6db0c4fd56b457bca4cb81e8f1f41adbbef5a93d5ae4e4f0ab62e7134ffab04b",
+      "size": 3364
+    },
+    "files/noto-sans-hatran-hatran-400-normal.woff2": {
+      "sha256": "f45ebeb45b2634d0a4e3c329f91db82f2fabf63c56a3b82b1fa90091ba0dfe77",
+      "size": 4028
+    },
+    "files/noto-sans-hatran-latin-400-normal.woff2": {
+      "sha256": "5427e5d319c9569b2800720b92b06d332ee30d355b040f64d7d1aa6efb4f4d6d",
+      "size": 14740
+    },
+    "files/noto-sans-hatran-latin-ext-400-normal.woff2": {
+      "sha256": "842fe21204fc99c4d365024a4953b171184ccd98a8256219c3a79493ae114aba",
+      "size": 9308
+    }
+  }
+}

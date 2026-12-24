@@ -1,0 +1,940 @@
+{
+  "artifact": "3272de622e60d557310985722eca5e15d02e0b20107fa72e788ed6ca603f0e0c",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "gluten",
+    "family": "Gluten",
+    "provider": "google",
+    "attribution": "Copyright 2020 The Gluten Project Authors (https://github.com/Etcetera-Type-Co/Gluten)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Gluten",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+134-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2BC, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-latin-ext-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-vietnamese-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-latin-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+2007-2008, U+200A, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2081, U+2083-2089, U+2116, U+215B-215E, U+2206, U+2219, U+221E, U+2248, U+2260, U+2264-2265, U+F6C3, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-extra-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+134-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2BC, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-latin-ext-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-vietnamese-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-latin-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+2007-2008, U+200A, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2081, U+2083-2089, U+2116, U+215B-215E, U+2206, U+2219, U+221E, U+2248, U+2260, U+2264-2265, U+F6C3, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-extra-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+134-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2BC, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-latin-ext-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-vietnamese-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-latin-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+2007-2008, U+200A, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2081, U+2083-2089, U+2116, U+215B-215E, U+2206, U+2219, U+221E, U+2248, U+2260, U+2264-2265, U+F6C3, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-extra-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+134-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2BC, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-vietnamese-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+2007-2008, U+200A, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2081, U+2083-2089, U+2116, U+215B-215E, U+2206, U+2219, U+221E, U+2248, U+2260, U+2264-2265, U+F6C3, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+134-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2BC, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-latin-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-vietnamese-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+2007-2008, U+200A, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2081, U+2083-2089, U+2116, U+215B-215E, U+2206, U+2219, U+221E, U+2248, U+2260, U+2264-2265, U+F6C3, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+134-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2BC, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-latin-ext-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-vietnamese-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-latin-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+2007-2008, U+200A, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2081, U+2083-2089, U+2116, U+215B-215E, U+2206, U+2219, U+221E, U+2248, U+2260, U+2264-2265, U+F6C3, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-extra-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+134-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2BC, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-latin-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-vietnamese-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+2007-2008, U+200A, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2081, U+2083-2089, U+2116, U+215B-215E, U+2206, U+2219, U+221E, U+2248, U+2260, U+2264-2265, U+F6C3, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+134-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2BC, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-latin-ext-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-vietnamese-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-latin-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+2007-2008, U+200A, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2081, U+2083-2089, U+2116, U+215B-215E, U+2206, U+2219, U+221E, U+2248, U+2260, U+2264-2265, U+F6C3, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-extra-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+134-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2BC, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E80-1E85, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-latin-ext-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-vietnamese-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-latin-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-338, U+2007-2008, U+200A, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2081, U+2083-2089, U+2116, U+215B-215E, U+2206, U+2219, U+221E, U+2248, U+2260, U+2264-2265, U+F6C3, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gluten-extra-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "100.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "latin-ext.css": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32
+      ],
+      "latin-ext-100.css": [
+        0
+      ],
+      "vietnamese.css": [
+        1,
+        5,
+        9,
+        13,
+        17,
+        21,
+        25,
+        29,
+        33
+      ],
+      "vietnamese-100.css": [
+        1
+      ],
+      "latin.css": [
+        2,
+        6,
+        10,
+        14,
+        18,
+        22,
+        26,
+        30,
+        34
+      ],
+      "latin-100.css": [
+        2
+      ],
+      "extra.css": [
+        3,
+        7,
+        11,
+        15,
+        19,
+        23,
+        27,
+        31,
+        35
+      ],
+      "extra-100.css": [
+        3
+      ],
+      "200.css": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "latin-ext-200.css": [
+        4
+      ],
+      "vietnamese-200.css": [
+        5
+      ],
+      "latin-200.css": [
+        6
+      ],
+      "extra-200.css": [
+        7
+      ],
+      "300.css": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "latin-ext-300.css": [
+        8
+      ],
+      "vietnamese-300.css": [
+        9
+      ],
+      "latin-300.css": [
+        10
+      ],
+      "extra-300.css": [
+        11
+      ],
+      "400.css": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "latin-ext-400.css": [
+        12
+      ],
+      "vietnamese-400.css": [
+        13
+      ],
+      "latin-400.css": [
+        14
+      ],
+      "extra-400.css": [
+        15
+      ],
+      "500.css": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "latin-ext-500.css": [
+        16
+      ],
+      "vietnamese-500.css": [
+        17
+      ],
+      "latin-500.css": [
+        18
+      ],
+      "extra-500.css": [
+        19
+      ],
+      "600.css": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "latin-ext-600.css": [
+        20
+      ],
+      "vietnamese-600.css": [
+        21
+      ],
+      "latin-600.css": [
+        22
+      ],
+      "extra-600.css": [
+        23
+      ],
+      "700.css": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "latin-ext-700.css": [
+        24
+      ],
+      "vietnamese-700.css": [
+        25
+      ],
+      "latin-700.css": [
+        26
+      ],
+      "extra-700.css": [
+        27
+      ],
+      "800.css": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "latin-ext-800.css": [
+        28
+      ],
+      "vietnamese-800.css": [
+        29
+      ],
+      "latin-800.css": [
+        30
+      ],
+      "extra-800.css": [
+        31
+      ],
+      "900.css": [
+        32,
+        33,
+        34,
+        35
+      ],
+      "latin-ext-900.css": [
+        32
+      ],
+      "vietnamese-900.css": [
+        33
+      ],
+      "latin-900.css": [
+        34
+      ],
+      "extra-900.css": [
+        35
+      ],
+      "index.css": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  },
+  "files": {
+    "files/gluten-extra-100-normal.woff2": {
+      "sha256": "3e8dd7b5b17d7c803e136f9ff7a64544f8cc40ff802978627c09bd67c6a8dbfa",
+      "size": 6672
+    },
+    "files/gluten-extra-200-normal.woff2": {
+      "sha256": "d7ea956f60c682ee8345c6ae4dceeb98d2e6a5c2cbd8631f69d2033e42f86c16",
+      "size": 7032
+    },
+    "files/gluten-extra-300-normal.woff2": {
+      "sha256": "d21c713c97aacb8492a1b8a0f50f94322098cfb7af8883b39b9f762a082659ee",
+      "size": 7092
+    },
+    "files/gluten-extra-400-normal.woff2": {
+      "sha256": "552d2252e2a69ec7b7b37380188bda63ff68315434fb85884f759e3b4a927af3",
+      "size": 7096
+    },
+    "files/gluten-extra-500-normal.woff2": {
+      "sha256": "e257aae481b224b570c7a6e1295ecfce58fe89f68fa1a38c63d66d942258c305",
+      "size": 6988
+    },
+    "files/gluten-extra-600-normal.woff2": {
+      "sha256": "c5cb4937b7e7e7cdb44ce1e5efc2c7188f8ef7fefdb4fb30e98c554e0abce1e6",
+      "size": 7132
+    },
+    "files/gluten-extra-700-normal.woff2": {
+      "sha256": "61c98d5a27ed35e01f646e3e06a601d5947f2f685fcdb865d1d3f70b1f715ccb",
+      "size": 7084
+    },
+    "files/gluten-extra-800-normal.woff2": {
+      "sha256": "0a2faab150bf1e44138cfa3e497798d7de22f34afaeda4a75dd0bb59b7f29bd8",
+      "size": 7072
+    },
+    "files/gluten-extra-900-normal.woff2": {
+      "sha256": "52dc5c4a10a2ecf43e5571bf88d1d20e2cedda01b7177eb4fa84f200ae2e15b4",
+      "size": 6700
+    },
+    "files/gluten-latin-100-normal.woff2": {
+      "sha256": "b276d2570c2cfe1cb8bf05186278231b6e5050c09af9bc33e0299a695aad393f",
+      "size": 22276
+    },
+    "files/gluten-latin-200-normal.woff2": {
+      "sha256": "7017bf91422dcce773bca0e062de372d9950e6b80f346bb3ed082118391b9708",
+      "size": 23328
+    },
+    "files/gluten-latin-300-normal.woff2": {
+      "sha256": "67c72ec6da879d2647167ecd073976ee6f762a6075be243810a490f416ee31f7",
+      "size": 23408
+    },
+    "files/gluten-latin-400-normal.woff2": {
+      "sha256": "f77430564891fff527a5536d31c2382d38765e24ca84a2cd27d1e727ab803e11",
+      "size": 23504
+    },
+    "files/gluten-latin-500-normal.woff2": {
+      "sha256": "7bab235c19531e6f6e0e94237325a0aaefff78fa8a40cf18ffdbf0709926abe0",
+      "size": 23288
+    },
+    "files/gluten-latin-600-normal.woff2": {
+      "sha256": "25e3a0b1df83a3384312bc14a2d53f7ca9c8535b3a0e09cd04a868549243e9b9",
+      "size": 23452
+    },
+    "files/gluten-latin-700-normal.woff2": {
+      "sha256": "9c31cfcede2db1a37f7a4cd7bde6d6690c886a68147cb25774f8177d70e68f0d",
+      "size": 23436
+    },
+    "files/gluten-latin-800-normal.woff2": {
+      "sha256": "5d848943cdf2c9f6d5394507e9a279cbd097dca60a53cc3286af2569faa7b7b1",
+      "size": 23340
+    },
+    "files/gluten-latin-900-normal.woff2": {
+      "sha256": "ae0dbc015f05518a85f72563e273da37e4949c5d7d407c6907602ec1e76bc234",
+      "size": 22436
+    },
+    "files/gluten-latin-ext-100-normal.woff2": {
+      "sha256": "8d5e31e37d3ca3850bbcd4e83a062164299c50a32cb84cecf0ff2eaa53bc914b",
+      "size": 15460
+    },
+    "files/gluten-latin-ext-200-normal.woff2": {
+      "sha256": "b210b7c69d67068196ad26dafad60c53fdf8a147b2cf3015fa3cbbad4dade9a9",
+      "size": 16684
+    },
+    "files/gluten-latin-ext-300-normal.woff2": {
+      "sha256": "dedc433e762072919b2df41b35bebf9f92a120075e7fe2e482387503bc832efa",
+      "size": 16568
+    },
+    "files/gluten-latin-ext-400-normal.woff2": {
+      "sha256": "156f5785878bc3c76ea158b9bfe3fb796d807aad94694c72b2a3f18f701a2b08",
+      "size": 16676
+    },
+    "files/gluten-latin-ext-500-normal.woff2": {
+      "sha256": "46b054a04300ac8788094be0b298e033535732f9a3009c6af3caede59e7fe2be",
+      "size": 16492
+    },
+    "files/gluten-latin-ext-600-normal.woff2": {
+      "sha256": "555872fa3abd73b8fc787038416e7d06a9bfbfa4af6acf90b6d7ceeec39b310c",
+      "size": 16668
+    },
+    "files/gluten-latin-ext-700-normal.woff2": {
+      "sha256": "1f5ac6b6c90c112029a393fc9e45acaba8023ca022dbf172b4db3093e67da38c",
+      "size": 16648
+    },
+    "files/gluten-latin-ext-800-normal.woff2": {
+      "sha256": "56f9c72733f1a77af2ba0285ca33b06239ea7307e3071916e83eb7748ea2b3eb",
+      "size": 16664
+    },
+    "files/gluten-latin-ext-900-normal.woff2": {
+      "sha256": "98d6bf0f7d4926e64146e0470cba3c13dc02be5b80254ac69918f83d9ba6a6c0",
+      "size": 15604
+    },
+    "files/gluten-vietnamese-100-normal.woff2": {
+      "sha256": "d9ce9a673ea221f97e64d642cef85080d9b380fa0701be61a212ad9179560688",
+      "size": 5632
+    },
+    "files/gluten-vietnamese-200-normal.woff2": {
+      "sha256": "10e52c2c8d30e6254023d61df23233527c200ad57f78ce3f702d675221f41e0a",
+      "size": 5916
+    },
+    "files/gluten-vietnamese-300-normal.woff2": {
+      "sha256": "7bce8fe02e9f82affbac6a5153fa65b8aecf995ca6bc4e8914319eda2ede00dc",
+      "size": 5976
+    },
+    "files/gluten-vietnamese-400-normal.woff2": {
+      "sha256": "9146bbf0735f4332ea746beee5dc6d79f327892dd3603d0251e6874e17218997",
+      "size": 5980
+    },
+    "files/gluten-vietnamese-500-normal.woff2": {
+      "sha256": "0ba29490a29c53e585665b441afb2f938a5144937b003528723eb97db0c014dc",
+      "size": 5864
+    },
+    "files/gluten-vietnamese-600-normal.woff2": {
+      "sha256": "d786ff7357e19415c2645e8deeea8663045c95acacff4c612802628ef13a5645",
+      "size": 5980
+    },
+    "files/gluten-vietnamese-700-normal.woff2": {
+      "sha256": "2b312b15ab9d480b51b738ce6b4a387ffabee1ca7a3fbcfe3a3865420a46f429",
+      "size": 6072
+    },
+    "files/gluten-vietnamese-800-normal.woff2": {
+      "sha256": "9628811cc3a758bca6ec0f54d93577aecbcb7afbca47b85c90442ecd78457c20",
+      "size": 6032
+    },
+    "files/gluten-vietnamese-900-normal.woff2": {
+      "sha256": "f37a8f284514bc06ed8d11c027c2dbb385dead81c3be3e7c55f4f35b1ff2d440",
+      "size": 5564
+    }
+  }
+}

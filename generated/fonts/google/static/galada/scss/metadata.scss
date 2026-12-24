@@ -1,0 +1,24 @@
+$metadata: (
+  'id': 'galada',
+  'family': 'Galada',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('bengali', 'latin', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'bengali', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+D, U+20, U+964-965, U+981-983, U+985-98C, U+98F-990, U+993-9A8, U+9AA-9B0, U+9B2, U+9B6-9B9, U+9BC-9C4, U+9C7-9C8, U+9CB-9CE, U+9D7, U+9DC-9DD, U+9DF-9E3, U+9E6-9FA, U+200C-200D, U+20B9, U+25CC', 'sources': (('filename': 'galada-bengali-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+D, U+20-7E, U+A1-AE, U+B0-B4, U+B6-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122', 'sources': (('filename': 'galada-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+104-107, U+10C-10D, U+118-119, U+141-144, U+15A-15B, U+160-161, U+178-17E, U+192, U+2C7, U+2DB, U+2020-2021, U+2030, U+FB01-FB02', 'sources': (('filename': 'galada-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1, 2,),
+    'bengali.css': (0,),
+    'bengali-400.css': (0,),
+    'latin.css': (1,),
+    'latin-400.css': (1,),
+    'extra.css': (2,),
+    'extra-400.css': (2,),
+    'index.css': (0, 1, 2,),
+  ),
+) !default;

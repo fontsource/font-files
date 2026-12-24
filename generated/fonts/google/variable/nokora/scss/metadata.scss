@@ -1,0 +1,18 @@
+$metadata: (
+  'id': 'nokora',
+  'family': 'Nokora',
+  'variable': true,
+  'defaults': ('weight': 100 900, 'style': 'normal', 'axis': 'wght'),
+  'subsets': ('khmer', 'latin',),
+  'styles': ('normal',),
+  'weights': ('100 900',),
+  'axisTags': ('wght.css': ('wght',), 'index.css': ('wght',)),
+  'faces': (
+    ('subset': 'khmer', 'axisKey': 'wght', 'weight': 100 900, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-5F, U+61-7E, U+A0, U+AB, U+BB, U+1780-17DD, U+17E0-17E9, U+25CC', 'sources': (('filename': 'nokora-khmer-wght-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin', 'axisKey': 'wght', 'weight': 100 900, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+A0, U+AB, U+BB', 'sources': (('filename': 'nokora-latin-wght-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    'wght.css': (0, 1,),
+    'index.css': (0, 1,),
+  ),
+) !default;

@@ -1,0 +1,148 @@
+{
+  "artifact": "49ce0eb0f8d9d8613c88dc2854486b44bb45adedd749e7102213d3a9ed002ef9",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "noto-sans-rejang",
+    "family": "Noto Sans Rejang",
+    "provider": "google",
+    "attribution": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/rejang)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext",
+      "rejang"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Noto Sans Rejang",
+    "sourceModified": "2026-04-27",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+136-137, U+139-13E, U+141-148, U+150-151, U+154-155, U+158-15B, U+15E-161, U+164-165, U+16A-16B, U+16E-17E, U+218-21B, U+237, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-rejang-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "rejang",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+200B-200D, U+25CC, U+A930-A953, U+A95F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-rejang-rejang-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-rejang-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-rejang-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "rejang.css": [
+        1
+      ],
+      "rejang-400.css": [
+        1
+      ],
+      "latin.css": [
+        2
+      ],
+      "latin-400.css": [
+        2
+      ],
+      "extra.css": [
+        3
+      ],
+      "extra-400.css": [
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/noto-sans-rejang-extra-400-normal.woff2": {
+      "sha256": "695214c78db7f47c87442233b33dbba4cddce1bd169fd2cff32bf41507f7ec2e",
+      "size": 3264
+    },
+    "files/noto-sans-rejang-latin-400-normal.woff2": {
+      "sha256": "66e77fa22eb26c299e0e22594a8af84a2847d3881b8d6139786af9076fe0cc45",
+      "size": 14900
+    },
+    "files/noto-sans-rejang-latin-ext-400-normal.woff2": {
+      "sha256": "e2927732aaf28d93051dbd4e346958fecbbd575ee1254381054ec90b5bb5b2b8",
+      "size": 8860
+    },
+    "files/noto-sans-rejang-rejang-400-normal.woff2": {
+      "sha256": "7e42906e5e6b420f8553e8a4fd804fac835101e821294b17d52f735514c4071c",
+      "size": 5700
+    }
+  }
+}

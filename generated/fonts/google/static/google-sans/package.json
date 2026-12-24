@@ -1,0 +1,2356 @@
+{
+  "name": "@fontsource/google-sans",
+  "version": "6.0.0",
+  "description": "Self-host the Google Sans font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "google fonts",
+    "google-sans",
+    "Google Sans",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface"
+  ],
+  "homepage": "https://fontsource.org/fonts/google-sans",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/google/static/google-sans"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "f6eedfba5b979bf9f579617daf60b20af356e2eb2a05511286f7442f2f8e0ad5",
+  "publishHash": "91557379d17f1c906b89f698caed60f5ae9138182f0ba5008f975cfb4d19861a",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./400-italic.css"
+    },
+    "./400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./400-italic.css"
+    },
+    "./400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./400.css"
+    },
+    "./400": {
+      "types": "./index.d.css.ts",
+      "default": "./400.css"
+    },
+    "./500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./500-italic.css"
+    },
+    "./500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./500-italic.css"
+    },
+    "./500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./500.css"
+    },
+    "./500": {
+      "types": "./index.d.css.ts",
+      "default": "./500.css"
+    },
+    "./600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./600-italic.css"
+    },
+    "./600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./600-italic.css"
+    },
+    "./600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./600.css"
+    },
+    "./600": {
+      "types": "./index.d.css.ts",
+      "default": "./600.css"
+    },
+    "./700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./700-italic.css"
+    },
+    "./700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./700-italic.css"
+    },
+    "./700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./700.css"
+    },
+    "./700": {
+      "types": "./index.d.css.ts",
+      "default": "./700.css"
+    },
+    "./arabic-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./arabic-400-italic.css"
+    },
+    "./arabic-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./arabic-400-italic.css"
+    },
+    "./arabic-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./arabic-400.css"
+    },
+    "./arabic-400": {
+      "types": "./index.d.css.ts",
+      "default": "./arabic-400.css"
+    },
+    "./arabic-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./arabic-500-italic.css"
+    },
+    "./arabic-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./arabic-500-italic.css"
+    },
+    "./arabic-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./arabic-500.css"
+    },
+    "./arabic-500": {
+      "types": "./index.d.css.ts",
+      "default": "./arabic-500.css"
+    },
+    "./arabic-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./arabic-600-italic.css"
+    },
+    "./arabic-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./arabic-600-italic.css"
+    },
+    "./arabic-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./arabic-600.css"
+    },
+    "./arabic-600": {
+      "types": "./index.d.css.ts",
+      "default": "./arabic-600.css"
+    },
+    "./arabic-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./arabic-700-italic.css"
+    },
+    "./arabic-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./arabic-700-italic.css"
+    },
+    "./arabic-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./arabic-700.css"
+    },
+    "./arabic-700": {
+      "types": "./index.d.css.ts",
+      "default": "./arabic-700.css"
+    },
+    "./arabic-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./arabic-italic.css"
+    },
+    "./arabic-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./arabic-italic.css"
+    },
+    "./arabic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./arabic.css"
+    },
+    "./arabic": {
+      "types": "./index.d.css.ts",
+      "default": "./arabic.css"
+    },
+    "./armenian-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./armenian-400-italic.css"
+    },
+    "./armenian-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./armenian-400-italic.css"
+    },
+    "./armenian-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./armenian-400.css"
+    },
+    "./armenian-400": {
+      "types": "./index.d.css.ts",
+      "default": "./armenian-400.css"
+    },
+    "./armenian-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./armenian-500-italic.css"
+    },
+    "./armenian-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./armenian-500-italic.css"
+    },
+    "./armenian-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./armenian-500.css"
+    },
+    "./armenian-500": {
+      "types": "./index.d.css.ts",
+      "default": "./armenian-500.css"
+    },
+    "./armenian-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./armenian-600-italic.css"
+    },
+    "./armenian-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./armenian-600-italic.css"
+    },
+    "./armenian-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./armenian-600.css"
+    },
+    "./armenian-600": {
+      "types": "./index.d.css.ts",
+      "default": "./armenian-600.css"
+    },
+    "./armenian-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./armenian-700-italic.css"
+    },
+    "./armenian-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./armenian-700-italic.css"
+    },
+    "./armenian-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./armenian-700.css"
+    },
+    "./armenian-700": {
+      "types": "./index.d.css.ts",
+      "default": "./armenian-700.css"
+    },
+    "./armenian-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./armenian-italic.css"
+    },
+    "./armenian-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./armenian-italic.css"
+    },
+    "./armenian.css": {
+      "types": "./index.d.css.ts",
+      "default": "./armenian.css"
+    },
+    "./armenian": {
+      "types": "./index.d.css.ts",
+      "default": "./armenian.css"
+    },
+    "./bengali-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./bengali-400-italic.css"
+    },
+    "./bengali-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./bengali-400-italic.css"
+    },
+    "./bengali-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./bengali-400.css"
+    },
+    "./bengali-400": {
+      "types": "./index.d.css.ts",
+      "default": "./bengali-400.css"
+    },
+    "./bengali-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./bengali-500-italic.css"
+    },
+    "./bengali-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./bengali-500-italic.css"
+    },
+    "./bengali-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./bengali-500.css"
+    },
+    "./bengali-500": {
+      "types": "./index.d.css.ts",
+      "default": "./bengali-500.css"
+    },
+    "./bengali-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./bengali-600-italic.css"
+    },
+    "./bengali-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./bengali-600-italic.css"
+    },
+    "./bengali-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./bengali-600.css"
+    },
+    "./bengali-600": {
+      "types": "./index.d.css.ts",
+      "default": "./bengali-600.css"
+    },
+    "./bengali-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./bengali-700-italic.css"
+    },
+    "./bengali-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./bengali-700-italic.css"
+    },
+    "./bengali-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./bengali-700.css"
+    },
+    "./bengali-700": {
+      "types": "./index.d.css.ts",
+      "default": "./bengali-700.css"
+    },
+    "./bengali-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./bengali-italic.css"
+    },
+    "./bengali-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./bengali-italic.css"
+    },
+    "./bengali.css": {
+      "types": "./index.d.css.ts",
+      "default": "./bengali.css"
+    },
+    "./bengali": {
+      "types": "./index.d.css.ts",
+      "default": "./bengali.css"
+    },
+    "./canadian-aboriginal-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./canadian-aboriginal-400-italic.css"
+    },
+    "./canadian-aboriginal-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./canadian-aboriginal-400-italic.css"
+    },
+    "./canadian-aboriginal-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./canadian-aboriginal-400.css"
+    },
+    "./canadian-aboriginal-400": {
+      "types": "./index.d.css.ts",
+      "default": "./canadian-aboriginal-400.css"
+    },
+    "./canadian-aboriginal-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./canadian-aboriginal-500-italic.css"
+    },
+    "./canadian-aboriginal-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./canadian-aboriginal-500-italic.css"
+    },
+    "./canadian-aboriginal-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./canadian-aboriginal-500.css"
+    },
+    "./canadian-aboriginal-500": {
+      "types": "./index.d.css.ts",
+      "default": "./canadian-aboriginal-500.css"
+    },
+    "./canadian-aboriginal-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./canadian-aboriginal-600-italic.css"
+    },
+    "./canadian-aboriginal-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./canadian-aboriginal-600-italic.css"
+    },
+    "./canadian-aboriginal-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./canadian-aboriginal-600.css"
+    },
+    "./canadian-aboriginal-600": {
+      "types": "./index.d.css.ts",
+      "default": "./canadian-aboriginal-600.css"
+    },
+    "./canadian-aboriginal-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./canadian-aboriginal-700-italic.css"
+    },
+    "./canadian-aboriginal-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./canadian-aboriginal-700-italic.css"
+    },
+    "./canadian-aboriginal-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./canadian-aboriginal-700.css"
+    },
+    "./canadian-aboriginal-700": {
+      "types": "./index.d.css.ts",
+      "default": "./canadian-aboriginal-700.css"
+    },
+    "./canadian-aboriginal-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./canadian-aboriginal-italic.css"
+    },
+    "./canadian-aboriginal-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./canadian-aboriginal-italic.css"
+    },
+    "./canadian-aboriginal.css": {
+      "types": "./index.d.css.ts",
+      "default": "./canadian-aboriginal.css"
+    },
+    "./canadian-aboriginal": {
+      "types": "./index.d.css.ts",
+      "default": "./canadian-aboriginal.css"
+    },
+    "./cyrillic-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-400-italic.css"
+    },
+    "./cyrillic-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-400-italic.css"
+    },
+    "./cyrillic-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-400.css"
+    },
+    "./cyrillic-400": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-400.css"
+    },
+    "./cyrillic-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-500-italic.css"
+    },
+    "./cyrillic-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-500-italic.css"
+    },
+    "./cyrillic-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-500.css"
+    },
+    "./cyrillic-500": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-500.css"
+    },
+    "./cyrillic-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-600-italic.css"
+    },
+    "./cyrillic-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-600-italic.css"
+    },
+    "./cyrillic-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-600.css"
+    },
+    "./cyrillic-600": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-600.css"
+    },
+    "./cyrillic-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-700-italic.css"
+    },
+    "./cyrillic-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-700-italic.css"
+    },
+    "./cyrillic-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-700.css"
+    },
+    "./cyrillic-700": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-700.css"
+    },
+    "./cyrillic-ext-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-ext-400-italic.css"
+    },
+    "./cyrillic-ext-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-ext-400-italic.css"
+    },
+    "./cyrillic-ext-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-ext-400.css"
+    },
+    "./cyrillic-ext-400": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-ext-400.css"
+    },
+    "./cyrillic-ext-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-ext-500-italic.css"
+    },
+    "./cyrillic-ext-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-ext-500-italic.css"
+    },
+    "./cyrillic-ext-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-ext-500.css"
+    },
+    "./cyrillic-ext-500": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-ext-500.css"
+    },
+    "./cyrillic-ext-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-ext-600-italic.css"
+    },
+    "./cyrillic-ext-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-ext-600-italic.css"
+    },
+    "./cyrillic-ext-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-ext-600.css"
+    },
+    "./cyrillic-ext-600": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-ext-600.css"
+    },
+    "./cyrillic-ext-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-ext-700-italic.css"
+    },
+    "./cyrillic-ext-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-ext-700-italic.css"
+    },
+    "./cyrillic-ext-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-ext-700.css"
+    },
+    "./cyrillic-ext-700": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-ext-700.css"
+    },
+    "./cyrillic-ext-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-ext-italic.css"
+    },
+    "./cyrillic-ext-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-ext-italic.css"
+    },
+    "./cyrillic-ext.css": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-ext.css"
+    },
+    "./cyrillic-ext": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-ext.css"
+    },
+    "./cyrillic-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-italic.css"
+    },
+    "./cyrillic-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-italic.css"
+    },
+    "./cyrillic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic.css"
+    },
+    "./cyrillic": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic.css"
+    },
+    "./devanagari-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./devanagari-400-italic.css"
+    },
+    "./devanagari-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./devanagari-400-italic.css"
+    },
+    "./devanagari-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./devanagari-400.css"
+    },
+    "./devanagari-400": {
+      "types": "./index.d.css.ts",
+      "default": "./devanagari-400.css"
+    },
+    "./devanagari-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./devanagari-500-italic.css"
+    },
+    "./devanagari-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./devanagari-500-italic.css"
+    },
+    "./devanagari-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./devanagari-500.css"
+    },
+    "./devanagari-500": {
+      "types": "./index.d.css.ts",
+      "default": "./devanagari-500.css"
+    },
+    "./devanagari-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./devanagari-600-italic.css"
+    },
+    "./devanagari-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./devanagari-600-italic.css"
+    },
+    "./devanagari-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./devanagari-600.css"
+    },
+    "./devanagari-600": {
+      "types": "./index.d.css.ts",
+      "default": "./devanagari-600.css"
+    },
+    "./devanagari-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./devanagari-700-italic.css"
+    },
+    "./devanagari-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./devanagari-700-italic.css"
+    },
+    "./devanagari-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./devanagari-700.css"
+    },
+    "./devanagari-700": {
+      "types": "./index.d.css.ts",
+      "default": "./devanagari-700.css"
+    },
+    "./devanagari-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./devanagari-italic.css"
+    },
+    "./devanagari-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./devanagari-italic.css"
+    },
+    "./devanagari.css": {
+      "types": "./index.d.css.ts",
+      "default": "./devanagari.css"
+    },
+    "./devanagari": {
+      "types": "./index.d.css.ts",
+      "default": "./devanagari.css"
+    },
+    "./ethiopic-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./ethiopic-400-italic.css"
+    },
+    "./ethiopic-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./ethiopic-400-italic.css"
+    },
+    "./ethiopic-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./ethiopic-400.css"
+    },
+    "./ethiopic-400": {
+      "types": "./index.d.css.ts",
+      "default": "./ethiopic-400.css"
+    },
+    "./ethiopic-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./ethiopic-500-italic.css"
+    },
+    "./ethiopic-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./ethiopic-500-italic.css"
+    },
+    "./ethiopic-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./ethiopic-500.css"
+    },
+    "./ethiopic-500": {
+      "types": "./index.d.css.ts",
+      "default": "./ethiopic-500.css"
+    },
+    "./ethiopic-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./ethiopic-600-italic.css"
+    },
+    "./ethiopic-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./ethiopic-600-italic.css"
+    },
+    "./ethiopic-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./ethiopic-600.css"
+    },
+    "./ethiopic-600": {
+      "types": "./index.d.css.ts",
+      "default": "./ethiopic-600.css"
+    },
+    "./ethiopic-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./ethiopic-700-italic.css"
+    },
+    "./ethiopic-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./ethiopic-700-italic.css"
+    },
+    "./ethiopic-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./ethiopic-700.css"
+    },
+    "./ethiopic-700": {
+      "types": "./index.d.css.ts",
+      "default": "./ethiopic-700.css"
+    },
+    "./ethiopic-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./ethiopic-italic.css"
+    },
+    "./ethiopic-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./ethiopic-italic.css"
+    },
+    "./ethiopic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./ethiopic.css"
+    },
+    "./ethiopic": {
+      "types": "./index.d.css.ts",
+      "default": "./ethiopic.css"
+    },
+    "./extra-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./extra-400-italic.css"
+    },
+    "./extra-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./extra-400-italic.css"
+    },
+    "./extra-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./extra-400.css"
+    },
+    "./extra-400": {
+      "types": "./index.d.css.ts",
+      "default": "./extra-400.css"
+    },
+    "./extra-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./extra-500-italic.css"
+    },
+    "./extra-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./extra-500-italic.css"
+    },
+    "./extra-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./extra-500.css"
+    },
+    "./extra-500": {
+      "types": "./index.d.css.ts",
+      "default": "./extra-500.css"
+    },
+    "./extra-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./extra-600-italic.css"
+    },
+    "./extra-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./extra-600-italic.css"
+    },
+    "./extra-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./extra-600.css"
+    },
+    "./extra-600": {
+      "types": "./index.d.css.ts",
+      "default": "./extra-600.css"
+    },
+    "./extra-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./extra-700-italic.css"
+    },
+    "./extra-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./extra-700-italic.css"
+    },
+    "./extra-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./extra-700.css"
+    },
+    "./extra-700": {
+      "types": "./index.d.css.ts",
+      "default": "./extra-700.css"
+    },
+    "./extra-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./extra-italic.css"
+    },
+    "./extra-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./extra-italic.css"
+    },
+    "./extra.css": {
+      "types": "./index.d.css.ts",
+      "default": "./extra.css"
+    },
+    "./extra": {
+      "types": "./index.d.css.ts",
+      "default": "./extra.css"
+    },
+    "./georgian-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./georgian-400-italic.css"
+    },
+    "./georgian-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./georgian-400-italic.css"
+    },
+    "./georgian-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./georgian-400.css"
+    },
+    "./georgian-400": {
+      "types": "./index.d.css.ts",
+      "default": "./georgian-400.css"
+    },
+    "./georgian-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./georgian-500-italic.css"
+    },
+    "./georgian-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./georgian-500-italic.css"
+    },
+    "./georgian-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./georgian-500.css"
+    },
+    "./georgian-500": {
+      "types": "./index.d.css.ts",
+      "default": "./georgian-500.css"
+    },
+    "./georgian-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./georgian-600-italic.css"
+    },
+    "./georgian-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./georgian-600-italic.css"
+    },
+    "./georgian-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./georgian-600.css"
+    },
+    "./georgian-600": {
+      "types": "./index.d.css.ts",
+      "default": "./georgian-600.css"
+    },
+    "./georgian-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./georgian-700-italic.css"
+    },
+    "./georgian-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./georgian-700-italic.css"
+    },
+    "./georgian-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./georgian-700.css"
+    },
+    "./georgian-700": {
+      "types": "./index.d.css.ts",
+      "default": "./georgian-700.css"
+    },
+    "./georgian-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./georgian-italic.css"
+    },
+    "./georgian-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./georgian-italic.css"
+    },
+    "./georgian.css": {
+      "types": "./index.d.css.ts",
+      "default": "./georgian.css"
+    },
+    "./georgian": {
+      "types": "./index.d.css.ts",
+      "default": "./georgian.css"
+    },
+    "./greek-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-400-italic.css"
+    },
+    "./greek-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-400-italic.css"
+    },
+    "./greek-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-400.css"
+    },
+    "./greek-400": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-400.css"
+    },
+    "./greek-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-500-italic.css"
+    },
+    "./greek-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-500-italic.css"
+    },
+    "./greek-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-500.css"
+    },
+    "./greek-500": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-500.css"
+    },
+    "./greek-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-600-italic.css"
+    },
+    "./greek-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-600-italic.css"
+    },
+    "./greek-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-600.css"
+    },
+    "./greek-600": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-600.css"
+    },
+    "./greek-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-700-italic.css"
+    },
+    "./greek-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-700-italic.css"
+    },
+    "./greek-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-700.css"
+    },
+    "./greek-700": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-700.css"
+    },
+    "./greek-ext-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-ext-400-italic.css"
+    },
+    "./greek-ext-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-ext-400-italic.css"
+    },
+    "./greek-ext-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-ext-400.css"
+    },
+    "./greek-ext-400": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-ext-400.css"
+    },
+    "./greek-ext-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-ext-500-italic.css"
+    },
+    "./greek-ext-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-ext-500-italic.css"
+    },
+    "./greek-ext-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-ext-500.css"
+    },
+    "./greek-ext-500": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-ext-500.css"
+    },
+    "./greek-ext-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-ext-600-italic.css"
+    },
+    "./greek-ext-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-ext-600-italic.css"
+    },
+    "./greek-ext-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-ext-600.css"
+    },
+    "./greek-ext-600": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-ext-600.css"
+    },
+    "./greek-ext-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-ext-700-italic.css"
+    },
+    "./greek-ext-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-ext-700-italic.css"
+    },
+    "./greek-ext-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-ext-700.css"
+    },
+    "./greek-ext-700": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-ext-700.css"
+    },
+    "./greek-ext-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-ext-italic.css"
+    },
+    "./greek-ext-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-ext-italic.css"
+    },
+    "./greek-ext.css": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-ext.css"
+    },
+    "./greek-ext": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-ext.css"
+    },
+    "./greek-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-italic.css"
+    },
+    "./greek-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./greek-italic.css"
+    },
+    "./greek.css": {
+      "types": "./index.d.css.ts",
+      "default": "./greek.css"
+    },
+    "./greek": {
+      "types": "./index.d.css.ts",
+      "default": "./greek.css"
+    },
+    "./gujarati-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./gujarati-400-italic.css"
+    },
+    "./gujarati-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./gujarati-400-italic.css"
+    },
+    "./gujarati-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./gujarati-400.css"
+    },
+    "./gujarati-400": {
+      "types": "./index.d.css.ts",
+      "default": "./gujarati-400.css"
+    },
+    "./gujarati-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./gujarati-500-italic.css"
+    },
+    "./gujarati-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./gujarati-500-italic.css"
+    },
+    "./gujarati-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./gujarati-500.css"
+    },
+    "./gujarati-500": {
+      "types": "./index.d.css.ts",
+      "default": "./gujarati-500.css"
+    },
+    "./gujarati-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./gujarati-600-italic.css"
+    },
+    "./gujarati-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./gujarati-600-italic.css"
+    },
+    "./gujarati-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./gujarati-600.css"
+    },
+    "./gujarati-600": {
+      "types": "./index.d.css.ts",
+      "default": "./gujarati-600.css"
+    },
+    "./gujarati-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./gujarati-700-italic.css"
+    },
+    "./gujarati-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./gujarati-700-italic.css"
+    },
+    "./gujarati-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./gujarati-700.css"
+    },
+    "./gujarati-700": {
+      "types": "./index.d.css.ts",
+      "default": "./gujarati-700.css"
+    },
+    "./gujarati-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./gujarati-italic.css"
+    },
+    "./gujarati-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./gujarati-italic.css"
+    },
+    "./gujarati.css": {
+      "types": "./index.d.css.ts",
+      "default": "./gujarati.css"
+    },
+    "./gujarati": {
+      "types": "./index.d.css.ts",
+      "default": "./gujarati.css"
+    },
+    "./gurmukhi-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./gurmukhi-400-italic.css"
+    },
+    "./gurmukhi-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./gurmukhi-400-italic.css"
+    },
+    "./gurmukhi-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./gurmukhi-400.css"
+    },
+    "./gurmukhi-400": {
+      "types": "./index.d.css.ts",
+      "default": "./gurmukhi-400.css"
+    },
+    "./gurmukhi-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./gurmukhi-500-italic.css"
+    },
+    "./gurmukhi-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./gurmukhi-500-italic.css"
+    },
+    "./gurmukhi-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./gurmukhi-500.css"
+    },
+    "./gurmukhi-500": {
+      "types": "./index.d.css.ts",
+      "default": "./gurmukhi-500.css"
+    },
+    "./gurmukhi-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./gurmukhi-600-italic.css"
+    },
+    "./gurmukhi-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./gurmukhi-600-italic.css"
+    },
+    "./gurmukhi-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./gurmukhi-600.css"
+    },
+    "./gurmukhi-600": {
+      "types": "./index.d.css.ts",
+      "default": "./gurmukhi-600.css"
+    },
+    "./gurmukhi-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./gurmukhi-700-italic.css"
+    },
+    "./gurmukhi-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./gurmukhi-700-italic.css"
+    },
+    "./gurmukhi-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./gurmukhi-700.css"
+    },
+    "./gurmukhi-700": {
+      "types": "./index.d.css.ts",
+      "default": "./gurmukhi-700.css"
+    },
+    "./gurmukhi-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./gurmukhi-italic.css"
+    },
+    "./gurmukhi-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./gurmukhi-italic.css"
+    },
+    "./gurmukhi.css": {
+      "types": "./index.d.css.ts",
+      "default": "./gurmukhi.css"
+    },
+    "./gurmukhi": {
+      "types": "./index.d.css.ts",
+      "default": "./gurmukhi.css"
+    },
+    "./hebrew-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./hebrew-400-italic.css"
+    },
+    "./hebrew-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./hebrew-400-italic.css"
+    },
+    "./hebrew-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./hebrew-400.css"
+    },
+    "./hebrew-400": {
+      "types": "./index.d.css.ts",
+      "default": "./hebrew-400.css"
+    },
+    "./hebrew-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./hebrew-500-italic.css"
+    },
+    "./hebrew-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./hebrew-500-italic.css"
+    },
+    "./hebrew-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./hebrew-500.css"
+    },
+    "./hebrew-500": {
+      "types": "./index.d.css.ts",
+      "default": "./hebrew-500.css"
+    },
+    "./hebrew-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./hebrew-600-italic.css"
+    },
+    "./hebrew-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./hebrew-600-italic.css"
+    },
+    "./hebrew-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./hebrew-600.css"
+    },
+    "./hebrew-600": {
+      "types": "./index.d.css.ts",
+      "default": "./hebrew-600.css"
+    },
+    "./hebrew-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./hebrew-700-italic.css"
+    },
+    "./hebrew-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./hebrew-700-italic.css"
+    },
+    "./hebrew-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./hebrew-700.css"
+    },
+    "./hebrew-700": {
+      "types": "./index.d.css.ts",
+      "default": "./hebrew-700.css"
+    },
+    "./hebrew-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./hebrew-italic.css"
+    },
+    "./hebrew-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./hebrew-italic.css"
+    },
+    "./hebrew.css": {
+      "types": "./index.d.css.ts",
+      "default": "./hebrew.css"
+    },
+    "./hebrew": {
+      "types": "./index.d.css.ts",
+      "default": "./hebrew.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./kannada-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./kannada-400-italic.css"
+    },
+    "./kannada-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./kannada-400-italic.css"
+    },
+    "./kannada-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./kannada-400.css"
+    },
+    "./kannada-400": {
+      "types": "./index.d.css.ts",
+      "default": "./kannada-400.css"
+    },
+    "./kannada-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./kannada-500-italic.css"
+    },
+    "./kannada-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./kannada-500-italic.css"
+    },
+    "./kannada-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./kannada-500.css"
+    },
+    "./kannada-500": {
+      "types": "./index.d.css.ts",
+      "default": "./kannada-500.css"
+    },
+    "./kannada-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./kannada-600-italic.css"
+    },
+    "./kannada-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./kannada-600-italic.css"
+    },
+    "./kannada-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./kannada-600.css"
+    },
+    "./kannada-600": {
+      "types": "./index.d.css.ts",
+      "default": "./kannada-600.css"
+    },
+    "./kannada-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./kannada-700-italic.css"
+    },
+    "./kannada-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./kannada-700-italic.css"
+    },
+    "./kannada-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./kannada-700.css"
+    },
+    "./kannada-700": {
+      "types": "./index.d.css.ts",
+      "default": "./kannada-700.css"
+    },
+    "./kannada-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./kannada-italic.css"
+    },
+    "./kannada-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./kannada-italic.css"
+    },
+    "./kannada.css": {
+      "types": "./index.d.css.ts",
+      "default": "./kannada.css"
+    },
+    "./kannada": {
+      "types": "./index.d.css.ts",
+      "default": "./kannada.css"
+    },
+    "./khmer-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./khmer-400-italic.css"
+    },
+    "./khmer-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./khmer-400-italic.css"
+    },
+    "./khmer-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./khmer-400.css"
+    },
+    "./khmer-400": {
+      "types": "./index.d.css.ts",
+      "default": "./khmer-400.css"
+    },
+    "./khmer-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./khmer-500-italic.css"
+    },
+    "./khmer-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./khmer-500-italic.css"
+    },
+    "./khmer-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./khmer-500.css"
+    },
+    "./khmer-500": {
+      "types": "./index.d.css.ts",
+      "default": "./khmer-500.css"
+    },
+    "./khmer-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./khmer-600-italic.css"
+    },
+    "./khmer-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./khmer-600-italic.css"
+    },
+    "./khmer-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./khmer-600.css"
+    },
+    "./khmer-600": {
+      "types": "./index.d.css.ts",
+      "default": "./khmer-600.css"
+    },
+    "./khmer-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./khmer-700-italic.css"
+    },
+    "./khmer-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./khmer-700-italic.css"
+    },
+    "./khmer-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./khmer-700.css"
+    },
+    "./khmer-700": {
+      "types": "./index.d.css.ts",
+      "default": "./khmer-700.css"
+    },
+    "./khmer-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./khmer-italic.css"
+    },
+    "./khmer-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./khmer-italic.css"
+    },
+    "./khmer.css": {
+      "types": "./index.d.css.ts",
+      "default": "./khmer.css"
+    },
+    "./khmer": {
+      "types": "./index.d.css.ts",
+      "default": "./khmer.css"
+    },
+    "./lao-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./lao-400-italic.css"
+    },
+    "./lao-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./lao-400-italic.css"
+    },
+    "./lao-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./lao-400.css"
+    },
+    "./lao-400": {
+      "types": "./index.d.css.ts",
+      "default": "./lao-400.css"
+    },
+    "./lao-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./lao-500-italic.css"
+    },
+    "./lao-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./lao-500-italic.css"
+    },
+    "./lao-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./lao-500.css"
+    },
+    "./lao-500": {
+      "types": "./index.d.css.ts",
+      "default": "./lao-500.css"
+    },
+    "./lao-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./lao-600-italic.css"
+    },
+    "./lao-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./lao-600-italic.css"
+    },
+    "./lao-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./lao-600.css"
+    },
+    "./lao-600": {
+      "types": "./index.d.css.ts",
+      "default": "./lao-600.css"
+    },
+    "./lao-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./lao-700-italic.css"
+    },
+    "./lao-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./lao-700-italic.css"
+    },
+    "./lao-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./lao-700.css"
+    },
+    "./lao-700": {
+      "types": "./index.d.css.ts",
+      "default": "./lao-700.css"
+    },
+    "./lao-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./lao-italic.css"
+    },
+    "./lao-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./lao-italic.css"
+    },
+    "./lao.css": {
+      "types": "./index.d.css.ts",
+      "default": "./lao.css"
+    },
+    "./lao": {
+      "types": "./index.d.css.ts",
+      "default": "./lao.css"
+    },
+    "./latin-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-400-italic.css"
+    },
+    "./latin-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-400-italic.css"
+    },
+    "./latin-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-400.css"
+    },
+    "./latin-400": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-400.css"
+    },
+    "./latin-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-500-italic.css"
+    },
+    "./latin-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-500-italic.css"
+    },
+    "./latin-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-500.css"
+    },
+    "./latin-500": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-500.css"
+    },
+    "./latin-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-600-italic.css"
+    },
+    "./latin-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-600-italic.css"
+    },
+    "./latin-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-600.css"
+    },
+    "./latin-600": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-600.css"
+    },
+    "./latin-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-700-italic.css"
+    },
+    "./latin-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-700-italic.css"
+    },
+    "./latin-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-700.css"
+    },
+    "./latin-700": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-700.css"
+    },
+    "./latin-ext-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-ext-400-italic.css"
+    },
+    "./latin-ext-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-ext-400-italic.css"
+    },
+    "./latin-ext-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-ext-400.css"
+    },
+    "./latin-ext-400": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-ext-400.css"
+    },
+    "./latin-ext-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-ext-500-italic.css"
+    },
+    "./latin-ext-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-ext-500-italic.css"
+    },
+    "./latin-ext-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-ext-500.css"
+    },
+    "./latin-ext-500": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-ext-500.css"
+    },
+    "./latin-ext-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-ext-600-italic.css"
+    },
+    "./latin-ext-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-ext-600-italic.css"
+    },
+    "./latin-ext-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-ext-600.css"
+    },
+    "./latin-ext-600": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-ext-600.css"
+    },
+    "./latin-ext-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-ext-700-italic.css"
+    },
+    "./latin-ext-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-ext-700-italic.css"
+    },
+    "./latin-ext-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-ext-700.css"
+    },
+    "./latin-ext-700": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-ext-700.css"
+    },
+    "./latin-ext-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-ext-italic.css"
+    },
+    "./latin-ext-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-ext-italic.css"
+    },
+    "./latin-ext.css": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-ext.css"
+    },
+    "./latin-ext": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-ext.css"
+    },
+    "./latin-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-italic.css"
+    },
+    "./latin-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./latin-italic.css"
+    },
+    "./latin.css": {
+      "types": "./index.d.css.ts",
+      "default": "./latin.css"
+    },
+    "./latin": {
+      "types": "./index.d.css.ts",
+      "default": "./latin.css"
+    },
+    "./malayalam-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./malayalam-400-italic.css"
+    },
+    "./malayalam-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./malayalam-400-italic.css"
+    },
+    "./malayalam-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./malayalam-400.css"
+    },
+    "./malayalam-400": {
+      "types": "./index.d.css.ts",
+      "default": "./malayalam-400.css"
+    },
+    "./malayalam-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./malayalam-500-italic.css"
+    },
+    "./malayalam-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./malayalam-500-italic.css"
+    },
+    "./malayalam-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./malayalam-500.css"
+    },
+    "./malayalam-500": {
+      "types": "./index.d.css.ts",
+      "default": "./malayalam-500.css"
+    },
+    "./malayalam-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./malayalam-600-italic.css"
+    },
+    "./malayalam-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./malayalam-600-italic.css"
+    },
+    "./malayalam-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./malayalam-600.css"
+    },
+    "./malayalam-600": {
+      "types": "./index.d.css.ts",
+      "default": "./malayalam-600.css"
+    },
+    "./malayalam-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./malayalam-700-italic.css"
+    },
+    "./malayalam-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./malayalam-700-italic.css"
+    },
+    "./malayalam-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./malayalam-700.css"
+    },
+    "./malayalam-700": {
+      "types": "./index.d.css.ts",
+      "default": "./malayalam-700.css"
+    },
+    "./malayalam-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./malayalam-italic.css"
+    },
+    "./malayalam-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./malayalam-italic.css"
+    },
+    "./malayalam.css": {
+      "types": "./index.d.css.ts",
+      "default": "./malayalam.css"
+    },
+    "./malayalam": {
+      "types": "./index.d.css.ts",
+      "default": "./malayalam.css"
+    },
+    "./oriya-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./oriya-400-italic.css"
+    },
+    "./oriya-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./oriya-400-italic.css"
+    },
+    "./oriya-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./oriya-400.css"
+    },
+    "./oriya-400": {
+      "types": "./index.d.css.ts",
+      "default": "./oriya-400.css"
+    },
+    "./oriya-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./oriya-500-italic.css"
+    },
+    "./oriya-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./oriya-500-italic.css"
+    },
+    "./oriya-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./oriya-500.css"
+    },
+    "./oriya-500": {
+      "types": "./index.d.css.ts",
+      "default": "./oriya-500.css"
+    },
+    "./oriya-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./oriya-600-italic.css"
+    },
+    "./oriya-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./oriya-600-italic.css"
+    },
+    "./oriya-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./oriya-600.css"
+    },
+    "./oriya-600": {
+      "types": "./index.d.css.ts",
+      "default": "./oriya-600.css"
+    },
+    "./oriya-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./oriya-700-italic.css"
+    },
+    "./oriya-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./oriya-700-italic.css"
+    },
+    "./oriya-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./oriya-700.css"
+    },
+    "./oriya-700": {
+      "types": "./index.d.css.ts",
+      "default": "./oriya-700.css"
+    },
+    "./oriya-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./oriya-italic.css"
+    },
+    "./oriya-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./oriya-italic.css"
+    },
+    "./oriya.css": {
+      "types": "./index.d.css.ts",
+      "default": "./oriya.css"
+    },
+    "./oriya": {
+      "types": "./index.d.css.ts",
+      "default": "./oriya.css"
+    },
+    "./sinhala-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./sinhala-400-italic.css"
+    },
+    "./sinhala-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./sinhala-400-italic.css"
+    },
+    "./sinhala-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./sinhala-400.css"
+    },
+    "./sinhala-400": {
+      "types": "./index.d.css.ts",
+      "default": "./sinhala-400.css"
+    },
+    "./sinhala-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./sinhala-500-italic.css"
+    },
+    "./sinhala-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./sinhala-500-italic.css"
+    },
+    "./sinhala-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./sinhala-500.css"
+    },
+    "./sinhala-500": {
+      "types": "./index.d.css.ts",
+      "default": "./sinhala-500.css"
+    },
+    "./sinhala-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./sinhala-600-italic.css"
+    },
+    "./sinhala-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./sinhala-600-italic.css"
+    },
+    "./sinhala-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./sinhala-600.css"
+    },
+    "./sinhala-600": {
+      "types": "./index.d.css.ts",
+      "default": "./sinhala-600.css"
+    },
+    "./sinhala-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./sinhala-700-italic.css"
+    },
+    "./sinhala-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./sinhala-700-italic.css"
+    },
+    "./sinhala-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./sinhala-700.css"
+    },
+    "./sinhala-700": {
+      "types": "./index.d.css.ts",
+      "default": "./sinhala-700.css"
+    },
+    "./sinhala-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./sinhala-italic.css"
+    },
+    "./sinhala-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./sinhala-italic.css"
+    },
+    "./sinhala.css": {
+      "types": "./index.d.css.ts",
+      "default": "./sinhala.css"
+    },
+    "./sinhala": {
+      "types": "./index.d.css.ts",
+      "default": "./sinhala.css"
+    },
+    "./symbols-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./symbols-400-italic.css"
+    },
+    "./symbols-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./symbols-400-italic.css"
+    },
+    "./symbols-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./symbols-400.css"
+    },
+    "./symbols-400": {
+      "types": "./index.d.css.ts",
+      "default": "./symbols-400.css"
+    },
+    "./symbols-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./symbols-500-italic.css"
+    },
+    "./symbols-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./symbols-500-italic.css"
+    },
+    "./symbols-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./symbols-500.css"
+    },
+    "./symbols-500": {
+      "types": "./index.d.css.ts",
+      "default": "./symbols-500.css"
+    },
+    "./symbols-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./symbols-600-italic.css"
+    },
+    "./symbols-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./symbols-600-italic.css"
+    },
+    "./symbols-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./symbols-600.css"
+    },
+    "./symbols-600": {
+      "types": "./index.d.css.ts",
+      "default": "./symbols-600.css"
+    },
+    "./symbols-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./symbols-700-italic.css"
+    },
+    "./symbols-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./symbols-700-italic.css"
+    },
+    "./symbols-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./symbols-700.css"
+    },
+    "./symbols-700": {
+      "types": "./index.d.css.ts",
+      "default": "./symbols-700.css"
+    },
+    "./symbols-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./symbols-italic.css"
+    },
+    "./symbols-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./symbols-italic.css"
+    },
+    "./symbols.css": {
+      "types": "./index.d.css.ts",
+      "default": "./symbols.css"
+    },
+    "./symbols": {
+      "types": "./index.d.css.ts",
+      "default": "./symbols.css"
+    },
+    "./tamil-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./tamil-400-italic.css"
+    },
+    "./tamil-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./tamil-400-italic.css"
+    },
+    "./tamil-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./tamil-400.css"
+    },
+    "./tamil-400": {
+      "types": "./index.d.css.ts",
+      "default": "./tamil-400.css"
+    },
+    "./tamil-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./tamil-500-italic.css"
+    },
+    "./tamil-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./tamil-500-italic.css"
+    },
+    "./tamil-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./tamil-500.css"
+    },
+    "./tamil-500": {
+      "types": "./index.d.css.ts",
+      "default": "./tamil-500.css"
+    },
+    "./tamil-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./tamil-600-italic.css"
+    },
+    "./tamil-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./tamil-600-italic.css"
+    },
+    "./tamil-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./tamil-600.css"
+    },
+    "./tamil-600": {
+      "types": "./index.d.css.ts",
+      "default": "./tamil-600.css"
+    },
+    "./tamil-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./tamil-700-italic.css"
+    },
+    "./tamil-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./tamil-700-italic.css"
+    },
+    "./tamil-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./tamil-700.css"
+    },
+    "./tamil-700": {
+      "types": "./index.d.css.ts",
+      "default": "./tamil-700.css"
+    },
+    "./tamil-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./tamil-italic.css"
+    },
+    "./tamil-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./tamil-italic.css"
+    },
+    "./tamil.css": {
+      "types": "./index.d.css.ts",
+      "default": "./tamil.css"
+    },
+    "./tamil": {
+      "types": "./index.d.css.ts",
+      "default": "./tamil.css"
+    },
+    "./telugu-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./telugu-400-italic.css"
+    },
+    "./telugu-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./telugu-400-italic.css"
+    },
+    "./telugu-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./telugu-400.css"
+    },
+    "./telugu-400": {
+      "types": "./index.d.css.ts",
+      "default": "./telugu-400.css"
+    },
+    "./telugu-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./telugu-500-italic.css"
+    },
+    "./telugu-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./telugu-500-italic.css"
+    },
+    "./telugu-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./telugu-500.css"
+    },
+    "./telugu-500": {
+      "types": "./index.d.css.ts",
+      "default": "./telugu-500.css"
+    },
+    "./telugu-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./telugu-600-italic.css"
+    },
+    "./telugu-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./telugu-600-italic.css"
+    },
+    "./telugu-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./telugu-600.css"
+    },
+    "./telugu-600": {
+      "types": "./index.d.css.ts",
+      "default": "./telugu-600.css"
+    },
+    "./telugu-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./telugu-700-italic.css"
+    },
+    "./telugu-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./telugu-700-italic.css"
+    },
+    "./telugu-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./telugu-700.css"
+    },
+    "./telugu-700": {
+      "types": "./index.d.css.ts",
+      "default": "./telugu-700.css"
+    },
+    "./telugu-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./telugu-italic.css"
+    },
+    "./telugu-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./telugu-italic.css"
+    },
+    "./telugu.css": {
+      "types": "./index.d.css.ts",
+      "default": "./telugu.css"
+    },
+    "./telugu": {
+      "types": "./index.d.css.ts",
+      "default": "./telugu.css"
+    },
+    "./thai-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./thai-400-italic.css"
+    },
+    "./thai-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./thai-400-italic.css"
+    },
+    "./thai-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./thai-400.css"
+    },
+    "./thai-400": {
+      "types": "./index.d.css.ts",
+      "default": "./thai-400.css"
+    },
+    "./thai-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./thai-500-italic.css"
+    },
+    "./thai-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./thai-500-italic.css"
+    },
+    "./thai-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./thai-500.css"
+    },
+    "./thai-500": {
+      "types": "./index.d.css.ts",
+      "default": "./thai-500.css"
+    },
+    "./thai-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./thai-600-italic.css"
+    },
+    "./thai-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./thai-600-italic.css"
+    },
+    "./thai-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./thai-600.css"
+    },
+    "./thai-600": {
+      "types": "./index.d.css.ts",
+      "default": "./thai-600.css"
+    },
+    "./thai-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./thai-700-italic.css"
+    },
+    "./thai-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./thai-700-italic.css"
+    },
+    "./thai-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./thai-700.css"
+    },
+    "./thai-700": {
+      "types": "./index.d.css.ts",
+      "default": "./thai-700.css"
+    },
+    "./thai-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./thai-italic.css"
+    },
+    "./thai-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./thai-italic.css"
+    },
+    "./thai.css": {
+      "types": "./index.d.css.ts",
+      "default": "./thai.css"
+    },
+    "./thai": {
+      "types": "./index.d.css.ts",
+      "default": "./thai.css"
+    },
+    "./vietnamese-400-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./vietnamese-400-italic.css"
+    },
+    "./vietnamese-400-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./vietnamese-400-italic.css"
+    },
+    "./vietnamese-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./vietnamese-400.css"
+    },
+    "./vietnamese-400": {
+      "types": "./index.d.css.ts",
+      "default": "./vietnamese-400.css"
+    },
+    "./vietnamese-500-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./vietnamese-500-italic.css"
+    },
+    "./vietnamese-500-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./vietnamese-500-italic.css"
+    },
+    "./vietnamese-500.css": {
+      "types": "./index.d.css.ts",
+      "default": "./vietnamese-500.css"
+    },
+    "./vietnamese-500": {
+      "types": "./index.d.css.ts",
+      "default": "./vietnamese-500.css"
+    },
+    "./vietnamese-600-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./vietnamese-600-italic.css"
+    },
+    "./vietnamese-600-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./vietnamese-600-italic.css"
+    },
+    "./vietnamese-600.css": {
+      "types": "./index.d.css.ts",
+      "default": "./vietnamese-600.css"
+    },
+    "./vietnamese-600": {
+      "types": "./index.d.css.ts",
+      "default": "./vietnamese-600.css"
+    },
+    "./vietnamese-700-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./vietnamese-700-italic.css"
+    },
+    "./vietnamese-700-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./vietnamese-700-italic.css"
+    },
+    "./vietnamese-700.css": {
+      "types": "./index.d.css.ts",
+      "default": "./vietnamese-700.css"
+    },
+    "./vietnamese-700": {
+      "types": "./index.d.css.ts",
+      "default": "./vietnamese-700.css"
+    },
+    "./vietnamese-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./vietnamese-italic.css"
+    },
+    "./vietnamese-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./vietnamese-italic.css"
+    },
+    "./vietnamese.css": {
+      "types": "./index.d.css.ts",
+      "default": "./vietnamese.css"
+    },
+    "./vietnamese": {
+      "types": "./index.d.css.ts",
+      "default": "./vietnamese.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

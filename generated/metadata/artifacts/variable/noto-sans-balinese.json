@@ -1,0 +1,160 @@
+{
+  "artifact": "0156924289ec5787189768016ce78612eab6a27c0ce2d201ffae7a8ee3a87b4c",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "noto-sans-balinese",
+    "family": "Noto Sans Balinese",
+    "provider": "google",
+    "attribution": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/balinese)",
+    "category": "sans-serif",
+    "variable": true,
+    "weights": [
+      "400 700"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "balinese",
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Noto Sans Balinese",
+    "sourceModified": "2026-03-12",
+    "faces": [
+      {
+        "subset": "balinese",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+0, U+1D, U+20, U+3F, U+A0, U+1B00-1B4C, U+1B50-1B7E, U+200B-200D, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-balinese-balinese-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+0, U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+136-137, U+139-13E, U+141-148, U+150-151, U+154-155, U+158-15B, U+15E-161, U+164-165, U+16A-16B, U+16E-17E, U+218-21B, U+237, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-balinese-latin-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+0, U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-balinese-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-balinese-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/noto-sans-balinese-balinese-wght-normal.woff2": {
+      "sha256": "569ae457f5728e734cad1c268a490b8d063b9122a4a59619fe4773e8cf848d7b",
+      "size": 55856
+    },
+    "files/noto-sans-balinese-extra-wght-normal.woff2": {
+      "sha256": "33a78bf3ac08478633134fedcc598c56afc6924e9ae18a25c042175cf8081d40",
+      "size": 1876
+    },
+    "files/noto-sans-balinese-latin-ext-wght-normal.woff2": {
+      "sha256": "2c8e91afc3652b89134e6a3bd7d1b46a725545bcb965dbd62e67c6a711bff5f2",
+      "size": 8436
+    },
+    "files/noto-sans-balinese-latin-wght-normal.woff2": {
+      "sha256": "aa1f61a29bc4e93d39acb1ca7ee2d93989ccbe31437b6a21854a76404d39ec33",
+      "size": 15912
+    }
+  }
+}

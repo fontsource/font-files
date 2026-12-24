@@ -1,0 +1,98 @@
+{
+  "artifact": "01c5f2c495e4207ac99061e5dd6f7660b0f544b4efae7c196aa77492c2c46b28",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "edu-sa-beginner",
+    "family": "Edu SA Beginner",
+    "provider": "google",
+    "attribution": "Copyright 2022 The AU School Handwriting Fonts Project Authors (https://github.com/MezMerrit/AU-School-Handwriting-Fonts)",
+    "category": "handwriting",
+    "variable": true,
+    "weights": [
+      "400 700"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Edu SA Beginner",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5-A6, U+A9, U+AE, U+B0-B1, U+B7, U+BF, U+D7, U+F7, U+2DC, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "edu-sa-beginner-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+221E, U+2248, U+2260, U+2264-2265",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "edu-sa-beginner-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/edu-sa-beginner-extra-wght-normal.woff2": {
+      "sha256": "81684c7c772129e546a3d2311e38719f4c0ddba891629f43e76e5cd2eb892989",
+      "size": 1716
+    },
+    "files/edu-sa-beginner-latin-wght-normal.woff2": {
+      "sha256": "1cab8a82f756b5ae0a18b250f5b472ae337e0f321e683473094b5727329d8117",
+      "size": 16960
+    }
+  }
+}

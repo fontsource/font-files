@@ -1,0 +1,61 @@
+{
+  "name": "@fontsource-variable/noto-sans-thaana",
+  "version": "6.0.0",
+  "description": "Self-host the Noto Sans Thaana font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "google fonts",
+    "noto-sans-thaana",
+    "Noto Sans Thaana",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/noto-sans-thaana",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/google/variable/noto-sans-thaana"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "05cc26bb46942ea0f3178edc1786026086556228fa81c4576bb7320fc44f0bbf",
+  "publishHash": "1719a93ddae1af791ec5cac8830bb93aec724aa1261caca1e0e9b93d29051567",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

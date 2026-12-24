@@ -1,0 +1,92 @@
+{
+  "artifact": "489ce1bc1ac8e4f5619bfc44658224545972309e9ac63675dc61b1ce50178f3d",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "geostar-fill",
+    "family": "Geostar Fill",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Admix Designs (http://www.admixdesigns.com joe@admixdesigns.com) with Reserved Font Name Geostar.",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Geostar Fill",
+    "sourceModified": "2026-09-04",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE, U+B0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "geostar-fill-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+160-161, U+178, U+17D-17E, U+192, U+2C7, U+2D9, U+2DD, U+2020-2021, U+2030",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "geostar-fill-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/geostar-fill-extra-400-normal.woff2": {
+      "sha256": "6be8a4c1761adf98368373ee89a1b91a8fa1eb6f12357b02e065636b33d2e48a",
+      "size": 1036
+    },
+    "files/geostar-fill-latin-400-normal.woff2": {
+      "sha256": "7f94710a0ba62761514295d70aaac59294e52555bcff644d164ba911b35c6282",
+      "size": 5076
+    }
+  }
+}

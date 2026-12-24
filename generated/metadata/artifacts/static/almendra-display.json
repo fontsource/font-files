@@ -1,0 +1,120 @@
+{
+  "artifact": "09943c7d86866bf3b19f85257281585466c144d9197d840fbe223e191ecbd78f",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "almendra-display",
+    "family": "Almendra Display",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011-2012, Ana Sanfelippo (anasanfe@gmail.com), with Reserved Font Name 'Almendra'",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Almendra Display",
+    "sourceModified": "2026-11-18",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+127-129, U+132-135, U+137-138, U+13F-144, U+154, U+156-159, U+2C7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "almendra-display-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-BF, U+C1-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "almendra-display-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+307, U+3BC, U+F6C3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "almendra-display-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/almendra-display-extra-400-normal.woff2": {
+      "sha256": "2cca9f2db9860ac51661903ae2113a1b841d5472d72242e60f3affd0a892e4f4",
+      "size": 632
+    },
+    "files/almendra-display-latin-400-normal.woff2": {
+      "sha256": "ca44f1abb537f482c33c44ccc286500914fd362c356e8beaac7536ad76154494",
+      "size": 10332
+    },
+    "files/almendra-display-latin-ext-400-normal.woff2": {
+      "sha256": "973e23d4bd1260c66d795765c12815e353bb8e2fa3234f38bcf0be46367c1ff6",
+      "size": 1996
+    }
+  }
+}

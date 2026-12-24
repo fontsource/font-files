@@ -1,0 +1,847 @@
+{
+  "artifact": "2c66dec6ab0164fc99b309c077415b23c9916ecc834c8868b5b67474bb5b983f",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "saira",
+    "family": "Saira",
+    "provider": "google",
+    "attribution": "Copyright 2020 The Saira Project Authors (https://github.com/Omnibus-Type/Saira)",
+    "category": "display",
+    "variable": true,
+    "weights": [
+      "100 900"
+    ],
+    "styles": [
+      "italic",
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Saira",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+19D, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1F1-1F5, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+272, U+2B9-2BA, U+2BC, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E0C-1E0D, U+1E24-1E25, U+1E44-1E45, U+1E5A-1E5B, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85, U+1E92-1E93, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD, U+2113, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 50,
+            "max": 125,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": "50% 125%",
+        "sources": [
+          {
+            "filename": "saira-latin-ext-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 50,
+            "max": 125,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": "50% 125%",
+        "sources": [
+          {
+            "filename": "saira-vietnamese-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 50,
+            "max": 125,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": "50% 125%",
+        "sources": [
+          {
+            "filename": "saira-latin-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-336, U+394, U+3A9, U+3BC, U+3C0, U+2003-2005, U+2010, U+2017, U+2021, U+2030, U+203C, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2116, U+2126, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2195, U+21A8, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+2302, U+25CA, U+27E8-27E9, U+E0FF, U+EFFD, U+F000, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 50,
+            "max": 125,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": "50% 125%",
+        "sources": [
+          {
+            "filename": "saira-extra-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+19D, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1F1-1F5, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+272, U+2B9-2BA, U+2BC, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E0C-1E0D, U+1E24-1E25, U+1E44-1E45, U+1E5A-1E5B, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85, U+1E92-1E93, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD, U+2113, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 50,
+            "max": 125,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": "50% 125%",
+        "sources": [
+          {
+            "filename": "saira-latin-ext-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 50,
+            "max": 125,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": "50% 125%",
+        "sources": [
+          {
+            "filename": "saira-vietnamese-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 50,
+            "max": 125,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": "50% 125%",
+        "sources": [
+          {
+            "filename": "saira-latin-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-336, U+394, U+3A9, U+3BC, U+3C0, U+2003-2005, U+2010, U+2017, U+2021, U+2030, U+203C, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2116, U+2126, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2195, U+21A8, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+2302, U+25CA, U+27E8-27E9, U+E0FF, U+EFFD, U+F000, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 50,
+            "max": 125,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": "50% 125%",
+        "sources": [
+          {
+            "filename": "saira-extra-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+19D, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1F1-1F5, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+272, U+2B9-2BA, U+2BC, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E0C-1E0D, U+1E24-1E25, U+1E44-1E45, U+1E5A-1E5B, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85, U+1E92-1E93, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD, U+2113, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 50,
+            "max": 125,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": "50% 125%",
+        "sources": [
+          {
+            "filename": "saira-latin-ext-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 50,
+            "max": 125,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": "50% 125%",
+        "sources": [
+          {
+            "filename": "saira-vietnamese-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 50,
+            "max": 125,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": "50% 125%",
+        "sources": [
+          {
+            "filename": "saira-latin-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-336, U+394, U+3A9, U+3BC, U+3C0, U+2003-2005, U+2010, U+2017, U+2021, U+2030, U+203C, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2116, U+2126, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2195, U+21A8, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+2302, U+25CA, U+27E8-27E9, U+E0FF, U+EFFD, U+F000, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 50,
+            "max": 125,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": "50% 125%",
+        "sources": [
+          {
+            "filename": "saira-extra-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+19D, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1F1-1F5, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+272, U+2B9-2BA, U+2BC, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E0C-1E0D, U+1E24-1E25, U+1E44-1E45, U+1E5A-1E5B, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85, U+1E92-1E93, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD, U+2113, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 50,
+            "max": 125,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": "50% 125%",
+        "sources": [
+          {
+            "filename": "saira-latin-ext-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 50,
+            "max": 125,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": "50% 125%",
+        "sources": [
+          {
+            "filename": "saira-vietnamese-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 50,
+            "max": 125,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": "50% 125%",
+        "sources": [
+          {
+            "filename": "saira-latin-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-336, U+394, U+3A9, U+3BC, U+3C0, U+2003-2005, U+2010, U+2017, U+2021, U+2030, U+203C, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2116, U+2126, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2195, U+21A8, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+2302, U+25CA, U+27E8-27E9, U+E0FF, U+EFFD, U+F000, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 50,
+            "max": 125,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": "50% 125%",
+        "sources": [
+          {
+            "filename": "saira-extra-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+19D, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1F1-1F5, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+272, U+2B9-2BA, U+2BC, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E0C-1E0D, U+1E24-1E25, U+1E44-1E45, U+1E5A-1E5B, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85, U+1E92-1E93, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD, U+2113, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "saira-latin-ext-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "saira-vietnamese-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "saira-latin-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-336, U+394, U+3A9, U+3BC, U+3C0, U+2003-2005, U+2010, U+2017, U+2021, U+2030, U+203C, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2116, U+2126, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2195, U+21A8, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+2302, U+25CA, U+27E8-27E9, U+E0FF, U+EFFD, U+F000, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "saira-extra-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+19D, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E7, U+1EA-1EB, U+1F1-1F5, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+272, U+2B9-2BA, U+2BC, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E0C-1E0D, U+1E24-1E25, U+1E44-1E45, U+1E5A-1E5B, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85, U+1E92-1E93, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD, U+2113, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "saira-latin-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "saira-vietnamese-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "saira-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+335-336, U+394, U+3A9, U+3BC, U+3C0, U+2003-2005, U+2010, U+2017, U+2021, U+2030, U+203C, U+2052, U+2070, U+2074-2079, U+2080-2089, U+2116, U+2126, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2195, U+21A8, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+2302, U+25CA, U+27E8-27E9, U+E0FF, U+EFFD, U+F000, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "saira-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "standard-italic.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "standard.css": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "wdth-italic.css": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "wdth.css": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "wght-italic.css": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "wght.css": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "index.css": [
+        20,
+        21,
+        22,
+        23
+      ]
+    }
+  },
+  "files": {
+    "files/saira-extra-standard-italic.woff2": {
+      "sha256": "ea74b1b36d821798f6b3a8da229ce476ce5535f839a4eb4e7ef0c8a3b3d7d603",
+      "size": 35332
+    },
+    "files/saira-extra-standard-normal.woff2": {
+      "sha256": "81f22945ac291bd26089c2e55c9b97e6a1d9c55e671902fcce024f0e9c4df6fd",
+      "size": 28676
+    },
+    "files/saira-extra-wdth-italic.woff2": {
+      "sha256": "ea74b1b36d821798f6b3a8da229ce476ce5535f839a4eb4e7ef0c8a3b3d7d603",
+      "size": 35332
+    },
+    "files/saira-extra-wdth-normal.woff2": {
+      "sha256": "81f22945ac291bd26089c2e55c9b97e6a1d9c55e671902fcce024f0e9c4df6fd",
+      "size": 28676
+    },
+    "files/saira-extra-wght-italic.woff2": {
+      "sha256": "4383ccf45c76f80574a9bb084815ff6c9c4f7b2eb799d18f1faf77e1deec84e9",
+      "size": 12188
+    },
+    "files/saira-extra-wght-normal.woff2": {
+      "sha256": "cd1c64ab122f83cfc010866f4ddaf3ce6cada7026877f66d983b5006a8859100",
+      "size": 10784
+    },
+    "files/saira-latin-ext-standard-italic.woff2": {
+      "sha256": "2d5fb11aaaf3e201b166d33337dedb08cc4b8355b625921328e444ed18c76b0b",
+      "size": 75680
+    },
+    "files/saira-latin-ext-standard-normal.woff2": {
+      "sha256": "9e6f1dc540126c82cf6dfe6a21a94c630d27fc4076d330a066398095e91a5ff9",
+      "size": 65600
+    },
+    "files/saira-latin-ext-wdth-italic.woff2": {
+      "sha256": "2d5fb11aaaf3e201b166d33337dedb08cc4b8355b625921328e444ed18c76b0b",
+      "size": 75680
+    },
+    "files/saira-latin-ext-wdth-normal.woff2": {
+      "sha256": "9e6f1dc540126c82cf6dfe6a21a94c630d27fc4076d330a066398095e91a5ff9",
+      "size": 65600
+    },
+    "files/saira-latin-ext-wght-italic.woff2": {
+      "sha256": "48b4dd05ac508bee08e92b75deffeeb2330e47cdd0606d271b68d3da64330649",
+      "size": 26208
+    },
+    "files/saira-latin-ext-wght-normal.woff2": {
+      "sha256": "ae0a8e44e9b60cdf4029bda446e925b61de1ef3e2786fd52c06f1ebe380c3681",
+      "size": 23580
+    },
+    "files/saira-latin-standard-italic.woff2": {
+      "sha256": "66e2292ed4676b4fefc7366595ab05414ddd75cbe705900db82d08b8347bd832",
+      "size": 123652
+    },
+    "files/saira-latin-standard-normal.woff2": {
+      "sha256": "ac387cd561f89455b62f08d5d730f4a333f7d0f68c72e13157eaa9b87e4eedfc",
+      "size": 104580
+    },
+    "files/saira-latin-wdth-italic.woff2": {
+      "sha256": "66e2292ed4676b4fefc7366595ab05414ddd75cbe705900db82d08b8347bd832",
+      "size": 123652
+    },
+    "files/saira-latin-wdth-normal.woff2": {
+      "sha256": "ac387cd561f89455b62f08d5d730f4a333f7d0f68c72e13157eaa9b87e4eedfc",
+      "size": 104580
+    },
+    "files/saira-latin-wght-italic.woff2": {
+      "sha256": "a002e37010355759995ce784a454bb7a11088fbe9bffd37e6bf37bc2ad423c99",
+      "size": 38596
+    },
+    "files/saira-latin-wght-normal.woff2": {
+      "sha256": "e5077480125a08b343b1db114c70461772c7a1558caa8a664776cc084ee47863",
+      "size": 33808
+    },
+    "files/saira-vietnamese-standard-italic.woff2": {
+      "sha256": "9b6ed3f5353d05900277b991c91e19b9922964f027c9b63b84a4ac3594c72eec",
+      "size": 29072
+    },
+    "files/saira-vietnamese-standard-normal.woff2": {
+      "sha256": "34efa83751092f715d0f2498de006634ab0ec626af3c26ade6be3bd35b321fed",
+      "size": 26044
+    },
+    "files/saira-vietnamese-wdth-italic.woff2": {
+      "sha256": "9b6ed3f5353d05900277b991c91e19b9922964f027c9b63b84a4ac3594c72eec",
+      "size": 29072
+    },
+    "files/saira-vietnamese-wdth-normal.woff2": {
+      "sha256": "34efa83751092f715d0f2498de006634ab0ec626af3c26ade6be3bd35b321fed",
+      "size": 26044
+    },
+    "files/saira-vietnamese-wght-italic.woff2": {
+      "sha256": "f766e035332be79de48b2e7c5b775850136966167edb41eea3dfad887cd04091",
+      "size": 10552
+    },
+    "files/saira-vietnamese-wght-normal.woff2": {
+      "sha256": "bce1de34c9fbfe8c9b2685dfda61026d369d1faf614baf1165d9387780b0e9f4",
+      "size": 9468
+    }
+  }
+}

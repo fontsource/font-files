@@ -1,0 +1,98 @@
+{
+  "artifact": "6c23c10889b7300577f8be241d4a6bb6f507c4980766dc286a0822ce62b57f2a",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "hanuman",
+    "family": "Hanuman",
+    "provider": "google",
+    "attribution": "Copyright 2019 The Hanuman Project Authors (https://github.com/danhhong/Hanuman)",
+    "category": "serif",
+    "variable": true,
+    "weights": [
+      "100 900"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "khmer",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Hanuman",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "khmer",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20-5F, U+61-7E, U+A0, U+AB, U+BB, U+1780-17DD, U+17E0-17E9, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "hanuman-khmer-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+AB, U+BB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "hanuman-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/hanuman-khmer-wght-normal.woff2": {
+      "sha256": "922b46e0fc6f3d12ec20c4c424adb5879a40d59743555bb3b962b0de54545377",
+      "size": 42180
+    },
+    "files/hanuman-latin-wght-normal.woff2": {
+      "sha256": "4385d680a805ca896d9bb3251fff24251921637db09277912aa59681beb86139",
+      "size": 16816
+    }
+  }
+}

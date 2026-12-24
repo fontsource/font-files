@@ -1,0 +1,92 @@
+{
+  "artifact": "c5297eff2ebeb53a66a8eff4f243e104eab6c3f7a62710ac6f775b0739271d30",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "cathisma",
+    "family": "Cathisma",
+    "provider": "fontsource",
+    "attribution": "Copyright 2025 The Cathisma Project Authors (https://github.com/slavonic/Cathisma.git); Copyright 2025 The Cathisma Project Authors (https://github.com/slavonic/Cathisma)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "extra"
+    ],
+    "defaultSubset": "cyrillic"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Cathisma",
+    "sourceModified": "2026-12-15",
+    "faces": [
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cathisma-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+21-22, U+27-2A, U+2C-2F, U+3A-3B, U+5B, U+5D, U+60, U+AB-AD, U+B6-B7, U+BB, U+300, U+306, U+308, U+30F, U+311, U+33E, U+460-467, U+46E-47F, U+482-483, U+486-487, U+1C82, U+2002-200D, U+2013-2014, U+2018-201A, U+201C-201E, U+2027, U+202F, U+2DE1-2DE5, U+2DE9-2DEA, U+2DEC-2DEF, U+2DF1, U+2E2F, U+A64A-A64D, U+A656-A657, U+A673, U+A67C, U+A67E, U+E000, U+E002, U+E004-E005, U+F4E1-F4E2, U+F4E9-F4EA, U+F4EC-F4ED, U+F4F1",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cathisma-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "cyrillic.css": [
+        0
+      ],
+      "cyrillic-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/cathisma-cyrillic-400-normal.woff2": {
+      "sha256": "42aaed5c7a2dff42fb054e975f7cb841ae252c155fcf67535c9063b436b69129",
+      "size": 6920
+    },
+    "files/cathisma-extra-400-normal.woff2": {
+      "sha256": "3cf7540401d65688894dc50c27c1ae9838cd6cc953dab2db898fccfdd7561d74",
+      "size": 10028
+    }
+  }
+}

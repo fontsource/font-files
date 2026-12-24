@@ -1,0 +1,129 @@
+{
+  "artifact": "615c36464495312ba94301811e1792f71ab22a82a0a1b1701a36fd99d9742c4e",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "noto-serif-np-hmong",
+    "family": "Noto Serif NP Hmong",
+    "provider": "google",
+    "attribution": "Copyright 2022 The Noto Project Authors (https://github.com/notofonts/nyiakeng-puachue-hmong)",
+    "category": "serif",
+    "variable": true,
+    "weights": [
+      "400 700"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "nyiakeng-puachue-hmong"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Noto Serif NP Hmong",
+    "sourceModified": "2026-03-25",
+    "faces": [
+      {
+        "subset": "nyiakeng-puachue-hmong",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+1E100-1E12C, U+1E130-1E13D, U+1E140-1E149, U+1E14E-1E14F",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-serif-np-hmong-nyiakeng-puachue-hmong-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-serif-np-hmong-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-15B, U+15E-161, U+164-165, U+16A-17E, U+1CD-1CE, U+218-21B, U+237, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+302, U+306-307, U+30A-30C, U+312, U+326-328, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-serif-np-hmong-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1,
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/noto-serif-np-hmong-extra-wght-normal.woff2": {
+      "sha256": "281378d6ff60484c4c276d50fb46add28de336577f1f0be6aa37f0044e7054ed",
+      "size": 16256
+    },
+    "files/noto-serif-np-hmong-latin-wght-normal.woff2": {
+      "sha256": "f736af347a99fdee97477c0af0ca215fa99f7e225e1915963e4808e4d8f215ad",
+      "size": 28644
+    },
+    "files/noto-serif-np-hmong-nyiakeng-puachue-hmong-wght-normal.woff2": {
+      "sha256": "004d22d0e5200a51f21e2e6985bf6c961f2e7d2f18089c4679ed569ceec4ecc6",
+      "size": 19452
+    }
+  }
+}

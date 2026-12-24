@@ -1,0 +1,92 @@
+{
+  "artifact": "1a8bc001421e4fd7e9345845ec033796aa3b002e108f08a425cc3ef25aa26ccb",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "delius-swash-caps",
+    "family": "Delius Swash Caps",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010, 2011, Natalia Raices <nraices@gmail.com>, with Reserved Font Name \"Delius\" \"Delius Unicase\" \"Delius Swash Caps\".",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Delius Swash Caps",
+    "sourceModified": "2026-09-04",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "delius-swash-caps-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+126-129, U+130, U+132-138, U+13F-144, U+154, U+156-159, U+178, U+2C7, U+2D8-2D9, U+2DB, U+3A9, U+2020-2021, U+2030, U+2190, U+2192, U+2248, U+2260, U+2264-2265, U+E062, U+E092-E096, U+E098, U+E09A-E09B, U+E0B0, U+F6C3, U+FB01-FB03",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "delius-swash-caps-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/delius-swash-caps-extra-400-normal.woff2": {
+      "sha256": "19f7ec8f6c5f0d5c9d383644e415302de03d238a1ea505a017b4ce99fe10a820",
+      "size": 5104
+    },
+    "files/delius-swash-caps-latin-400-normal.woff2": {
+      "sha256": "f77ca05bc7ec7592b336447e1f7c921bc1f8b589ee8080a2a92690b7b5961f20",
+      "size": 18456
+    }
+  }
+}

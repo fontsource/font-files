@@ -1,0 +1,120 @@
+{
+  "artifact": "af9f83c45f71bf145b49eb5e16137803c318aec1a01b4f829ff31a123cf98ee7",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "spinnaker",
+    "family": "Spinnaker",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Sorkin Type Co (www.sorkintype.com eben@eyebytes.com) with Reserved Font Name \"Spinnaker\".",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Spinnaker",
+    "sourceModified": "2026-11-18",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+127-129, U+132-135, U+137-138, U+140-144, U+154, U+156-159, U+237, U+2C7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "spinnaker-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2039-203A, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "spinnaker-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+1-9, U+10-19, U+3BC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "spinnaker-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/spinnaker-extra-400-normal.woff2": {
+      "sha256": "f17071f14e4a103b1eb55046076180e2c665bb6accd6e1319f0af98d5430b7bc",
+      "size": 852
+    },
+    "files/spinnaker-latin-400-normal.woff2": {
+      "sha256": "14850426facecefa2853fcc1cdb65f695f840a7817d13989c70cc4c4d43d6c2f",
+      "size": 10072
+    },
+    "files/spinnaker-latin-ext-400-normal.woff2": {
+      "sha256": "a23333f24a95436676edb7492fee8d9d631cadd3f8b964054a9a451682e07f3b",
+      "size": 2144
+    }
+  }
+}

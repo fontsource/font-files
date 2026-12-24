@@ -1,0 +1,61 @@
+{
+  "name": "@fontsource-variable/noto-serif-malayalam",
+  "version": "6.0.0",
+  "description": "Self-host the Noto Serif Malayalam font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "google fonts",
+    "noto-serif-malayalam",
+    "Noto Serif Malayalam",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/noto-serif-malayalam",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/google/variable/noto-serif-malayalam"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "61b32c8d7240185fb833ea325cf8898b3928a3915f36fb500e3247973f90db94",
+  "publishHash": "09d0e039dc6b875108dfe0b211a0a95d17658f40d3f5d2e1c578ce01a1b7ac46",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

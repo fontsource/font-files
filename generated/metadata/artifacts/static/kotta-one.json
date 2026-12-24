@@ -1,0 +1,120 @@
+{
+  "artifact": "370a6d073147c427e5b139977f95ec033ba512eeacb7c5b9b4a3396881743546",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "kotta-one",
+    "family": "Kotta One",
+    "provider": "google",
+    "attribution": "Copyright (c) 2012 by Ania Kruk (hello@aniakruk.com), with Reserved Font Name \"Kotta\"",
+    "category": "serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Kotta One",
+    "sourceModified": "2026-11-04",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+104-107, U+118-119, U+127-129, U+132-135, U+137-138, U+13F-144, U+154, U+156-15B, U+179-17C, U+237, U+2C7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "kotta-one-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A1-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2039-203A, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "kotta-one-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D9, U+2DB, U+307, U+3BC, U+FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "kotta-one-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/kotta-one-extra-400-normal.woff2": {
+      "sha256": "ef660e4fb5e2d0ba57c651f5fa645432a511b6a3836f996f3054e4550d709270",
+      "size": 812
+    },
+    "files/kotta-one-latin-400-normal.woff2": {
+      "sha256": "b94aa123811e78d3283e1b90992ab16ed4ca5ebd8d86c1e9fbb4bb99fa24d8cb",
+      "size": 10180
+    },
+    "files/kotta-one-latin-ext-400-normal.woff2": {
+      "sha256": "4b2fff62e0c70bb0e9425eac13472d1c55489781143549148c84de3b66c62ea2",
+      "size": 2940
+    }
+  }
+}

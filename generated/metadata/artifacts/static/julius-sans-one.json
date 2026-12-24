@@ -1,0 +1,120 @@
+{
+  "artifact": "ac5552c0c078c98132c57c086b5f6b28d3d20dfbe0d09ca40d49e5d9a88c0bbb",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "julius-sans-one",
+    "family": "Julius Sans One",
+    "provider": "google",
+    "attribution": "Copyright (c) 2012, LatinoType (luciano@latinotype.com), with Reserved Font Names 'Julius'",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Julius Sans One",
+    "sourceModified": "2026-09-04",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+141-142, U+160-161, U+178, U+17D-17E, U+192, U+2C7, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "julius-sans-one-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "julius-sans-one-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2021, U+2030, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "julius-sans-one-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/julius-sans-one-extra-400-normal.woff2": {
+      "sha256": "e0ff4a32df6e3c03aafabb2fe40f77cfb6a77fe3beeaf3b3255eb394056f63a9",
+      "size": 2400
+    },
+    "files/julius-sans-one-latin-400-normal.woff2": {
+      "sha256": "74574a08938bc2ee0256df88f9fa5caf855d8a4f1171a917ebf72b670dad3e36",
+      "size": 15768
+    },
+    "files/julius-sans-one-latin-ext-400-normal.woff2": {
+      "sha256": "572cc897f45d229b0d56d8b60c1a0db6bc4dd202da00984c9f2c40b70bd51fba",
+      "size": 2876
+    }
+  }
+}

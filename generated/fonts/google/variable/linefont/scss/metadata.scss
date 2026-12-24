@@ -1,0 +1,21 @@
+$metadata: (
+  'id': 'linefont',
+  'family': 'Linefont',
+  'variable': true,
+  'defaults': ('weight': 4 1000, 'style': 'normal', 'axis': 'wght'),
+  'subsets': ('symbols',),
+  'styles': ('normal',),
+  'weights': ('4 1000',),
+  'axisTags': ('standard.css': ('wdth', 'wght',), 'wdth.css': ('wdth', 'wght',), 'wght.css': ('wght',), 'index.css': ('wght',)),
+  'faces': (
+    ('subset': 'symbols', 'axisKey': 'standard', 'weight': 4 1000, 'style': 'normal', 'stretch': '25% 200%', 'unicodeRange': 'U+9-D, U+20-7E, U+85, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-188, U+218-21B, U+237, U+243, U+253-254, U+2C6-2C7, U+2D8-2DD, U+300-30C, U+312, U+326-328, U+1680, U+180E, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2000-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2028-2029, U+202F, U+2039-203A, U+205F-2062, U+20AC, U+2122, U+2212, U+3000, U+FEFF', 'sources': (('filename': 'linefont-symbols-standard-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'symbols', 'axisKey': 'wdth', 'weight': 4 1000, 'style': 'normal', 'stretch': '25% 200%', 'unicodeRange': 'U+9-D, U+20-7E, U+85, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-188, U+218-21B, U+237, U+243, U+253-254, U+2C6-2C7, U+2D8-2DD, U+300-30C, U+312, U+326-328, U+1680, U+180E, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2000-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2028-2029, U+202F, U+2039-203A, U+205F-2062, U+20AC, U+2122, U+2212, U+3000, U+FEFF', 'sources': (('filename': 'linefont-symbols-wdth-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'symbols', 'axisKey': 'wght', 'weight': 4 1000, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+9-D, U+20-7E, U+85, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-188, U+218-21B, U+237, U+243, U+253-254, U+2C6-2C7, U+2D8-2DD, U+300-30C, U+312, U+326-328, U+1680, U+180E, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2000-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2028-2029, U+202F, U+2039-203A, U+205F-2062, U+20AC, U+2122, U+2212, U+3000, U+FEFF', 'sources': (('filename': 'linefont-symbols-wght-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    'standard.css': (0,),
+    'wdth.css': (1,),
+    'wght.css': (2,),
+    'index.css': (2,),
+  ),
+) !default;

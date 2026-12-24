@@ -1,0 +1,120 @@
+{
+  "artifact": "579571b3f185a05fe7cc9e8fca7ffb8590a1513e7b5d373fa4080d82132691d6",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "suranna",
+    "family": "Suranna",
+    "provider": "google",
+    "attribution": "Copyright (c) 2012 Andhrapradesh Society for Knowledge Networks (fonts.siliconandhra.org). Copyright (c) 2011, Cyreal (www.cyreal.org) with Reserved Font Name 'Prata'",
+    "category": "serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "telugu"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Suranna",
+    "sourceModified": "2026-11-18",
+    "faces": [
+      {
+        "subset": "telugu",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+951-952, U+964-965, U+C01-C03, U+C05-C0C, U+C0E-C10, U+C12-C28, U+C2A-C39, U+C3D-C44, U+C46-C48, U+C4A-C4D, U+C55-C56, U+C58-C59, U+C60-C63, U+C66-C6F, U+C78-C7F, U+200D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "suranna-telugu-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-BF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "suranna-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+950",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "suranna-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "telugu.css": [
+        0
+      ],
+      "telugu-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/suranna-extra-400-normal.woff2": {
+      "sha256": "fcdd35f0e7ba576c8ac04ac7c93bf8025bdc8203cd669e422905c7c5116edaad",
+      "size": 2368
+    },
+    "files/suranna-latin-400-normal.woff2": {
+      "sha256": "7745be6bcb61beff08d2728a3bc24a4a90ad7c85049f02ee7af816c03c9f6a7a",
+      "size": 12308
+    },
+    "files/suranna-telugu-400-normal.woff2": {
+      "sha256": "0895c1fa9b9b7c7547cffe19931b2e5bcd239ecb8e55cfb6b49160281f5f6d8a",
+      "size": 151748
+    }
+  }
+}

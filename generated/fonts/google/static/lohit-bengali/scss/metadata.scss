@@ -1,0 +1,21 @@
+$metadata: (
+  'id': 'lohit-bengali',
+  'family': 'Lohit Bengali',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('bengali', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'bengali', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+20, U+964-965, U+981-983, U+985-98C, U+98F-990, U+993-9A8, U+9AA-9B0, U+9B2, U+9B6-9B9, U+9BC-9C4, U+9C7-9C8, U+9CB-9CE, U+9D7, U+9DC-9DD, U+9DF-9E3, U+9E6-9FB, U+200C-200D, U+20B9, U+25CC', 'sources': (('filename': 'lohit-bengali-bengali-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+C, U+21-40, U+5B-60, U+7B-7E, U+A2, U+D7, U+F7, U+2013-2014, U+2018-2019, U+201C-201D, U+2026, U+2212', 'sources': (('filename': 'lohit-bengali-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1,),
+    'bengali.css': (0,),
+    'bengali-400.css': (0,),
+    'extra.css': (1,),
+    'extra-400.css': (1,),
+    'index.css': (0, 1,),
+  ),
+) !default;

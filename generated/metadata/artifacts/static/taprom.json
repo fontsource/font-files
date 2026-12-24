@@ -1,0 +1,92 @@
+{
+  "artifact": "c5193e3b48981711a28f21caccb8c743459d928dfa47630eb416383f05deaa4c",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "taprom",
+    "family": "Taprom",
+    "provider": "google",
+    "attribution": "Copyright 2019 The Taprom Project Authors (https://github.com/danhhong/Taprom)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "khmer",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Taprom",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "khmer",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-5F, U+61-7E, U+A0, U+AB, U+BB, U+1780-17DD, U+17E0-17E9, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "taprom-khmer-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+AB, U+BB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "taprom-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "khmer.css": [
+        0
+      ],
+      "khmer-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/taprom-khmer-400-normal.woff2": {
+      "sha256": "f583a87c57ec7bd3873cf92707f402165f4d0f4362e0fcc6221484607a5b7f43",
+      "size": 79848
+    },
+    "files/taprom-latin-400-normal.woff2": {
+      "sha256": "67cfd94f5b6c607aba0a94984c5d4c84dafe277b9686e39c4fd4bd75edaa811a",
+      "size": 49916
+    }
+  }
+}

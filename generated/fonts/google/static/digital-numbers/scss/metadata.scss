@@ -1,0 +1,21 @@
+$metadata: (
+  'id': 'digital-numbers',
+  'family': 'Digital Numbers',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('latin', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+D, U+20-7E, U+A0-FF', 'sources': (('filename': 'digital-numbers-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+1-C, U+E-1F, U+7F-9F', 'sources': (('filename': 'digital-numbers-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1,),
+    'latin.css': (0,),
+    'latin-400.css': (0,),
+    'extra.css': (1,),
+    'extra-400.css': (1,),
+    'index.css': (0, 1,),
+  ),
+) !default;

@@ -1,0 +1,120 @@
+{
+  "artifact": "7c2a7bdae6f2e19dd496ae045a51ae1b75e1c1dc4b85fe0fd366c259da22841f",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "peralta",
+    "family": "Peralta",
+    "provider": "google",
+    "attribution": "Copyright (c) 2012 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Name \"Peralta\"",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Peralta",
+    "sourceModified": "2026-11-20",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+1FC-1FF, U+237, U+2C7, U+2DD, U+1E80-1E85, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "peralta-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "peralta-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+312, U+315, U+326, U+2021, U+2030, U+2202, U+221A, U+221E, U+2248, U+2260, U+2264-2265, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "peralta-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/peralta-extra-400-normal.woff2": {
+      "sha256": "1388f9594b7c201552ecbd06b4325cc6587c4767324af10097e700d5a6d0e140",
+      "size": 2344
+    },
+    "files/peralta-latin-400-normal.woff2": {
+      "sha256": "171d76a138c67e5d817b8c4ae6576368e5f34a510eafd762c85f80738556298a",
+      "size": 19972
+    },
+    "files/peralta-latin-ext-400-normal.woff2": {
+      "sha256": "6e956e4beb3fc11b319630ca569f20cc9ef36680c0c9f394f4c3be126dbd9cd2",
+      "size": 9564
+    }
+  }
+}

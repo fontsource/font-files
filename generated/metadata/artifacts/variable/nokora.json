@@ -1,0 +1,98 @@
+{
+  "artifact": "29885421633d37b036efae775f0e5d49a6e9f3f31350ea751c4b010d01e2af72",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "nokora",
+    "family": "Nokora",
+    "provider": "google",
+    "attribution": "Copyright 2019 The Nokora Project Authors (https://github.com/danhhong/Nokora)",
+    "category": "sans-serif",
+    "variable": true,
+    "weights": [
+      "100 900"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "khmer",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Nokora",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "khmer",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20-5F, U+61-7E, U+A0, U+AB, U+BB, U+1780-17DD, U+17E0-17E9, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nokora-khmer-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+AB, U+BB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nokora-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/nokora-khmer-wght-normal.woff2": {
+      "sha256": "9223bc91f48cc8188876a66e714e157dbc3e6643b3811dc2fd371c8df736f10f",
+      "size": 29596
+    },
+    "files/nokora-latin-wght-normal.woff2": {
+      "sha256": "1a2a1edaf28e22401e2d3a1c2d05a48b93d9448b1af2159869edf955b84409f4",
+      "size": 11712
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "name": "@fontsource-variable/gemunu-libre",
+  "version": "6.0.0",
+  "description": "Self-host the Gemunu Libre font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "google fonts",
+    "gemunu-libre",
+    "Gemunu Libre",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/gemunu-libre",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/google/variable/gemunu-libre"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "0f7295e755ee798a89341981afdf356f055a40bea051b5352973f1a24ee14bdb",
+  "publishHash": "19eb899fcd6dc6b75e5833acfe7ae8c954fcb157fd2a7999ca4a51b424ce52d0",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

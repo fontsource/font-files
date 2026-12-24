@@ -1,0 +1,204 @@
+{
+  "artifact": "14a631fc0c23da7f324b9e31f20907da5da7b48db3862f41a8f5ffeb1f78ea11",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "ruslan-display",
+    "family": "Ruslan Display",
+    "provider": "google",
+    "attribution": "Copyright 2011 Oleg Snarsky, Denis Masharov, Vladimir Rabdu.",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "extra",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Ruslan Display",
+    "sourceModified": "2026-10-15",
+    "faces": [
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ruslan-display-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-113, U+116-125, U+128-12B, U+12E-130, U+134-13E, U+141-148, U+14C-14D, U+150-151, U+154-165, U+168-17E, U+192, U+218-21B, U+2C7, U+2DD, U+1E02-1E03, U+1E0A-1E0B, U+1E1E-1E1F, U+1E40-1E41, U+1E56-1E57, U+1E60-1E61, U+1E6A-1E6B, U+1E80-1E85, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ruslan-display-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "math",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0, U+A7, U+AC, U+B1, U+D7, U+F7, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ruslan-display-math-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+23, U+2A, U+30-39, U+41-5A, U+61-7A, U+A0, U+2022",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ruslan-display-symbols-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-AE, U+B0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ruslan-display-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+2021, U+2030, U+203E",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ruslan-display-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cyrillic.css": [
+        0
+      ],
+      "cyrillic-400.css": [
+        0
+      ],
+      "latin-ext.css": [
+        1
+      ],
+      "latin-ext-400.css": [
+        1
+      ],
+      "math.css": [
+        2
+      ],
+      "math-400.css": [
+        2
+      ],
+      "symbols.css": [
+        3
+      ],
+      "symbols-400.css": [
+        3
+      ],
+      "latin.css": [
+        4
+      ],
+      "latin-400.css": [
+        4
+      ],
+      "extra.css": [
+        5
+      ],
+      "extra-400.css": [
+        5
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "files": {
+    "files/ruslan-display-cyrillic-400-normal.woff2": {
+      "sha256": "26b79550474552b524a4ab804cd7b817eebf7fe1e8be859623b8bc1e8dd848ed",
+      "size": 3980
+    },
+    "files/ruslan-display-extra-400-normal.woff2": {
+      "sha256": "7047ed753ef3731235eb94db72a9ce31bbbcdbcaed594552f842f5cc74038653",
+      "size": 820
+    },
+    "files/ruslan-display-latin-400-normal.woff2": {
+      "sha256": "d2ff0c0bdafd3919f730028c2cbec209d02e0425406bb2496ef6ed1608183910",
+      "size": 7740
+    },
+    "files/ruslan-display-latin-ext-400-normal.woff2": {
+      "sha256": "e4bfb1322b0cd10e64c28c5516406f775d46ec42ebb803b791b8395f848154b6",
+      "size": 4380
+    },
+    "files/ruslan-display-math-400-normal.woff2": {
+      "sha256": "2fd8dc61c7e87b1b966a362a3005d78ccfb26c8f58b94ecdfd2b9f5c5f8f7b08",
+      "size": 4576
+    },
+    "files/ruslan-display-symbols-400-normal.woff2": {
+      "sha256": "d134da78b90632becdaa820a578497e34c808b6ecb0dbd4df3276be85df647af",
+      "size": 2988
+    }
+  }
+}

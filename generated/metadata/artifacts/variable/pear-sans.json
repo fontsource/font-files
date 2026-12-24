@@ -1,0 +1,129 @@
+{
+  "artifact": "4bcd18b805a30c6e78c34581488d6fffa7e847006b1bec85e472d8adc556c20d",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "pear-sans",
+    "family": "Pear Sans",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 The Pear Sans Project Authors (https://github.com/pearway/pear-sans)",
+    "category": "sans-serif",
+    "variable": true,
+    "weights": [
+      "100 700"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "korean",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Pear Sans",
+    "sourceModified": "2026-12-15",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "100 700",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 700,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "pear-sans-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "korean",
+        "weight": "100 700",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+3131-3163, U+AC00-D7A3",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 700,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "pear-sans-korean-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 700",
+        "style": "normal",
+        "unicodeRange": "U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+136-137, U+139-13E, U+141-148, U+150-151, U+154-155, U+158-15B, U+15E-161, U+164-165, U+16A-16B, U+16E-17E, U+218-21B, U+237, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+302, U+306-307, U+30A-30C, U+312, U+326-328, U+11A8-11C2, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+20A9",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 700,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "pear-sans-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1,
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/pear-sans-extra-wght-normal.woff2": {
+      "sha256": "86933fa2573660d1a385aa0f5f4c9dce43bed9449efe38435d0886f142be12d3",
+      "size": 13888
+    },
+    "files/pear-sans-korean-wght-normal.woff2": {
+      "sha256": "64c0c91b8fef5dc7f34f6c8c12eea81f7599be3cc6afa4d56b6109928344d61c",
+      "size": 100012
+    },
+    "files/pear-sans-latin-wght-normal.woff2": {
+      "sha256": "6c78528ade2d3cfabadafa4193948c2e9bf505cee7896f5e4154d2ffa0037ef2",
+      "size": 16432
+    }
+  }
+}

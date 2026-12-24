@@ -1,0 +1,914 @@
+{
+  "artifact": "83ff4ded3aee8822a432ec9ae1770f00e4d7ebf9e539d6bd15469488b7456cd2",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "alyamama",
+    "family": "Alyamama",
+    "provider": "google",
+    "attribution": "Copyright 2025 The Alyamama Project Authors (https://github.com/Mestaratype/AlYamama)",
+    "category": "serif",
+    "variable": false,
+    "weights": [
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "arabic",
+      "extra",
+      "greek",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "arabic"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Alyamama",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "greek",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-greek-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+329, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-latin-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-137, U+139-148, U+14A-151, U+154-17E, U+192, U+1C0-1C3, U+1CD-1CE, U+1FC-1FF, U+218-21B, U+237, U+251, U+258, U+25F, U+261, U+26B, U+26E, U+277-278, U+27C, U+285, U+294-298, U+2A1-2A4, U+2A6-2A7, U+2A9-2AD, U+2B0, U+2B2, U+2B7, U+2BC, U+2C1, U+2C7-2C8, U+2CC, U+2D0-2D1, U+2DD-2DE, U+2E1, U+2E5-2E9, U+2EC-2ED, U+2F3, U+300-301, U+303-304, U+308, U+329, U+1D6C-1D72, U+1D74-1D76, U+1E20-1E21, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+1EF8-1EF9, U+2020, U+20B9, U+20C1",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-latin-ext-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+609, U+60C-60D, U+615, U+61B, U+61F, U+621-63A, U+640-658, U+65A, U+660-671, U+674, U+679-67E, U+686, U+688, U+68E, U+691, U+695, U+698, U+69C, U+6A0-6A2, U+6A4-6A5, U+6A7-6AA, U+6AF, U+6B5, U+6BA, U+6BD-6BE, U+6C1-6C3, U+6C6, U+6CA, U+6CC, U+6CE-6CF, U+6D2-6D4, U+6DB, U+6F0-6F9, U+762-763, U+769, U+8A8, U+200C, U+204F, U+2E41, U+FD3E-FD3F, U+FDFA-FDFC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-arabic-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+305-307, U+30A-30C, U+30F, U+312, U+318-31A, U+31C-320, U+324-328, U+32A, U+32C, U+330, U+332, U+334, U+339-33D, U+346-34E, U+35C, U+361-362, U+2016, U+2021, U+2028-2029, U+2030-2031, U+203F, U+2070-2071, U+2074-208E, U+2090-209C, U+215B-215F, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+25CC, U+A71B-A71C, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-extra-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-greek-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+329, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-137, U+139-148, U+14A-151, U+154-17E, U+192, U+1C0-1C3, U+1CD-1CE, U+1FC-1FF, U+218-21B, U+237, U+251, U+258, U+25F, U+261, U+26B, U+26E, U+277-278, U+27C, U+285, U+294-298, U+2A1-2A4, U+2A6-2A7, U+2A9-2AD, U+2B0, U+2B2, U+2B7, U+2BC, U+2C1, U+2C7-2C8, U+2CC, U+2D0-2D1, U+2DD-2DE, U+2E1, U+2E5-2E9, U+2EC-2ED, U+2F3, U+300-301, U+303-304, U+308, U+329, U+1D6C-1D72, U+1D74-1D76, U+1E20-1E21, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+1EF8-1EF9, U+2020, U+20B9, U+20C1",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+609, U+60C-60D, U+615, U+61B, U+61F, U+621-63A, U+640-658, U+65A, U+660-671, U+674, U+679-67E, U+686, U+688, U+68E, U+691, U+695, U+698, U+69C, U+6A0-6A2, U+6A4-6A5, U+6A7-6AA, U+6AF, U+6B5, U+6BA, U+6BD-6BE, U+6C1-6C3, U+6C6, U+6CA, U+6CC, U+6CE-6CF, U+6D2-6D4, U+6DB, U+6F0-6F9, U+762-763, U+769, U+8A8, U+200C, U+204F, U+2E41, U+FD3E-FD3F, U+FDFA-FDFC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-arabic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+305-307, U+30A-30C, U+30F, U+312, U+318-31A, U+31C-320, U+324-328, U+32A, U+32C, U+330, U+332, U+334, U+339-33D, U+346-34E, U+35C, U+361-362, U+2016, U+2021, U+2028-2029, U+2030-2031, U+203F, U+2070-2071, U+2074-208E, U+2090-209C, U+215B-215F, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+25CC, U+A71B-A71C, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-greek-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+329, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-137, U+139-148, U+14A-151, U+154-17E, U+192, U+1C0-1C3, U+1CD-1CE, U+1FC-1FF, U+218-21B, U+237, U+251, U+258, U+25F, U+261, U+26B, U+26E, U+277-278, U+27C, U+285, U+294-298, U+2A1-2A4, U+2A6-2A7, U+2A9-2AD, U+2B0, U+2B2, U+2B7, U+2BC, U+2C1, U+2C7-2C8, U+2CC, U+2D0-2D1, U+2DD-2DE, U+2E1, U+2E5-2E9, U+2EC-2ED, U+2F3, U+300-301, U+303-304, U+308, U+329, U+1D6C-1D72, U+1D74-1D76, U+1E20-1E21, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+1EF8-1EF9, U+2020, U+20B9, U+20C1",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-latin-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+609, U+60C-60D, U+615, U+61B, U+61F, U+621-63A, U+640-658, U+65A, U+660-671, U+674, U+679-67E, U+686, U+688, U+68E, U+691, U+695, U+698, U+69C, U+6A0-6A2, U+6A4-6A5, U+6A7-6AA, U+6AF, U+6B5, U+6BA, U+6BD-6BE, U+6C1-6C3, U+6C6, U+6CA, U+6CC, U+6CE-6CF, U+6D2-6D4, U+6DB, U+6F0-6F9, U+762-763, U+769, U+8A8, U+200C, U+204F, U+2E41, U+FD3E-FD3F, U+FDFA-FDFC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-arabic-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+305-307, U+30A-30C, U+30F, U+312, U+318-31A, U+31C-320, U+324-328, U+32A, U+32C, U+330, U+332, U+334, U+339-33D, U+346-34E, U+35C, U+361-362, U+2016, U+2021, U+2028-2029, U+2030-2031, U+203F, U+2070-2071, U+2074-208E, U+2090-209C, U+215B-215F, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+25CC, U+A71B-A71C, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-greek-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+329, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-latin-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-137, U+139-148, U+14A-151, U+154-17E, U+192, U+1C0-1C3, U+1CD-1CE, U+1FC-1FF, U+218-21B, U+237, U+251, U+258, U+25F, U+261, U+26B, U+26E, U+277-278, U+27C, U+285, U+294-298, U+2A1-2A4, U+2A6-2A7, U+2A9-2AD, U+2B0, U+2B2, U+2B7, U+2BC, U+2C1, U+2C7-2C8, U+2CC, U+2D0-2D1, U+2DD-2DE, U+2E1, U+2E5-2E9, U+2EC-2ED, U+2F3, U+300-301, U+303-304, U+308, U+329, U+1D6C-1D72, U+1D74-1D76, U+1E20-1E21, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+1EF8-1EF9, U+2020, U+20B9, U+20C1",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-latin-ext-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+609, U+60C-60D, U+615, U+61B, U+61F, U+621-63A, U+640-658, U+65A, U+660-671, U+674, U+679-67E, U+686, U+688, U+68E, U+691, U+695, U+698, U+69C, U+6A0-6A2, U+6A4-6A5, U+6A7-6AA, U+6AF, U+6B5, U+6BA, U+6BD-6BE, U+6C1-6C3, U+6C6, U+6CA, U+6CC, U+6CE-6CF, U+6D2-6D4, U+6DB, U+6F0-6F9, U+762-763, U+769, U+8A8, U+200C, U+204F, U+2E41, U+FD3E-FD3F, U+FDFA-FDFC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-arabic-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+305-307, U+30A-30C, U+30F, U+312, U+318-31A, U+31C-320, U+324-328, U+32A, U+32C, U+330, U+332, U+334, U+339-33D, U+346-34E, U+35C, U+361-362, U+2016, U+2021, U+2028-2029, U+2030-2031, U+203F, U+2070-2071, U+2074-208E, U+2090-209C, U+215B-215F, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+25CC, U+A71B-A71C, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-extra-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-greek-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+329, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-137, U+139-148, U+14A-151, U+154-17E, U+192, U+1C0-1C3, U+1CD-1CE, U+1FC-1FF, U+218-21B, U+237, U+251, U+258, U+25F, U+261, U+26B, U+26E, U+277-278, U+27C, U+285, U+294-298, U+2A1-2A4, U+2A6-2A7, U+2A9-2AD, U+2B0, U+2B2, U+2B7, U+2BC, U+2C1, U+2C7-2C8, U+2CC, U+2D0-2D1, U+2DD-2DE, U+2E1, U+2E5-2E9, U+2EC-2ED, U+2F3, U+300-301, U+303-304, U+308, U+329, U+1D6C-1D72, U+1D74-1D76, U+1E20-1E21, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+1EF8-1EF9, U+2020, U+20B9, U+20C1",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-latin-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+609, U+60C-60D, U+615, U+61B, U+61F, U+621-63A, U+640-658, U+65A, U+660-671, U+674, U+679-67E, U+686, U+688, U+68E, U+691, U+695, U+698, U+69C, U+6A0-6A2, U+6A4-6A5, U+6A7-6AA, U+6AF, U+6B5, U+6BA, U+6BD-6BE, U+6C1-6C3, U+6C6, U+6CA, U+6CC, U+6CE-6CF, U+6D2-6D4, U+6DB, U+6F0-6F9, U+762-763, U+769, U+8A8, U+200C, U+204F, U+2E41, U+FD3E-FD3F, U+FDFA-FDFC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-arabic-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+305-307, U+30A-30C, U+30F, U+312, U+318-31A, U+31C-320, U+324-328, U+32A, U+32C, U+330, U+332, U+334, U+339-33D, U+346-34E, U+35C, U+361-362, U+2016, U+2021, U+2028-2029, U+2030-2031, U+203F, U+2070-2071, U+2074-208E, U+2090-209C, U+215B-215F, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+25CC, U+A71B-A71C, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-greek-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+329, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-latin-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-137, U+139-148, U+14A-151, U+154-17E, U+192, U+1C0-1C3, U+1CD-1CE, U+1FC-1FF, U+218-21B, U+237, U+251, U+258, U+25F, U+261, U+26B, U+26E, U+277-278, U+27C, U+285, U+294-298, U+2A1-2A4, U+2A6-2A7, U+2A9-2AD, U+2B0, U+2B2, U+2B7, U+2BC, U+2C1, U+2C7-2C8, U+2CC, U+2D0-2D1, U+2DD-2DE, U+2E1, U+2E5-2E9, U+2EC-2ED, U+2F3, U+300-301, U+303-304, U+308, U+329, U+1D6C-1D72, U+1D74-1D76, U+1E20-1E21, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+1EF8-1EF9, U+2020, U+20B9, U+20C1",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-latin-ext-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+609, U+60C-60D, U+615, U+61B, U+61F, U+621-63A, U+640-658, U+65A, U+660-671, U+674, U+679-67E, U+686, U+688, U+68E, U+691, U+695, U+698, U+69C, U+6A0-6A2, U+6A4-6A5, U+6A7-6AA, U+6AF, U+6B5, U+6BA, U+6BD-6BE, U+6C1-6C3, U+6C6, U+6CA, U+6CC, U+6CE-6CF, U+6D2-6D4, U+6DB, U+6F0-6F9, U+762-763, U+769, U+8A8, U+200C, U+204F, U+2E41, U+FD3E-FD3F, U+FDFA-FDFC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-arabic-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+305-307, U+30A-30C, U+30F, U+312, U+318-31A, U+31C-320, U+324-328, U+32A, U+32C, U+330, U+332, U+334, U+339-33D, U+346-34E, U+35C, U+361-362, U+2016, U+2021, U+2028-2029, U+2030-2031, U+203F, U+2070-2071, U+2074-208E, U+2090-209C, U+215B-215F, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+25CC, U+A71B-A71C, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-extra-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-greek-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+329, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-latin-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-137, U+139-148, U+14A-151, U+154-17E, U+192, U+1C0-1C3, U+1CD-1CE, U+1FC-1FF, U+218-21B, U+237, U+251, U+258, U+25F, U+261, U+26B, U+26E, U+277-278, U+27C, U+285, U+294-298, U+2A1-2A4, U+2A6-2A7, U+2A9-2AD, U+2B0, U+2B2, U+2B7, U+2BC, U+2C1, U+2C7-2C8, U+2CC, U+2D0-2D1, U+2DD-2DE, U+2E1, U+2E5-2E9, U+2EC-2ED, U+2F3, U+300-301, U+303-304, U+308, U+329, U+1D6C-1D72, U+1D74-1D76, U+1E20-1E21, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+1EF8-1EF9, U+2020, U+20B9, U+20C1",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-latin-ext-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+609, U+60C-60D, U+615, U+61B, U+61F, U+621-63A, U+640-658, U+65A, U+660-671, U+674, U+679-67E, U+686, U+688, U+68E, U+691, U+695, U+698, U+69C, U+6A0-6A2, U+6A4-6A5, U+6A7-6AA, U+6AF, U+6B5, U+6BA, U+6BD-6BE, U+6C1-6C3, U+6C6, U+6CA, U+6CC, U+6CE-6CF, U+6D2-6D4, U+6DB, U+6F0-6F9, U+762-763, U+769, U+8A8, U+200C, U+204F, U+2E41, U+FD3E-FD3F, U+FDFA-FDFC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-arabic-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+305-307, U+30A-30C, U+30F, U+312, U+318-31A, U+31C-320, U+324-328, U+32A, U+32C, U+330, U+332, U+334, U+339-33D, U+346-34E, U+35C, U+361-362, U+2016, U+2021, U+2028-2029, U+2030-2031, U+203F, U+2070-2071, U+2074-208E, U+2090-209C, U+215B-215F, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+25CC, U+A71B-A71C, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alyamama-extra-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "300.css": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "greek.css": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "greek-300.css": [
+        0
+      ],
+      "latin.css": [
+        1,
+        6,
+        11,
+        16,
+        21,
+        26,
+        31
+      ],
+      "latin-300.css": [
+        1
+      ],
+      "latin-ext.css": [
+        2,
+        7,
+        12,
+        17,
+        22,
+        27,
+        32
+      ],
+      "latin-ext-300.css": [
+        2
+      ],
+      "arabic.css": [
+        3,
+        8,
+        13,
+        18,
+        23,
+        28,
+        33
+      ],
+      "arabic-300.css": [
+        3
+      ],
+      "extra.css": [
+        4,
+        9,
+        14,
+        19,
+        24,
+        29,
+        34
+      ],
+      "extra-300.css": [
+        4
+      ],
+      "400.css": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "greek-400.css": [
+        5
+      ],
+      "latin-400.css": [
+        6
+      ],
+      "latin-ext-400.css": [
+        7
+      ],
+      "arabic-400.css": [
+        8
+      ],
+      "extra-400.css": [
+        9
+      ],
+      "500.css": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "greek-500.css": [
+        10
+      ],
+      "latin-500.css": [
+        11
+      ],
+      "latin-ext-500.css": [
+        12
+      ],
+      "arabic-500.css": [
+        13
+      ],
+      "extra-500.css": [
+        14
+      ],
+      "600.css": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "greek-600.css": [
+        15
+      ],
+      "latin-600.css": [
+        16
+      ],
+      "latin-ext-600.css": [
+        17
+      ],
+      "arabic-600.css": [
+        18
+      ],
+      "extra-600.css": [
+        19
+      ],
+      "700.css": [
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "greek-700.css": [
+        20
+      ],
+      "latin-700.css": [
+        21
+      ],
+      "latin-ext-700.css": [
+        22
+      ],
+      "arabic-700.css": [
+        23
+      ],
+      "extra-700.css": [
+        24
+      ],
+      "800.css": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "greek-800.css": [
+        25
+      ],
+      "latin-800.css": [
+        26
+      ],
+      "latin-ext-800.css": [
+        27
+      ],
+      "arabic-800.css": [
+        28
+      ],
+      "extra-800.css": [
+        29
+      ],
+      "900.css": [
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "greek-900.css": [
+        30
+      ],
+      "latin-900.css": [
+        31
+      ],
+      "latin-ext-900.css": [
+        32
+      ],
+      "arabic-900.css": [
+        33
+      ],
+      "extra-900.css": [
+        34
+      ],
+      "index.css": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  },
+  "files": {
+    "files/alyamama-arabic-300-normal.woff2": {
+      "sha256": "34e3a677422a32148331fa19a484f4e65430520e89ffa2554d95f632a514ee4f",
+      "size": 13944
+    },
+    "files/alyamama-arabic-400-normal.woff2": {
+      "sha256": "16dee1cb8ea238f4fb99c7b8da29960991058eb8a1b8828fea12d1a233c78661",
+      "size": 14748
+    },
+    "files/alyamama-arabic-500-normal.woff2": {
+      "sha256": "4c979f989e5d66818435d2571e63f6e7317d2536b99e121848bad9d148a16343",
+      "size": 14808
+    },
+    "files/alyamama-arabic-600-normal.woff2": {
+      "sha256": "e8331b78fc8b1e96e3d5fe2b2c7b0767fb30efe1314d131dfe0c582e1d1edbb1",
+      "size": 14800
+    },
+    "files/alyamama-arabic-700-normal.woff2": {
+      "sha256": "e9b6faa0bcc416ecf578562f94c563cf8a9b6813dc6177d9dfad93fa8eb9d4e1",
+      "size": 14876
+    },
+    "files/alyamama-arabic-800-normal.woff2": {
+      "sha256": "079bde0dd1812822f725f09494805a79a528ad7c9da8362e231fc8b8f79b6936",
+      "size": 14884
+    },
+    "files/alyamama-arabic-900-normal.woff2": {
+      "sha256": "50e1f01f60347a591cf58d406474aa1f20c4350629fef199929395ddf02e39eb",
+      "size": 14300
+    },
+    "files/alyamama-extra-300-normal.woff2": {
+      "sha256": "0d0daa221075e973393e8faf7a8326a95f383ecbf58a063aed87a8983ff0083c",
+      "size": 6568
+    },
+    "files/alyamama-extra-400-normal.woff2": {
+      "sha256": "49fa9d51be829dbf5ade519d66ea60f578c51c8a7d20779083a66961b5b7c7a3",
+      "size": 6720
+    },
+    "files/alyamama-extra-500-normal.woff2": {
+      "sha256": "558356632f344baa0472cd38db6e17573607504f5f115a3824f54327bb6a7c5b",
+      "size": 6732
+    },
+    "files/alyamama-extra-600-normal.woff2": {
+      "sha256": "58c6e5c6e59d5983aa3773ff3eb1e403fb41a8755cd2c94a447a324ef3c81c4e",
+      "size": 6732
+    },
+    "files/alyamama-extra-700-normal.woff2": {
+      "sha256": "1325dd5602bf9037a07e7c27fe9f565a9f3e0463eae8a3459ef914f722068226",
+      "size": 6676
+    },
+    "files/alyamama-extra-800-normal.woff2": {
+      "sha256": "1748310e420288beba50b514ff43495bcd973e8891a2caacccd8f09682b795d8",
+      "size": 6760
+    },
+    "files/alyamama-extra-900-normal.woff2": {
+      "sha256": "78db9aa405847f625cc6e2e092822925c2a9c618d12b56bf5a6e9a30627b73c9",
+      "size": 6684
+    },
+    "files/alyamama-greek-300-normal.woff2": {
+      "sha256": "7d049b88e10eb30261ca083a243e806ce9392ac72c1e1bfa249b4408d0d7cfb5",
+      "size": 5464
+    },
+    "files/alyamama-greek-400-normal.woff2": {
+      "sha256": "927906d98e55610058f53017376b96c78d26d4391772009e498fa6a5e10f62eb",
+      "size": 5608
+    },
+    "files/alyamama-greek-500-normal.woff2": {
+      "sha256": "89b30575082eec533ae93cf3a56aeca5aff8b94d30ba0ee0c3fbc3f4bd498a36",
+      "size": 5632
+    },
+    "files/alyamama-greek-600-normal.woff2": {
+      "sha256": "7b2630d510b09873d1ba9091b4b3d3e63f1c8a44d9353f4024e2222c50499b95",
+      "size": 5668
+    },
+    "files/alyamama-greek-700-normal.woff2": {
+      "sha256": "cc8f7d6fb5dc8d05ac82a365ceca784fd4bb132a3e2c065782fa4854a2b78802",
+      "size": 5748
+    },
+    "files/alyamama-greek-800-normal.woff2": {
+      "sha256": "358ea7a8e3fef42247717d0d3c5e7cccaac66885024baa99b8d4367c1b03902c",
+      "size": 5764
+    },
+    "files/alyamama-greek-900-normal.woff2": {
+      "sha256": "b4693c79e5dd66f6ed08f8b1a706b77870f397cb8ecb423920a92ae66c6b473b",
+      "size": 5772
+    },
+    "files/alyamama-latin-300-normal.woff2": {
+      "sha256": "327047d26a9da90730b30c684e08d39f00ca9aef3932ccbf0c007d4e2df486e3",
+      "size": 14428
+    },
+    "files/alyamama-latin-400-normal.woff2": {
+      "sha256": "5f3a22b93d1d992f00158f22e5ba6f5ad95ba3b7be2a91c739fe2682534b38f5",
+      "size": 15564
+    },
+    "files/alyamama-latin-500-normal.woff2": {
+      "sha256": "26938f6c9292b9f310b598195a1f722ff7cd47da32877d587c0bc9f5cc48e08c",
+      "size": 15852
+    },
+    "files/alyamama-latin-600-normal.woff2": {
+      "sha256": "a42f61eb28d952f50ee913f0c973bb76de0ad407a052eb1350d22ebd32e0f227",
+      "size": 15892
+    },
+    "files/alyamama-latin-700-normal.woff2": {
+      "sha256": "3c59df5b880ab172dd8e504efa76baeccecf54f6ae36211ef90421ee249af115",
+      "size": 16036
+    },
+    "files/alyamama-latin-800-normal.woff2": {
+      "sha256": "418111fe160ab06ff41a243a245ca9045f0af4a65eff5d045253d7cf0090cadd",
+      "size": 16228
+    },
+    "files/alyamama-latin-900-normal.woff2": {
+      "sha256": "92ba59a36b7bcdd2e89760dfbd49bf31439d95e0e58a60a8fb2d1bf765a72c64",
+      "size": 15916
+    },
+    "files/alyamama-latin-ext-300-normal.woff2": {
+      "sha256": "8a1321fd6d6a943b9d1f156f6375d362217fdd854fc89389ed7a993c43be29ff",
+      "size": 9480
+    },
+    "files/alyamama-latin-ext-400-normal.woff2": {
+      "sha256": "2136136663092c6e8d828f93ae82b2f88ed39fec83e341d9183f672d7f53db8b",
+      "size": 9980
+    },
+    "files/alyamama-latin-ext-500-normal.woff2": {
+      "sha256": "62ccee0cb00ed2546efc8a92c6e2a9af442180bd57d08c9bfd38f4d160d28767",
+      "size": 10152
+    },
+    "files/alyamama-latin-ext-600-normal.woff2": {
+      "sha256": "9cf12862a1a2f7017d7c6665cd1541a93e36f5abbd8e8a3d34c2a65087a61339",
+      "size": 10124
+    },
+    "files/alyamama-latin-ext-700-normal.woff2": {
+      "sha256": "b817efcfd557eebac321c57eb56be57ce62bda214b8fd1c1c7043f84d65548df",
+      "size": 10200
+    },
+    "files/alyamama-latin-ext-800-normal.woff2": {
+      "sha256": "fa8faca16dbe9c91b3c484b0b2836d33db522ec670de5a1f9c92da0bdf448640",
+      "size": 10280
+    },
+    "files/alyamama-latin-ext-900-normal.woff2": {
+      "sha256": "60b6d021be091ee6d16c83fd880c25340267ae07d005ea52cec789198fc80c30",
+      "size": 10100
+    }
+  }
+}

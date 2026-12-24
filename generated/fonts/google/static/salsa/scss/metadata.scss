@@ -1,0 +1,21 @@
+$metadata: (
+  'id': 'salsa',
+  'family': 'Salsa',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('latin', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-24, U+26-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2039-203A, U+2044, U+2212', 'sources': (('filename': 'salsa-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+127-129, U+133-135, U+137-138, U+140-144, U+154, U+156-159, U+178, U+2D9, U+2070, U+2074, U+2080, U+2082, U+2084, U+FB00-FB04', 'sources': (('filename': 'salsa-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1,),
+    'latin.css': (0,),
+    'latin-400.css': (0,),
+    'extra.css': (1,),
+    'extra-400.css': (1,),
+    'index.css': (0, 1,),
+  ),
+) !default;

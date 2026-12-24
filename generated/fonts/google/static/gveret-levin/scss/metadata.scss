@@ -1,0 +1,24 @@
+$metadata: (
+  'id': 'gveret-levin',
+  'family': 'Gveret Levin',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('latin', 'hebrew', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+A0, U+A2-A3, U+A5, U+A9, U+AE, U+B0, U+B7, U+D7, U+F7, U+2C6, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+20AC, U+2122, U+2212', 'sources': (('filename': 'gveret-levin-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'hebrew', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20, U+2D, U+A0, U+5B0-5BC, U+5BE-5C3, U+5C6-5C7, U+5D0-5EA, U+5F0-5F4, U+20AA, U+FB1D-FB20, U+FB29-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4F', 'sources': (('filename': 'gveret-levin-hebrew-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+201B, U+201F, U+2028-2029, U+2135, U+2E17', 'sources': (('filename': 'gveret-levin-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1, 2,),
+    'latin.css': (0,),
+    'latin-400.css': (0,),
+    'hebrew.css': (1,),
+    'hebrew-400.css': (1,),
+    'extra.css': (2,),
+    'extra-400.css': (2,),
+    'index.css': (0, 1, 2,),
+  ),
+) !default;

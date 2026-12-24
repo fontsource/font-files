@@ -1,0 +1,24 @@
+$metadata: (
+  'id': 'noto-sans-thai-ui',
+  'family': 'Noto Sans Thai UI',
+  'variable': true,
+  'defaults': ('weight': 100 900, 'style': 'normal', 'axis': 'wght'),
+  'subsets': ('thai', 'extra',),
+  'styles': ('normal',),
+  'weights': ('100 900',),
+  'axisTags': ('standard.css': ('wdth', 'wght',), 'wdth.css': ('wdth', 'wght',), 'wght.css': ('wght',), 'index.css': ('wght',)),
+  'faces': (
+    ('subset': 'thai', 'axisKey': 'standard', 'weight': 100 900, 'style': 'normal', 'stretch': '62.5% 100%', 'unicodeRange': 'U+0, U+D, U+20, U+A0, U+2BC, U+2D7, U+303, U+331, U+E01-E3A, U+E3F-E5B, U+200B-200D, U+25CC', 'sources': (('filename': 'noto-sans-thai-ui-thai-standard-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'axisKey': 'standard', 'weight': 100 900, 'style': 'normal', 'stretch': '62.5% 100%', 'unicodeRange': 'U+2D, U+2010', 'sources': (('filename': 'noto-sans-thai-ui-extra-standard-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'thai', 'axisKey': 'wdth', 'weight': 100 900, 'style': 'normal', 'stretch': '62.5% 100%', 'unicodeRange': 'U+0, U+D, U+20, U+A0, U+2BC, U+2D7, U+303, U+331, U+E01-E3A, U+E3F-E5B, U+200B-200D, U+25CC', 'sources': (('filename': 'noto-sans-thai-ui-thai-wdth-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'axisKey': 'wdth', 'weight': 100 900, 'style': 'normal', 'stretch': '62.5% 100%', 'unicodeRange': 'U+2D, U+2010', 'sources': (('filename': 'noto-sans-thai-ui-extra-wdth-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'thai', 'axisKey': 'wght', 'weight': 100 900, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+D, U+20, U+A0, U+2BC, U+2D7, U+303, U+331, U+E01-E3A, U+E3F-E5B, U+200B-200D, U+25CC', 'sources': (('filename': 'noto-sans-thai-ui-thai-wght-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'axisKey': 'wght', 'weight': 100 900, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+2D, U+2010', 'sources': (('filename': 'noto-sans-thai-ui-extra-wght-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    'standard.css': (0, 1,),
+    'wdth.css': (2, 3,),
+    'wght.css': (4, 5,),
+    'index.css': (4, 5,),
+  ),
+) !default;

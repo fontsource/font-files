@@ -1,0 +1,92 @@
+{
+  "artifact": "195dc0ef0811b019cda6c8ca613fea4ac0be65468b6dd8055031dc0b6bd28e98",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "cissanthemos",
+    "family": "Cissanthemos",
+    "provider": "fontsource",
+    "attribution": "Copyright 1993 and 2020 by Peter S. Baker.; Copyright 2020 The Elstob Project Authors (b.tarde@gmail.com)",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      500
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Cissanthemos",
+    "sourceModified": "2026-12-15",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+0, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2026, U+2039-203A",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cissanthemos-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+100-101, U+110-113, U+12A-12B, U+141-142, U+14C-14D, U+16A-16B, U+17F, U+1E2-1E3, U+1F7, U+1FC-1FD, U+232-233, U+237, U+302, U+30A, U+35E, U+2010-2012, U+2015, U+201B, U+201F, U+2024-2025, U+2E34, U+A751, U+A753, U+A76A-A76B, U+A783, U+A785, U+E270-E271, U+FB00",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cissanthemos-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "500.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-500.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-500.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/cissanthemos-extra-500-normal.woff2": {
+      "sha256": "d812d24ea5aff4d4e4eed8bfed3f7dd4fe53b03fce1313e5bf04dd0832e0ffc5",
+      "size": 7472
+    },
+    "files/cissanthemos-latin-500-normal.woff2": {
+      "sha256": "8c789681f41cbc77dee79fbd0cc8580004d46d27f304f4e728abd320fb3a8e69",
+      "size": 31484
+    }
+  }
+}

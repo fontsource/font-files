@@ -1,0 +1,26 @@
+$metadata: (
+  'id': 'karla-tamil-upright',
+  'family': 'Karla Tamil Upright',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('tamil', 'extra',),
+  'styles': ('normal',),
+  'weights': (400, 700,),
+  'faces': (
+    ('subset': 'tamil', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20, U+A0, U+B82-B83, U+B85-B8A, U+B8E-B90, U+B92-B95, U+B99-B9A, U+B9C, U+B9E-B9F, U+BA3-BA4, U+BA8-BAA, U+BAE-BB9, U+BBE-BC2, U+BC6-BC8, U+BCA-BCD, U+BD7, U+BE6-BF2', 'sources': (('filename': 'karla-tamil-upright-tamil-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+21-40, U+5B-5F, U+7B-7E, U+A3, U+2BC, U+2013-2014, U+2018-2019, U+20A8, U+2212', 'sources': (('filename': 'karla-tamil-upright-extra-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'tamil', 'weight': 700, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20, U+A0, U+B82-B83, U+B85-B8A, U+B8E-B90, U+B92-B95, U+B99-B9A, U+B9C, U+B9E-B9F, U+BA3-BA4, U+BA8-BAA, U+BAE-BB9, U+BBE-BC2, U+BC6-BC8, U+BCA-BCD, U+BD7, U+BE6-BF2', 'sources': (('filename': 'karla-tamil-upright-tamil-700-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 700, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+21-40, U+5B-5F, U+7B-7E, U+A3, U+2BC, U+2013-2014, U+2018-2019, U+20A8, U+2212', 'sources': (('filename': 'karla-tamil-upright-extra-700-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1,),
+    'tamil.css': (0, 2,),
+    'tamil-400.css': (0,),
+    'extra.css': (1, 3,),
+    'extra-400.css': (1,),
+    '700.css': (2, 3,),
+    'tamil-700.css': (2,),
+    'extra-700.css': (3,),
+    'index.css': (0, 1,),
+  ),
+) !default;

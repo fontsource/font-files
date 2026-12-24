@@ -1,0 +1,92 @@
+{
+  "artifact": "f94edee0b975d7d874f428feb71a5afa6128fbfcc1935779bfccd7ce329f0cdd",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "fasthand",
+    "family": "Fasthand",
+    "provider": "google",
+    "attribution": "Copyright 2020 The Fasthand Project Authors (https://github.com/danhhong/Fasthand)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "khmer",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Fasthand",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "khmer",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-5F, U+61-7E, U+A0, U+AB, U+BB, U+1780-17DD, U+17E0-17E9, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "fasthand-khmer-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+AB, U+BB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "fasthand-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "khmer.css": [
+        0
+      ],
+      "khmer-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/fasthand-khmer-400-normal.woff2": {
+      "sha256": "064574b9bf20c1bbbcfd6d793974222b1e4144f5128054e70bf31efad23dfe8e",
+      "size": 85248
+    },
+    "files/fasthand-latin-400-normal.woff2": {
+      "sha256": "86c67029f93f1db386a36db54e2d99e0c39dd3a4fbb72502d20db6d5746b6a28",
+      "size": 49908
+    }
+  }
+}

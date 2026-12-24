@@ -1,0 +1,120 @@
+{
+  "artifact": "14f4d76a048184b575bf3ea265a9b7b6ea046ff2b09b6f6d03dbaeb9a142d7d6",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "mouse-memoirs",
+    "family": "Mouse Memoirs",
+    "provider": "google",
+    "attribution": "Copyright (c) 2012 by Brian J. Bonislawsky DBA Astigmatic (AOETI) (astigma@astigmatic.com), with Reserved Font Name 'Mouse Memoirs'",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Mouse Memoirs",
+    "sourceModified": "2026-11-20",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+192, U+1FC-1FF, U+237, U+2C7, U+2DD, U+1E80-1E85, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mouse-memoirs-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mouse-memoirs-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+312, U+315, U+326, U+3C0, U+2021, U+2030, U+2126, U+2202, U+2206, U+220F, U+221A, U+221E, U+222B, U+2248, U+2260, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mouse-memoirs-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/mouse-memoirs-extra-400-normal.woff2": {
+      "sha256": "79dde891733c6feaff9571a97a34b748c64536f3f0cb02b42b3967e17873a0a4",
+      "size": 2772
+    },
+    "files/mouse-memoirs-latin-400-normal.woff2": {
+      "sha256": "e177afb745d75d654992b98d0e365d279f254da3110bc580f91bdb4b2c55a192",
+      "size": 18020
+    },
+    "files/mouse-memoirs-latin-ext-400-normal.woff2": {
+      "sha256": "af121dcde5b065461122bb2c2d37bcba328e5d7fe995590dc38a775fb8ed4332",
+      "size": 9380
+    }
+  }
+}

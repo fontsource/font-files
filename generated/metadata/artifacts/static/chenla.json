@@ -1,0 +1,92 @@
+{
+  "artifact": "43c7513e4ed3f559727961a61be000ab4dbf0321c7d9ac1477788ea65338ab7d",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "chenla",
+    "family": "Chenla",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010, Danh Hong (khmertype.blogspot.com danhhong@gmail.com), with Reserved Font Name NiDA Chenla. This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "khmer"
+    ],
+    "defaultSubset": "khmer"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Chenla",
+    "sourceModified": "2026-12-03",
+    "faces": [
+      {
+        "subset": "khmer",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-40, U+A0, U+AD, U+1780-17B3, U+17B6-17DB, U+17E0-17E9, U+200B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "chenla-khmer-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+37E",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "chenla-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "khmer.css": [
+        0
+      ],
+      "khmer-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/chenla-extra-400-normal.woff2": {
+      "sha256": "053a8e4125a103f539ddc0a85defe0f7befc635828d9cf1dc8980ae99a371c88",
+      "size": 696
+    },
+    "files/chenla-khmer-400-normal.woff2": {
+      "sha256": "48542bc07b879a2338a8f25f140fa52ae739ebad644f2570be23c72fcaebee57",
+      "size": 30132
+    }
+  }
+}

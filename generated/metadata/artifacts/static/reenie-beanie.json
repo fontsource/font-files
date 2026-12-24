@@ -1,0 +1,92 @@
+{
+  "artifact": "e5998af3ac92092a781c5822a8c0785f95ff5d1d4f49fe87c07d55834097115d",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "reenie-beanie",
+    "family": "Reenie Beanie",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010 Typeco (james@typeco.com). All rights reserved.",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Reenie Beanie",
+    "sourceModified": "2026-10-23",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "reenie-beanie-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-107, U+10C-113, U+116-11B, U+122-123, U+12A-12B, U+12E-12F, U+136-137, U+139-13E, U+141-148, U+14C-14D, U+150-151, U+154-15B, U+160-165, U+16A-16B, U+16E-173, U+178-17E, U+192, U+218-219, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+394, U+3A9, U+3BC, U+3C0, U+2020-2021, U+2030, U+2126, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "reenie-beanie-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/reenie-beanie-extra-400-normal.woff2": {
+      "sha256": "9faade0158b2e88e9d1497e90fef482555574aaaf65302353736cb4f5f14f828",
+      "size": 15884
+    },
+    "files/reenie-beanie-latin-400-normal.woff2": {
+      "sha256": "014ca7cd1e28a581bb434e61a5792f6afabde40df684d9b6e2c0a0f32ff0e769",
+      "size": 28548
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "artifact": "5a1b996f8961d27864b9362217d914e623ec2c2f7e41aed097d1e6f7b8e744b7",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "edu-qld-beginner",
+    "family": "Edu QLD Beginner",
+    "provider": "google",
+    "attribution": "Copyright 2022 The AU School Handwriting Fonts Project Authors (https://github.com/MezMerrit/AU-School-Handwriting-Fonts)",
+    "category": "handwriting",
+    "variable": true,
+    "weights": [
+      "400 700"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Edu QLD Beginner",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5-A6, U+A9, U+AE, U+B0-B1, U+B7, U+BF, U+D7, U+F7, U+2DC, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "edu-qld-beginner-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+221E, U+2248, U+2260, U+2264-2265",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "edu-qld-beginner-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/edu-qld-beginner-extra-wght-normal.woff2": {
+      "sha256": "5a41cabbb6864fdb75f22d5a1e6c2e98e632fcd50a376fd720c83cc9db55f03b",
+      "size": 1860
+    },
+    "files/edu-qld-beginner-latin-wght-normal.woff2": {
+      "sha256": "2dbe46b663c80027f65fe4ffc6c7e84aad2ac8b6b4bf6f661ef651dca6ceb1c6",
+      "size": 19620
+    }
+  }
+}

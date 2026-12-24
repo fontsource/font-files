@@ -1,0 +1,27 @@
+$metadata: (
+  'id': 'kdam-thmor-pro',
+  'family': 'Kdam Thmor Pro',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('khmer', 'latin-ext', 'latin', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'khmer', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+D, U+20-5F, U+61-7E, U+A0, U+AB, U+AD, U+BB, U+1780-17A2, U+17A5-17B3, U+17B6-17DD, U+17E0-17E9, U+200B-200D, U+25CC', 'sources': (('filename': 'kdam-thmor-pro-khmer-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin-ext', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+D, U+20, U+A0, U+192, U+2C7, U+2DD, U+2020, U+20BA, U+20BD, U+2113', 'sources': (('filename': 'kdam-thmor-pro-latin-ext-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215', 'sources': (('filename': 'kdam-thmor-pro-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+2D8-2D9, U+2DB, U+3C0, U+2021, U+2030, U+2074, U+2126, U+212E, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA', 'sources': (('filename': 'kdam-thmor-pro-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1, 2, 3,),
+    'khmer.css': (0,),
+    'khmer-400.css': (0,),
+    'latin-ext.css': (1,),
+    'latin-ext-400.css': (1,),
+    'latin.css': (2,),
+    'latin-400.css': (2,),
+    'extra.css': (3,),
+    'extra-400.css': (3,),
+    'index.css': (0, 1, 2, 3,),
+  ),
+) !default;

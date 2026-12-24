@@ -1,0 +1,120 @@
+{
+  "artifact": "ac5ee875e8ab212d646966c485600c6b90b7709814c383a71de160324ebe69b0",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "aladin",
+    "family": "Aladin",
+    "provider": "google",
+    "attribution": "Copyright (c) 2009 Angel Koziupa (sudtipos@sudtipos.com), Copyright (c) 2009 Alejandro Paul (sudtipos@sudtipos.com), with Reserved Font Name \"Aladin\"",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Aladin",
+    "sourceModified": "2026-09-04",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+141-142, U+160-161, U+178, U+17D-17E, U+2C7, U+2DD, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "aladin-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5-AC, U+AE-B4, U+B6-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "aladin-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+3C0, U+2021, U+2030, U+2074, U+2260, U+2264-2265, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "aladin-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/aladin-extra-400-normal.woff2": {
+      "sha256": "aac974387858aaf6da3481f9969e79fa618f31d908ea50f91620a33fcd8dd9ac",
+      "size": 1520
+    },
+    "files/aladin-latin-400-normal.woff2": {
+      "sha256": "63e00d0bbb0937f4e7b783204e000a7a3154b773f06bf356df7a4f018cfd9930",
+      "size": 14240
+    },
+    "files/aladin-latin-ext-400-normal.woff2": {
+      "sha256": "7bfbbfe266e0fd2f86a0291d414236242378fafd1db56b7f333888f9753badc1",
+      "size": 1668
+    }
+  }
+}

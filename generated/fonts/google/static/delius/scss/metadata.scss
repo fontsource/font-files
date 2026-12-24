@@ -1,0 +1,21 @@
+$metadata: (
+  'id': 'delius',
+  'family': 'Delius',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('latin', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212', 'sources': (('filename': 'delius-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+126-129, U+130, U+132-138, U+13F-144, U+154, U+156-159, U+178, U+2C7, U+2D8-2D9, U+2DB, U+3A9, U+2020-2021, U+2030, U+2190, U+2192, U+2248, U+2260, U+2264-2265, U+E062, U+E092-E096, U+E098, U+E09A-E09B, U+E0B0, U+F6C3, U+FB01-FB03', 'sources': (('filename': 'delius-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1,),
+    'latin.css': (0,),
+    'latin-400.css': (0,),
+    'extra.css': (1,),
+    'extra-400.css': (1,),
+    'index.css': (0, 1,),
+  ),
+) !default;

@@ -1,0 +1,92 @@
+{
+  "artifact": "28c34b431400d7de1bf97ba6d6d060f4ddc27fc223097273a993aba1a454dbd1",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "fontdiner-swanky",
+    "family": "Fontdiner Swanky",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010 by Font Diner, Inc. All rights reserved.",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Fontdiner Swanky",
+    "sourceModified": "2026-10-23",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "fontdiner-swanky-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+141-142, U+160-161, U+178, U+17D-17E, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+2020-2021, U+2030, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "fontdiner-swanky-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/fontdiner-swanky-extra-400-normal.woff2": {
+      "sha256": "47246fd8aa54d00fa8607e1b76fc87e5357600c5590b6a24e555ba30962f1dde",
+      "size": 2188
+    },
+    "files/fontdiner-swanky-latin-400-normal.woff2": {
+      "sha256": "7e1885a0a45247f5da898993e533a992bc1a0afba2023fe8267a0411a24986fe",
+      "size": 12332
+    }
+  }
+}

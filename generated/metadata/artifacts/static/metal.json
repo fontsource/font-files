@@ -1,0 +1,92 @@
+{
+  "artifact": "e76a910a5f36f0219fd78e3cdbb90f968789a637a164550fe7578619beffd4ed",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "metal",
+    "family": "Metal",
+    "provider": "google",
+    "attribution": "Copyright 2019 The Metal Project Authors (https://github.com/danhhong/Metal)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "khmer",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Metal",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "khmer",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-5F, U+61-7E, U+A0, U+AB, U+BB, U+1780-17DD, U+17E0-17E9, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "metal-khmer-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+AB, U+BB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "metal-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "khmer.css": [
+        0
+      ],
+      "khmer-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/metal-khmer-400-normal.woff2": {
+      "sha256": "4b31649d7099c06e6418263ff88229a7f79877260d0baf47f45aebc61a53711c",
+      "size": 46952
+    },
+    "files/metal-latin-400-normal.woff2": {
+      "sha256": "818a146ee8c9b3e6e0b54866cb78004b0218db5d35f803002adc526cdb471a2a",
+      "size": 16576
+    }
+  }
+}

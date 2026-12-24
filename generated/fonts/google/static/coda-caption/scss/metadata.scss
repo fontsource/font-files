@@ -1,0 +1,24 @@
+$metadata: (
+  'id': 'coda-caption',
+  'family': 'Coda Caption',
+  'variable': false,
+  'defaults': ('weight': 800, 'style': 'normal', 'axis': null),
+  'subsets': ('latin', 'latin-ext', 'extra',),
+  'styles': ('normal',),
+  'weights': (800,),
+  'faces': (
+    ('subset': 'latin', 'weight': 800, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212', 'sources': (('filename': 'coda-caption-latin-800-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin-ext', 'weight': 800, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+192, U+1C4-1D4, U+1E2-1E3, U+1E6, U+1F1-1F2, U+1F4, U+1FC-1FD, U+1FF-21B, U+237, U+2C7, U+2DD, U+1E81, U+1E83, U+1E85, U+2020', 'sources': (('filename': 'coda-caption-latin-ext-800-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 800, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+2D8-2D9, U+2DB, U+3BC, U+2015, U+2021, U+2030, U+2074, U+FB01-FB02', 'sources': (('filename': 'coda-caption-extra-800-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '800.css': (0, 1, 2,),
+    'latin.css': (0,),
+    'latin-800.css': (0,),
+    'latin-ext.css': (1,),
+    'latin-ext-800.css': (1,),
+    'extra.css': (2,),
+    'extra-800.css': (2,),
+    'index.css': (0, 1, 2,),
+  ),
+) !default;

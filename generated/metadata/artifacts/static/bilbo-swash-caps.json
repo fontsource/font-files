@@ -1,0 +1,120 @@
+{
+  "artifact": "cf262556779a6ce6fe823661361b81fc13115631f791f92ca7ac5d0d0cdc4d26",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "bilbo-swash-caps",
+    "family": "Bilbo Swash Caps",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 TypeSETit, LLC (typesetit@att.net), with Reserved Font Names \"Bilbo\" and \"Bilbo Swash Caps\"",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Bilbo Swash Caps",
+    "sourceModified": "2026-11-18",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+141-142, U+160-161, U+178, U+17D-17E, U+192, U+2C7, U+2DD, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bilbo-swash-caps-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A1-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bilbo-swash-caps-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+3C0, U+2021, U+2030, U+2126, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bilbo-swash-caps-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/bilbo-swash-caps-extra-400-normal.woff2": {
+      "sha256": "31ad372725d5c32df1cdd62c3e806675e39630187e78c4a1f5dd3000794b9b62",
+      "size": 3216
+    },
+    "files/bilbo-swash-caps-latin-400-normal.woff2": {
+      "sha256": "0e66537260fc208c39af9398c1026e13ef7379930cd5ad220e4fdeceae0199f5",
+      "size": 21000
+    },
+    "files/bilbo-swash-caps-latin-ext-400-normal.woff2": {
+      "sha256": "a1ec6b31d15119944264d80a129fa50d277544807bb3e9ea626e518c5271c278",
+      "size": 2216
+    }
+  }
+}

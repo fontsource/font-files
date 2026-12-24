@@ -1,0 +1,44 @@
+@font-face {
+  font-family: 'OpenMono';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/openmono-latin-400-normal.woff2) format(woff2);
+  unicode-range: U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD;
+}
+
+@font-face {
+  font-family: 'OpenMono';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/openmono-cyrillic-400-normal.woff2) format(woff2);
+  unicode-range: U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116;
+}
+
+@font-face {
+  font-family: 'OpenMono';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/openmono-greek-400-normal.woff2) format(woff2);
+  unicode-range: U+20, U+A0, U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3E1, U+3F0-3FF;
+}
+
+@font-face {
+  font-family: 'OpenMono';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/openmono-armenian-400-normal.woff2) format(woff2);
+  unicode-range: U+20, U+2D, U+A0, U+308, U+531-556, U+559-58A, U+58D-58F, U+2010, U+2024, U+25CC;
+}
+
+@font-face {
+  font-family: 'OpenMono';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/openmono-extra-400-normal.woff2) format(woff2);
+  unicode-range: U+100-130, U+132-151, U+154-2BA, U+2BD-2C5, U+2C7-2D9, U+2DB, U+2DD-2FF, U+302, U+305-307, U+30A-322, U+324-328, U+32A-36F, U+460-48F, U+492-4AF, U+4B2-52F, U+E3F, U+1D00-1DBF, U+1E00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE, U+2000-2001, U+2003-2008, U+200A, U+200C-200D, U+2011-2012, U+2015-2017, U+201B, U+201F-2021, U+2023, U+2025, U+2027-2029, U+202F-2031, U+2034-2038, U+203B-2043, U+2045-2064, U+2070-2071, U+2074-208E, U+2090-209C, U+20A1, U+20A3-20AB, U+20AD-20AF, U+20B1-20B5, U+20B8-20BA, U+20BC-20C0, U+20D2, U+20D8, U+20EB, U+2100-2103, U+2105-2109, U+210C-210F, U+2111, U+2113, U+2115, U+2117-211A, U+211C-211D, U+2120-2121, U+2124, U+2126-212B, U+212D-212E, U+2132, U+2135-2149, U+214B, U+214D-218B, U+2190, U+2192, U+2194-2211, U+2213-2214, U+2216-2314, U+2316-232B, U+232D-237B, U+237D-2386, U+2388-238B, U+238D, U+2394-2395, U+239B-23AE, U+23B0-23B3, U+23B8-23CC, U+23CE-23CF, U+23DA-23DB, U+23E2, U+23E4-23E5, U+23E8-2429, U+2500-25CB, U+25CD-25FF, U+2630, U+2665, U+266D, U+266F, U+2687, U+26A1, U+2736, U+274C, U+276C-2771, U+2794, U+279C-279E, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+2948, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2ADC, U+2AEE, U+2B0E-2B11, U+2B30, U+2B58, U+2C60-2C7F, U+A64C-A64D, U+A720-A727, U+A730-A737, U+A73E-A745, U+A748-A74B, U+A74E-A751, U+A75A-A75B, U+A760-A761, U+A764-A767, U+A779-A795, U+A798-A7C1, U+A7C4-A7CF, U+A7DA-A7DC, U+A7F1-A7FF, U+AB30-AB33, U+AB35-AB42, U+AB45-AB46, U+AB4B-AB4F, U+AB52-AB53, U+AB5B-AB6B, U+E0B8, U+E0BA, U+E0BC, U+E0BE, U+F882-F883, U+F891-F892, U+FB01-FB02, U+10788, U+1078B, U+1078D, U+1079D, U+1079F, U+107A7-107A8, U+107AD, U+107AF, U+107B9, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B, U+1DF05, U+1DF08-1DF0A, U+1DF12-1DF1D, U+10C0DE;
+}

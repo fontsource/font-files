@@ -1,0 +1,120 @@
+{
+  "artifact": "5b9252d27c0d975a67dcbb3ec322e2d34f23b22a36745fdec3e1efb5402235f5",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "happy-monkey",
+    "family": "Happy Monkey",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 by Brenda Gallo (gbrenda1987@gmail.com), with Reserved Font Name \"Happy Monkey\".",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Happy Monkey",
+    "sourceModified": "2026-11-18",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+160-161, U+178, U+17D-17E, U+192, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "happy-monkey-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A1-AE, U+B0-FF, U+152-153, U+2C6, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "happy-monkey-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2021, U+2030, U+E000",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "happy-monkey-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/happy-monkey-extra-400-normal.woff2": {
+      "sha256": "aad92ce6437d9db9d7c4d0797ebcb3ec630482920cefc77ffbbd866b5ef9d5ee",
+      "size": 2580
+    },
+    "files/happy-monkey-latin-400-normal.woff2": {
+      "sha256": "6ab285aed73f37e83076fdbc950d3c5b5834e9d34a363fe8f38ed5c778be810d",
+      "size": 24612
+    },
+    "files/happy-monkey-latin-ext-400-normal.woff2": {
+      "sha256": "b27ed7624012036548ee5fb297f61b7214c08c6a376c88b07dfdfdabd25caa80",
+      "size": 3552
+    }
+  }
+}

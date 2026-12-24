@@ -1,0 +1,160 @@
+{
+  "artifact": "c64af2ad5f04375e4f8f2fa547c94ca877b2eae644924244073f22fac91da5d6",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "dosis",
+    "family": "Dosis",
+    "provider": "google",
+    "attribution": "Copyright 2011 The Dosis Project Authors (https://github.com/googlefonts/dosis-vf)",
+    "category": "display",
+    "variable": true,
+    "weights": [
+      "200 800"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Dosis",
+    "sourceModified": "2026-03-03",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-17E, U+192, U+1A0-1A1, U+1AF-1B0, U+1FC-1FF, U+218-219, U+237, U+259, U+2C7, U+2DD, U+300-301, U+303, U+308-309, U+323, U+1E80-1E85, U+1EF2-1EF9, U+2020",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 200
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "dosis-latin-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303, U+308-309, U+323, U+1EA0-1EF9",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 200
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "dosis-vietnamese-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 200
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "dosis-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30C, U+312, U+31B, U+326-328, U+335, U+3C0, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+E000, U+F6C3, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 200
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "dosis-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/dosis-extra-wght-normal.woff2": {
+      "sha256": "4f01324078b640580fd033d7456e919f564afbf31ea9572dc5ff9b5f5271b64c",
+      "size": 7636
+    },
+    "files/dosis-latin-ext-wght-normal.woff2": {
+      "sha256": "148edaa46bb5df6d0e115b0f6b2ec19326bb0da97bb6326113448c84a40e6e18",
+      "size": 14884
+    },
+    "files/dosis-latin-wght-normal.woff2": {
+      "sha256": "5e029cd1e706d24ff08109d78239f60dcacc5e18eb49d22205bb9e38b46828a1",
+      "size": 29456
+    },
+    "files/dosis-vietnamese-wght-normal.woff2": {
+      "sha256": "5d1d7b98416b5904f4b1b569d5d34466f2cb5a822d36416fc40b9ca56597ead5",
+      "size": 6732
+    }
+  }
+}

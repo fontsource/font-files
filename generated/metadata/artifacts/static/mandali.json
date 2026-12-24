@@ -1,0 +1,120 @@
+{
+  "artifact": "3083ec6032ca8b3eb157e0adf6405a5dce12c04ea540864f15eb11ff0b137e0f",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "mandali",
+    "family": "Mandali",
+    "provider": "google",
+    "attribution": "Copyright (c) 2012 Silicon Andhra (fonts.siliconandhra.org). Copyright (c) 2011, Vernon Adams (vern@newtypography.co.uk), with Reserved Font Name Nunito",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "telugu"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Mandali",
+    "sourceModified": "2026-11-18",
+    "faces": [
+      {
+        "subset": "telugu",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+951-952, U+964-965, U+C01-C03, U+C05-C0C, U+C0E-C10, U+C12-C28, U+C2A-C39, U+C3D-C44, U+C46-C48, U+C4A-C4D, U+C55-C56, U+C58-C59, U+C60-C63, U+C66-C6F, U+C78-C7F, U+200C-200D, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mandali-telugu-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+A2, U+A9, U+AE, U+BC-BE, U+D7, U+F7, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mandali-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+950, U+20B9, U+2103, U+2109, U+2153, U+2190, U+2192",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mandali-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "telugu.css": [
+        0
+      ],
+      "telugu-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/mandali-extra-400-normal.woff2": {
+      "sha256": "94848b7d3c86e41e92173b6e0d3fc578eea73ec5564f75448a9fafb2342ad6df",
+      "size": 3248
+    },
+    "files/mandali-latin-400-normal.woff2": {
+      "sha256": "4c8c24b780dfb8251dddf0e047a804543c99e4fc638fda3610533857a1e4a794",
+      "size": 12488
+    },
+    "files/mandali-telugu-400-normal.woff2": {
+      "sha256": "2fdfdce156ac1eb3b57d5208ad3f41b9c202219d01689268295f04c7dcfc110f",
+      "size": 133560
+    }
+  }
+}

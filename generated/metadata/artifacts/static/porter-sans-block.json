@@ -1,0 +1,120 @@
+{
+  "artifact": "e0b83653372d186ae0be7c39e1fb889b70923b8798a87e6a79adb0fb261df225",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "porter-sans-block",
+    "family": "Porter Sans Block",
+    "provider": "google",
+    "attribution": "Copyright (c) 2013, Tyler Finck (hello@sursly.com)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Porter Sans Block",
+    "sourceModified": "2026-10-23",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+141-142, U+160-161, U+178, U+17D-17E, U+2C7, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "porter-sans-block-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A1-A3, U+A5, U+A8-A9, U+AB, U+AE, U+B0, U+B4, U+B7-B8, U+BA-BB, U+BF-D6, U+D8-F6, U+F8-FF, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "porter-sans-block-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2021, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "porter-sans-block-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/porter-sans-block-extra-400-normal.woff2": {
+      "sha256": "e1cb1ba3727aed8ac54ce0e76ab320fef51960d775eaae2c9516d47d9c045431",
+      "size": 2400
+    },
+    "files/porter-sans-block-latin-400-normal.woff2": {
+      "sha256": "0b47b8064e3a7591d79035c2b5190b4c0ad88d6f4b96a23845bfea451fdbe225",
+      "size": 31944
+    },
+    "files/porter-sans-block-latin-ext-400-normal.woff2": {
+      "sha256": "2e8f1ab148f8090a56ead6d465e03a2ecced65e1e83b27a01a7546cc3b41236d",
+      "size": 3468
+    }
+  }
+}

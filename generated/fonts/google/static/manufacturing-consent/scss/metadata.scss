@@ -1,0 +1,24 @@
+$metadata: (
+  'id': 'manufacturing-consent',
+  'family': 'Manufacturing Consent',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('latin-ext', 'latin', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'latin-ext', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20, U+A0, U+100-125, U+128-130, U+132-148, U+14C-151, U+154-165, U+168-17F, U+18F, U+1BF, U+1F7, U+237, U+259, U+300-301, U+303-304, U+308, U+20BF, U+A75B', 'sources': (('filename': 'manufacturing-consent-latin-ext-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-29, U+2B-7E, U+A0-B1, U+B4-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+300-301, U+303-304, U+308, U+2002, U+2009, U+2018-2019, U+201C-201D, U+2026, U+2044, U+20AC', 'sources': (('filename': 'manufacturing-consent-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+302, U+305-307, U+30A-30C, U+30F, U+315, U+327-328, U+364, U+2003, U+20DD, U+2E17, U+FB01-FB02', 'sources': (('filename': 'manufacturing-consent-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1, 2,),
+    'latin-ext.css': (0,),
+    'latin-ext-400.css': (0,),
+    'latin.css': (1,),
+    'latin-400.css': (1,),
+    'extra.css': (2,),
+    'extra-400.css': (2,),
+    'index.css': (0, 1, 2,),
+  ),
+) !default;

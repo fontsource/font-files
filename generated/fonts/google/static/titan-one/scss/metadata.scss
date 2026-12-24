@@ -1,0 +1,24 @@
+$metadata: (
+  'id': 'titan-one',
+  'family': 'Titan One',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('latin-ext', 'latin', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'latin-ext', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20, U+100-121, U+124-125, U+127-12F, U+132-135, U+139-13A, U+13D-144, U+147-148, U+14A-151, U+154-155, U+157-161, U+164-165, U+168-17E, U+192, U+2C7, U+2DD, U+2020', 'sources': (('filename': 'titan-one-latin-ext-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+A1-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212', 'sources': (('filename': 'titan-one-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+2D8-2D9, U+2DB, U+307, U+3BC, U+2021, U+2030, U+2153-2154, U+F639-F641, U+F643-F64C, U+F655-F65E, U+F661-F66A, U+F6DC, U+F730-F739, U+F761-F77A, U+FB00-FB04', 'sources': (('filename': 'titan-one-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1, 2,),
+    'latin-ext.css': (0,),
+    'latin-ext-400.css': (0,),
+    'latin.css': (1,),
+    'latin-400.css': (1,),
+    'extra.css': (2,),
+    'extra-400.css': (2,),
+    'index.css': (0, 1, 2,),
+  ),
+) !default;

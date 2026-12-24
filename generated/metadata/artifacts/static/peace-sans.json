@@ -1,0 +1,120 @@
+{
+  "artifact": "8130bef96d1061b1a271e177003e5c5ecaf5454936fa5175b5e736427c95a37f",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "peace-sans",
+    "family": "Peace Sans",
+    "provider": "fontsource",
+    "attribution": "Sergey Ryadovoy and Jovanny Lemonad",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Peace Sans",
+    "sourceModified": "2026-07-27",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "peace-sans-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "peace-sans-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-109, U+10C-113, U+116-11B, U+11E-11F, U+122-123, U+12A-12B, U+12E-130, U+136-137, U+139-13E, U+141-148, U+14C-14D, U+150-151, U+154-15B, U+15E-165, U+16A-16B, U+16E-173, U+178-17E, U+192, U+218-219, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+1E9E, U+2020-2021, U+2030, U+2074, U+20B4, U+20BD, U+F6C3, U+F6D1, U+F6D4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "peace-sans-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "cyrillic.css": [
+        1
+      ],
+      "cyrillic-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/peace-sans-cyrillic-400-normal.woff2": {
+      "sha256": "555494b47c73d9bb58564f72f3be6e88a47b34e19235bc2d8f319bce7dd46f80",
+      "size": 7464
+    },
+    "files/peace-sans-extra-400-normal.woff2": {
+      "sha256": "56d0bf1f413a2972b97810d371f3245240ec0254a982f33763b91995530b068c",
+      "size": 6732
+    },
+    "files/peace-sans-latin-400-normal.woff2": {
+      "sha256": "becac37aee420139e922701143e5b3be1387af3a80e82f037eba9ccd70de0804",
+      "size": 12076
+    }
+  }
+}

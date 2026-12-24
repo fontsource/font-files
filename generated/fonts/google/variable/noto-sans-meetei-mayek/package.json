@@ -1,0 +1,61 @@
+{
+  "name": "@fontsource-variable/noto-sans-meetei-mayek",
+  "version": "6.0.0",
+  "description": "Self-host the Noto Sans Meetei Mayek font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "google fonts",
+    "noto-sans-meetei-mayek",
+    "Noto Sans Meetei Mayek",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/noto-sans-meetei-mayek",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/google/variable/noto-sans-meetei-mayek"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "d4723bfe1161d6996c96fcf3443e0798026bfca7e74929e711bd2d388919d8af",
+  "publishHash": "51dae0716943b1d40c8d15903446cf9d91aee53679f33118b03d4a5fd0061a8e",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

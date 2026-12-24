@@ -1,0 +1,60 @@
+{
+  "name": "@fontsource-variable/wanted-sans-std",
+  "version": "6.0.0",
+  "description": "Self-host the Wanted Sans Std font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "wanted-sans-std",
+    "Wanted Sans Std",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/wanted-sans-std",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/fontsource/variable/wanted-sans-std"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "e73b9d74143d62f40e595c6a9151dffd33a3dd0f55edbe11e4de18c8c3a6ee92",
+  "publishHash": "2a832397c7dda00aa17ef19fef7a9d9ccbbda65f86e5b86f7fcae115e7bec2d3",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

@@ -1,0 +1,27 @@
+$metadata: (
+  'id': 'adlam-display',
+  'family': 'ADLaM Display',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('adlam', 'latin-ext', 'latin', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'adlam', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+D, U+20-2F, U+3A-40, U+5B-5F, U+7B-7D, U+A0, U+AB, U+BB, U+61F, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+2044, U+204F, U+2E28-2E29, U+2E41, U+1E900-1E94B, U+1E950-1E959, U+1E95E-1E95F', 'sources': (('filename': 'adlam-display-adlam-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin-ext', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+D, U+20, U+A0, U+160-161, U+178, U+17D-17E, U+192, U+237, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+323, U+2020', 'sources': (('filename': 'adlam-display-latin-ext-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212', 'sources': (('filename': 'adlam-display-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+327-328, U+331, U+335-336, U+338, U+221E, U+2248, U+2260, U+2264-2265, U+FB01-FB02', 'sources': (('filename': 'adlam-display-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1, 2, 3,),
+    'adlam.css': (0,),
+    'adlam-400.css': (0,),
+    'latin-ext.css': (1,),
+    'latin-ext-400.css': (1,),
+    'latin.css': (2,),
+    'latin-400.css': (2,),
+    'extra.css': (3,),
+    'extra-400.css': (3,),
+    'index.css': (0, 1, 2, 3,),
+  ),
+) !default;

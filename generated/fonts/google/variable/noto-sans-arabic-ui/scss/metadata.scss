@@ -1,0 +1,24 @@
+$metadata: (
+  'id': 'noto-sans-arabic-ui',
+  'family': 'Noto Sans Arabic UI',
+  'variable': true,
+  'defaults': ('weight': 100 900, 'style': 'normal', 'axis': 'wght'),
+  'subsets': ('arabic', 'extra',),
+  'styles': ('normal',),
+  'weights': ('100 900',),
+  'axisTags': ('standard.css': ('wdth', 'wght',), 'wdth.css': ('wdth', 'wght',), 'wght.css': ('wght',), 'index.css': ('wght',)),
+  'faces': (
+    ('subset': 'arabic', 'axisKey': 'standard', 'weight': 100 900, 'style': 'normal', 'stretch': '62.5% 100%', 'unicodeRange': 'U+0, U+D, U+20, U+A0, U+600-61C, U+61E-6FF, U+750-77F, U+8A0-8B4, U+8B6-8BE, U+8D3-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FBC1, U+FBD3-FD3F, U+FD50-FD8F, U+FD92-FDC7, U+FDF0-FDFD, U+FE70-FE74, U+FE76-FEFC', 'sources': (('filename': 'noto-sans-arabic-ui-arabic-standard-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'axisKey': 'standard', 'weight': 100 900, 'style': 'normal', 'stretch': '62.5% 100%', 'unicodeRange': 'U+21, U+2C-2E, U+30-3A, U+AB, U+BB, U+34F, U+8E2, U+200B, U+200F, U+25CC', 'sources': (('filename': 'noto-sans-arabic-ui-extra-standard-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'arabic', 'axisKey': 'wdth', 'weight': 100 900, 'style': 'normal', 'stretch': '62.5% 100%', 'unicodeRange': 'U+0, U+D, U+20, U+A0, U+600-61C, U+61E-6FF, U+750-77F, U+8A0-8B4, U+8B6-8BE, U+8D3-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FBC1, U+FBD3-FD3F, U+FD50-FD8F, U+FD92-FDC7, U+FDF0-FDFD, U+FE70-FE74, U+FE76-FEFC', 'sources': (('filename': 'noto-sans-arabic-ui-arabic-wdth-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'axisKey': 'wdth', 'weight': 100 900, 'style': 'normal', 'stretch': '62.5% 100%', 'unicodeRange': 'U+21, U+2C-2E, U+30-3A, U+AB, U+BB, U+34F, U+8E2, U+200B, U+200F, U+25CC', 'sources': (('filename': 'noto-sans-arabic-ui-extra-wdth-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'arabic', 'axisKey': 'wght', 'weight': 100 900, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+D, U+20, U+A0, U+600-61C, U+61E-6FF, U+750-77F, U+8A0-8B4, U+8B6-8BE, U+8D3-8E1, U+8E3-8FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FBC1, U+FBD3-FD3F, U+FD50-FD8F, U+FD92-FDC7, U+FDF0-FDFD, U+FE70-FE74, U+FE76-FEFC', 'sources': (('filename': 'noto-sans-arabic-ui-arabic-wght-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'axisKey': 'wght', 'weight': 100 900, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+21, U+2C-2E, U+30-3A, U+AB, U+BB, U+34F, U+8E2, U+200B, U+200F, U+25CC', 'sources': (('filename': 'noto-sans-arabic-ui-extra-wght-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    'standard.css': (0, 1,),
+    'wdth.css': (2, 3,),
+    'wght.css': (4, 5,),
+    'index.css': (4, 5,),
+  ),
+) !default;

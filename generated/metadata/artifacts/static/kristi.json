@@ -1,0 +1,92 @@
+{
+  "artifact": "a2124bae81471476e1fece1f60fc85642bd4681368ca15810d39beac4e451972",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "kristi",
+    "family": "Kristi",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010, Birgit Pulk (birgitpulk@gmail.com). All rights reserved. Licenced under SIL OFL v1.1",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Kristi",
+    "sourceModified": "2026-10-15",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A1-AC, U+AE-FF, U+131, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "kristi-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+3BC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "kristi-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/kristi-extra-400-normal.woff2": {
+      "sha256": "8d15e0c38d2002a0ac983835499016a339f37b47418f142194aa008636d76346",
+      "size": 1332
+    },
+    "files/kristi-latin-400-normal.woff2": {
+      "sha256": "f953a7b5f24a5e465703e2e6a59781bfe268f6fd5eba576b7a26c5613a9d3c8a",
+      "size": 25292
+    }
+  }
+}

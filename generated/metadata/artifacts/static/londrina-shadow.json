@@ -1,0 +1,92 @@
+{
+  "artifact": "02c454dcb6a127c325ebc5ce3f9dda3220e13629b5e7417c694419150cb88a6e",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "londrina-shadow",
+    "family": "Londrina Shadow",
+    "provider": "google",
+    "attribution": "Copyright 2011 The Londrina Shadow Authors (https://github.com/marcelommp/Londrina-Typeface), with Reserved Font Name \"Londrina Shadow\"",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Londrina Shadow",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AE, U+B0-FF, U+152-153, U+2C6, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "londrina-shadow-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+133, U+160-161, U+178, U+17D-17E, U+192, U+2020-2021, U+2030, U+215B-215E, U+25CF, U+FB00-FB04",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "londrina-shadow-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/londrina-shadow-extra-400-normal.woff2": {
+      "sha256": "0017305cc11b83c315e0486700873fc9466c1c8af2bb609868dfb23e5b1a6c3c",
+      "size": 12016
+    },
+    "files/londrina-shadow-latin-400-normal.woff2": {
+      "sha256": "70f8f7e13b81ae16fc0837565f42889fd76416faaa567ced1eace187d0a6626e",
+      "size": 57664
+    }
+  }
+}

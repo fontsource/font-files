@@ -1,0 +1,27 @@
+$metadata: (
+  'id': 'workbench',
+  'family': 'Workbench',
+  'variable': true,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': 'full'),
+  'subsets': ('math', 'symbols', 'latin',),
+  'styles': ('normal',),
+  'weights': ('400',),
+  'axisTags': ('bled.css': ('bled',), 'full.css': ('bled', 'scan',), 'scan.css': ('scan',), 'index.css': ('bled', 'scan',)),
+  'faces': (
+    ('subset': 'math', 'axisKey': 'bled', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+D, U+20-7E, U+A0, U+A7, U+AC, U+B1, U+D7, U+F7, U+2032-2033, U+2074, U+2212, U+2215', 'sources': (('filename': 'workbench-math-bled-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'symbols', 'axisKey': 'bled', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+D, U+20, U+23, U+2A, U+30-39, U+41-5A, U+61-7A, U+A0, U+2022', 'sources': (('filename': 'workbench-symbols-bled-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin', 'axisKey': 'bled', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2212, U+2215', 'sources': (('filename': 'workbench-latin-bled-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'math', 'axisKey': 'full', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+D, U+20-7E, U+A0, U+A7, U+AC, U+B1, U+D7, U+F7, U+2032-2033, U+2074, U+2212, U+2215', 'sources': (('filename': 'workbench-math-full-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'symbols', 'axisKey': 'full', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+D, U+20, U+23, U+2A, U+30-39, U+41-5A, U+61-7A, U+A0, U+2022', 'sources': (('filename': 'workbench-symbols-full-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin', 'axisKey': 'full', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2212, U+2215', 'sources': (('filename': 'workbench-latin-full-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'math', 'axisKey': 'scan', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+D, U+20-7E, U+A0, U+A7, U+AC, U+B1, U+D7, U+F7, U+2032-2033, U+2074, U+2212, U+2215', 'sources': (('filename': 'workbench-math-scan-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'symbols', 'axisKey': 'scan', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+D, U+20, U+23, U+2A, U+30-39, U+41-5A, U+61-7A, U+A0, U+2022', 'sources': (('filename': 'workbench-symbols-scan-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin', 'axisKey': 'scan', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2212, U+2215', 'sources': (('filename': 'workbench-latin-scan-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    'bled.css': (0, 1, 2,),
+    'full.css': (3, 4, 5,),
+    'scan.css': (6, 7, 8,),
+    'index.css': (3, 4, 5,),
+  ),
+) !default;

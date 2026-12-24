@@ -1,0 +1,160 @@
+{
+  "artifact": "c2ccc8ccea208a0e7ac3188d809ea05433d00302337e3095da1dc3593db4a6ce",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "grotesk",
+    "family": "Grotesk",
+    "provider": "fontsource",
+    "attribution": "Copyright © 2010-2023 by Frank Adebiaye. Certains droits réservés",
+    "category": "sans-serif",
+    "variable": true,
+    "weights": [
+      "120 600"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "extra",
+      "latin",
+      "tifinagh"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Grotesk",
+    "sourceModified": "2026-12-06",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "120 600",
+        "style": "normal",
+        "unicodeRange": "U+20-3B, U+3D, U+3F-7D, U+A0-A3, U+A5-A6, U+A8, U+AB, U+AD, U+AF-B0, U+B4, U+B7-B8, U+BB, U+BF-F6, U+F8-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 120,
+            "max": 600,
+            "default": 120
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "grotesk-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "120 600",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+401, U+404, U+406-407, U+40E, U+410-44F, U+451, U+454, U+456-457, U+45E, U+490-491",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 120,
+            "max": 600,
+            "default": 120
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "grotesk-cyrillic-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "tifinagh",
+        "weight": "120 600",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+2C7, U+301-302, U+304, U+306-308, U+2D30-2D67, U+2D6F-2D70, U+2D7F",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 120,
+            "max": 600,
+            "default": 120
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "grotesk-tifinagh-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "120 600",
+        "style": "normal",
+        "unicodeRange": "U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-12B, U+12E-130, U+132-133, U+136-137, U+139-148, U+14A-14D, U+150-151, U+154-15B, U+15E-16B, U+16E-17E, U+218-21B, U+237, U+2D8-2D9, U+2DB, U+2DD, U+30A-30C, U+312, U+326-328, U+1E80-1E85, U+1E9E, U+1EBC-1EBD, U+1EF2-1EF3, U+1EF8-1EF9, U+2020-2021, U+202F, U+25CA, U+A66E",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 120,
+            "max": 600,
+            "default": 120
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "grotesk-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/grotesk-cyrillic-wght-normal.woff2": {
+      "sha256": "8e42166e8441be08c0bd5887cc099a2b5fafc2b56ff778df8664ca70336bda16",
+      "size": 6968
+    },
+    "files/grotesk-extra-wght-normal.woff2": {
+      "sha256": "688c30d4c91f1bfdba9594451ad91c592b0a97d325d5201672a0a19d7b3990a3",
+      "size": 8792
+    },
+    "files/grotesk-latin-wght-normal.woff2": {
+      "sha256": "09b7330ef35b6454f9752eb17f7185fb7951b8c46bd648ed849571c27b1ab888",
+      "size": 11864
+    },
+    "files/grotesk-tifinagh-wght-normal.woff2": {
+      "sha256": "accd414ba1484bfa9d40680e2fcd4cda0504e37d6157fc91a479f581f1ca4c53",
+      "size": 4752
+    }
+  }
+}

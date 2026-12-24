@@ -1,0 +1,129 @@
+{
+  "artifact": "114d22ca9e10d888a7245f5d4f7330a39a3995b28bf068c36fface1dcf2b0d6f",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "oxanium",
+    "family": "Oxanium",
+    "provider": "google",
+    "attribution": "Copyright 2019 The Oxanium Project Authors (https://github.com/sevmeyer/oxanium)",
+    "category": "display",
+    "variable": true,
+    "weights": [
+      "200 800"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Oxanium",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-107, U+10C-113, U+116-11B, U+11E-11F, U+122-123, U+12A-12B, U+12E-130, U+136-137, U+139-13E, U+141-148, U+14C-14D, U+150-151, U+154-15B, U+15E-165, U+16A-16B, U+16E-173, U+178-17E, U+192, U+218-21B, U+237, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308, U+1E9E, U+2020, U+20BA, U+20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 200
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "oxanium-latin-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 200
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "oxanium-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "200 800",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3C0, U+2021, U+2030, U+2070, U+2074, U+2080-2084, U+2126, U+212E, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+F000, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 200,
+            "max": 800,
+            "default": 200
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "oxanium-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1,
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/oxanium-extra-wght-normal.woff2": {
+      "sha256": "cc20aac078fc3f000f3fff1a62ed49f0de8cc0bf634ee34dfcc62a620cb80147",
+      "size": 4120
+    },
+    "files/oxanium-latin-ext-wght-normal.woff2": {
+      "sha256": "95f4affcbb1728b913932884ae2ae67a895f6d7a85e9a9a3e242be37e70a0ba1",
+      "size": 6988
+    },
+    "files/oxanium-latin-wght-normal.woff2": {
+      "sha256": "03b626008e6378e79e8e549bf99062ed1847e79e32b6065110310750043e062b",
+      "size": 13588
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "artifact": "1e1e8ccdc8c3294b088c947d9810344097f9150c82198f4982be1d83d486c03d",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "paprika",
+    "family": "Paprika",
+    "provider": "google",
+    "attribution": "Copyright 2012 The Paprika Project Authors (https://github.com/etunni/paprika)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Paprika",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+192, U+1CD-1CE, U+1FA-1FF, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1EF2-1EF3, U+2020, U+20A3-20A4, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "paprika-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "paprika-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+326-328, U+394, U+3A9, U+3B4, U+3BC, U+3C0, U+2021, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "paprika-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/paprika-extra-400-normal.woff2": {
+      "sha256": "92f9c083d6b11e8f9535690d841908ac064cc89d3811f9d8e7b463b394ecf602",
+      "size": 10276
+    },
+    "files/paprika-latin-400-normal.woff2": {
+      "sha256": "d4f3c8f63de18120c7f106373569bced5d4c50ff17ca96c2868b4cb9a27b03ef",
+      "size": 24580
+    },
+    "files/paprika-latin-ext-400-normal.woff2": {
+      "sha256": "2bc6d1283711d6a2c6d36aa0f2ef990c856c1324448abff137c56e3eee337f08",
+      "size": 15532
+    }
+  }
+}

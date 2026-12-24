@@ -1,0 +1,27 @@
+$metadata: (
+  'id': 'kjv1611',
+  'family': 'KJV1611',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('latin', 'cyrillic', 'greek', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2002, U+2009, U+200B, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122', 'sources': (('filename': 'kjv1611-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'cyrillic', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20, U+A0, U+301, U+400-401, U+403-408, U+40C-40E, U+410-451, U+453-458, U+45C-45E, U+490-491, U+2116', 'sources': (('filename': 'kjv1611-cyrillic-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'greek', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20, U+A0, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE', 'sources': (('filename': 'kjv1611-greek-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+100-130, U+132-151, U+154-17F, U+192, U+1FA-1FF, U+218-21B, U+237, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+302, U+305-307, U+30A-30D, U+338, U+358, U+364, U+36D, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2000-2001, U+2003-2006, U+2008, U+200A, U+200C-200D, U+2010, U+2016, U+2020-2021, U+202F-2031, U+203C, U+203E, U+2042, U+2047-2049, U+204E, U+205F, U+2070, U+2074-2079, U+207F-2089, U+20A3-20A4, U+20A7, U+20B1, U+2105, U+2113, U+211E, U+2120, U+2126-2127, U+212F, U+25CB, U+2E3F, U+A750-A751, U+A75B, U+A76C-A76D, U+E100-E11F, U+E300-E302, U+E500-E5CF, U+FB00-FB02, U+FB05, U+FE63', 'sources': (('filename': 'kjv1611-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1, 2, 3,),
+    'latin.css': (0,),
+    'latin-400.css': (0,),
+    'cyrillic.css': (1,),
+    'cyrillic-400.css': (1,),
+    'greek.css': (2,),
+    'greek-400.css': (2,),
+    'extra.css': (3,),
+    'extra-400.css': (3,),
+    'index.css': (0, 1, 2, 3,),
+  ),
+) !default;

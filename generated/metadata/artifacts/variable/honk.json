@@ -1,0 +1,610 @@
+{
+  "artifact": "b509f4a364b028c274f8d48ada768ca6578167b551716384c74e995477380cf5",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "honk",
+    "family": "Honk",
+    "provider": "google",
+    "attribution": "Copyright 2023 The Honk Project Authors (https://github.com/EkType/Honk)",
+    "category": "display",
+    "variable": true,
+    "weights": [
+      "400"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext",
+      "math",
+      "symbols",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Honk",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-124, U+126-130, U+132-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1CC, U+1E6-1E7, U+1EA-1EB, U+1F1-1F3, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "MORF",
+            "min": 0,
+            "max": 45,
+            "default": 15
+          },
+          {
+            "tag": "SHLN",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "honk-latin-ext-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "math",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0, U+A7, U+AC, U+B1, U+D7, U+F7, U+302-303, U+307-308, U+312, U+326-327, U+394, U+3A9, U+3BC, U+3C0, U+2032-2033, U+2126, U+2190-2193, U+2196-2199, U+2205-2206, U+220F, U+2211-2212, U+2215, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+27E8-27E9",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "MORF",
+            "min": 0,
+            "max": 45,
+            "default": 15
+          },
+          {
+            "tag": "SHLN",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "honk-math-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+23, U+2A, U+30-39, U+41-5A, U+61-7A, U+A0, U+2022, U+2190-2193, U+2196-2199, U+25CA, U+261C-2620, U+2665, U+270C, U+1F441, U+1F44C-1F44E, U+1F590, U+1F595, U+1FAF0",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "MORF",
+            "min": 0,
+            "max": 45,
+            "default": 15
+          },
+          {
+            "tag": "SHLN",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "honk-symbols-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EBA, U+1EBC-1EEA, U+1EEC, U+1EEE, U+1EF0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "MORF",
+            "min": 0,
+            "max": 45,
+            "default": 15
+          },
+          {
+            "tag": "SHLN",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "honk-vietnamese-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-B1, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "MORF",
+            "min": 0,
+            "max": 45,
+            "default": 15
+          },
+          {
+            "tag": "SHLN",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "honk-latin-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+306, U+30A-30C, U+30F, U+311, U+31B, U+324, U+328, U+32E, U+331, U+335, U+E3F, U+1DC4, U+1DC6, U+2021, U+2030, U+2052, U+2116, U+270A, U+FB01-FB02, U+1F480, U+1F64F, U+1F918, U+1F91E-1F91F",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "MORF",
+            "min": 0,
+            "max": 45,
+            "default": 15
+          },
+          {
+            "tag": "SHLN",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "honk-extra-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-124, U+126-130, U+132-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1CC, U+1E6-1E7, U+1EA-1EB, U+1F1-1F3, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "MORF",
+        "axes": [
+          {
+            "tag": "MORF",
+            "min": 0,
+            "max": 45,
+            "default": 15
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "honk-latin-ext-morf-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "math",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0, U+A7, U+AC, U+B1, U+D7, U+F7, U+302-303, U+307-308, U+312, U+326-327, U+394, U+3A9, U+3BC, U+3C0, U+2032-2033, U+2126, U+2190-2193, U+2196-2199, U+2205-2206, U+220F, U+2211-2212, U+2215, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+27E8-27E9",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "MORF",
+        "axes": [
+          {
+            "tag": "MORF",
+            "min": 0,
+            "max": 45,
+            "default": 15
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "honk-math-morf-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+23, U+2A, U+30-39, U+41-5A, U+61-7A, U+A0, U+2022, U+2190-2193, U+2196-2199, U+25CA, U+261C-2620, U+2665, U+270C, U+1F441, U+1F44C-1F44E, U+1F590, U+1F595, U+1FAF0",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "MORF",
+        "axes": [
+          {
+            "tag": "MORF",
+            "min": 0,
+            "max": 45,
+            "default": 15
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "honk-symbols-morf-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EBA, U+1EBC-1EEA, U+1EEC, U+1EEE, U+1EF0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "MORF",
+        "axes": [
+          {
+            "tag": "MORF",
+            "min": 0,
+            "max": 45,
+            "default": 15
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "honk-vietnamese-morf-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-B1, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "MORF",
+        "axes": [
+          {
+            "tag": "MORF",
+            "min": 0,
+            "max": 45,
+            "default": 15
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "honk-latin-morf-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+306, U+30A-30C, U+30F, U+311, U+31B, U+324, U+328, U+32E, U+331, U+335, U+E3F, U+1DC4, U+1DC6, U+2021, U+2030, U+2052, U+2116, U+270A, U+FB01-FB02, U+1F480, U+1F64F, U+1F918, U+1F91E-1F91F",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "MORF",
+        "axes": [
+          {
+            "tag": "MORF",
+            "min": 0,
+            "max": 45,
+            "default": 15
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "honk-extra-morf-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+100-124, U+126-130, U+132-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1CC, U+1E6-1E7, U+1EA-1EB, U+1F1-1F3, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2C7, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9-20AB, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BC-20BD",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "SHLN",
+        "axes": [
+          {
+            "tag": "SHLN",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "honk-latin-ext-shln-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "math",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0, U+A7, U+AC, U+B1, U+D7, U+F7, U+302-303, U+307-308, U+312, U+326-327, U+394, U+3A9, U+3BC, U+3C0, U+2032-2033, U+2126, U+2190-2193, U+2196-2199, U+2205-2206, U+220F, U+2211-2212, U+2215, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+27E8-27E9",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "SHLN",
+        "axes": [
+          {
+            "tag": "SHLN",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "honk-math-shln-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "symbols",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+23, U+2A, U+30-39, U+41-5A, U+61-7A, U+A0, U+2022, U+2190-2193, U+2196-2199, U+25CA, U+261C-2620, U+2665, U+270C, U+1F441, U+1F44C-1F44E, U+1F590, U+1F595, U+1FAF0",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "SHLN",
+        "axes": [
+          {
+            "tag": "SHLN",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "honk-symbols-shln-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EBA, U+1EBC-1EEA, U+1EEC, U+1EEE, U+1EF0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "SHLN",
+        "axes": [
+          {
+            "tag": "SHLN",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "honk-vietnamese-shln-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-B1, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "SHLN",
+        "axes": [
+          {
+            "tag": "SHLN",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "honk-latin-shln-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+306, U+30A-30C, U+30F, U+311, U+31B, U+324, U+328, U+32E, U+331, U+335, U+E3F, U+1DC4, U+1DC6, U+2021, U+2030, U+2052, U+2116, U+270A, U+FB01-FB02, U+1F480, U+1F64F, U+1F918, U+1F91E-1F91F",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "SHLN",
+        "axes": [
+          {
+            "tag": "SHLN",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "honk-extra-shln-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "full.css": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "morf.css": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "shln.css": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    }
+  },
+  "files": {
+    "files/honk-extra-full-normal.woff2": {
+      "sha256": "cec7e658c638b73f254f005783f11663f33daa6c57ce203028d2acb3f79cf9d7",
+      "size": 65816
+    },
+    "files/honk-extra-morf-normal.woff2": {
+      "sha256": "4595dcd50229def347ee65a33f60728d65f4ff7f7da99933773b8b8d257c7ecf",
+      "size": 63328
+    },
+    "files/honk-extra-shln-normal.woff2": {
+      "sha256": "d9212572a270e86a7e407919cfacb0a6462519c5dd9aee59118613b085721669",
+      "size": 8656
+    },
+    "files/honk-latin-ext-full-normal.woff2": {
+      "sha256": "c8de3db4974aef48eedb3029d0756208fe8c1c18e1313761e32e60c946930838",
+      "size": 230676
+    },
+    "files/honk-latin-ext-morf-normal.woff2": {
+      "sha256": "2f8c46ce4410ec166a3c9f370d757298cd16664afe20b5867d6eefcbf4da3005",
+      "size": 219924
+    },
+    "files/honk-latin-ext-shln-normal.woff2": {
+      "sha256": "1516ddad1e7b126cd79aebe6e072baa0138199a7b339333ef7e9a04e3eb1fc58",
+      "size": 27344
+    },
+    "files/honk-latin-full-normal.woff2": {
+      "sha256": "f38a622c91b6d9f34fa43eced4880f5fd1596bd836f935bafa29d241a7908188",
+      "size": 302840
+    },
+    "files/honk-latin-morf-normal.woff2": {
+      "sha256": "e9818044791d555f7294cec39d4832885b8845a7e59b11591f88bff59c20051d",
+      "size": 285672
+    },
+    "files/honk-latin-shln-normal.woff2": {
+      "sha256": "da0a8e63a55b0f643119e9c4d5eb6595186071d490c782bea56426bda61d512f",
+      "size": 28464
+    },
+    "files/honk-math-full-normal.woff2": {
+      "sha256": "5edb972ba7005c794839e80668fb3de1d8a9b5b874da5affced665630f022aa1",
+      "size": 247200
+    },
+    "files/honk-math-morf-normal.woff2": {
+      "sha256": "58c42dad73a588d6bb994d6cf57c5bdeb01b4222f6db1e78df3612933e18e9a8",
+      "size": 233872
+    },
+    "files/honk-math-shln-normal.woff2": {
+      "sha256": "f44b5113b858e17d72526940979d4efc2ecd87e3702ef1ffd9703bfa111f1ed9",
+      "size": 22492
+    },
+    "files/honk-symbols-full-normal.woff2": {
+      "sha256": "b1fe1db400dc87a2db3cc22fc9efe25d68e8793d480e04a74b005e5f28ea1978",
+      "size": 208456
+    },
+    "files/honk-symbols-morf-normal.woff2": {
+      "sha256": "fbf96786d9c6c8baafa5970fc30ef099782257e9911109f177bfbe6edc94b67e",
+      "size": 197124
+    },
+    "files/honk-symbols-shln-normal.woff2": {
+      "sha256": "9b0edfcf262f3826ec25517846d5d620ee19f091ea26a1d2e61f7105be182117",
+      "size": 19460
+    },
+    "files/honk-vietnamese-full-normal.woff2": {
+      "sha256": "8371bca3370fab3655021302b8dd0adbbd2e98bbd81720f6c18ec6553a280e96",
+      "size": 79180
+    },
+    "files/honk-vietnamese-morf-normal.woff2": {
+      "sha256": "9b42f180819eacab67e6b145a44623a66083779996c85a68ff95742348d92789",
+      "size": 74840
+    },
+    "files/honk-vietnamese-shln-normal.woff2": {
+      "sha256": "2abc9d1416b4a7e7d2829e4efc82593a85f7fbde19fd4d897776ebd6af1125d8",
+      "size": 10148
+    }
+  }
+}

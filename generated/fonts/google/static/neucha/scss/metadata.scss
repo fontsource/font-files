@@ -1,0 +1,24 @@
+$metadata: (
+  'id': 'neucha',
+  'family': 'Neucha',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('cyrillic', 'latin', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'cyrillic', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20, U+A0, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+2116', 'sources': (('filename': 'neucha-cyrillic-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+A0-A1, U+A3-A4, U+A6-A9, U+AB-AE, U+B0-B1, U+B4-B7, U+BB, U+BF-C2, U+C4-CB, U+CD-CF, U+D1, U+D3-D4, U+D6, U+D9-DC, U+DF-E2, U+E4-EB, U+ED-EF, U+F1, U+F3-F4, U+F6, U+F9-FC, U+FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122', 'sources': (('filename': 'neucha-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+178, U+3BC, U+2020-2021, U+2030, U+20A3, U+20A7', 'sources': (('filename': 'neucha-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1, 2,),
+    'cyrillic.css': (0,),
+    'cyrillic-400.css': (0,),
+    'latin.css': (1,),
+    'latin-400.css': (1,),
+    'extra.css': (2,),
+    'extra-400.css': (2,),
+    'index.css': (0, 1, 2,),
+  ),
+) !default;

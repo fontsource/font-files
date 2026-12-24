@@ -1,0 +1,100 @@
+{
+  "artifact": "4c76eccf9f369b0caa5bba46a58841679bf939f977c0ce56d2b6cd85125feb28",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "covered-by-your-grace",
+    "family": "Covered By Your Grace",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010, Kimberly Geswein (kimberlygeswein.com kimberlygeswein@gmail.com)",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Covered By Your Grace",
+    "sourceModified": "2026-09-04",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-24, U+26-7E, U+A0-AC, U+AE-FF, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "covered-by-your-grace-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-10E, U+112-125, U+127-129, U+12B-12C, U+12E-130, U+134-137, U+139-13C, U+13F-149, U+14C-151, U+154-164, U+166-17E, U+192, U+1FC-1FF, U+218-219, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+1E80-1E85, U+1EF2-1EF3, U+2020-2021, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "covered-by-your-grace-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ],
+      "latin-ext-400.css": [
+        0,
+        1
+      ],
+      "latin-ext.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/covered-by-your-grace-extra-400-normal.woff2": {
+      "sha256": "4c5a5527416279a975671e3eed0631e1f6364d946b8c760be2bf4f0dd2984919",
+      "size": 8660
+    },
+    "files/covered-by-your-grace-latin-400-normal.woff2": {
+      "sha256": "d7feeee07934776ffddf9937130ea917ee5b77d53989e88725b287480635f57f",
+      "size": 15992
+    }
+  }
+}

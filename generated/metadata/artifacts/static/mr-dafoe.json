@@ -1,0 +1,120 @@
+{
+  "artifact": "f134ec9a028d6cf30bbdf13adbf6a7d98a7b85eac4c073b5840f08575dd6df48",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "mr-dafoe",
+    "family": "Mr Dafoe",
+    "provider": "google",
+    "attribution": "Copyright (c) 2004 Alejandro Paul (sudtipos@sudtipos.com), with Reserved Font Name \"Mr Dafoe\"",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Mr Dafoe",
+    "sourceModified": "2026-10-15",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+141-142, U+160-161, U+178, U+17D-17E, U+2C7, U+2DD, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mr-dafoe-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A1-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mr-dafoe-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+2021, U+2030, U+2074, U+2264-2265, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mr-dafoe-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/mr-dafoe-extra-400-normal.woff2": {
+      "sha256": "d57f62ea7b20329aca05c2e32393d0cad7f5bf7a5264ce28785af64e7210eeaa",
+      "size": 1712
+    },
+    "files/mr-dafoe-latin-400-normal.woff2": {
+      "sha256": "e5f3e8e5eec32d63c551cce64143293adfdc2315f3e301f0c091e784e2bf7a65",
+      "size": 17064
+    },
+    "files/mr-dafoe-latin-ext-400-normal.woff2": {
+      "sha256": "9f9610fb93d432cfdf6a7b734745962e416c0c8425e27c53e184be64415b40b6",
+      "size": 1872
+    }
+  }
+}

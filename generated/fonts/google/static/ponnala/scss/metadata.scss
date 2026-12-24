@@ -1,0 +1,24 @@
+$metadata: (
+  'id': 'ponnala',
+  'family': 'Ponnala',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('telugu', 'latin', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'telugu', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+20, U+A0, U+964-965, U+C01-C03, U+C05-C0C, U+C0E-C10, U+C12-C28, U+C2A-C33, U+C35-C39, U+C3D-C44, U+C46-C48, U+C4A-C4D, U+C55-C56, U+C58-C59, U+C60-C63, U+C66-C6F, U+C78-C7F, U+200C-200D, U+25CC', 'sources': (('filename': 'ponnala-telugu-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+20-21, U+28-29, U+2B-3B, U+3D, U+3F, U+5C, U+5F, U+7C, U+A0, U+2212', 'sources': (('filename': 'ponnala-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+C, U+20B9, U+FFBC-FFE3, U+FFE7-FFF2', 'sources': (('filename': 'ponnala-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1, 2,),
+    'telugu.css': (0,),
+    'telugu-400.css': (0,),
+    'latin.css': (1,),
+    'latin-400.css': (1,),
+    'extra.css': (2,),
+    'extra-400.css': (2,),
+    'index.css': (0, 1, 2,),
+  ),
+) !default;

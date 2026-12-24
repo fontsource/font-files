@@ -1,0 +1,1594 @@
+{
+  "artifact": "d7eb79c13f9a6201706aa78213a20edb5ebbf04b28c461c18513bd95fa07a0ae",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "commissioner",
+    "family": "Commissioner",
+    "provider": "google",
+    "attribution": "Copyright 2019 The Commissioner Project Authors (https://github.com/kosbarts/Commissioner)",
+    "category": "sans-serif",
+    "variable": true,
+    "weights": [
+      "100 900"
+    ],
+    "styles": [
+      "normal",
+      "oblique 0deg 12deg"
+    ],
+    "subsets": [
+      "cyrillic",
+      "cyrillic-ext",
+      "extra",
+      "greek",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Commissioner",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "cyrillic",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "FLAR",
+        "axes": [
+          {
+            "tag": "FLAR",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-cyrillic-flar-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+48A-48F, U+492-4AF, U+4B2-4FF, U+510-513, U+51A-51D, U+524-529, U+52E-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "FLAR",
+        "axes": [
+          {
+            "tag": "FLAR",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-cyrillic-ext-flar-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "FLAR",
+        "axes": [
+          {
+            "tag": "FLAR",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-greek-flar-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+134-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1CC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "FLAR",
+        "axes": [
+          {
+            "tag": "FLAR",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-latin-ext-flar-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "FLAR",
+        "axes": [
+          {
+            "tag": "FLAR",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-vietnamese-flar-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "FLAR",
+        "axes": [
+          {
+            "tag": "FLAR",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-latin-flar-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+2021, U+2028-2029, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "FLAR",
+        "axes": [
+          {
+            "tag": "FLAR",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-extra-flar-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 900",
+        "style": "oblique 0deg 12deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "FLAR",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "VOLM",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "slnt",
+            "min": -12,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-cyrillic-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "100 900",
+        "style": "oblique 0deg 12deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+48A-48F, U+492-4AF, U+4B2-4FF, U+510-513, U+51A-51D, U+524-529, U+52E-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "FLAR",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "VOLM",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "slnt",
+            "min": -12,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-cyrillic-ext-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 900",
+        "style": "oblique 0deg 12deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "FLAR",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "VOLM",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "slnt",
+            "min": -12,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-greek-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "oblique 0deg 12deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+134-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1CC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "FLAR",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "VOLM",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "slnt",
+            "min": -12,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-latin-ext-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "100 900",
+        "style": "oblique 0deg 12deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "FLAR",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "VOLM",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "slnt",
+            "min": -12,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-vietnamese-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "oblique 0deg 12deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "FLAR",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "VOLM",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "slnt",
+            "min": -12,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-latin-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "oblique 0deg 12deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+2021, U+2028-2029, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "FLAR",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "VOLM",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "slnt",
+            "min": -12,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-extra-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 900",
+        "style": "oblique 0deg 12deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "slnt",
+        "axes": [
+          {
+            "tag": "slnt",
+            "min": -12,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-cyrillic-slnt-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "100 900",
+        "style": "oblique 0deg 12deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+48A-48F, U+492-4AF, U+4B2-4FF, U+510-513, U+51A-51D, U+524-529, U+52E-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "slnt",
+        "axes": [
+          {
+            "tag": "slnt",
+            "min": -12,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-cyrillic-ext-slnt-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 900",
+        "style": "oblique 0deg 12deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "slnt",
+        "axes": [
+          {
+            "tag": "slnt",
+            "min": -12,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-greek-slnt-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "oblique 0deg 12deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+134-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1CC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "slnt",
+        "axes": [
+          {
+            "tag": "slnt",
+            "min": -12,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-latin-ext-slnt-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "100 900",
+        "style": "oblique 0deg 12deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "slnt",
+        "axes": [
+          {
+            "tag": "slnt",
+            "min": -12,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-vietnamese-slnt-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "oblique 0deg 12deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "slnt",
+        "axes": [
+          {
+            "tag": "slnt",
+            "min": -12,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-latin-slnt-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "oblique 0deg 12deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+2021, U+2028-2029, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "slnt",
+        "axes": [
+          {
+            "tag": "slnt",
+            "min": -12,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-extra-slnt-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 900",
+        "style": "oblique 0deg 12deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "slnt",
+            "min": -12,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-cyrillic-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "100 900",
+        "style": "oblique 0deg 12deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+48A-48F, U+492-4AF, U+4B2-4FF, U+510-513, U+51A-51D, U+524-529, U+52E-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "slnt",
+            "min": -12,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-cyrillic-ext-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 900",
+        "style": "oblique 0deg 12deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "slnt",
+            "min": -12,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-greek-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "oblique 0deg 12deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+134-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1CC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "slnt",
+            "min": -12,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-latin-ext-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "100 900",
+        "style": "oblique 0deg 12deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "slnt",
+            "min": -12,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-vietnamese-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "oblique 0deg 12deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "slnt",
+            "min": -12,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-latin-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "oblique 0deg 12deg",
+        "variantStyle": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+2021, U+2028-2029, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "slnt",
+            "min": -12,
+            "max": 0,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-extra-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "VOLM",
+        "axes": [
+          {
+            "tag": "VOLM",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-cyrillic-volm-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+48A-48F, U+492-4AF, U+4B2-4FF, U+510-513, U+51A-51D, U+524-529, U+52E-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "VOLM",
+        "axes": [
+          {
+            "tag": "VOLM",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-cyrillic-ext-volm-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "VOLM",
+        "axes": [
+          {
+            "tag": "VOLM",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-greek-volm-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+134-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1CC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "VOLM",
+        "axes": [
+          {
+            "tag": "VOLM",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-latin-ext-volm-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "VOLM",
+        "axes": [
+          {
+            "tag": "VOLM",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-vietnamese-volm-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "VOLM",
+        "axes": [
+          {
+            "tag": "VOLM",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-latin-volm-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+2021, U+2028-2029, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "VOLM",
+        "axes": [
+          {
+            "tag": "VOLM",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-extra-volm-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-cyrillic-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+462-463, U+46A-46B, U+472-475, U+48A-48F, U+492-4AF, U+4B2-4FF, U+510-513, U+51A-51D, U+524-529, U+52E-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-cyrillic-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D7",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-greek-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+134-148, U+14A-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1CC, U+1E6-1E7, U+1EA-1EB, U+1FA-21B, U+22A-22D, U+230-233, U+237, U+259, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E08-1E09, U+1E0C-1E0F, U+1E14-1E17, U+1E1C-1E1D, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E2E-1E2F, U+1E36-1E37, U+1E3A-1E3B, U+1E42-1E49, U+1E4C-1E53, U+1E5A-1E5B, U+1E5E-1E69, U+1E6C-1E6F, U+1E78-1E7B, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A3-20A4, U+20A6-20A7, U+20A9, U+20AB, U+20AD-20AE, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-latin-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-vietnamese-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+30F, U+311-312, U+31B, U+324, U+326-328, U+32E, U+331, U+2007-2008, U+200A, U+2010, U+2012, U+2015, U+2021, U+2028-2029, U+2030, U+2070, U+2074-2079, U+2080-2089, U+2126, U+212E, U+2190, U+2192, U+2194-2199, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "commissioner-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "flar.css": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "full.css": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "slnt.css": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "standard.css": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "volm.css": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "wght.css": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "index.css": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    }
+  },
+  "files": {
+    "files/commissioner-cyrillic-ext-flar-normal.woff2": {
+      "sha256": "a2dae11b3c3e46ac8155ff8cd90cbebd8761c71e2b0ed61b82090657e9f41830",
+      "size": 37692
+    },
+    "files/commissioner-cyrillic-ext-full-normal.woff2": {
+      "sha256": "2139c9d60414d72e131a1debca44e69c9988c258b3510048beae0e98edef13d5",
+      "size": 79004
+    },
+    "files/commissioner-cyrillic-ext-slnt-normal.woff2": {
+      "sha256": "61d8ce6234a6715d12dbee60f634f7cffb7068f1dc29fa9a89f7d060328d8467",
+      "size": 44908
+    },
+    "files/commissioner-cyrillic-ext-standard-normal.woff2": {
+      "sha256": "61d8ce6234a6715d12dbee60f634f7cffb7068f1dc29fa9a89f7d060328d8467",
+      "size": 44908
+    },
+    "files/commissioner-cyrillic-ext-volm-normal.woff2": {
+      "sha256": "6ddf94e8b6cd3abed84519be19659701bd7b90b04845c916be56c9172b4e56dc",
+      "size": 28160
+    },
+    "files/commissioner-cyrillic-ext-wght-normal.woff2": {
+      "sha256": "50585b031207f9a299b2741837e0a28098c1e8510e33efd2ae590325ec456eab",
+      "size": 27428
+    },
+    "files/commissioner-cyrillic-flar-normal.woff2": {
+      "sha256": "13e81d4979d8b9081a1769a7ddae7137bdcc5055a2c0c5c1fcaa28a91417bf34",
+      "size": 33952
+    },
+    "files/commissioner-cyrillic-full-normal.woff2": {
+      "sha256": "984b9ba7f1fda110e49263bd459f65dd665a894a90840d7d45a824fce185db1e",
+      "size": 70508
+    },
+    "files/commissioner-cyrillic-slnt-normal.woff2": {
+      "sha256": "7abdc91167d3e8a6150657c3ebbf5eb27225f0c21a0296340d0fa36288283a2c",
+      "size": 41052
+    },
+    "files/commissioner-cyrillic-standard-normal.woff2": {
+      "sha256": "7abdc91167d3e8a6150657c3ebbf5eb27225f0c21a0296340d0fa36288283a2c",
+      "size": 41052
+    },
+    "files/commissioner-cyrillic-volm-normal.woff2": {
+      "sha256": "49af53257f8a59d9cacafbda4d537475ebfcea07da7b8863039ed528d3c2795f",
+      "size": 25888
+    },
+    "files/commissioner-cyrillic-wght-normal.woff2": {
+      "sha256": "3895995a96a685c6c24224df28d569df79f2093839600cabbabdbb5971ab946b",
+      "size": 25076
+    },
+    "files/commissioner-extra-flar-normal.woff2": {
+      "sha256": "4e086621f68cb7d145f3a240afcb6cc75539e506b0677e14818249fdaa5f3b32",
+      "size": 15120
+    },
+    "files/commissioner-extra-full-normal.woff2": {
+      "sha256": "6b859c84a2e198a1180eb2cea5d44f2b2bfcad69d1d287d395ed743fb760a52b",
+      "size": 27512
+    },
+    "files/commissioner-extra-slnt-normal.woff2": {
+      "sha256": "6064255e44c390fbeac38969b8eb56c8f3f1eeb60c766b6865164e444baa5405",
+      "size": 17464
+    },
+    "files/commissioner-extra-standard-normal.woff2": {
+      "sha256": "6064255e44c390fbeac38969b8eb56c8f3f1eeb60c766b6865164e444baa5405",
+      "size": 17464
+    },
+    "files/commissioner-extra-volm-normal.woff2": {
+      "sha256": "8921183b0337e6e90199e9ac643f66511356cc9bbd6d2d2d4fbdcf023e5c6d51",
+      "size": 12124
+    },
+    "files/commissioner-extra-wght-normal.woff2": {
+      "sha256": "d937bc536790c847ed9f7aca98a4169ac40baa5cd617051202a533583881a88e",
+      "size": 11780
+    },
+    "files/commissioner-greek-flar-normal.woff2": {
+      "sha256": "cf0c8009d0a8a163765c6098dec7cef7528556a633a1ba197b884e9ca8b2bfa6",
+      "size": 19456
+    },
+    "files/commissioner-greek-full-normal.woff2": {
+      "sha256": "613be4f8018e5672c6728d50d3ddbfc0a2e34e6504e58253b292242fdbafff37",
+      "size": 39352
+    },
+    "files/commissioner-greek-slnt-normal.woff2": {
+      "sha256": "90933e7fd52de1500e4fb7ad4f9046e417cef8d8e10dd5d292ef2264612691d2",
+      "size": 23288
+    },
+    "files/commissioner-greek-standard-normal.woff2": {
+      "sha256": "90933e7fd52de1500e4fb7ad4f9046e417cef8d8e10dd5d292ef2264612691d2",
+      "size": 23288
+    },
+    "files/commissioner-greek-volm-normal.woff2": {
+      "sha256": "bac3d243504d9bac6fdffa7f06f3de824f6fcd9d98166ad7105e897d7c64672a",
+      "size": 15320
+    },
+    "files/commissioner-greek-wght-normal.woff2": {
+      "sha256": "a5206c12e6dbbaf80e1d8422c343bfa11e7e960092f4a420738534da9e22e891",
+      "size": 14832
+    },
+    "files/commissioner-latin-ext-flar-normal.woff2": {
+      "sha256": "a4684754af5fadbffaa8375461b3694e6a968df14aeb505cba8a52725a74dd28",
+      "size": 37376
+    },
+    "files/commissioner-latin-ext-full-normal.woff2": {
+      "sha256": "fc3a500773ae016b87e44a4113b919171e938c1463826d97a8d87dea6712de4e",
+      "size": 73572
+    },
+    "files/commissioner-latin-ext-slnt-normal.woff2": {
+      "sha256": "600565a275c5dcbc4e10f73650182a94b997734403db4cf2929a7eaffd29b7ca",
+      "size": 44916
+    },
+    "files/commissioner-latin-ext-standard-normal.woff2": {
+      "sha256": "600565a275c5dcbc4e10f73650182a94b997734403db4cf2929a7eaffd29b7ca",
+      "size": 44916
+    },
+    "files/commissioner-latin-ext-volm-normal.woff2": {
+      "sha256": "8710266317d33f80d0584a819b4dd857c4c09bef71f21523df9547ccd03dba69",
+      "size": 30200
+    },
+    "files/commissioner-latin-ext-wght-normal.woff2": {
+      "sha256": "2cac4db5317b675a34a91952fad712ffe6936d4ea9a00cd881c4fb88b77b9380",
+      "size": 29100
+    },
+    "files/commissioner-latin-flar-normal.woff2": {
+      "sha256": "47f5e57ec1f2775a0bdc76ad8f076b33d546dfe1acab62ba03b43db66a0a2f2c",
+      "size": 47968
+    },
+    "files/commissioner-latin-full-normal.woff2": {
+      "sha256": "1b62e54071ff2bdf911795d2dd51573e2b07d3d85e351728b089dad6bb097c22",
+      "size": 95948
+    },
+    "files/commissioner-latin-slnt-normal.woff2": {
+      "sha256": "7c1189085e8fb6b6585aacbcb970c2b9d3b4dba1804af7ea9f1c62ecc9d42a94",
+      "size": 58216
+    },
+    "files/commissioner-latin-standard-normal.woff2": {
+      "sha256": "7c1189085e8fb6b6585aacbcb970c2b9d3b4dba1804af7ea9f1c62ecc9d42a94",
+      "size": 58216
+    },
+    "files/commissioner-latin-volm-normal.woff2": {
+      "sha256": "0768b6ad60f03fc3dbc7cfc004aa4e0bafc7488a76afa824602a4a03c8ae0328",
+      "size": 38352
+    },
+    "files/commissioner-latin-wght-normal.woff2": {
+      "sha256": "88cc9f4c1628c75974374b43687543d0bfb0ee54e8e3c4e7f9115272d2285226",
+      "size": 37104
+    },
+    "files/commissioner-vietnamese-flar-normal.woff2": {
+      "sha256": "4d49ac0285c3e908d5a61c6b67ce62d6d7a222433c52abba24c501c7bead3864",
+      "size": 12144
+    },
+    "files/commissioner-vietnamese-full-normal.woff2": {
+      "sha256": "9e1c749d3827032d28b111457ca5ae63c7aa1745a188081dbc04f864f5a9659e",
+      "size": 22404
+    },
+    "files/commissioner-vietnamese-slnt-normal.woff2": {
+      "sha256": "7cb5e922b47d603923103ae62bc3244b63879836545512e4cc0b684e5236d141",
+      "size": 14656
+    },
+    "files/commissioner-vietnamese-standard-normal.woff2": {
+      "sha256": "7cb5e922b47d603923103ae62bc3244b63879836545512e4cc0b684e5236d141",
+      "size": 14656
+    },
+    "files/commissioner-vietnamese-volm-normal.woff2": {
+      "sha256": "a8bfa1d64963230630bd94c2b3b8d5a46f6bd3db868280d8c38aa5e9d95893db",
+      "size": 9792
+    },
+    "files/commissioner-vietnamese-wght-normal.woff2": {
+      "sha256": "2d1caa411b8ca8905a6223b0f8041971b17d1f737bbabcd99907e92c70ca48e6",
+      "size": 9684
+    }
+  }
+}

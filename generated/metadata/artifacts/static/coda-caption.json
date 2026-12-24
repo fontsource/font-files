@@ -1,0 +1,120 @@
+{
+  "artifact": "1304e425b7e298ca102ecb59ec9a4247a90503d50649f16a4b5df54b29e7c786",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "coda-caption",
+    "family": "Coda Caption",
+    "provider": "google",
+    "attribution": "Copyright (c) 2009 by vernon adams. All rights reserved.",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      800
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Coda Caption",
+    "sourceModified": "2022-05-23",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "coda-caption-latin-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-151, U+154-17F, U+192, U+1C4-1D4, U+1E2-1E3, U+1E6, U+1F1-1F2, U+1F4, U+1FC-1FD, U+1FF-21B, U+237, U+2C7, U+2DD, U+1E81, U+1E83, U+1E85, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "coda-caption-latin-ext-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+3BC, U+2015, U+2021, U+2030, U+2074, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "coda-caption-extra-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "800.css": [
+        0,
+        1,
+        2
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-800.css": [
+        0
+      ],
+      "latin-ext.css": [
+        1
+      ],
+      "latin-ext-800.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-800.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/coda-caption-extra-800-normal.woff2": {
+      "sha256": "5e7bf9443e04e2dff7e95041bab220cdbc34e2915d1a7aaa7e3cb5beb55b3876",
+      "size": 2220
+    },
+    "files/coda-caption-latin-800-normal.woff2": {
+      "sha256": "6508a793181d0886950c7a74c8139988a74acb99e0eae7dd48b85d6a40046939",
+      "size": 21320
+    },
+    "files/coda-caption-latin-ext-800-normal.woff2": {
+      "sha256": "ebee0f6767157e1dae6dce6c61688453d821408ba05178f485ea664865c8d1d9",
+      "size": 12684
+    }
+  }
+}

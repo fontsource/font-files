@@ -1,0 +1,92 @@
+{
+  "artifact": "1803eb3d6d81dca93fb08e3a2ea78094760144f85e6f2e3bce3c4b101c30b793",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "kenia",
+    "family": "Kenia",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010, Julia Petretta (julia.petretta@googlemail.com), with Reserved Font Name Kenia",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Kenia",
+    "sourceModified": "2026-10-15",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "kenia-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+3BC, U+2021, U+FB00-FB02, U+FB05-FB06",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "kenia-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/kenia-extra-400-normal.woff2": {
+      "sha256": "235f10cb5221310171485ad71b4b1ef9ecd7d2998dfe4a45d5ac36bb036b7c67",
+      "size": 2820
+    },
+    "files/kenia-latin-400-normal.woff2": {
+      "sha256": "ecc3b886e33b7f7128fea17a362d866b03e18f55f1fad5d56bc85f7caba3f3e5",
+      "size": 19648
+    }
+  }
+}

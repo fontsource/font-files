@@ -1,0 +1,92 @@
+{
+  "artifact": "8dc57171fe76ae08e87e2369eccf032bc9bcd40707532b0c268117186ba578ce",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "allkin",
+    "family": "Allkin",
+    "provider": "google",
+    "attribution": "Copyright 2025 The Allkin Project Authors (https://github.com/googlefonts/allkin), with Reserved Font Name \"Allkin\".",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Allkin",
+    "sourceModified": "2026-04-27",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "allkin-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+E000-E00B, U+E00D-E0C4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "allkin-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/allkin-extra-400-normal.woff2": {
+      "sha256": "f98b1e01c44221bd8e101eb962f2443a4dafc2795cdaaac699f3d73f2d8a998c",
+      "size": 27900
+    },
+    "files/allkin-latin-400-normal.woff2": {
+      "sha256": "e3573a73e79a2ae7a56371e3e4aaa74a12f9cb8cf0d8d69a268dc6396c496ef0",
+      "size": 492
+    }
+  }
+}

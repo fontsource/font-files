@@ -1,0 +1,1393 @@
+{
+  "artifact": "4df90527a3bbb2e795082d6827cc32c16c6c3896b305a3ddcb726d80998a8921",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "urbanist",
+    "family": "Urbanist",
+    "provider": "google",
+    "attribution": "Copyright 2021 The Urbanist Project Authors (https://github.com/coreyhu/Urbanist)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
+    "styles": [
+      "italic",
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Urbanist",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-10F, U+112-113, U+116-122, U+124-125, U+128-12B, U+12E-130, U+132-137, U+139-13E, U+143-148, U+14C-14D, U+150-151, U+154-165, U+168-17E, U+1CD-1DC, U+1DE-1DF, U+1E2-1E3, U+1E6-1E9, U+218-21B, U+22A-22B, U+232-233, U+237, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+323, U+1E04-1E05, U+1E0C-1E0D, U+1E20-1E21, U+1E24-1E25, U+1E2E-1E2F, U+1E36-1E37, U+1E3E-1E47, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-ext-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3BC, U+1EA0-1EA1, U+1EAC-1EAD, U+1EB6-1EB9, U+1EBC-1EBD, U+1EC6-1EC7, U+1ECA-1ECD, U+1ED8-1ED9, U+1EE4-1EE5, U+2021, U+2030, U+2035, U+2070, U+2074-2079, U+2080-2089, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2205, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-extra-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-10F, U+112-113, U+116-122, U+124-125, U+128-12B, U+12E-130, U+132-137, U+139-13E, U+143-148, U+14C-14D, U+150-151, U+154-165, U+168-17E, U+1CD-1DC, U+1DE-1DF, U+1E2-1E3, U+1E6-1E9, U+218-21B, U+22A-22B, U+232-233, U+237, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+323, U+1E04-1E05, U+1E0C-1E0D, U+1E20-1E21, U+1E24-1E25, U+1E2E-1E2F, U+1E36-1E37, U+1E3E-1E47, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-ext-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3BC, U+1EA0-1EA1, U+1EAC-1EAD, U+1EB6-1EB9, U+1EBC-1EBD, U+1EC6-1EC7, U+1ECA-1ECD, U+1ED8-1ED9, U+1EE4-1EE5, U+2021, U+2030, U+2035, U+2070, U+2074-2079, U+2080-2089, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2205, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-extra-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-10F, U+112-113, U+116-122, U+124-125, U+128-12B, U+12E-130, U+132-137, U+139-13E, U+143-148, U+14C-14D, U+150-151, U+154-165, U+168-17E, U+1CD-1DC, U+1DE-1DF, U+1E2-1E3, U+1E6-1E9, U+218-21B, U+22A-22B, U+232-233, U+237, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+323, U+1E04-1E05, U+1E0C-1E0D, U+1E20-1E21, U+1E24-1E25, U+1E2E-1E2F, U+1E36-1E37, U+1E3E-1E47, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-ext-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3BC, U+1EA0-1EA1, U+1EAC-1EAD, U+1EB6-1EB9, U+1EBC-1EBD, U+1EC6-1EC7, U+1ECA-1ECD, U+1ED8-1ED9, U+1EE4-1EE5, U+2021, U+2030, U+2035, U+2070, U+2074-2079, U+2080-2089, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2205, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-extra-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-10F, U+112-113, U+116-122, U+124-125, U+128-12B, U+12E-130, U+132-137, U+139-13E, U+143-148, U+14C-14D, U+150-151, U+154-165, U+168-17E, U+1CD-1DC, U+1DE-1DF, U+1E2-1E3, U+1E6-1E9, U+218-21B, U+22A-22B, U+232-233, U+237, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+323, U+1E04-1E05, U+1E0C-1E0D, U+1E20-1E21, U+1E24-1E25, U+1E2E-1E2F, U+1E36-1E37, U+1E3E-1E47, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-ext-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3BC, U+1EA0-1EA1, U+1EAC-1EAD, U+1EB6-1EB9, U+1EBC-1EBD, U+1EC6-1EC7, U+1ECA-1ECD, U+1ED8-1ED9, U+1EE4-1EE5, U+2021, U+2030, U+2035, U+2070, U+2074-2079, U+2080-2089, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2205, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-extra-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-10F, U+112-113, U+116-122, U+124-125, U+128-12B, U+12E-130, U+132-137, U+139-13E, U+143-148, U+14C-14D, U+150-151, U+154-165, U+168-17E, U+1CD-1DC, U+1DE-1DF, U+1E2-1E3, U+1E6-1E9, U+218-21B, U+22A-22B, U+232-233, U+237, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+323, U+1E04-1E05, U+1E0C-1E0D, U+1E20-1E21, U+1E24-1E25, U+1E2E-1E2F, U+1E36-1E37, U+1E3E-1E47, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-ext-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3BC, U+1EA0-1EA1, U+1EAC-1EAD, U+1EB6-1EB9, U+1EBC-1EBD, U+1EC6-1EC7, U+1ECA-1ECD, U+1ED8-1ED9, U+1EE4-1EE5, U+2021, U+2030, U+2035, U+2070, U+2074-2079, U+2080-2089, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2205, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-extra-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-10F, U+112-113, U+116-122, U+124-125, U+128-12B, U+12E-130, U+132-137, U+139-13E, U+143-148, U+14C-14D, U+150-151, U+154-165, U+168-17E, U+1CD-1DC, U+1DE-1DF, U+1E2-1E3, U+1E6-1E9, U+218-21B, U+22A-22B, U+232-233, U+237, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+323, U+1E04-1E05, U+1E0C-1E0D, U+1E20-1E21, U+1E24-1E25, U+1E2E-1E2F, U+1E36-1E37, U+1E3E-1E47, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-ext-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3BC, U+1EA0-1EA1, U+1EAC-1EAD, U+1EB6-1EB9, U+1EBC-1EBD, U+1EC6-1EC7, U+1ECA-1ECD, U+1ED8-1ED9, U+1EE4-1EE5, U+2021, U+2030, U+2035, U+2070, U+2074-2079, U+2080-2089, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2205, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-extra-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-10F, U+112-113, U+116-122, U+124-125, U+128-12B, U+12E-130, U+132-137, U+139-13E, U+143-148, U+14C-14D, U+150-151, U+154-165, U+168-17E, U+1CD-1DC, U+1DE-1DF, U+1E2-1E3, U+1E6-1E9, U+218-21B, U+22A-22B, U+232-233, U+237, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+323, U+1E04-1E05, U+1E0C-1E0D, U+1E20-1E21, U+1E24-1E25, U+1E2E-1E2F, U+1E36-1E37, U+1E3E-1E47, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-ext-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3BC, U+1EA0-1EA1, U+1EAC-1EAD, U+1EB6-1EB9, U+1EBC-1EBD, U+1EC6-1EC7, U+1ECA-1ECD, U+1ED8-1ED9, U+1EE4-1EE5, U+2021, U+2030, U+2035, U+2070, U+2074-2079, U+2080-2089, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2205, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-extra-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-10F, U+112-113, U+116-122, U+124-125, U+128-12B, U+12E-130, U+132-137, U+139-13E, U+143-148, U+14C-14D, U+150-151, U+154-165, U+168-17E, U+1CD-1DC, U+1DE-1DF, U+1E2-1E3, U+1E6-1E9, U+218-21B, U+22A-22B, U+232-233, U+237, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+323, U+1E04-1E05, U+1E0C-1E0D, U+1E20-1E21, U+1E24-1E25, U+1E2E-1E2F, U+1E36-1E37, U+1E3E-1E47, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3BC, U+1EA0-1EA1, U+1EAC-1EAD, U+1EB6-1EB9, U+1EBC-1EBD, U+1EC6-1EC7, U+1ECA-1ECD, U+1ED8-1ED9, U+1EE4-1EE5, U+2021, U+2030, U+2035, U+2070, U+2074-2079, U+2080-2089, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2205, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-10F, U+112-113, U+116-122, U+124-125, U+128-12B, U+12E-130, U+132-137, U+139-13E, U+143-148, U+14C-14D, U+150-151, U+154-165, U+168-17E, U+1CD-1DC, U+1DE-1DF, U+1E2-1E3, U+1E6-1E9, U+218-21B, U+22A-22B, U+232-233, U+237, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+323, U+1E04-1E05, U+1E0C-1E0D, U+1E20-1E21, U+1E24-1E25, U+1E2E-1E2F, U+1E36-1E37, U+1E3E-1E47, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-ext-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3BC, U+1EA0-1EA1, U+1EAC-1EAD, U+1EB6-1EB9, U+1EBC-1EBD, U+1EC6-1EC7, U+1ECA-1ECD, U+1ED8-1ED9, U+1EE4-1EE5, U+2021, U+2030, U+2035, U+2070, U+2074-2079, U+2080-2089, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2205, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-extra-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-10F, U+112-113, U+116-122, U+124-125, U+128-12B, U+12E-130, U+132-137, U+139-13E, U+143-148, U+14C-14D, U+150-151, U+154-165, U+168-17E, U+1CD-1DC, U+1DE-1DF, U+1E2-1E3, U+1E6-1E9, U+218-21B, U+22A-22B, U+232-233, U+237, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+323, U+1E04-1E05, U+1E0C-1E0D, U+1E20-1E21, U+1E24-1E25, U+1E2E-1E2F, U+1E36-1E37, U+1E3E-1E47, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3BC, U+1EA0-1EA1, U+1EAC-1EAD, U+1EB6-1EB9, U+1EBC-1EBD, U+1EC6-1EC7, U+1ECA-1ECD, U+1ED8-1ED9, U+1EE4-1EE5, U+2021, U+2030, U+2035, U+2070, U+2074-2079, U+2080-2089, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2205, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-10F, U+112-113, U+116-122, U+124-125, U+128-12B, U+12E-130, U+132-137, U+139-13E, U+143-148, U+14C-14D, U+150-151, U+154-165, U+168-17E, U+1CD-1DC, U+1DE-1DF, U+1E2-1E3, U+1E6-1E9, U+218-21B, U+22A-22B, U+232-233, U+237, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+323, U+1E04-1E05, U+1E0C-1E0D, U+1E20-1E21, U+1E24-1E25, U+1E2E-1E2F, U+1E36-1E37, U+1E3E-1E47, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-ext-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3BC, U+1EA0-1EA1, U+1EAC-1EAD, U+1EB6-1EB9, U+1EBC-1EBD, U+1EC6-1EC7, U+1ECA-1ECD, U+1ED8-1ED9, U+1EE4-1EE5, U+2021, U+2030, U+2035, U+2070, U+2074-2079, U+2080-2089, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2205, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-extra-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-10F, U+112-113, U+116-122, U+124-125, U+128-12B, U+12E-130, U+132-137, U+139-13E, U+143-148, U+14C-14D, U+150-151, U+154-165, U+168-17E, U+1CD-1DC, U+1DE-1DF, U+1E2-1E3, U+1E6-1E9, U+218-21B, U+22A-22B, U+232-233, U+237, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+323, U+1E04-1E05, U+1E0C-1E0D, U+1E20-1E21, U+1E24-1E25, U+1E2E-1E2F, U+1E36-1E37, U+1E3E-1E47, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-ext-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3BC, U+1EA0-1EA1, U+1EAC-1EAD, U+1EB6-1EB9, U+1EBC-1EBD, U+1EC6-1EC7, U+1ECA-1ECD, U+1ED8-1ED9, U+1EE4-1EE5, U+2021, U+2030, U+2035, U+2070, U+2074-2079, U+2080-2089, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2205, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-extra-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-10F, U+112-113, U+116-122, U+124-125, U+128-12B, U+12E-130, U+132-137, U+139-13E, U+143-148, U+14C-14D, U+150-151, U+154-165, U+168-17E, U+1CD-1DC, U+1DE-1DF, U+1E2-1E3, U+1E6-1E9, U+218-21B, U+22A-22B, U+232-233, U+237, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+323, U+1E04-1E05, U+1E0C-1E0D, U+1E20-1E21, U+1E24-1E25, U+1E2E-1E2F, U+1E36-1E37, U+1E3E-1E47, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-ext-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3BC, U+1EA0-1EA1, U+1EAC-1EAD, U+1EB6-1EB9, U+1EBC-1EBD, U+1EC6-1EC7, U+1ECA-1ECD, U+1ED8-1ED9, U+1EE4-1EE5, U+2021, U+2030, U+2035, U+2070, U+2074-2079, U+2080-2089, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2205, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-extra-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-10F, U+112-113, U+116-122, U+124-125, U+128-12B, U+12E-130, U+132-137, U+139-13E, U+143-148, U+14C-14D, U+150-151, U+154-165, U+168-17E, U+1CD-1DC, U+1DE-1DF, U+1E2-1E3, U+1E6-1E9, U+218-21B, U+22A-22B, U+232-233, U+237, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+323, U+1E04-1E05, U+1E0C-1E0D, U+1E20-1E21, U+1E24-1E25, U+1E2E-1E2F, U+1E36-1E37, U+1E3E-1E47, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3BC, U+1EA0-1EA1, U+1EAC-1EAD, U+1EB6-1EB9, U+1EBC-1EBD, U+1EC6-1EC7, U+1ECA-1ECD, U+1ED8-1ED9, U+1EE4-1EE5, U+2021, U+2030, U+2035, U+2070, U+2074-2079, U+2080-2089, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2205, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-10F, U+112-113, U+116-122, U+124-125, U+128-12B, U+12E-130, U+132-137, U+139-13E, U+143-148, U+14C-14D, U+150-151, U+154-165, U+168-17E, U+1CD-1DC, U+1DE-1DF, U+1E2-1E3, U+1E6-1E9, U+218-21B, U+22A-22B, U+232-233, U+237, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+323, U+1E04-1E05, U+1E0C-1E0D, U+1E20-1E21, U+1E24-1E25, U+1E2E-1E2F, U+1E36-1E37, U+1E3E-1E47, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-ext-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3BC, U+1EA0-1EA1, U+1EAC-1EAD, U+1EB6-1EB9, U+1EBC-1EBD, U+1EC6-1EC7, U+1ECA-1ECD, U+1ED8-1ED9, U+1EE4-1EE5, U+2021, U+2030, U+2035, U+2070, U+2074-2079, U+2080-2089, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2205, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-extra-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-10F, U+112-113, U+116-122, U+124-125, U+128-12B, U+12E-130, U+132-137, U+139-13E, U+143-148, U+14C-14D, U+150-151, U+154-165, U+168-17E, U+1CD-1DC, U+1DE-1DF, U+1E2-1E3, U+1E6-1E9, U+218-21B, U+22A-22B, U+232-233, U+237, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+323, U+1E04-1E05, U+1E0C-1E0D, U+1E20-1E21, U+1E24-1E25, U+1E2E-1E2F, U+1E36-1E37, U+1E3E-1E47, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-ext-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3BC, U+1EA0-1EA1, U+1EAC-1EAD, U+1EB6-1EB9, U+1EBC-1EBD, U+1EC6-1EC7, U+1ECA-1ECD, U+1ED8-1ED9, U+1EE4-1EE5, U+2021, U+2030, U+2035, U+2070, U+2074-2079, U+2080-2089, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2205, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-extra-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 900,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-10F, U+112-113, U+116-122, U+124-125, U+128-12B, U+12E-130, U+132-137, U+139-13E, U+143-148, U+14C-14D, U+150-151, U+154-165, U+168-17E, U+1CD-1DC, U+1DE-1DF, U+1E2-1E3, U+1E6-1E9, U+218-21B, U+22A-22B, U+232-233, U+237, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+323, U+1E04-1E05, U+1E0C-1E0D, U+1E20-1E21, U+1E24-1E25, U+1E2E-1E2F, U+1E36-1E37, U+1E3E-1E47, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-ext-900-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 900,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-900-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 900,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3BC, U+1EA0-1EA1, U+1EAC-1EAD, U+1EB6-1EB9, U+1EBC-1EBD, U+1EC6-1EC7, U+1ECA-1ECD, U+1ED8-1ED9, U+1EE4-1EE5, U+2021, U+2030, U+2035, U+2070, U+2074-2079, U+2080-2089, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2205, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-extra-900-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-10F, U+112-113, U+116-122, U+124-125, U+128-12B, U+12E-130, U+132-137, U+139-13E, U+143-148, U+14C-14D, U+150-151, U+154-165, U+168-17E, U+1CD-1DC, U+1DE-1DF, U+1E2-1E3, U+1E6-1E9, U+218-21B, U+22A-22B, U+232-233, U+237, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+323, U+1E04-1E05, U+1E0C-1E0D, U+1E20-1E21, U+1E24-1E25, U+1E2E-1E2F, U+1E36-1E37, U+1E3E-1E47, U+1E62-1E63, U+1E6C-1E6D, U+1E80-1E85, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF5, U+1EF8-1EF9, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-ext-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-latin-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3BC, U+1EA0-1EA1, U+1EAC-1EAD, U+1EB6-1EB9, U+1EBC-1EBD, U+1EC6-1EC7, U+1ECA-1ECD, U+1ED8-1ED9, U+1EE4-1EE5, U+2021, U+2030, U+2035, U+2070, U+2074-2079, U+2080-2089, U+215B-215E, U+2190, U+2192, U+2194-2199, U+2202, U+2205, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "urbanist-extra-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "100-italic.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext-italic.css": [
+        0,
+        6,
+        12,
+        18,
+        24,
+        30,
+        36,
+        42,
+        48
+      ],
+      "latin-ext-100-italic.css": [
+        0
+      ],
+      "latin-italic.css": [
+        1,
+        7,
+        13,
+        19,
+        25,
+        31,
+        37,
+        43,
+        49
+      ],
+      "latin-100-italic.css": [
+        1
+      ],
+      "extra-italic.css": [
+        2,
+        8,
+        14,
+        20,
+        26,
+        32,
+        38,
+        44,
+        50
+      ],
+      "extra-100-italic.css": [
+        2
+      ],
+      "100.css": [
+        3,
+        4,
+        5
+      ],
+      "latin-ext.css": [
+        3,
+        9,
+        15,
+        21,
+        27,
+        33,
+        39,
+        45,
+        51
+      ],
+      "latin-ext-100.css": [
+        3
+      ],
+      "latin.css": [
+        4,
+        10,
+        16,
+        22,
+        28,
+        34,
+        40,
+        46,
+        52
+      ],
+      "latin-100.css": [
+        4
+      ],
+      "extra.css": [
+        5,
+        11,
+        17,
+        23,
+        29,
+        35,
+        41,
+        47,
+        53
+      ],
+      "extra-100.css": [
+        5
+      ],
+      "200-italic.css": [
+        6,
+        7,
+        8
+      ],
+      "latin-ext-200-italic.css": [
+        6
+      ],
+      "latin-200-italic.css": [
+        7
+      ],
+      "extra-200-italic.css": [
+        8
+      ],
+      "200.css": [
+        9,
+        10,
+        11
+      ],
+      "latin-ext-200.css": [
+        9
+      ],
+      "latin-200.css": [
+        10
+      ],
+      "extra-200.css": [
+        11
+      ],
+      "300-italic.css": [
+        12,
+        13,
+        14
+      ],
+      "latin-ext-300-italic.css": [
+        12
+      ],
+      "latin-300-italic.css": [
+        13
+      ],
+      "extra-300-italic.css": [
+        14
+      ],
+      "300.css": [
+        15,
+        16,
+        17
+      ],
+      "latin-ext-300.css": [
+        15
+      ],
+      "latin-300.css": [
+        16
+      ],
+      "extra-300.css": [
+        17
+      ],
+      "400-italic.css": [
+        18,
+        19,
+        20
+      ],
+      "latin-ext-400-italic.css": [
+        18
+      ],
+      "latin-400-italic.css": [
+        19
+      ],
+      "extra-400-italic.css": [
+        20
+      ],
+      "400.css": [
+        21,
+        22,
+        23
+      ],
+      "latin-ext-400.css": [
+        21
+      ],
+      "latin-400.css": [
+        22
+      ],
+      "extra-400.css": [
+        23
+      ],
+      "500-italic.css": [
+        24,
+        25,
+        26
+      ],
+      "latin-ext-500-italic.css": [
+        24
+      ],
+      "latin-500-italic.css": [
+        25
+      ],
+      "extra-500-italic.css": [
+        26
+      ],
+      "500.css": [
+        27,
+        28,
+        29
+      ],
+      "latin-ext-500.css": [
+        27
+      ],
+      "latin-500.css": [
+        28
+      ],
+      "extra-500.css": [
+        29
+      ],
+      "600-italic.css": [
+        30,
+        31,
+        32
+      ],
+      "latin-ext-600-italic.css": [
+        30
+      ],
+      "latin-600-italic.css": [
+        31
+      ],
+      "extra-600-italic.css": [
+        32
+      ],
+      "600.css": [
+        33,
+        34,
+        35
+      ],
+      "latin-ext-600.css": [
+        33
+      ],
+      "latin-600.css": [
+        34
+      ],
+      "extra-600.css": [
+        35
+      ],
+      "700-italic.css": [
+        36,
+        37,
+        38
+      ],
+      "latin-ext-700-italic.css": [
+        36
+      ],
+      "latin-700-italic.css": [
+        37
+      ],
+      "extra-700-italic.css": [
+        38
+      ],
+      "700.css": [
+        39,
+        40,
+        41
+      ],
+      "latin-ext-700.css": [
+        39
+      ],
+      "latin-700.css": [
+        40
+      ],
+      "extra-700.css": [
+        41
+      ],
+      "800-italic.css": [
+        42,
+        43,
+        44
+      ],
+      "latin-ext-800-italic.css": [
+        42
+      ],
+      "latin-800-italic.css": [
+        43
+      ],
+      "extra-800-italic.css": [
+        44
+      ],
+      "800.css": [
+        45,
+        46,
+        47
+      ],
+      "latin-ext-800.css": [
+        45
+      ],
+      "latin-800.css": [
+        46
+      ],
+      "extra-800.css": [
+        47
+      ],
+      "900-italic.css": [
+        48,
+        49,
+        50
+      ],
+      "latin-ext-900-italic.css": [
+        48
+      ],
+      "latin-900-italic.css": [
+        49
+      ],
+      "extra-900-italic.css": [
+        50
+      ],
+      "900.css": [
+        51,
+        52,
+        53
+      ],
+      "latin-ext-900.css": [
+        51
+      ],
+      "latin-900.css": [
+        52
+      ],
+      "extra-900.css": [
+        53
+      ],
+      "index.css": [
+        21,
+        22,
+        23
+      ]
+    }
+  },
+  "files": {
+    "files/urbanist-extra-100-italic.woff2": {
+      "sha256": "db716f3d4d521f681bf9daebf593f2ef3a9b1d7b4249a6d84cdd4088a7832fbf",
+      "size": 4776
+    },
+    "files/urbanist-extra-100-normal.woff2": {
+      "sha256": "ba12bda8309174d3b6b58862ecaf91d738cf338b8efc743779ce41d6b8e84719",
+      "size": 4492
+    },
+    "files/urbanist-extra-200-italic.woff2": {
+      "sha256": "05b5cf42eef876068b957cabbf26966f2d7e52000d68bcb7ae8789c62942d0f8",
+      "size": 4860
+    },
+    "files/urbanist-extra-200-normal.woff2": {
+      "sha256": "f8a3816bbfecc6256d0042ffed7eb0e63f28bfdee5ec4835788829501a7a0ba3",
+      "size": 4584
+    },
+    "files/urbanist-extra-300-italic.woff2": {
+      "sha256": "b218fa05a9da7dc9e573f8b82993786ea9f292cbd79894e2ad5ffd3f2ef26956",
+      "size": 4940
+    },
+    "files/urbanist-extra-300-normal.woff2": {
+      "sha256": "d6cc2ea47a7e69c6b1d32db991b06d9a2a7c3c39d3f834b03099520e75cf543d",
+      "size": 4592
+    },
+    "files/urbanist-extra-400-italic.woff2": {
+      "sha256": "a13b1acdedca97a048a5dd17428589ad85b0a8ecfc981e60a4f9e279c3e06b63",
+      "size": 4888
+    },
+    "files/urbanist-extra-400-normal.woff2": {
+      "sha256": "6b22203a4a867756736b65695ed5b23f5138c000d7ac5cd99c7f9d0bfc4f5dec",
+      "size": 4592
+    },
+    "files/urbanist-extra-500-italic.woff2": {
+      "sha256": "68f1fe1c556d8bcd1d55925d497ffd7de77dca3bc6141ce9f695da9421c27328",
+      "size": 4956
+    },
+    "files/urbanist-extra-500-normal.woff2": {
+      "sha256": "7ddea11d321469acc593a97cdd3c707dfd3f652bcd1022aeeec52cd1b53881c6",
+      "size": 4612
+    },
+    "files/urbanist-extra-600-italic.woff2": {
+      "sha256": "6619fd66c082a423d859dae3a207619e4c925df5080b6440d6f60d81c0609027",
+      "size": 4956
+    },
+    "files/urbanist-extra-600-normal.woff2": {
+      "sha256": "5ae5215b5a04e9ab19a94944ccb7e944d4f8e3e0a340ddf0980d9d20c86e0b41",
+      "size": 4596
+    },
+    "files/urbanist-extra-700-italic.woff2": {
+      "sha256": "1652325fa96b6c7dc381c9a62ddf88f50e4073965f00a25e58848ac00965a97a",
+      "size": 4912
+    },
+    "files/urbanist-extra-700-normal.woff2": {
+      "sha256": "f663427433d3d6fbd4e733d1a15610658b9a6f85fc7caa355c0d1c65df5dd68b",
+      "size": 4676
+    },
+    "files/urbanist-extra-800-italic.woff2": {
+      "sha256": "54488ac2641467011ece568dd04a13d03b85783e91340654d49c5882ea14da6c",
+      "size": 4860
+    },
+    "files/urbanist-extra-800-normal.woff2": {
+      "sha256": "7321f20a8aa37bb0e2578590dacfd03539f99f23abb5cb757fea2a9b05d4ff89",
+      "size": 4556
+    },
+    "files/urbanist-extra-900-italic.woff2": {
+      "sha256": "8c08e91e08eaa034f2f50672c76c6f7f2c050bd613111a07bca9e9834bed54b9",
+      "size": 4812
+    },
+    "files/urbanist-extra-900-normal.woff2": {
+      "sha256": "5f1b34fab7641bf1bf9d0c2d002e7e25ea0efe5c5c1c0d41e27a685ff72ddbd1",
+      "size": 4508
+    },
+    "files/urbanist-latin-100-italic.woff2": {
+      "sha256": "ae8ec50432ca5eacabd11cf5aabd61c750f9baf5ce09667a5281a46f906bacb4",
+      "size": 11292
+    },
+    "files/urbanist-latin-100-normal.woff2": {
+      "sha256": "6e590ffe9983e36a94a46ec7c42b15e80f67ad85ac4e925138031e4649720d80",
+      "size": 10624
+    },
+    "files/urbanist-latin-200-italic.woff2": {
+      "sha256": "0aa4e2aa4b598417504a170ceb92cbdf780b7aa5f840798f9cd50e30b3dc044a",
+      "size": 12136
+    },
+    "files/urbanist-latin-200-normal.woff2": {
+      "sha256": "1ffd0b8bb2e932467158987b028ffa6b2dba6022b8fb66634c5d11426b08f337",
+      "size": 11316
+    },
+    "files/urbanist-latin-300-italic.woff2": {
+      "sha256": "6bb214010e77a3d7c64a75997e7b72e7fafc8d01be4fb1d310e18f9b58c2c44b",
+      "size": 12164
+    },
+    "files/urbanist-latin-300-normal.woff2": {
+      "sha256": "fb11a1e8740de4fc7cb4b131c160e53a0a599000aa0f87fd4ddc13df4b84d058",
+      "size": 11476
+    },
+    "files/urbanist-latin-400-italic.woff2": {
+      "sha256": "c5cd0a259df07c579fc710ed9243d17b425a63ad67bdcd8e3dea8af49692990d",
+      "size": 12092
+    },
+    "files/urbanist-latin-400-normal.woff2": {
+      "sha256": "563c797bd1abcbd10c1e51a12443751b6720a03a5389210a72618e271a99f89e",
+      "size": 11380
+    },
+    "files/urbanist-latin-500-italic.woff2": {
+      "sha256": "2b06bfd74bea36b0b7d74dfda3848f0f171141e6ad51603d8d079f6a56b243f6",
+      "size": 12256
+    },
+    "files/urbanist-latin-500-normal.woff2": {
+      "sha256": "9db35f5da67f9ec30cadec30005f22826a321cfa84ff48c57cddd8f004ebdccf",
+      "size": 11536
+    },
+    "files/urbanist-latin-600-italic.woff2": {
+      "sha256": "2d134535d3acbe44fa929fb2ef820834fe94e310c370a2e74cc6ab54ee850296",
+      "size": 12244
+    },
+    "files/urbanist-latin-600-normal.woff2": {
+      "sha256": "41009467d72e5ce646dc26f3ed535dd62449c729e116701a20fe1f50033ae62f",
+      "size": 11468
+    },
+    "files/urbanist-latin-700-italic.woff2": {
+      "sha256": "12d406c73f9ed8a26e55a6f99daebf10a17334603fadf800eb70185a730b3658",
+      "size": 12244
+    },
+    "files/urbanist-latin-700-normal.woff2": {
+      "sha256": "9ff78e00afad04abbbd6116e190536cd9fba83a99690c2f46332f4a650c589b4",
+      "size": 11508
+    },
+    "files/urbanist-latin-800-italic.woff2": {
+      "sha256": "08add9c27eb7b2c2c1fe74c296fc47789d92a851bd861f8b7cfddc8286d2e5b8",
+      "size": 12144
+    },
+    "files/urbanist-latin-800-normal.woff2": {
+      "sha256": "a3c4d18a26506df700f2627cb74cc4752c78243fd6edc395fe9f9180d2406581",
+      "size": 11468
+    },
+    "files/urbanist-latin-900-italic.woff2": {
+      "sha256": "2b5ce8b4cf3bbbec6f5b3cfccd6f11236b8de6feb4525e648e99fc84b6668418",
+      "size": 11604
+    },
+    "files/urbanist-latin-900-normal.woff2": {
+      "sha256": "9f9d4123b63ea686ffa738a3c4a82f362191dd7bdd0c6562a34ff8039bf585af",
+      "size": 10932
+    },
+    "files/urbanist-latin-ext-100-italic.woff2": {
+      "sha256": "565365d3a170184691668388d9ab3bf43be566404790eb540082cd705590a267",
+      "size": 7308
+    },
+    "files/urbanist-latin-ext-100-normal.woff2": {
+      "sha256": "374513007669502812bcfdc4aaff2ddcab055bdbcda0f2298415cef9456a8490",
+      "size": 7052
+    },
+    "files/urbanist-latin-ext-200-italic.woff2": {
+      "sha256": "91c74da3203a1f5fa0326a0254dd25bc91bdfe866bec5079c1b508bbec498778",
+      "size": 7696
+    },
+    "files/urbanist-latin-ext-200-normal.woff2": {
+      "sha256": "e74e89b8c9a242608e971fbcd1cfeb5ef985baf4b970577f5e00d88b751c8f8d",
+      "size": 7456
+    },
+    "files/urbanist-latin-ext-300-italic.woff2": {
+      "sha256": "c1e493c5b5bd908829d66b64c08e03bd82260b3727a13d16af2ed34101e16f8b",
+      "size": 7704
+    },
+    "files/urbanist-latin-ext-300-normal.woff2": {
+      "sha256": "e4f935ecc8653acdadd7e6b54bc789644c6a8fbc4d8ce6fcf113961a4e2dd286",
+      "size": 7476
+    },
+    "files/urbanist-latin-ext-400-italic.woff2": {
+      "sha256": "47ad60b9bdcdbdefa675d65e4e49a636037b17ff0753af3f758ce963325d9b3c",
+      "size": 7704
+    },
+    "files/urbanist-latin-ext-400-normal.woff2": {
+      "sha256": "eb3c2cf2b83de9bcbd41f80e8fbeca16b66923b52dfd29faeb27f6a5a185b5db",
+      "size": 7480
+    },
+    "files/urbanist-latin-ext-500-italic.woff2": {
+      "sha256": "ecc9812bcdc7287f1c9977b30ec3fc384be51679da2c4241ddbb44afb4aab5cc",
+      "size": 7736
+    },
+    "files/urbanist-latin-ext-500-normal.woff2": {
+      "sha256": "9493199da1a2e3dbf91d6655bc92cba3a45d4b9e47ca462da0539c3ccdea7a7a",
+      "size": 7512
+    },
+    "files/urbanist-latin-ext-600-italic.woff2": {
+      "sha256": "3bfb8f7f2bab435a309ac87f40f689a11663ebaa681c4a25bfb9bcd82fdefd6a",
+      "size": 7808
+    },
+    "files/urbanist-latin-ext-600-normal.woff2": {
+      "sha256": "f2485f87f28ab7dacc0dc483b5cc5c49802ab8bdde64e4783700d2af589252bf",
+      "size": 7584
+    },
+    "files/urbanist-latin-ext-700-italic.woff2": {
+      "sha256": "ffa25cd387cd61be53cea2f2af2b86701d466d041c0e58440f7c1c925bc12903",
+      "size": 7808
+    },
+    "files/urbanist-latin-ext-700-normal.woff2": {
+      "sha256": "9327b509259bbbf30888eb14f0547a9c59ce7cae9e92173cc4fb52bdd49c58d5",
+      "size": 7540
+    },
+    "files/urbanist-latin-ext-800-italic.woff2": {
+      "sha256": "6c84c135327de24e717f3b4d862cce79cff0c7f4f98e2bccf8613833e83ae5f0",
+      "size": 7776
+    },
+    "files/urbanist-latin-ext-800-normal.woff2": {
+      "sha256": "0e23e8de16cffd5e92d0a11ed5b2e32673a721ea6e5e7875da53cf6499cd57a9",
+      "size": 7472
+    },
+    "files/urbanist-latin-ext-900-italic.woff2": {
+      "sha256": "e5720143a7a1970b902ee43db9cbd9519bddd355120203f846ebdcc5a53b711a",
+      "size": 7488
+    },
+    "files/urbanist-latin-ext-900-normal.woff2": {
+      "sha256": "a450e273fda563aacc7dc4505b4f8a17b05d0a6733270a027e9464bf248b7661",
+      "size": 7308
+    }
+  }
+}

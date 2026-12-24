@@ -1,0 +1,100 @@
+{
+  "artifact": "541bf8fb129672778811c3169a8cf9a094d1105006b72ec3f3f93ea9a3a70b5c",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "luckiest-guy",
+    "family": "Luckiest Guy",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010 by Brian J. Bonislawsky DBA Astigmatic (AOETI). All rights reserved. Available under the Apache 2.0 licence. http://www.apache.org/licenses/LICENSE-2.0.html",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Luckiest Guy",
+    "sourceModified": "2026-03-25",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "luckiest-guy-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17E, U+1FC-1FF, U+237, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+312, U+315, U+326, U+3BC, U+1E80-1E85, U+1EF2-1EF3, U+2020-2021, U+2030, U+2202, U+2248, U+2260, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "luckiest-guy-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ],
+      "latin-ext-400.css": [
+        0,
+        1
+      ],
+      "latin-ext.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/luckiest-guy-extra-400-normal.woff2": {
+      "sha256": "cb1ba58404efe4e2fcf7bcbfc8c3580f0be0eae12f56a4696e7e9637d6f43f28",
+      "size": 7644
+    },
+    "files/luckiest-guy-latin-400-normal.woff2": {
+      "sha256": "82e3bdf1db16ac7a5500f7753a4fde5a1fb97c9e3bbc27094b0e8010103ec609",
+      "size": 17076
+    }
+  }
+}

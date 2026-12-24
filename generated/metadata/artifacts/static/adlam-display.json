@@ -1,0 +1,148 @@
+{
+  "artifact": "9fc743633930caab97cf3670d6da4992598d7f5f703f95d9cd1338985dd4fc79",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "adlam-display",
+    "family": "ADLaM Display",
+    "provider": "google",
+    "attribution": "Copyright (c) 2022 by Microsoft. All rights reserved.",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "adlam",
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "ADLaM Display",
+    "sourceModified": "2026-03-03",
+    "faces": [
+      {
+        "subset": "adlam",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-2F, U+3A-40, U+5B-5F, U+7B-7D, U+A0, U+AB, U+BB, U+61F, U+2013-2014, U+2018-201A, U+201C-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+2044, U+204F, U+2E28-2E29, U+2E41, U+1E900-1E94B, U+1E950-1E959, U+1E95E-1E95F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "adlam-display-adlam-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+160-161, U+178, U+17D-17E, U+192, U+237, U+2BC, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+323, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "adlam-display-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "adlam-display-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+327-328, U+331, U+335-336, U+338, U+221E, U+2248, U+2260, U+2264-2265, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "adlam-display-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "adlam.css": [
+        0
+      ],
+      "adlam-400.css": [
+        0
+      ],
+      "latin-ext.css": [
+        1
+      ],
+      "latin-ext-400.css": [
+        1
+      ],
+      "latin.css": [
+        2
+      ],
+      "latin-400.css": [
+        2
+      ],
+      "extra.css": [
+        3
+      ],
+      "extra-400.css": [
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/adlam-display-adlam-400-normal.woff2": {
+      "sha256": "b76e9b94a429cf3a49b1e5a39ffb05f45b54a1eac24fc83ecad631146390f2e0",
+      "size": 20288
+    },
+    "files/adlam-display-extra-400-normal.woff2": {
+      "sha256": "892fac94aab26a9ed21aeb4aa32c2ab1995ef206660947b46322de89ea6e1ca3",
+      "size": 4676
+    },
+    "files/adlam-display-latin-400-normal.woff2": {
+      "sha256": "c08f233021607c6660fadb8b9c2cf1a1f0bef15851abcce4aeb409eac9657cc1",
+      "size": 23372
+    },
+    "files/adlam-display-latin-ext-400-normal.woff2": {
+      "sha256": "89f93c1737b05b7e25a5981ddb0beaa50c4fa5cb81ca1b91b67ac0aae7cd5450",
+      "size": 4520
+    }
+  }
+}

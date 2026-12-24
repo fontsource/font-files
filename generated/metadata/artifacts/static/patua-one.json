@@ -1,0 +1,120 @@
+{
+  "artifact": "f3a0d6b84c1c2a0f94852ff8903a6cdfa401ec3f9baa77718cbe2fab44115e53",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "patua-one",
+    "family": "Patua One",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 by LatinoType Limitada (info@latinotype.com), with Reserved Font Names \"Patua\" and \"Patua One\"",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Patua One",
+    "sourceModified": "2026-10-15",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+141-142, U+160-161, U+178, U+17D-17E, U+192, U+2C7, U+2DD, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "patua-one-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "patua-one-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+2021, U+2030, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "patua-one-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/patua-one-extra-400-normal.woff2": {
+      "sha256": "3323ef76cc8dbacc3306ed30846f22cf524d6698faa053a5b30b12ca6eedd1c9",
+      "size": 1024
+    },
+    "files/patua-one-latin-400-normal.woff2": {
+      "sha256": "0fdd94569dce2346cb86466d568ae36173cd04402547e6d4848f1ca91ec6f6cc",
+      "size": 12592
+    },
+    "files/patua-one-latin-ext-400-normal.woff2": {
+      "sha256": "3978a327c16c82312ed51f62fbf6707fbd9dc29fc9cca790e7a0884f7af712ee",
+      "size": 1488
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "artifact": "05c53bfe5db2eee192daddb27898c1f885e051041fc034cdf587f3bb18204a9f",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "schoolbell",
+    "family": "Schoolbell",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010 by Font Diner, Inc. All rights reserved.",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Schoolbell",
+    "sourceModified": "2026-10-23",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "schoolbell-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+141-142, U+160-161, U+178, U+17D-17E, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+2030, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "schoolbell-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/schoolbell-extra-400-normal.woff2": {
+      "sha256": "c667e5b0f47f6a8dc4497c2d3b686f8f54304f624bb5cba022f9d6244b68be3a",
+      "size": 2820
+    },
+    "files/schoolbell-latin-400-normal.woff2": {
+      "sha256": "49aab0001959862c9005e2543e997ca41a518ae730ed3cf618e17cc05bcfbfbd",
+      "size": 19532
+    }
+  }
+}

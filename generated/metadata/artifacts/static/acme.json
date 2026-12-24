@@ -1,0 +1,92 @@
+{
+  "artifact": "01f181a3a0f1d668f087b912129e48006ef152ff20368d5dcc0c69992bea388b",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "acme",
+    "family": "Acme",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 by Juan Pablo del Peral (info@htfonts.com), with Reserved Font Name \"Acme\"",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Acme",
+    "sourceModified": "2026-09-04",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2039-203A, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "acme-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+127-129, U+133-135, U+137-138, U+140-144, U+154, U+156-159, U+3BC, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "acme-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/acme-extra-400-normal.woff2": {
+      "sha256": "d7e80433e922ddc34880790830013a38c9ddb644d9844991fbe7baba0f6c4154",
+      "size": 1564
+    },
+    "files/acme-latin-400-normal.woff2": {
+      "sha256": "eb681b93be24d482b48d185b9a2fb07f93f591500099c4bb86bc6e7bbed0a213",
+      "size": 7952
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "artifact": "631d7e135ca04b2840703214edeb4f360324d8992e92e7e2754f750be5f93a37",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "bigshot-one",
+    "family": "Bigshot One",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 by Gesine Todt. All rights reserved.",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Bigshot One",
+    "sourceModified": "2026-09-04",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2039-203A, U+2044, U+20AC, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bigshot-one-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+178, U+2074",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bigshot-one-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/bigshot-one-extra-400-normal.woff2": {
+      "sha256": "41aeeb5b8164cb050f218713a2fb2fedf37aaf8038e6a96220c12bcf41a9ad06",
+      "size": 1004
+    },
+    "files/bigshot-one-latin-400-normal.woff2": {
+      "sha256": "efdabfb437a5af039df27cfc2a74e092d06c5cbfe0c09191db52b47ca00a3a02",
+      "size": 13788
+    }
+  }
+}

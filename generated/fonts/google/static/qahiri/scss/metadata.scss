@@ -1,0 +1,21 @@
+$metadata: (
+  'id': 'qahiri',
+  'family': 'Qahiri',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('arabic', 'latin',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'arabic', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20, U+A0, U+60C, U+615, U+61B, U+61F, U+621-63A, U+640-656, U+660-66A, U+66E-671, U+679, U+67E, U+686, U+688, U+691, U+698, U+6A1-6A2, U+6A4, U+6A7, U+6A9, U+6AF, U+6BA, U+6BE, U+6C1-6C3, U+6CC, U+6D2-6D5, U+6F0-6F9, U+8BB-8BD, U+2010-2011', 'sources': (('filename': 'qahiri-arabic-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-22, U+25, U+27-29, U+2C-3B, U+3F, U+41-5D, U+5F, U+61-7B, U+7D, U+A0-A1, U+AB, U+B7, U+BB, U+BF, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044', 'sources': (('filename': 'qahiri-latin-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1,),
+    'arabic.css': (0,),
+    'arabic-400.css': (0,),
+    'latin.css': (1,),
+    'latin-400.css': (1,),
+    'index.css': (0, 1,),
+  ),
+) !default;

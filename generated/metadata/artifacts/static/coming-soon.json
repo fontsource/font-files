@@ -1,0 +1,92 @@
+{
+  "artifact": "18a425277f7160be2803f8b70188b3ed44ca9ca344c2a8a5e2d113982d393604",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "coming-soon",
+    "family": "Coming Soon",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010 by Open Window. All rights reserved.",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Coming Soon",
+    "sourceModified": "2026-10-23",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "coming-soon-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+141-142, U+160-161, U+178, U+17D-17E, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+2030, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "coming-soon-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/coming-soon-extra-400-normal.woff2": {
+      "sha256": "7c147c3e4a00bf589a548bbf3822936a9d4dc6f44eb102a570f683a2fe80cbdf",
+      "size": 3012
+    },
+    "files/coming-soon-latin-400-normal.woff2": {
+      "sha256": "f7e0533933966d7f45ab32afaab4d1eef5443a0652ecfaea9b4b92ad3b3c4c43",
+      "size": 21064
+    }
+  }
+}

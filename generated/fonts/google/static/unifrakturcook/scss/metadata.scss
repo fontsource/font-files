@@ -1,0 +1,21 @@
+$metadata: (
+  'id': 'unifrakturcook',
+  'family': 'UnifrakturCook',
+  'variable': false,
+  'defaults': ('weight': 700, 'style': 'normal', 'axis': null),
+  'subsets': ('latin', 'extra',),
+  'styles': ('normal',),
+  'weights': (700,),
+  'faces': (
+    ('subset': 'latin', 'weight': 700, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+A0-F6, U+F8-FF, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122', 'sources': (('filename': 'unifrakturcook-latin-700-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 700, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+160-161, U+178, U+17D-17F, U+192, U+2C7, U+302, U+30A, U+30C, U+327, U+1E9E, U+200C-200D, U+2020-2021, U+2030, U+20B0, U+2114, U+2116, U+2133, U+338F, U+A75B, U+F520, U+F522, U+FB00-FB05', 'sources': (('filename': 'unifrakturcook-extra-700-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '700.css': (0, 1,),
+    'latin.css': (0,),
+    'latin-700.css': (0,),
+    'extra.css': (1,),
+    'extra-700.css': (1,),
+    'index.css': (0, 1,),
+  ),
+) !default;

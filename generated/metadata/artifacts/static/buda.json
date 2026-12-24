@@ -1,0 +1,92 @@
+{
+  "artifact": "db9f6b7705ae475aa63f7c8ded4edee6649d72d072fd86c0877b57346fba6c4d",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "buda",
+    "family": "Buda",
+    "provider": "google",
+    "attribution": "Copyright (c) 2010, Adele Antignac (a.antignac@hotmail.fr). All rights reserved. Licenced under SIL OFL vl.1",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      300
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Buda",
+    "sourceModified": "2026-07-09",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2039-203A, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "buda-latin-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+3BC, U+FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "buda-extra-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "300.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-300.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-300.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/buda-extra-300-normal.woff2": {
+      "sha256": "2d73aa11f9c6cd2570268a733234f824c40e315c1a7b00aeeb7896d27cb64d09",
+      "size": 1580
+    },
+    "files/buda-latin-300-normal.woff2": {
+      "sha256": "8bb93caa7fa9d902aa29ae093f8d0539cb267df965bd1261c49013446d102f45",
+      "size": 23656
+    }
+  }
+}

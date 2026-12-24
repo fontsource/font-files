@@ -1,0 +1,61 @@
+{
+  "name": "@fontsource-variable/playpen-sans-hebrew",
+  "version": "6.0.0",
+  "description": "Self-host the Playpen Sans Hebrew font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "google fonts",
+    "playpen-sans-hebrew",
+    "Playpen Sans Hebrew",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/playpen-sans-hebrew",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/google/variable/playpen-sans-hebrew"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "d45e6224f2a6577688bf084fb3c47e241928426a33e87a15af49d243d6ef9710",
+  "publishHash": "d3998ebf8da00da9b64d7d5e623da97d741554736dc80a82cde38f58265329c5",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

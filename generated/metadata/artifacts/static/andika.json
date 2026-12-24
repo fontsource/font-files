@@ -1,0 +1,656 @@
+{
+  "artifact": "993fd50420c4d779dbf9f8303db2700286cd68aa1086555bf3a4adf4c5047c96",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "andika",
+    "family": "Andika",
+    "provider": "google",
+    "attribution": "Copyright (c) 2004-2022 SIL International",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400,
+      700
+    ],
+    "styles": [
+      "italic",
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "cyrillic-ext",
+      "extra",
+      "latin",
+      "latin-ext",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Andika",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "andika-cyrillic-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+462-463, U+472-475, U+48A-48F, U+492-4AF, U+4B2-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "andika-cyrillic-ext-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-2BA, U+2BC-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-301, U+303-304, U+308-309, U+323, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20BF, U+2113, U+2C60-2C7F, U+A720-A799, U+A7A0-A7B9, U+A7C4-A7C6, U+A7F7-A7FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "andika-latin-ext-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "andika-vietnamese-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "andika-latin-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+2CD, U+2D8-2D9, U+2DB, U+302, U+305-307, U+30A-320, U+324-328, U+32A-33F, U+346-36F, U+387, U+393-394, U+398, U+39E, U+3A0, U+3A8-3A9, U+3B1-3B4, U+3B8, U+3BB-3BC, U+3C0-3C1, U+3C3, U+3C6-3C7, U+3C9, U+3D1, U+3F4, U+1AB0-1ABA, U+1DC2, U+1DC4-1DCD, U+1DF5, U+1DFD-1DFF, U+2000-2001, U+2003-2008, U+200A, U+200C-2012, U+2015-2017, U+201B, U+201F, U+2021, U+2023-2025, U+2027-2030, U+2034-2038, U+203B-203C, U+203F-2041, U+2053, U+2057, U+2060-2063, U+206A-2071, U+2074-208E, U+2090-209C, U+20E5, U+20EC-20EF, U+210C, U+2117, U+211F, U+2123, U+2126, U+212D, U+2135, U+214F-2189, U+2190, U+2192, U+2194-219B, U+21A8, U+21D0-21D5, U+2202-2206, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2225-2226, U+222B, U+2234-2235, U+223C, U+2248, U+225F-2262, U+2264-2265, U+2282-2287, U+2308-230B, U+231C-231F, U+2329-232A, U+239B-23AD, U+2423, U+25CA, U+25CC, U+2640, U+2642, U+266D, U+266F, U+2713, U+274D, U+27E6-27E9, U+2C88, U+2E00-2E0D, U+2E13-2E14, U+2E17, U+2E22-2E25, U+2E3A-2E3B, U+A700-A71F, U+A92E, U+AB30, U+AB53, U+AB5C, U+AB5E, U+AB64-AB65, U+F130-F135, U+F170-F176, U+F178-F17B, U+F180-F182, U+F18B, U+F195-F1CE, U+F1D0-F1EA, U+F208-F26E, U+F320-F32D, U+FB00-FB04, U+FE00-FE0F, U+FE20-FE23, U+FFF9-FFFC, U+10783, U+1078F, U+10791, U+10795, U+107A0, U+107A2-107A3, U+107B2, U+1088E, U+1D40C, U+1D504-1D505, U+1D50A, U+1D50E-1D510, U+1D513-1D514, U+1D516-1D517, U+1D519, U+1DF00-1DF1E",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "andika-extra-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "andika-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+462-463, U+472-475, U+48A-48F, U+492-4AF, U+4B2-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "andika-cyrillic-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-2BA, U+2BC-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-301, U+303-304, U+308-309, U+323, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20BF, U+2113, U+2C60-2C7F, U+A720-A799, U+A7A0-A7B9, U+A7C4-A7C6, U+A7F7-A7FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "andika-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "andika-vietnamese-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "andika-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2CD, U+2D8-2D9, U+2DB, U+302, U+305-307, U+30A-320, U+324-328, U+32A-33F, U+346-36F, U+387, U+393-394, U+398, U+39E, U+3A0, U+3A8-3A9, U+3B1-3B4, U+3B8, U+3BB-3BC, U+3C0-3C1, U+3C3, U+3C6-3C7, U+3C9, U+3D1, U+3F4, U+1AB0-1ABA, U+1DC2, U+1DC4-1DCD, U+1DF5, U+1DFD-1DFF, U+2000-2001, U+2003-2008, U+200A, U+200C-2012, U+2015-2017, U+201B, U+201F, U+2021, U+2023-2025, U+2027-2030, U+2034-2038, U+203B-203C, U+203F-2041, U+2053, U+2057, U+2060-2063, U+206A-2071, U+2074-208E, U+2090-209C, U+20E5, U+20EC-20EF, U+210C, U+2117, U+211F, U+2123, U+2126, U+212D, U+2135, U+214F-2189, U+2190, U+2192, U+2194-219B, U+21A8, U+21D0-21D5, U+2202-2206, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2225-2226, U+222B, U+2234-2235, U+223C, U+2248, U+225F-2262, U+2264-2265, U+2282-2287, U+2308-230B, U+231C-231F, U+2329-232A, U+239B-23AD, U+2423, U+25CA, U+25CC, U+2640, U+2642, U+266D, U+266F, U+2713, U+274D, U+27E6-27E9, U+2C88, U+2E00-2E0D, U+2E13-2E14, U+2E17, U+2E22-2E25, U+2E3A-2E3B, U+A700-A71F, U+A92E, U+AB30, U+AB53, U+AB5C, U+AB5E, U+AB64-AB65, U+F130-F135, U+F170-F176, U+F178-F17B, U+F180-F182, U+F18B, U+F195-F1CE, U+F1D0-F1EA, U+F208-F26E, U+F320-F32D, U+FB00-FB04, U+FE00-FE0F, U+FE20-FE23, U+FFF9-FFFC, U+10783, U+1078F, U+10791, U+10795, U+107A0, U+107A2-107A3, U+107B2, U+1088E, U+1D40C, U+1D504-1D505, U+1D50A, U+1D50E-1D510, U+1D513-1D514, U+1D516-1D517, U+1D519, U+1DF00-1DF1E",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "andika-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "andika-cyrillic-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+462-463, U+472-475, U+48A-48F, U+492-4AF, U+4B2-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "andika-cyrillic-ext-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-2BA, U+2BC-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-301, U+303-304, U+308-309, U+323, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20BF, U+2113, U+2C60-2C7F, U+A720-A799, U+A7A0-A7B9, U+A7C4-A7C6, U+A7F7-A7FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "andika-latin-ext-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "andika-vietnamese-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "andika-latin-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+2CD, U+2D8-2D9, U+2DB, U+302, U+305-307, U+30A-320, U+324-328, U+32A-33F, U+346-36F, U+387, U+393-394, U+398, U+39E, U+3A0, U+3A8-3A9, U+3B1-3B4, U+3B8, U+3BB-3BC, U+3C0-3C1, U+3C3, U+3C6-3C7, U+3C9, U+3D1, U+3F4, U+1AB0-1ABA, U+1DC2, U+1DC4-1DCD, U+1DF5, U+1DFD-1DFF, U+2000-2001, U+2003-2008, U+200A, U+200C-2012, U+2015-2017, U+201B, U+201F, U+2021, U+2023-2025, U+2027-2030, U+2034-2038, U+203B-203C, U+203F-2041, U+2053, U+2057, U+2060-2063, U+206A-2071, U+2074-208E, U+2090-209C, U+20E5, U+20EC-20EF, U+210C, U+2117, U+211F, U+2123, U+2126, U+212D, U+2135, U+214F-2189, U+2190, U+2192, U+2194-219B, U+21A8, U+21D0-21D5, U+2202-2206, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2225-2226, U+222B, U+2234-2235, U+223C, U+2248, U+225F-2262, U+2264-2265, U+2282-2287, U+2308-230B, U+231C-231F, U+2329-232A, U+239B-23AD, U+2423, U+25CA, U+25CC, U+2640, U+2642, U+266D, U+266F, U+2713, U+274D, U+27E6-27E9, U+2C88, U+2E00-2E0D, U+2E13-2E14, U+2E17, U+2E22-2E25, U+2E3A-2E3B, U+A700-A71F, U+A92E, U+AB30, U+AB53, U+AB5C, U+AB5E, U+AB64-AB65, U+F130-F135, U+F170-F176, U+F178-F17B, U+F180-F182, U+F18B, U+F195-F1CE, U+F1D0-F1EA, U+F208-F26E, U+F320-F32D, U+FB00-FB04, U+FE00-FE0F, U+FE20-FE23, U+FFF9-FFFC, U+10783, U+1078F, U+10791, U+10795, U+107A0, U+107A2-107A3, U+107B2, U+1088E, U+1D40C, U+1D504-1D505, U+1D50A, U+1D50E-1D510, U+1D513-1D514, U+1D516-1D517, U+1D519, U+1DF00-1DF1E",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "andika-extra-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "andika-cyrillic-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+462-463, U+472-475, U+48A-48F, U+492-4AF, U+4B2-52F, U+20B4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "andika-cyrillic-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+132-148, U+14A-151, U+154-2BA, U+2BC-2C5, U+2C7-2CC, U+2CE-2D7, U+2DD-301, U+303-304, U+308-309, U+323, U+329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20BF, U+2113, U+2C60-2C7F, U+A720-A799, U+A7A0-A7B9, U+A7C4-A7C6, U+A7F7-A7FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "andika-latin-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+329, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "andika-vietnamese-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "andika-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+2CD, U+2D8-2D9, U+2DB, U+302, U+305-307, U+30A-320, U+324-328, U+32A-33F, U+346-36F, U+387, U+393-394, U+398, U+39E, U+3A0, U+3A8-3A9, U+3B1-3B4, U+3B8, U+3BB-3BC, U+3C0-3C1, U+3C3, U+3C6-3C7, U+3C9, U+3D1, U+3F4, U+1AB0-1ABA, U+1DC2, U+1DC4-1DCD, U+1DF5, U+1DFD-1DFF, U+2000-2001, U+2003-2008, U+200A, U+200C-2012, U+2015-2017, U+201B, U+201F, U+2021, U+2023-2025, U+2027-2030, U+2034-2038, U+203B-203C, U+203F-2041, U+2053, U+2057, U+2060-2063, U+206A-2071, U+2074-208E, U+2090-209C, U+20E5, U+20EC-20EF, U+210C, U+2117, U+211F, U+2123, U+2126, U+212D, U+2135, U+214F-2189, U+2190, U+2192, U+2194-219B, U+21A8, U+21D0-21D5, U+2202-2206, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2225-2226, U+222B, U+2234-2235, U+223C, U+2248, U+225F-2262, U+2264-2265, U+2282-2287, U+2308-230B, U+231C-231F, U+2329-232A, U+239B-23AD, U+2423, U+25CA, U+25CC, U+2640, U+2642, U+266D, U+266F, U+2713, U+274D, U+27E6-27E9, U+2C88, U+2E00-2E0D, U+2E13-2E14, U+2E17, U+2E22-2E25, U+2E3A-2E3B, U+A700-A71F, U+A92E, U+AB30, U+AB53, U+AB5C, U+AB5E, U+AB64-AB65, U+F130-F135, U+F170-F176, U+F178-F17B, U+F180-F182, U+F18B, U+F195-F1CE, U+F1D0-F1EA, U+F208-F26E, U+F320-F32D, U+FB00-FB04, U+FE00-FE0F, U+FE20-FE23, U+FFF9-FFFC, U+10783, U+1078F, U+10791, U+10795, U+107A0, U+107A2-107A3, U+107B2, U+1088E, U+1D40C, U+1D504-1D505, U+1D50A, U+1D50E-1D510, U+1D513-1D514, U+1D516-1D517, U+1D519, U+1DF00-1DF1E",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "andika-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400-italic.css": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "cyrillic-italic.css": [
+        0,
+        12
+      ],
+      "cyrillic-400-italic.css": [
+        0
+      ],
+      "cyrillic-ext-italic.css": [
+        1,
+        13
+      ],
+      "cyrillic-ext-400-italic.css": [
+        1
+      ],
+      "latin-ext-italic.css": [
+        2,
+        14
+      ],
+      "latin-ext-400-italic.css": [
+        2
+      ],
+      "vietnamese-italic.css": [
+        3,
+        15
+      ],
+      "vietnamese-400-italic.css": [
+        3
+      ],
+      "latin-italic.css": [
+        4,
+        16
+      ],
+      "latin-400-italic.css": [
+        4
+      ],
+      "extra-italic.css": [
+        5,
+        17
+      ],
+      "extra-400-italic.css": [
+        5
+      ],
+      "400.css": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "cyrillic.css": [
+        6,
+        18
+      ],
+      "cyrillic-400.css": [
+        6
+      ],
+      "cyrillic-ext.css": [
+        7,
+        19
+      ],
+      "cyrillic-ext-400.css": [
+        7
+      ],
+      "latin-ext.css": [
+        8,
+        20
+      ],
+      "latin-ext-400.css": [
+        8
+      ],
+      "vietnamese.css": [
+        9,
+        21
+      ],
+      "vietnamese-400.css": [
+        9
+      ],
+      "latin.css": [
+        10,
+        22
+      ],
+      "latin-400.css": [
+        10
+      ],
+      "extra.css": [
+        11,
+        23
+      ],
+      "extra-400.css": [
+        11
+      ],
+      "700-italic.css": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "cyrillic-700-italic.css": [
+        12
+      ],
+      "cyrillic-ext-700-italic.css": [
+        13
+      ],
+      "latin-ext-700-italic.css": [
+        14
+      ],
+      "vietnamese-700-italic.css": [
+        15
+      ],
+      "latin-700-italic.css": [
+        16
+      ],
+      "extra-700-italic.css": [
+        17
+      ],
+      "700.css": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "cyrillic-700.css": [
+        18
+      ],
+      "cyrillic-ext-700.css": [
+        19
+      ],
+      "latin-ext-700.css": [
+        20
+      ],
+      "vietnamese-700.css": [
+        21
+      ],
+      "latin-700.css": [
+        22
+      ],
+      "extra-700.css": [
+        23
+      ],
+      "index.css": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    }
+  },
+  "files": {
+    "files/andika-cyrillic-400-italic.woff2": {
+      "sha256": "9239a4d45ea9176b4317232aad141e569e5ae54a8eeff956f7a08636010706e8",
+      "size": 13648
+    },
+    "files/andika-cyrillic-400-normal.woff2": {
+      "sha256": "92c8fbf730bc036fab4a864830e2cfcb8eb4b3723d8bc0df819883497cf32853",
+      "size": 12072
+    },
+    "files/andika-cyrillic-700-italic.woff2": {
+      "sha256": "f4670d07d49ee43de59f7f96f77c15a3515cdaedb24fb67207f15385b7e7ac37",
+      "size": 13616
+    },
+    "files/andika-cyrillic-700-normal.woff2": {
+      "sha256": "e9113613cec99b29665b8a54a0c8cdf5abebbfd3b38538879d0feeb2342a3e0b",
+      "size": 11912
+    },
+    "files/andika-cyrillic-ext-400-italic.woff2": {
+      "sha256": "2c714ba450125dc840b29c86941b7c1e6df026e0c039d6cd8c84bce541058ea1",
+      "size": 20472
+    },
+    "files/andika-cyrillic-ext-400-normal.woff2": {
+      "sha256": "fb2a059fbe3e763d0178f1296d0245b87c80729b6860881a9a41ebc060c687f8",
+      "size": 19016
+    },
+    "files/andika-cyrillic-ext-700-italic.woff2": {
+      "sha256": "cd38dcb80793ff565c5c92a5ce6710835b2f5f234a1e321568930355c1f58497",
+      "size": 20456
+    },
+    "files/andika-cyrillic-ext-700-normal.woff2": {
+      "sha256": "2910bc23f5d566a2a69999746e9ce46b2a94a08a30ae27b950059517919e49f9",
+      "size": 18608
+    },
+    "files/andika-extra-400-italic.woff2": {
+      "sha256": "b2e1e46ab89274dcca6464992ff56a4e8bf210b2830a022a2438e054a25d487e",
+      "size": 70584
+    },
+    "files/andika-extra-400-normal.woff2": {
+      "sha256": "2dce33028c754c0309f0889717d843bfbb7a9e2da10538924bc86a9ac68d2653",
+      "size": 66956
+    },
+    "files/andika-extra-700-italic.woff2": {
+      "sha256": "2f3acf8c7abd6af5ff976ff6afb483694e2634640748696d1233712e1b31b280",
+      "size": 71016
+    },
+    "files/andika-extra-700-normal.woff2": {
+      "sha256": "8436d9c47728e246a01be8540ad4d68fc13e976a55f1772e57ab6dfd84474b05",
+      "size": 67300
+    },
+    "files/andika-latin-400-italic.woff2": {
+      "sha256": "5ed200ff6f9f4ef855384d20cc7d2d50126ce660360984e20b17c1a3f7b9909f",
+      "size": 20240
+    },
+    "files/andika-latin-400-normal.woff2": {
+      "sha256": "997667b902a567894adae613e9c4bdc0fa7f894cbc14351c2d0fe311b73c0b98",
+      "size": 18700
+    },
+    "files/andika-latin-700-italic.woff2": {
+      "sha256": "397662e1ede1cd637adc15d43d32ec00c93f3399298ad26c4915c70f5424ba9d",
+      "size": 20352
+    },
+    "files/andika-latin-700-normal.woff2": {
+      "sha256": "6b99c8ccccddc53fa2a016fe734378474cd0a3a5b2f9481a7e4c78d369849727",
+      "size": 18872
+    },
+    "files/andika-latin-ext-400-italic.woff2": {
+      "sha256": "e583d1eeb3a792e1ee3784d76409a4bf9828346c2315b17dcb3d584d7be97c0e",
+      "size": 82332
+    },
+    "files/andika-latin-ext-400-normal.woff2": {
+      "sha256": "c61db630dc8e23751d6f338b7bfeaae7620bccee044695ec9003cbb2b42dedd6",
+      "size": 77252
+    },
+    "files/andika-latin-ext-700-italic.woff2": {
+      "sha256": "2309b55e7a20a389d215da01823ed2cb5d898d95092181c6100ece039ef6bc26",
+      "size": 84016
+    },
+    "files/andika-latin-ext-700-normal.woff2": {
+      "sha256": "8d8328c385f913813d3f0517732e0ca8ac9c6bdb518daa910731063b814e751b",
+      "size": 77300
+    },
+    "files/andika-vietnamese-400-italic.woff2": {
+      "sha256": "3735280f88ca826b44eac4e2a70a65d3518918fd201963623aca72168fbd2b96",
+      "size": 8016
+    },
+    "files/andika-vietnamese-400-normal.woff2": {
+      "sha256": "8016fb42543988e468e73f8c871435c471b300588ac9a4eae8a6a048209ad5a9",
+      "size": 7556
+    },
+    "files/andika-vietnamese-700-italic.woff2": {
+      "sha256": "39312373ca3020ce6598b5796d00539513c29723b9162ed7d3fb13f87f3c865e",
+      "size": 8156
+    },
+    "files/andika-vietnamese-700-normal.woff2": {
+      "sha256": "5942f745c1225b0f4c84191253e8551c430e0daf189bc96ffe8b1d97a618393e",
+      "size": 7556
+    }
+  }
+}

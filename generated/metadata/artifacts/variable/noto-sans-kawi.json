@@ -1,0 +1,160 @@
+{
+  "artifact": "339fae799ba7248e5c7dde8f668fe944cf695f53ba37180a2d5c09ad6a58481b",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "noto-sans-kawi",
+    "family": "Noto Sans Kawi",
+    "provider": "google",
+    "attribution": "Copyright 2023 The Noto Project Authors (https://github.com/notofonts/kawi)",
+    "category": "sans-serif",
+    "variable": true,
+    "weights": [
+      "400 700"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "kawi",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Noto Sans Kawi",
+    "sourceModified": "2026-03-12",
+    "faces": [
+      {
+        "subset": "kawi",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+11F00-11F10, U+11F12-11F3A, U+11F3E-11F59",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-kawi-kawi-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-15B, U+15E-161, U+164-165, U+16A-17E, U+218-21B, U+237, U+2C7, U+2C9, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-kawi-latin-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-kawi-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+326-328, U+25CC, U+11F3C",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "noto-sans-kawi-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/noto-sans-kawi-extra-wght-normal.woff2": {
+      "sha256": "7168b00cff2a6e1274f5ada5cdd9e6c06b37212b7a0e69917c35e96a815ef69a",
+      "size": 2612
+    },
+    "files/noto-sans-kawi-kawi-wght-normal.woff2": {
+      "sha256": "7b65a6a232d585abc5ae8b4519c6097102b42e90db1674bd5db9fbbba028877a",
+      "size": 24664
+    },
+    "files/noto-sans-kawi-latin-ext-wght-normal.woff2": {
+      "sha256": "1f032387f94b0d709ee22e0219cae312495493f59be184c0ffb82cf8e5fe26eb",
+      "size": 9628
+    },
+    "files/noto-sans-kawi-latin-wght-normal.woff2": {
+      "sha256": "78ddb9b00eaf9a3d256353609fe275d4784ca346ff5ae5139a1a49f3e46a72e7",
+      "size": 16700
+    }
+  }
+}

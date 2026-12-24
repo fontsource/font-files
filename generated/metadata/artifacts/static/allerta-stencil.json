@@ -1,0 +1,92 @@
+{
+  "artifact": "377a7c221dabd1d333e1ac02517e56c45580c43c77b69b2cb8c2a51dc957deae",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "allerta-stencil",
+    "family": "Allerta Stencil",
+    "provider": "google",
+    "attribution": "Copyright (c) 2009, Matt McInerney <matt@pixelspread.com> with Reserved Font Name Allerta.",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Allerta Stencil",
+    "sourceModified": "2026-11-18",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-22, U+24-5D, U+60-7A, U+7C, U+A0-A5, U+A8, U+AB, U+B4, U+B8, U+BB, U+BF-C5, U+C7-D7, U+D9-E5, U+E7-F7, U+F9-FF, U+131, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-2019, U+201C-201D, U+2039-203A, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "allerta-stencil-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+141-142, U+160-161, U+178, U+17D-17E, U+2C7, U+2D8-2D9, U+2DB, U+2DD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "allerta-stencil-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/allerta-stencil-extra-400-normal.woff2": {
+      "sha256": "4cabc950570f11da2af2ffbcc4328cede596fb2cc7e4bb07f959103a9091134a",
+      "size": 1816
+    },
+    "files/allerta-stencil-latin-400-normal.woff2": {
+      "sha256": "bc2c61b5b38b4b2f2c1517700446f5d5e6edb4b78cac89b8bfebbbd847dceb7c",
+      "size": 8104
+    }
+  }
+}

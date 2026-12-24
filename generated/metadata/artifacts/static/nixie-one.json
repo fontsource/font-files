@@ -1,0 +1,92 @@
+{
+  "artifact": "0c85a90c9375b630c4193dcd13878fb559e387c4874f701806fe737e23ab44fe",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "nixie-one",
+    "family": "Nixie One",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Jovanny Lemonad (lemonad@jovanny.ru), with Reserved Font Name \"Nixie\"",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Nixie One",
+    "sourceModified": "2026-11-04",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AE, U+B0-FF, U+152-153, U+2C6, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nixie-one-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+160-161, U+178, U+17D-17E, U+192, U+2020-2021, U+2030",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nixie-one-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/nixie-one-extra-400-normal.woff2": {
+      "sha256": "af6d0a74cd07db5969387c763a0ec0feb667bb138a838f59af36bb79d58987be",
+      "size": 1360
+    },
+    "files/nixie-one-latin-400-normal.woff2": {
+      "sha256": "df8d2a9c818cb8b1bdd13ff6aafa6df98826dbea7d64fbe3e22b90c7b37572f9",
+      "size": 15536
+    }
+  }
+}

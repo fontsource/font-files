@@ -1,0 +1,120 @@
+{
+  "artifact": "faf1966e23d87b95c10f3553a57c0299a9c04e0dbd8ae63b511561274d07fc53",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "ewert",
+    "family": "Ewert",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Johan Kallas (johankallas@gmail.com), Copyright (c) 2011 Mihkel Virkus (mihkelvirkus@gmail.com) with Reserved Font Name Ewert.",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Ewert",
+    "sourceModified": "2026-09-04",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+10C-10D, U+178, U+2C7, U+2DD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ewert-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A1-AC, U+AE-B4, U+B6-FF, U+131, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-2019, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ewert-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+3BC, U+2074, U+2082, U+2084",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ewert-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/ewert-extra-400-normal.woff2": {
+      "sha256": "d9ac274828db9228b3bf019e6adab8a3146b813a9e1ce0c9a5d31b39fe963f07",
+      "size": 1580
+    },
+    "files/ewert-latin-400-normal.woff2": {
+      "sha256": "ad33e9f4498c619cb92bc814c84c0ea30be871a839d393a6e3467e1acf4db8e4",
+      "size": 13412
+    },
+    "files/ewert-latin-ext-400-normal.woff2": {
+      "sha256": "b76fc331688d6a22c42a95c1a3e7d869cc9ea162b00cf43f1042b2bf414dacca",
+      "size": 1208
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "artifact": "e36f93dffc36d22ad06121f3ae19339973dc4d2a72c8601f7701832ad71588b2",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "eater",
+    "family": "Eater",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Vernon Adams DBA Typomondo (vern@newtypography.co.uk), with Reserved Font Name \"Eater\"",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Eater",
+    "sourceModified": "2026-07-09",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+100-122, U+124-130, U+132-148, U+14C-151, U+154-165, U+168-17E, U+192, U+2C7, U+2DD, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "eater-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A1-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "eater-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+2021, U+2030, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "eater-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/eater-extra-400-normal.woff2": {
+      "sha256": "33f38efd89be6ac22182f004704fec6571c599a9bed7a23f8f47753ba64182bd",
+      "size": 2768
+    },
+    "files/eater-latin-400-normal.woff2": {
+      "sha256": "4403ed43497ccadbf58b10d1996ec2d4df94b35767b40f2caabcb2773ab83e85",
+      "size": 41408
+    },
+    "files/eater-latin-ext-400-normal.woff2": {
+      "sha256": "5ceb3a80f9f5d994a81eb29f85a3981954abaa7240258dfa74e033a92b742189",
+      "size": 18940
+    }
+  }
+}

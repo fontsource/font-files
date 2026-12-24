@@ -1,0 +1,720 @@
+{
+  "artifact": "e056e80c67021178d61fb6650ab4a1d2f1b6a3b4c69b551e8103b31357a2ff5a",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "bitcount",
+    "family": "Bitcount",
+    "provider": "google",
+    "attribution": "Copyright 2024 The Bitcount Project Authors (https://github.com/petrvanblokland/TYPETR-Bitcount)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Bitcount",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+134-137, U+139-148, U+14A-151, U+154-17E, U+192, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-ext-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3C0, U+2021, U+2030, U+2117, U+2126, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B9, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-extra-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+134-137, U+139-148, U+14A-151, U+154-17E, U+192, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-ext-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3C0, U+2021, U+2030, U+2117, U+2126, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B9, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-extra-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+134-137, U+139-148, U+14A-151, U+154-17E, U+192, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-ext-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3C0, U+2021, U+2030, U+2117, U+2126, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B9, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-extra-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+134-137, U+139-148, U+14A-151, U+154-17E, U+192, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3C0, U+2021, U+2030, U+2117, U+2126, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B9, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+134-137, U+139-148, U+14A-151, U+154-17E, U+192, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3C0, U+2021, U+2030, U+2117, U+2126, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B9, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+134-137, U+139-148, U+14A-151, U+154-17E, U+192, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-ext-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3C0, U+2021, U+2030, U+2117, U+2126, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B9, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-extra-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+134-137, U+139-148, U+14A-151, U+154-17E, U+192, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3C0, U+2021, U+2030, U+2117, U+2126, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B9, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+134-137, U+139-148, U+14A-151, U+154-17E, U+192, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-ext-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3C0, U+2021, U+2030, U+2117, U+2126, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B9, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-extra-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-130, U+134-137, U+139-148, U+14A-151, U+154-17E, U+192, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-ext-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-latin-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3C0, U+2021, U+2030, U+2117, U+2126, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+24B9, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "bitcount-extra-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "100.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24
+      ],
+      "latin-ext-100.css": [
+        0
+      ],
+      "latin.css": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16,
+        19,
+        22,
+        25
+      ],
+      "latin-100.css": [
+        1
+      ],
+      "extra.css": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17,
+        20,
+        23,
+        26
+      ],
+      "extra-100.css": [
+        2
+      ],
+      "200.css": [
+        3,
+        4,
+        5
+      ],
+      "latin-ext-200.css": [
+        3
+      ],
+      "latin-200.css": [
+        4
+      ],
+      "extra-200.css": [
+        5
+      ],
+      "300.css": [
+        6,
+        7,
+        8
+      ],
+      "latin-ext-300.css": [
+        6
+      ],
+      "latin-300.css": [
+        7
+      ],
+      "extra-300.css": [
+        8
+      ],
+      "400.css": [
+        9,
+        10,
+        11
+      ],
+      "latin-ext-400.css": [
+        9
+      ],
+      "latin-400.css": [
+        10
+      ],
+      "extra-400.css": [
+        11
+      ],
+      "500.css": [
+        12,
+        13,
+        14
+      ],
+      "latin-ext-500.css": [
+        12
+      ],
+      "latin-500.css": [
+        13
+      ],
+      "extra-500.css": [
+        14
+      ],
+      "600.css": [
+        15,
+        16,
+        17
+      ],
+      "latin-ext-600.css": [
+        15
+      ],
+      "latin-600.css": [
+        16
+      ],
+      "extra-600.css": [
+        17
+      ],
+      "700.css": [
+        18,
+        19,
+        20
+      ],
+      "latin-ext-700.css": [
+        18
+      ],
+      "latin-700.css": [
+        19
+      ],
+      "extra-700.css": [
+        20
+      ],
+      "800.css": [
+        21,
+        22,
+        23
+      ],
+      "latin-ext-800.css": [
+        21
+      ],
+      "latin-800.css": [
+        22
+      ],
+      "extra-800.css": [
+        23
+      ],
+      "900.css": [
+        24,
+        25,
+        26
+      ],
+      "latin-ext-900.css": [
+        24
+      ],
+      "latin-900.css": [
+        25
+      ],
+      "extra-900.css": [
+        26
+      ],
+      "index.css": [
+        9,
+        10,
+        11
+      ]
+    }
+  },
+  "files": {
+    "files/bitcount-extra-100-normal.woff2": {
+      "sha256": "fa7f3519edc06bddc9e6e1df9722d2b54fa69be3efd452ae497b3addd22ccb21",
+      "size": 1612
+    },
+    "files/bitcount-extra-200-normal.woff2": {
+      "sha256": "9f36422886d103b28061e8ee9a82e90f5702353660a456538feed8fdf58c469c",
+      "size": 1624
+    },
+    "files/bitcount-extra-300-normal.woff2": {
+      "sha256": "10cb49eab2bdd6011112505ceeef393fd2c16c3e706f8b744dba155d7090f03a",
+      "size": 1612
+    },
+    "files/bitcount-extra-400-normal.woff2": {
+      "sha256": "98f2743219a614547623d6cbad1ee4aaa6d31dbe00844f8878248d965ba62353",
+      "size": 1584
+    },
+    "files/bitcount-extra-500-normal.woff2": {
+      "sha256": "84ed3c22c8c32dc288361e4cfaa23e6c7f294e329b24b0e279859addc745d376",
+      "size": 1644
+    },
+    "files/bitcount-extra-600-normal.woff2": {
+      "sha256": "83e31cbb8a08d6936160205c8a636ccd3f7be0810b25ef4d1d9aa93c91694cd7",
+      "size": 1612
+    },
+    "files/bitcount-extra-700-normal.woff2": {
+      "sha256": "a6982d574658d53ed2cc82c5bb26e5665c412f0fb3db55e58634eb6af0dc685c",
+      "size": 1596
+    },
+    "files/bitcount-extra-800-normal.woff2": {
+      "sha256": "e7657f20a5b5e4b5bae8589a370640f6be2531a701dddbd0be4e25956e01aca9",
+      "size": 1648
+    },
+    "files/bitcount-extra-900-normal.woff2": {
+      "sha256": "7eecc4ce348391e9d392ee469b7c8c8c310a797fe6b478487a444fd774effabc",
+      "size": 1656
+    },
+    "files/bitcount-latin-100-normal.woff2": {
+      "sha256": "6f9490a0b6bb73b16596692feb1054db4a9e73ab609d1301f3ff51e7378aa8a9",
+      "size": 3696
+    },
+    "files/bitcount-latin-200-normal.woff2": {
+      "sha256": "9b9c357721fb0bc57f492b9997e66a47de01e134dc400718c19e8c0fb9098f70",
+      "size": 3704
+    },
+    "files/bitcount-latin-300-normal.woff2": {
+      "sha256": "b84df374b573b8b928eababf269124fdb29ff09324462fd14759e4c60cf9ee26",
+      "size": 3704
+    },
+    "files/bitcount-latin-400-normal.woff2": {
+      "sha256": "907c2bf6263a385136f78258fc2ffa97b15c8b5e15207f471298c1525b39881d",
+      "size": 3640
+    },
+    "files/bitcount-latin-500-normal.woff2": {
+      "sha256": "491f8ef5397010103e3dc5afd7dd93bdae667861b56c583b2241d944f67ed3c1",
+      "size": 3704
+    },
+    "files/bitcount-latin-600-normal.woff2": {
+      "sha256": "9a7bece9d3040a70e4b3473529a8eff13ac4f020376654bec1e1289046e99db3",
+      "size": 3708
+    },
+    "files/bitcount-latin-700-normal.woff2": {
+      "sha256": "1b85cf3370b0c6c864bbea5f795e823cdc022936bd592e9c90985941098d108c",
+      "size": 3692
+    },
+    "files/bitcount-latin-800-normal.woff2": {
+      "sha256": "5772305cdec1d0b213e835fdccec3d2b3c48dc9bf463f674a832386bc646bc20",
+      "size": 3736
+    },
+    "files/bitcount-latin-900-normal.woff2": {
+      "sha256": "fb6deabb5172eade1234ef23f73ecb2db2648b10900fc6327d2581a2352093b8",
+      "size": 3704
+    },
+    "files/bitcount-latin-ext-100-normal.woff2": {
+      "sha256": "bf4d0a29d7a2adec92dcc35fafb60c528e796846c71a186821be798722150994",
+      "size": 2772
+    },
+    "files/bitcount-latin-ext-200-normal.woff2": {
+      "sha256": "e541b4becfdb3d600fbbc0bb22bba159e58697d10a6e997f044620aaf8305ca6",
+      "size": 2760
+    },
+    "files/bitcount-latin-ext-300-normal.woff2": {
+      "sha256": "907aef110ff789e6fde95bf1dd83399770ef5b8dfedbb07192874bf4bf9aeed6",
+      "size": 2780
+    },
+    "files/bitcount-latin-ext-400-normal.woff2": {
+      "sha256": "68795a3058a03f18508a9dab8e19bb4d96f0641b02887644683037aa1748f14c",
+      "size": 2736
+    },
+    "files/bitcount-latin-ext-500-normal.woff2": {
+      "sha256": "74b9291f02d4b086a8ecd94490573b58cd02ab65bbabb23ac0a7695b5cf0aaa2",
+      "size": 2788
+    },
+    "files/bitcount-latin-ext-600-normal.woff2": {
+      "sha256": "88d8b10b0afcbf2894d82b52da90ff543962d5bd0592941a368be0a56508481c",
+      "size": 2764
+    },
+    "files/bitcount-latin-ext-700-normal.woff2": {
+      "sha256": "f18156ba05248a03936794fbcdb2dd407d80268aa6227debbabf134431aad050",
+      "size": 2788
+    },
+    "files/bitcount-latin-ext-800-normal.woff2": {
+      "sha256": "b833b259b40c028fb781c4f2d49302b8e69f25a1496fc0beb4e48d68a2807933",
+      "size": 2764
+    },
+    "files/bitcount-latin-ext-900-normal.woff2": {
+      "sha256": "ef440758eb0cda2ff7288be4533d688c52cc4540b017029921b327790ce41b0d",
+      "size": 2776
+    }
+  }
+}

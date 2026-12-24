@@ -1,0 +1,92 @@
+{
+  "artifact": "b648016634bd09297ff7caf9871c859137f075f70fa33038795f3e6f47eae3b3",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "numans",
+    "family": "Numans",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011 by Jovanny Lemonad (lemonad@jovanny.ru). All rights reserved.",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Numans",
+    "sourceModified": "2026-10-15",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "numans-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+127-129, U+133-135, U+137-138, U+140-144, U+154, U+156-159, U+160-161, U+178, U+17D-17E, U+192, U+2C7, U+3BC, U+2020-2021, U+2030, U+E000",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "numans-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/numans-extra-400-normal.woff2": {
+      "sha256": "a537cb67756e87ec711e23d67bd2ab0b25d5278a88ffa3c797911d5ba7f55139",
+      "size": 2728
+    },
+    "files/numans-latin-400-normal.woff2": {
+      "sha256": "f5773c4b190607d5067b111e169d8c636385d6ede122e6865c2d3b1d61332ddf",
+      "size": 11932
+    }
+  }
+}

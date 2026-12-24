@@ -1,0 +1,129 @@
+{
+  "artifact": "63a85794f3b0417dd58f0c7fdd5518b0d70ebf22289a0a90703a231367d47d22",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "parkinsans",
+    "family": "Parkinsans",
+    "provider": "google",
+    "attribution": "Copyright 2024 The Parkinsans Project Authors (https://github.com/redstonedesign/parkinsans)",
+    "category": "sans-serif",
+    "variable": true,
+    "weights": [
+      "300 800"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Parkinsans",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": "300 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+100-107, U+10A-11B, U+11E-123, U+126-130, U+136-137, U+139-13E, U+141-148, U+14C-151, U+154-15B, U+15E-165, U+168-17E, U+192, U+1FC-1FD, U+218-21B, U+237, U+2C7, U+2DD, U+300-301, U+303-304, U+308, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+1EF8-1EF9, U+2020, U+20A8, U+20B9-20BA, U+20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 800,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "parkinsans-latin-ext-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "300 800",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 800,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "parkinsans-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "300 800",
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+326-328, U+3C0, U+1EBC-1EBD, U+2021, U+2030, U+2126, U+212E, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+25CC, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 800,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "parkinsans-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1,
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/parkinsans-extra-wght-normal.woff2": {
+      "sha256": "03152faa06dd893c022f6d963dd4abae16e9c0e6afac86400d97ad03aba354da",
+      "size": 6684
+    },
+    "files/parkinsans-latin-ext-wght-normal.woff2": {
+      "sha256": "aae6f4b5707269d7bed702a1279145892afa67bf717b50531367fe86e9cf30b4",
+      "size": 16360
+    },
+    "files/parkinsans-latin-wght-normal.woff2": {
+      "sha256": "bea7b31ecd6287ab4b2466017564e6715524ca345b743a3a687adafe31d89cb6",
+      "size": 27600
+    }
+  }
+}

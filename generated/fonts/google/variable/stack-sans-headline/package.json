@@ -1,0 +1,61 @@
+{
+  "name": "@fontsource-variable/stack-sans-headline",
+  "version": "6.0.0",
+  "description": "Self-host the Stack Sans Headline font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "google fonts",
+    "stack-sans-headline",
+    "Stack Sans Headline",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/stack-sans-headline",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/google/variable/stack-sans-headline"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "936f77b202aabf838eee53ce2c00a4a771264cfbc2dac2104e84409493452f84",
+  "publishHash": "7a080991a34b4c5507af3016a81a1924f7676f1fe42dd4260a5f423bc709ce3d",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

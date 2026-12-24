@@ -1,0 +1,120 @@
+{
+  "artifact": "3f756d2039401aa2a72823623153199d77b0cfb6ebab301b6fb0b399af117987",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "rye",
+    "family": "Rye",
+    "provider": "google",
+    "attribution": "Copyright (c) 2012, Sorkin Type Co (eben@eyebytes.com) with Reserved Font Name 'Rye'",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Rye",
+    "sourceModified": "2026-11-18",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+127-129, U+132-135, U+137-138, U+13F-144, U+154, U+156-159, U+192, U+237, U+2C7, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "rye-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "rye-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+1-9, U+10-19, U+2D9, U+3BC, U+2021, U+2030",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "rye-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-ext.css": [
+        0
+      ],
+      "latin-ext-400.css": [
+        0
+      ],
+      "latin.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/rye-extra-400-normal.woff2": {
+      "sha256": "25dd14f41d2309e6b8f80aaa382ef3d8cb1c9d844c82aef9a51b9064a86a3c65",
+      "size": 2796
+    },
+    "files/rye-latin-400-normal.woff2": {
+      "sha256": "ba52f4961de79f28d3a56d8d754a69feb281a7b413f790deffe3eaa9dd4e6f51",
+      "size": 41220
+    },
+    "files/rye-latin-ext-400-normal.woff2": {
+      "sha256": "c02ad1778865336953be1283842b98e752b056ca11ae1807a496d13ed8f265ea",
+      "size": 8780
+    }
+  }
+}
