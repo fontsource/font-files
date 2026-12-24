@@ -21,46 +21,24 @@ jobs:
       github.event.sender.id == 306564713
     runs-on: ubuntu-24.04
     timeout-minutes: 360
-    env:
-      BUILDER: main
     outputs:
       builder: ${{ steps.builder.outputs.commit }}
       selection: ${{ steps.pack.outputs.selection }}
       release: ${{ steps.pack.outputs.release }}
       artifact: ${{ steps.upload.outputs.artifact-id }}
     steps:
-      - &baseline
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /.github/actions/setup-tooling/
             /font-publish.json
-            /FONTLIST.json
             /metadata/published.json
-            /metadata/fontsource.json
-            /metadata/artifacts/
             /fonts/*/*/package.json
             /fonts/*/*/*/package.json
-            /scripts/record-release.sh
-      - &builder
+      - uses: ./.github/actions/setup-tooling
         id: builder
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          repository: fontsource/fontsource
-          ref: ${{ env.BUILDER }}
-          path: .fontsource/tooling
-          persist-credentials: false
-      - &setup
-        uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
-        with:
-          working_directory: .fontsource/tooling
-      - &build
-        name: Build the publisher
-        working-directory: .fontsource/tooling
-        run: |
-          pnpm --filter '@fontsource-utils/publish...' --filter api install --frozen-lockfile
-          pnpm --filter '@fontsource-utils/core' build
 
       - name: Prepare changed packages from the promoted registry
         id: pack
@@ -85,16 +63,29 @@ jobs:
       contents: read
       id-token: write
     env:
-      # Use the same checkout even if main advances between jobs.
-      BUILDER: ${{ needs.prepare.outputs.builder }}
       SELECTION: ${{ needs.prepare.outputs.selection }}
       RELEASE: ${{ needs.prepare.outputs.release }}
     steps:
-      - *baseline
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/actions/setup-tooling/
+            /font-publish.json
+            /FONTLIST.json
+            /metadata/published.json
+            /metadata/fontsource.json
+            /metadata/artifacts/
+            /fonts/*/*/package.json
+            /fonts/*/*/*/package.json
+            /scripts/record-release.sh
       - run: test -n "$BUILDER"
-      - *builder
-      - *setup
-      - *build
+        env:
+          BUILDER: ${{ needs.prepare.outputs.builder }}
+      - uses: ./.github/actions/setup-tooling
+        with:
+          ref: ${{ needs.prepare.outputs.builder }}
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
           artifact-ids: ${{ needs.prepare.outputs.artifact }}

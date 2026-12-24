@@ -1,0 +1,28 @@
+name: Set up Fontsource tooling
+description: Build the shared processor for verification and publication.
+inputs:
+  ref:
+    description: Fontsource revision
+    default: main
+outputs:
+  commit:
+    description: Tooling commit used for this run
+    value: ${{ steps.tooling.outputs.commit }}
+runs:
+  using: composite
+  steps:
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      id: tooling
+      with:
+        repository: fontsource/fontsource
+        ref: ${{ inputs.ref }}
+        path: .fontsource/tooling
+        persist-credentials: false
+    - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
+      with:
+        working_directory: .fontsource/tooling
+    - shell: bash
+      working-directory: .fontsource/tooling
+      run: |
+        pnpm --filter '@fontsource-utils/publish...' --filter api install --frozen-lockfile
+        pnpm --filter '@fontsource-utils/core' build
