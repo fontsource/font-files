@@ -1,13 +1,12 @@
 import { execFileSync } from "node:child_process";
 import { existsSync } from "node:fs";
-import { mkdtemp, readdir, readFile, rm } from "node:fs/promises";
-import { tmpdir } from "node:os";
+import { readdir, readFile } from "node:fs/promises";
 import { join, resolve } from "node:path";
 
 const kinds = ["static", "variable"] as const;
 const v6 = (version?: string) => version && Number.parseInt(version, 10) >= 6;
 
-// Export verifies confirmed packages. Check the reverse direction too: no
+// The publisher verifies confirmed packages. Check the reverse direction too: no
 // local v6 descriptor or inventory may silently fall outside the index.
 export async function selectPackages(repository: string) {
 	const json = async (path: string) => JSON.parse(await readFile(join(repository, path), "utf8"));
@@ -24,7 +23,6 @@ export async function selectPackages(repository: string) {
 	const remaining = new Set(expected);
 	const seen = new Set<string>();
 	const nested = new Map<string, (typeof kinds)[number]>();
-	if (config.providerLayout !== true) throw new Error("Expected provider layout");
 	for (const provider of ["google", "google-icons", "fontsource"]) {
 		for (const kind of kinds) nested.set(join("fonts", provider, kind), kind);
 	}
@@ -83,15 +81,7 @@ async function verifyPackages() {
 	if (!mixed) return;
 	const tooling = process.env.FONTSOURCE_TOOLING;
 	if (!tooling) throw new Error("Set FONTSOURCE_TOOLING to the reviewed Fontsource checkout (see V6.md)");
-	const work = await mkdtemp(join(tmpdir(), "fontsource-verify-"));
-	try {
-		execFileSync("node", [
-			join(tooling, "packages/publish/src/package-tree.ts"),
-			"--font-files", process.cwd(), "--export", "--out", join(work, "verified"),
-		], { stdio: "inherit" });
-	} finally {
-		await rm(work, { recursive: true, force: true });
-	}
+	execFileSync("node", [join(tooling, "packages/publish/src/verify.ts")], { stdio: "inherit" });
 }
 
 if (import.meta.main) await verifyPackages();

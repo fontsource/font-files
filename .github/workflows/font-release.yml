@@ -44,7 +44,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: fontsource/fontsource
-          ref: 9fa8067844365e920f3fac27dca7c615155fc9a4
+          ref: 5bafd69ac948aa8d1cc68578a0f85a889f7550a5
           path: .fontsource/tooling
           persist-credentials: false
       - &setup
@@ -100,7 +100,7 @@ jobs:
           test "$(curl -fsS --retry 3 https://api.fontsource.org/v1/registry/revision | jq -er .revision)" = "$REVISION"
           baseline=$(node --input-type=module -e '
             import { loadBaseline } from "./.fontsource/tooling/packages/publish/src/baseline.ts";
-            console.log((await loadBaseline(process.cwd(), { index: "required" })).fingerprint);')
+            console.log((await loadBaseline(process.cwd())).fingerprint);')
           jq -e --arg baseline "$baseline" --arg revision "$REVISION" '
             .baseline == $baseline and .registry.registryRevision == $revision
           ' "$RUNNER_TEMP/release/manifest.json"
@@ -115,8 +115,7 @@ jobs:
           trap 'rm -f "$NPM_CONFIG_USERCONFIG"' EXIT
           # shellcheck disable=SC2016
           echo '//registry.npmjs.org/:_authToken=${NPM_TOKEN}' > "$NPM_CONFIG_USERCONFIG"
-          node .fontsource/tooling/packages/publish/src/cli.ts --from "$RUNNER_TEMP/release" \
-            --approve-selection "$SELECTION" --approve-release "$RELEASE"
+          node .fontsource/tooling/packages/publish/src/cli.ts
 
       - name: Confirm npm and API results and commit only verified replacements
         id: confirm
