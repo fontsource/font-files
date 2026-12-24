@@ -11,7 +11,7 @@ test("checks both directions of the mixed index without skipping a legacy siblin
 		await writeFile(join(root, path), JSON.stringify(value));
 	}
 	try {
-		await write("font-publish.json", { providerLayout: true, packages: ["./fonts/other/", "./fonts/variable/"] });
+		await write("font-publish.json", { packages: ["./fonts/other/", "./fonts/variable/"] });
 		await write("fonts/other/font/package.json", { name: "@fontsource/font", version: "5.2.0" });
 		await write("fonts/fontsource/variable/font/package.json", {
 			name: "@fontsource-variable/font",
@@ -41,7 +41,6 @@ test("finds migrated packages alongside flat siblings even after a legacy root e
 	}
 	try {
 		await write("font-publish.json", {
-			providerLayout: true,
 			packages: ["./fonts/google/", "./fonts/variable/"],
 		});
 		await write("metadata/published.json", { abel: { static: "5.2.0", variable: "6.0.0" } });

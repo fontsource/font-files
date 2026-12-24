@@ -26,26 +26,8 @@ jobs:
       - name: Install
         run: bun install --frozen-lockfile
 
-      - name: Check out the reviewed v6 verifier
-        if: &mixed hashFiles('metadata/artifacts/**/*.json') != ''
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          repository: fontsource/fontsource
-          ref: 5294fe93a8d88f38124c93ba4eac90928ed3c69d
-          path: .fontsource/tooling
-          persist-credentials: false
-
-      - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
-        if: *mixed
-        with:
-          working_directory: .fontsource/tooling
-
-      - name: Build v6 tooling separately from the pinned legacy CLI
-        if: *mixed
-        working-directory: .fontsource/tooling
-        run: |
-          pnpm --filter '@fontsource-utils/publish...' --filter api install --frozen-lockfile
-          pnpm --filter '@fontsource-utils/core' build
+      - uses: ./.github/actions/setup-tooling
+        if: hashFiles('metadata/artifacts/**/*.json') != ''
 
       - name: Verify packages and publication checks
         env:

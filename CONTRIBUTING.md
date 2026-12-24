@@ -23,7 +23,8 @@ Submit the originals under `sources/<id>/` using a lowercase, hyphenated ID.
 Follow [0xProto](sources/0xproto/): put the TTF or OTF originals in `files/`
 alongside `metadata.json`, `license.txt` and `description.en-US.md` in the family directory.
 Don't commit generated webfonts, CSS, packages or index changes. Catalog Update
-prepares new families for review after merge; it does not publish them.
+checks merged changes. Once Font Release is enabled, eligible changes publish
+automatically to npm `latest`. Finish licensing, coverage and size review before merge.
 
 In the catalog entry, list only the weights and styles the designer released. In the description, tell readers what distinguishes the font: a detail from the designer’s notes or specimen is more useful than a list of weights.
 

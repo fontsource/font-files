@@ -1,119 +1,141 @@
 name: Font Release
 
 on:
-  workflow_dispatch:
-    inputs:
-      operation:
-        type: choice
-        options: [rc, stable, confirm]
-        description: Publish under rc or staged, or confirm after separate latest promotion
-        required: true
-      preparation:
-        description: Fontsource Catalog Update or Font Package Dry Run (run_id:attempt)
-        type: string
-        required: true
-      selection:
-        description: Approved registry selection SHA-256
-        type: string
-        required: true
-      release:
-        description: Approved release SHA-256
-        type: string
-        required: true
-      receipt:
-        description: Successful stable publication (run_id:attempt, confirm only)
-        type: string
+  repository_dispatch:
+    types: [catalog-ready]
 
 permissions:
   contents: read
-  actions: read
-  id-token: write
 
 concurrency:
   group: font-files-publication
   queue: max
 
+env:
+  REVISION: ${{ github.event.client_payload.revision }}
+
 jobs:
-  release:
-    if: github.ref == 'refs/heads/main'
+  prepare:
+    if: >-
+      github.repository == 'fontsource/font-files' && github.ref == 'refs/heads/main' &&
+      github.event.sender.id == 306564713
     runs-on: ubuntu-24.04
     timeout-minutes: 360
-    env:
-      PREPARATION: ${{ inputs.preparation }}
-      OPERATION: ${{ inputs.operation }}
-      SELECTION: ${{ inputs.selection }}
-      RELEASE: ${{ inputs.release }}
-      RECEIPT: ${{ inputs.receipt }}
+    outputs:
+      builder: ${{ steps.builder.outputs.commit }}
+      selection: ${{ steps.pack.outputs.selection }}
+      release: ${{ steps.pack.outputs.release }}
+      artifact: ${{ steps.upload.outputs.artifact-id }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /.github/actions/setup-tooling/
             /font-publish.json
-            /FONTLIST.json
-            /metadata/
+            /metadata/published.json
             /fonts/*/*/package.json
             /fonts/*/*/*/package.json
-            /scripts/v6-release.sh
+      - uses: ./.github/actions/setup-tooling
+        id: builder
+
+      - name: Prepare changed packages from the promoted registry
+        id: pack
+        run: node .fontsource/tooling/packages/publish/src/release.ts
+
+      - name: Keep the verified archives for recovery
+        if: steps.pack.outputs.changed > 0
+        id: upload
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/release
+          compression-level: 0
+          if-no-files-found: error
+
+  publish:
+    needs: prepare
+    if: needs.prepare.outputs.artifact != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      SELECTION: ${{ needs.prepare.outputs.selection }}
+      RELEASE: ${{ needs.prepare.outputs.release }}
+    steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          repository: fontsource/fontsource
-          ref: 5294fe93a8d88f38124c93ba4eac90928ed3c69d
-          path: .fontsource/tooling
           persist-credentials: false
-      - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/actions/setup-tooling/
+            /font-publish.json
+            /FONTLIST.json
+            /metadata/published.json
+            /metadata/fontsource.json
+            /metadata/artifacts/
+            /fonts/*/*/package.json
+            /fonts/*/*/*/package.json
+            /scripts/record-release.sh
+      - run: test -n "$BUILDER"
+        env:
+          BUILDER: ${{ needs.prepare.outputs.builder }}
+      - uses: ./.github/actions/setup-tooling
         with:
-          working_directory: .fontsource/tooling
-      - name: Build the pinned publisher
-        working-directory: .fontsource/tooling
-        run: |
-          pnpm --filter '@fontsource-utils/publish...' --filter api install --frozen-lockfile
-          pnpm --filter '@fontsource-utils/core' build
+          ref: ${{ needs.prepare.outputs.builder }}
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          artifact-ids: ${{ needs.prepare.outputs.artifact }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/release
 
-      - name: Read prepared archives from Fontsource
-        id: catalog
+      - name: Reject a superseded release
+        run: |
+          node .fontsource/tooling/packages/publish/src/check-release.ts
+          test "$(git ls-remote --exit-code origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+
+      - name: Verify and publish to npm latest
+        id: npm
+        continue-on-error: true
+        env:
+          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: |
+          export NPM_CONFIG_USERCONFIG="$RUNNER_TEMP/npmrc"
+          trap 'rm -f "$NPM_CONFIG_USERCONFIG"' EXIT
+          # shellcheck disable=SC2016
+          echo '//registry.npmjs.org/:_authToken=${NPM_TOKEN}' > "$NPM_CONFIG_USERCONFIG"
+          node .fontsource/tooling/packages/publish/src/cli.ts
+
+      - name: Confirm npm and API results and commit only verified replacements
+        id: confirm
+        run: bash scripts/record-release.sh
+
+      - name: Create a token for the confirmed commit
+        id: bot
         uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         with:
           client-id: ${{ secrets.RELEASE_APP_CLIENT_ID }}
           private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
-          owner: fontsource
-          repositories: fontsource
-          permission-actions: read
-      - name: Download approved input
-        env:
-          GH_TOKEN: ${{ steps.catalog.outputs.token }}
-        run: |
-          [[ "$PREPARATION" =~ ^[0-9]+:[0-9]+$ ]]
-          run=${PREPARATION%:*}
-          attempt=${PREPARATION#*:}
-          gh api "repos/fontsource/fontsource/actions/runs/$run/attempts/$attempt" | jq -e '
-            .head_branch == "main" and .conclusion == "success" and .event == "workflow_dispatch" and
-            (.path == ".github/workflows/catalog.yml" or .path == ".github/workflows/font-release.yml")'
-          gh run download "$run" -R fontsource/fontsource -n "font-release-attempt-$attempt" -D "$RUNNER_TEMP/release"
+          permission-contents: write
 
-      - name: Publish the sealed archives
-        if: inputs.operation != 'confirm'
+      - name: Push without overwriting concurrent edits
         env:
-          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
-        run: bash scripts/v6-release.sh
-      - name: Preserve the publication receipt even on partial failure
-        if: always() && inputs.operation != 'confirm'
+          GH_TOKEN: ${{ steps.bot.outputs.token }}
+        run: git -c credential.helper='!gh auth git-credential' push origin HEAD:main
+
+      - name: Report incomplete publication
+        if: steps.npm.outcome != 'success' || steps.confirm.outputs.partial == 'true'
+        run: |
+          echo '::error::Some packages remain unconfirmed. Check the receipt and the next catalog run.'
+          exit 1
+
+      - name: Preserve the receipt even on partial failure
+        if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: publication-${{ github.run_attempt }}
           path: ${{ runner.temp }}/release/publication.json
-          if-no-files-found: ignore
-
-      - name: Confirm npm and API output and stage the replacements
-        if: inputs.operation == 'confirm'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: bash scripts/v6-release.sh
-      - name: Keep the confirmed commit for review
-        if: inputs.operation == 'confirm'
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: confirmed-${{ github.run_attempt }}
-          path: ${{ runner.temp }}/confirmed.bundle
           if-no-files-found: error
