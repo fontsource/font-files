@@ -50,3 +50,7 @@ wc -c "$out"/*.tgz
 Include each package’s name and byte count in the PR. **Ask for a size review at 150 MB (150,000,000 bytes) or more.** This is a project guideline, not a guarantee of npm acceptance. Flag smaller tarballs too if the estimated upload reaches 150 MB: npm sends `4 × ceil(compressed bytes / 3)` bytes of base64 data plus metadata and any provenance. For a large collection, try one edition first. For CC BY or mixed licenses, check that `package/LICENSE` inside the archive has the same notices as the catalog copy.
 
 Open your PR against `main`. Link the request, release, and license, mention any missing styles, and wait for the package and registry checks. Please follow our [Code of Conduct](https://github.com/fontsource/fontsource/blob/main/CODE_OF_CONDUCT.md).
+
+## GitHub Actions
+
+Run `mise -E workflows exec -- arbitre --strict-exit` from the repository root to lint workflows and their shell scripts. After changing versions in `mise.workflows.toml`, regenerate the checksums with `mise -E workflows lock arbitre shellcheck`.
