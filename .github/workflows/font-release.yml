@@ -21,7 +21,10 @@ jobs:
       github.event.sender.id == 306564713
     runs-on: ubuntu-24.04
     timeout-minutes: 360
+    env:
+      BUILDER: main
     outputs:
+      builder: ${{ steps.builder.outputs.commit }}
       selection: ${{ steps.pack.outputs.selection }}
       release: ${{ steps.pack.outputs.release }}
       artifact: ${{ steps.upload.outputs.artifact-id }}
@@ -41,10 +44,11 @@ jobs:
             /fonts/*/*/*/package.json
             /scripts/record-release.sh
       - &builder
+        id: builder
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: fontsource/fontsource
-          ref: 5bafd69ac948aa8d1cc68578a0f85a889f7550a5
+          ref: ${{ env.BUILDER }}
           path: .fontsource/tooling
           persist-credentials: false
       - &setup
@@ -52,7 +56,7 @@ jobs:
         with:
           working_directory: .fontsource/tooling
       - &build
-        name: Build the pinned publisher
+        name: Build the publisher
         working-directory: .fontsource/tooling
         run: |
           pnpm --filter '@fontsource-utils/publish...' --filter api install --frozen-lockfile
@@ -81,10 +85,13 @@ jobs:
       contents: read
       id-token: write
     env:
+      # Use the same checkout even if main advances between jobs.
+      BUILDER: ${{ needs.prepare.outputs.builder }}
       SELECTION: ${{ needs.prepare.outputs.selection }}
       RELEASE: ${{ needs.prepare.outputs.release }}
     steps:
       - *baseline
+      - run: test -n "$BUILDER"
       - *builder
       - *setup
       - *build
@@ -96,14 +103,8 @@ jobs:
 
       - name: Reject a superseded release
         run: |
+          node .fontsource/tooling/packages/publish/src/check-release.ts
           test "$(git ls-remote --exit-code origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
-          test "$(curl -fsS --retry 3 https://api.fontsource.org/v1/registry/revision | jq -er .revision)" = "$REVISION"
-          baseline=$(node --input-type=module -e '
-            import { loadBaseline } from "./.fontsource/tooling/packages/publish/src/baseline.ts";
-            console.log((await loadBaseline(process.cwd())).fingerprint);')
-          jq -e --arg baseline "$baseline" --arg revision "$REVISION" '
-            .baseline == $baseline and .registry.registryRevision == $revision
-          ' "$RUNNER_TEMP/release/manifest.json"
 
       - name: Verify and publish to npm latest
         id: npm

@@ -26,12 +26,12 @@ jobs:
       - name: Install
         run: bun install --frozen-lockfile
 
-      - name: Check out the reviewed v6 verifier
+      - name: Check out the v6 verifier
         if: &mixed hashFiles('metadata/artifacts/**/*.json') != ''
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: fontsource/fontsource
-          ref: 5bafd69ac948aa8d1cc68578a0f85a889f7550a5
+          ref: main
           path: .fontsource/tooling
           persist-credentials: false
 
