@@ -11,10 +11,6 @@ concurrency:
   group: notify-catalog-${{ github.event.before }}-${{ github.sha }}
   cancel-in-progress: false
 
-defaults:
-  run:
-    shell: bash
-
 jobs:
   select:
     timeout-minutes: 10

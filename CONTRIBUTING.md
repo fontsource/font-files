@@ -53,4 +53,4 @@ Open your PR against `main`. Link the request, release, and license, mention any
 
 ## GitHub Actions
 
-Run `mise -E workflows exec -- arbitre --strict-exit` from the repository root to lint workflows and their shell scripts. After changing versions in `mise.workflows.toml`, regenerate the checksums with `mise -E workflows lock arbitre shellcheck`.
+Run `mise run lint-workflows` to check workflows and their shell scripts locally without Docker.
