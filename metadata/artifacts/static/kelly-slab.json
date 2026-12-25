@@ -1,0 +1,148 @@
+{
+  "artifact": "ca2fb527523e4961450e9a3658af68a6c656db0352a588c4a5dca81b6e612c9d",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "kelly-slab",
+    "family": "Kelly Slab",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Denis Masharov <denis.masharov@gmail.com>, with Reserved Font Names \"Kelly\", \"Kelly Slab\".",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "extra",
+      "latin",
+      "latin-ext"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Kelly Slab",
+    "sourceModified": "2026-10-15",
+    "faces": [
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "kelly-slab-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+100-130, U+134, U+136-151, U+154-17E, U+192, U+1FC-1FF, U+218-219, U+2C7, U+2DD, U+1E80-1E85, U+1EF2-1EF3, U+2020, U+20A3-20A4",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "kelly-slab-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-3F, U+41-7E, U+A1-B4, U+B6-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "kelly-slab-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+2021, U+2030, U+2264-2265, U+F6C3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "kelly-slab-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "cyrillic.css": [
+        0
+      ],
+      "cyrillic-400.css": [
+        0
+      ],
+      "latin-ext.css": [
+        1
+      ],
+      "latin-ext-400.css": [
+        1
+      ],
+      "latin.css": [
+        2
+      ],
+      "latin-400.css": [
+        2
+      ],
+      "extra.css": [
+        3
+      ],
+      "extra-400.css": [
+        3
+      ],
+      "index.css": [
+        0,
+        1,
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/kelly-slab-cyrillic-400-normal.woff2": {
+      "sha256": "e811690e699cd238cade70d6d6256f430ebb5d93153e3737d96346b3a528b245",
+      "size": 4020
+    },
+    "files/kelly-slab-extra-400-normal.woff2": {
+      "sha256": "09922cae8f3da1decd439ce019ecfd8d04bff0edfe2adad214785349361e24f0",
+      "size": 880
+    },
+    "files/kelly-slab-latin-400-normal.woff2": {
+      "sha256": "fa16659399cb2c9b81df5945f7f227e42c3205fe5ff5f79a3e6eaee12c572d64",
+      "size": 7104
+    },
+    "files/kelly-slab-latin-ext-400-normal.woff2": {
+      "sha256": "19226ba708244e9edb7d2b9b6954fed0f06b70aa5d42be11c509a9cdce15e542",
+      "size": 4900
+    }
+  }
+}

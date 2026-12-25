@@ -20,14 +20,19 @@ test("checks both directions of the mixed index without skipping a legacy siblin
 		});
 		const index = "metadata/published.json";
 		await write(index, { font: { static: "5.2.0" } });
-		await assert.rejects(selectPackages(root), /Unconfirmed package/);
-		await write(index, { font: { static: "5.2.0", variable: "6.0.0" } });
+		await write("fonts/fontsource/static/font/package.json", { name: "@fontsource/font", version: "6.0.0" });
+		await write("metadata/artifacts/static/font.json", {});
 		await assert.rejects(selectPackages(root), /Missing inventories/);
 		await write("metadata/artifacts/variable/font.json", {});
 		assert.deepEqual(await selectPackages(root), { legacy: ["font"], mixed: true });
-		await write("metadata/artifacts/static/font.json", {});
+		await write(index, { font: { static: "5.2.0", variable: "6.0.1" } });
+		await assert.rejects(selectPackages(root), /Unconfirmed package/);
+		await write(index, { font: { static: "5.2.0", variable: "6.0.0" } });
+		assert.deepEqual(await selectPackages(root), { legacy: ["font"], mixed: true });
+		await rm(join(root, "fonts/fontsource/static/font"), { recursive: true });
 		await assert.rejects(selectPackages(root), /Unexpected inventory/);
-		await write(index, { font: { static: "6.0.0", variable: "6.0.0" } });
+		await write("fonts/fontsource/static/font/package.json", { name: "@fontsource/font", version: "6.0.0" });
+		await rm(join(root, "fonts/other/font"), { recursive: true });
 		await assert.rejects(selectPackages(root), /Missing packages/);
 	} finally {
 		await rm(root, { recursive: true, force: true });

@@ -1,0 +1,92 @@
+{
+  "artifact": "f6aaa62930f99e7eb844d7b2e596001dd58d0b3b5ea1c357d9126a673110f6e7",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "trickster",
+    "family": "Trickster",
+    "provider": "fontsource",
+    "attribution": "(c) Jean-Baptiste Morizot. OFL licence",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Trickster",
+    "sourceModified": "2026-12-06",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-B1, U+B4-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "trickster-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-137, U+139-148, U+14C-151, U+154-17E, U+192, U+218-21B, U+237, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+394, U+3A9, U+3C0, U+1E80-1E85, U+1EF2-1EF3, U+2020-2021, U+2030, U+2113, U+2126, U+212E, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25CA, U+F6C3, U+FB01-FB02, U+1F4A3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "trickster-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/trickster-extra-400-normal.woff2": {
+      "sha256": "0d9c50640e27542f9dffd6a8238250d0cd535880b4941bb84d5841bad0c0d76b",
+      "size": 13500
+    },
+    "files/trickster-latin-400-normal.woff2": {
+      "sha256": "ae6ae56451a25c41f9bceaf58a2e7ff8487d14334985b2533ab62630904184f7",
+      "size": 18932
+    }
+  }
+}

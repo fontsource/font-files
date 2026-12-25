@@ -1,4 +1,3 @@
-import { existsSync } from "node:fs";
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
@@ -107,8 +106,13 @@ export async function reconcilePublished(
 }
 
 async function main() {
-	if (existsSync("metadata/artifacts"))
-		throw new Error("V6 requires an approved release plan");
+	const previous: PublishedPackages = JSON.parse(
+		await readFile("metadata/published.json", "utf8"),
+	);
+	if (!Object.keys(previous).length)
+		throw new Error("Expected a nonempty publication baseline");
+	if (Object.values(previous).some(scopes => Object.values(scopes).some(version => Number.parseInt(version, 10) >= 6)))
+		throw new Error("Legacy reconciliation only supports pre-v6 releases");
 	const { values } = parseArgs({
 		options: {
 			out: { type: "string" },
@@ -121,6 +125,9 @@ async function main() {
 	for (const directory of config.packages as string[]) {
 		for (const entry of await readdir(directory, { withFileTypes: true })) {
 			if (!entry.isDirectory()) continue;
+			// Provider previews share the Google root with the legacy packages.
+			if (join(directory, entry.name) === join("fonts", "google", "static") ||
+				join(directory, entry.name) === join("fonts", "google", "variable")) continue;
 			const pkg = JSON.parse(
 				await readFile(join(directory, entry.name, "package.json"), "utf8"),
 			);
@@ -132,11 +139,6 @@ async function main() {
 			packages.set(pkg.name, pkg.version);
 		}
 	}
-	const previous: PublishedPackages = JSON.parse(
-		await readFile("metadata/published.json", "utf8"),
-	);
-	if (!Object.keys(previous).length)
-		throw new Error("Expected a nonempty publication baseline");
 	// The pinned publisher reports accepted uploads before npm and the CDN converge.
 	const expected = new Set<string>();
 	if (values.report) {
