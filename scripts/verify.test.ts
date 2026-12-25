@@ -1,8 +1,9 @@
-import { expect, test } from "bun:test";
+import assert from "node:assert/strict";
+import { test } from "node:test";
 import { mkdir, mkdtemp, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
-import { selectPackages } from "./verify";
+import { selectPackages } from "./verify.ts";
 
 test("checks both directions of the mixed index without skipping a legacy sibling", async () => {
 	const root = await mkdtemp(join(tmpdir(), "fontsource-mixed-"));
@@ -19,15 +20,15 @@ test("checks both directions of the mixed index without skipping a legacy siblin
 		});
 		const index = "metadata/published.json";
 		await write(index, { font: { static: "5.2.0" } });
-		await expect(selectPackages(root)).rejects.toThrow("Unconfirmed package");
+		await assert.rejects(selectPackages(root), /Unconfirmed package/);
 		await write(index, { font: { static: "5.2.0", variable: "6.0.0" } });
-		await expect(selectPackages(root)).rejects.toThrow("Missing inventories");
+		await assert.rejects(selectPackages(root), /Missing inventories/);
 		await write("metadata/artifacts/variable/font.json", {});
-		expect(await selectPackages(root)).toEqual({ legacy: ["font"], mixed: true });
+		assert.deepEqual(await selectPackages(root), { legacy: ["font"], mixed: true });
 		await write("metadata/artifacts/static/font.json", {});
-		await expect(selectPackages(root)).rejects.toThrow("Unexpected inventory");
+		await assert.rejects(selectPackages(root), /Unexpected inventory/);
 		await write(index, { font: { static: "6.0.0", variable: "6.0.0" } });
-		await expect(selectPackages(root)).rejects.toThrow("Missing packages");
+		await assert.rejects(selectPackages(root), /Missing packages/);
 	} finally {
 		await rm(root, { recursive: true, force: true });
 	}
@@ -48,12 +49,12 @@ test("finds migrated packages alongside flat siblings even after a legacy root e
 		const descriptor = { name: "@fontsource-variable/abel", version: "6.0.0" };
 		await write("fonts/google/variable/abel/package.json", descriptor);
 		await write("metadata/artifacts/variable/abel.json", {});
-		expect(await selectPackages(root)).toEqual({ legacy: [], mixed: true });
+		assert.deepEqual(await selectPackages(root), { legacy: [], mixed: true });
 		await write("fonts/fontsource/variable/abel/package.json", descriptor);
-		await expect(selectPackages(root)).rejects.toThrow("Duplicate package");
+		await assert.rejects(selectPackages(root), /Duplicate package/);
 		await rm(join(root, "fonts/fontsource"), { recursive: true });
 		await write("fonts/variable/abel/package.json", descriptor);
-		await expect(selectPackages(root)).rejects.toThrow("Unexpected provider package");
+		await assert.rejects(selectPackages(root), /Unexpected provider package/);
 	} finally {
 		await rm(root, { recursive: true, force: true });
 	}

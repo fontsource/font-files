@@ -2,6 +2,7 @@ import { existsSync } from "node:fs";
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { setTimeout as sleep } from "node:timers/promises";
 import { parseArgs } from "node:util";
 
 // Each scope advances only after its exact published version is readable.
@@ -66,7 +67,7 @@ export async function reconcilePublished(
 		if (!batch.size) break;
 		if (delay) {
 			console.log(`Retrying ${batch.size} release checks in ${delay / 1000}s`);
-			await Bun.sleep(delay);
+			await sleep(delay);
 		}
 		// Workers share one iterator, limiting concurrent upstream checks to eight.
 		const pending = batch.entries();

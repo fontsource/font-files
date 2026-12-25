@@ -19,12 +19,10 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: oven-sh/setup-bun@v2
-        with:
-          bun-version: latest
+      - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
 
       - name: Install
-        run: bun install --frozen-lockfile
+        run: pnpm install --frozen-lockfile
 
       - uses: ./.github/actions/setup-tooling
         if: hashFiles('metadata/artifacts/**/*.json') != ''
@@ -32,6 +30,4 @@ jobs:
       - name: Verify packages and publication checks
         env:
           FONTSOURCE_TOOLING: ${{ github.workspace }}/.fontsource/tooling
-        run: |
-          bun run test
-          bun test scripts/published.test.ts scripts/verify.test.ts
+        run: pnpm test

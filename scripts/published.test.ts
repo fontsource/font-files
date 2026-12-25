@@ -1,26 +1,24 @@
-import { afterEach, expect, spyOn, test } from "bun:test";
-import { reconcilePublished } from "./published";
+import assert from "node:assert/strict";
+import { test } from "node:test";
+import { reconcilePublished } from "./published.ts";
 
-let request: ReturnType<typeof spyOn>;
-afterEach(() => request?.mockRestore());
-
-test("release checks only missing or stale scopes and retries deferred versions", async () => {
+test("release checks only missing or stale scopes and retries deferred versions", async (t) => {
 	const packages = new Map([
 		["@fontsource/font", "5.2.1"],
 		["@fontsource-variable/font", "5.2.1"],
 		["@fontsource/new", "5.2.1"],
 	]);
 	const previous = { font: { static: "5.2.1", variable: "5.2.0" } };
-	request = spyOn(globalThis, "fetch").mockImplementation(async (input) => {
+	const request = t.mock.method(globalThis, "fetch", async (input) => {
 		// npm and the CDN can both serve a placeholder before the first release is visible.
 		if (String(input).includes("@fontsource/new"))
 			return Response.json({ name: "@fontsource/new", version: "0.0.0-stage" });
 		return new Response(null, { status: 429 });
 	});
 	const first = await reconcilePublished(packages, previous, true);
-	expect(first.published).toEqual(previous);
-	expect(request).toHaveBeenCalledTimes(2);
-	request.mockImplementation(async (input) => {
+	assert.deepEqual(first.published, previous);
+	assert.equal(request.mock.callCount(), 2);
+	request.mock.mockImplementation(async (input) => {
 		const name = [...packages.keys()].find((key) =>
 			String(input).includes(key),
 		);
@@ -30,19 +28,19 @@ test("release checks only missing or stale scopes and retries deferred versions"
 		});
 	});
 	const retry = await reconcilePublished(packages, first.published, true);
-	expect(retry.published).toEqual({
+	assert.deepEqual(retry.published, {
 		font: { static: "5.2.1", variable: "5.2.1" },
 		new: { static: "5.2.1" },
 	});
-	request.mockClear();
+	request.mock.resetCalls();
 	await reconcilePublished(packages, retry.published, true);
-	expect(request).not.toHaveBeenCalled();
+	assert.equal(request.mock.callCount(), 0);
 	const audit = await reconcilePublished(packages, retry.published);
-	expect(audit.failures).toEqual([]);
-	expect(audit.published.font.static).toBe("5.2.2");
+	assert.deepEqual(audit.failures, []);
+	assert.equal(audit.published.font.static, "5.2.2");
 });
 
-test("waits for this release's npm tag and CDN without rechecking verified scopes", async () => {
+test("waits for this release's npm tag and CDN without rechecking verified scopes", async (t) => {
 	const name = "@fontsource/font";
 	const sibling = "@fontsource-variable/font";
 	const packages = new Map([
@@ -50,7 +48,7 @@ test("waits for this release's npm tag and CDN without rechecking verified scope
 		[sibling, "5.2.1"],
 	]);
 	const versions = ["0.0.0-stage", "5.2.0", "5.2.1", "5.2.1"];
-	request = spyOn(globalThis, "fetch").mockImplementation(async (input) => {
+	const request = t.mock.method(globalThis, "fetch", async (input) => {
 		const url = String(input);
 		if (url.includes(sibling))
 			return Response.json({ name: sibling, version: "5.2.1" });
@@ -66,18 +64,18 @@ test("waits for this release's npm tag and CDN without rechecking verified scope
 		new Set(packages.keys()),
 		[0, 0, 0],
 	);
-	expect(result.published.font).toEqual({ static: "5.2.1", variable: "5.2.1" });
-	expect(result.failures).toEqual([]);
-	expect(request).toHaveBeenCalledTimes(8);
+	assert.deepEqual(result.published.font, { static: "5.2.1", variable: "5.2.1" });
+	assert.deepEqual(result.failures, []);
+	assert.equal(request.mock.callCount(), 8);
 });
 
-test("stops waiting and preserves the prior scope when a reported release stays unavailable", async () => {
+test("stops waiting and preserves the prior scope when a reported release stays unavailable", async (t) => {
 	const packages = new Map([
 		["@fontsource/font", "5.2.1"],
 		["@fontsource/unpublished", "5.2.0"],
 	]);
 	const previous = { font: { static: "5.2.0" } };
-	request = spyOn(globalThis, "fetch").mockImplementation(
+	const request = t.mock.method(globalThis, "fetch",
 		async () => new Response(null, { status: 404 }),
 	);
 	const result = await reconcilePublished(
@@ -87,13 +85,13 @@ test("stops waiting and preserves the prior scope when a reported release stays 
 		new Set(["@fontsource/font"]),
 		[0],
 	);
-	expect(result.published).toEqual(previous);
-	expect(result.failures).toEqual(["@fontsource/font: npm returned 404"]);
-	expect(request).toHaveBeenCalledTimes(3);
+	assert.deepEqual(result.published, previous);
+	assert.deepEqual(result.failures, ["@fontsource/font: npm returned 404"]);
+	assert.equal(request.mock.callCount(), 3);
 });
 
-test("keeps the verified v5 index across missing packages and a partial v6 cutover", async () => {
-	request = spyOn(globalThis, "fetch").mockImplementation(async (input) => {
+test("keeps the verified v5 index across missing packages and a partial v6 cutover", async (t) => {
+	t.mock.method(globalThis, "fetch", async (input) => {
 		const url = String(input);
 		if (url.includes("/unpublished/"))
 			return new Response(null, { status: 404 });
@@ -127,28 +125,26 @@ test("keeps the verified v5 index across missing packages and a partial v6 cutov
 			removed: { variable: "5.0.0" },
 		},
 	);
-	expect(result).toMatchInlineSnapshot(`
-{
-  "failures": [
-    "@fontsource-variable/font: V6 requires an approved release plan",
-    "@fontsource/broken: 502: https://cdn.jsdelivr.net/npm/@fontsource/broken@5.2.0/package.json",
-    "@fontsource/migrated: V6 requires an approved release plan",
-    "@fontsource/preview: Invalid npm package identity",
-  ],
-  "published": {
-    "broken": {
-      "static": "5.1.0",
-    },
-    "font": {
-      "static": "5.2.0",
-    },
-    "migrated": {
-      "static": "6.0.0",
-    },
-    "removed": {
-      "variable": "5.0.0",
-    },
-  },
-}
-`);
+	assert.deepEqual(result, {
+		"failures": [
+			"@fontsource-variable/font: V6 requires an approved release plan",
+			"@fontsource/broken: 502: https://cdn.jsdelivr.net/npm/@fontsource/broken@5.2.0/package.json",
+			"@fontsource/migrated: V6 requires an approved release plan",
+			"@fontsource/preview: Invalid npm package identity",
+		],
+		"published": {
+			"broken": {
+				"static": "5.1.0",
+			},
+			"font": {
+				"static": "5.2.0",
+			},
+			"migrated": {
+				"static": "6.0.0",
+			},
+			"removed": {
+				"variable": "5.0.0",
+			},
+		},
+	});
 });
