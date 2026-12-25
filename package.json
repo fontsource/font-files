@@ -4,9 +4,10 @@
 	"description": "1800+ open-source fonts bundled into neat packages.",
 	"type": "module",
 	"private": true,
+	"packageManager": "pnpm@12.29.0",
 	"scripts": {
-		"test": "bun scripts/verify.ts",
-		"published": "bun run scripts/published.ts"
+		"test": "node --test scripts/*.test.ts && node scripts/verify.ts",
+		"published": "node scripts/published.ts"
 	},
 	"author": "Ayuhito <hello@ayuhito.com>",
 	"license": "MIT",
