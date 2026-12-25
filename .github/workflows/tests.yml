@@ -12,27 +12,7 @@ concurrency:
   group: package-verifier-${{ github.ref }}
   cancel-in-progress: true
 
-defaults:
-  run:
-    shell: bash
-
 jobs:
-  workflows:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 10
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-          sparse-checkout: .github
-      - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
-        with:
-          mise_env: workflows
-          install_args: --locked arbitre shellcheck
-          cache: false
-      - name: Lint GitHub Actions
-        run: arbitre --strict-exit --format github
-
   registry:
     uses: fontsource/fontsource/.github/workflows/registry-check.yml@main
 
@@ -46,6 +26,8 @@ jobs:
           persist-credentials: false
 
       - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
+      - name: Lint GitHub Actions
+        run: mise run lint-workflows-ci
 
       - name: Install
         run: pnpm install --frozen-lockfile
@@ -56,4 +38,4 @@ jobs:
       - name: Verify packages and publication checks
         env:
           FONTSOURCE_TOOLING: ${{ github.workspace }}/.fontsource/tooling
-        run: pnpm test
+        run: mise run check-packages

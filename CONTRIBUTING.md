@@ -51,6 +51,14 @@ Include each package’s name and byte count in the PR. **Ask for a size review 
 
 Open your PR against `main`. Link the request, release, and license, mention any missing styles, and wait for the package and registry checks. Please follow our [Code of Conduct](https://github.com/fontsource/fontsource/blob/main/CODE_OF_CONDUCT.md).
 
-## GitHub Actions
+## Local checks
 
-Run `mise run lint-workflows` to check workflows and their shell scripts locally without Docker.
+From a full checkout, run:
+
+```sh
+mise install
+pnpm install --frozen-lockfile
+mise run check
+```
+
+Use `mise run lint-workflows` or `mise run check-packages` separately for a focused check. Set `FONTSOURCE_TOOLING` to the absolute path of a built Fontsource main checkout to verify packages with inventories. CI separately checks committed submissions against the registry. To reproduce that check, run `mise run check-font-files /absolute/path/to/font-files` from an installed Fontsource main checkout.
