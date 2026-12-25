@@ -1,4 +1,17 @@
+profile: pedantic
+
 rules:
+  forbidden-uses:
+    allow:
+      - actions/checkout
+      - actions/create-github-app-token
+      - actions/download-artifact
+      - actions/setup-node
+      - actions/upload-artifact
+      - fontsource/fontsource/.github/workflows/registry-check.yml@main
+      - jdx/mise-action
+    images-allow:
+      - ghcr.io/jdx/arbitre
   unpinned-uses:
     level: error
     policies:

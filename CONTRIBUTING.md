@@ -53,6 +53,10 @@ Open your PR against `main`. Link the request, release, and license, mention any
 
 ## Local checks
 
+CI uses Arbitre’s pedantic profile and the action allowlist in `.github/arbitre.yaml`. The registry check follows Fontsource main; publisher tools are built separately at one pinned commit per run.
+
+Keep publication credentials in the `npm` environment and GitHub App credentials in `release`. Restrict both environments to the `main` branch, not tags or other branches.
+
 From a full checkout, run:
 
 ```sh
