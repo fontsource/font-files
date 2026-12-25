@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { reconcilePublished } from "./published.ts";
+import { reconcilePublished } from "./reconcile.ts";
 
 test("release checks only missing or stale scopes and retries deferred versions", async (t) => {
 	const packages = new Map([

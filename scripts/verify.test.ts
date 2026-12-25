@@ -3,7 +3,7 @@ import { test } from "node:test";
 import { mkdir, mkdtemp, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
-import { selectPackages } from "./verify.ts";
+import { selectPackages } from "./inventory.ts";
 
 test("checks both directions of the mixed index without skipping a legacy sibling", async () => {
 	const root = await mkdtemp(join(tmpdir(), "fontsource-mixed-"));
