@@ -1,0 +1,92 @@
+{
+  "artifact": "5fec82aad29ab3279bf0ded1a831cc04aa5126720f7a1c5ba957f9c3572bf976",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "goblin-one",
+    "family": "Goblin One",
+    "provider": "google",
+    "attribution": "Copyright (c) 2011, Sorkin Type Co (www.sorkintype.com eben@eyebytes.com) with Reserved Font Name \"Goblin\". This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: http://scripts.sil.org/OFL",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Goblin One",
+    "sourceModified": "2026-11-18",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2039-203A, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "goblin-one-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+1-9, U+10-19, U+127-129, U+133-135, U+137-138, U+140-144, U+154, U+156-159, U+2C7, U+3BC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "goblin-one-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/goblin-one-extra-400-normal.woff2": {
+      "sha256": "323245811967a2ffa1068de06594aa0e9690914ae53d722f4ae0b0c18e0ea2b7",
+      "size": 1944
+    },
+    "files/goblin-one-latin-400-normal.woff2": {
+      "sha256": "8953f6a216d90a085d9d552400d98877a3ab441435382a11a5600039ea865082",
+      "size": 12512
+    }
+  }
+}

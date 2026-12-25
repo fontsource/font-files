@@ -1,0 +1,1534 @@
+{
+  "artifact": "8758fec7253c9f470b39d5b2092188744dfc22e53a376934f959bc057b41b34b",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "mali",
+    "family": "Mali",
+    "provider": "google",
+    "attribution": "Copyright 2018 The Mali Project Authors (https://github.com/cadsondemak/Mali)",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      200,
+      300,
+      400,
+      500,
+      600,
+      700
+    ],
+    "styles": [
+      "italic",
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "latin-ext",
+      "thai",
+      "vietnamese"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Mali",
+    "sourceModified": "2026-12-02",
+    "faces": [
+      {
+        "subset": "latin-ext",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+251, U+259, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E0C-1E0F, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E36-1E3B, U+1E42-1E49, U+1E5A-1E63, U+1E6C-1E6F, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6-20A7, U+20AB, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-latin-ext-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2BC, U+303, U+331, U+E01-E3A, U+E3F-E5B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-thai-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-vietnamese-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-B4, U+B6-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-latin-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+31B, U+324, U+326-328, U+32E, U+394, U+3A9, U+3BC, U+3C0, U+2007, U+2010, U+2012, U+2015, U+2021, U+2030, U+2070, U+2074-2079, U+207D-2089, U+208D-208E, U+210A, U+2117, U+2120, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2202, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25A0, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-extra-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+251, U+259, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E0C-1E0F, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E36-1E3B, U+1E42-1E49, U+1E5A-1E63, U+1E6C-1E6F, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6-20A7, U+20AB, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-latin-ext-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2BC, U+303, U+331, U+E01-E3A, U+E3F-E5B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-thai-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-vietnamese-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-B4, U+B6-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-latin-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+31B, U+324, U+326-328, U+32E, U+394, U+3A9, U+3BC, U+3C0, U+2007, U+2010, U+2012, U+2015, U+2021, U+2030, U+2070, U+2074-2079, U+207D-2089, U+208D-208E, U+210A, U+2117, U+2120, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2202, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25A0, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-extra-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+251, U+259, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E0C-1E0F, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E36-1E3B, U+1E42-1E49, U+1E5A-1E63, U+1E6C-1E6F, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6-20A7, U+20AB, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-latin-ext-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2BC, U+303, U+331, U+E01-E3A, U+E3F-E5B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-thai-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-vietnamese-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-B4, U+B6-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-latin-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+31B, U+324, U+326-328, U+32E, U+394, U+3A9, U+3BC, U+3C0, U+2007, U+2010, U+2012, U+2015, U+2021, U+2030, U+2070, U+2074-2079, U+207D-2089, U+208D-208E, U+210A, U+2117, U+2120, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2202, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25A0, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-extra-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+251, U+259, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E0C-1E0F, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E36-1E3B, U+1E42-1E49, U+1E5A-1E63, U+1E6C-1E6F, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6-20A7, U+20AB, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-latin-ext-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2BC, U+303, U+331, U+E01-E3A, U+E3F-E5B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-thai-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-vietnamese-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-B4, U+B6-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-latin-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+31B, U+324, U+326-328, U+32E, U+394, U+3A9, U+3BC, U+3C0, U+2007, U+2010, U+2012, U+2015, U+2021, U+2030, U+2070, U+2074-2079, U+207D-2089, U+208D-208E, U+210A, U+2117, U+2120, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2202, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25A0, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-extra-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+251, U+259, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E0C-1E0F, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E36-1E3B, U+1E42-1E49, U+1E5A-1E63, U+1E6C-1E6F, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6-20A7, U+20AB, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-latin-ext-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2BC, U+303, U+331, U+E01-E3A, U+E3F-E5B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-thai-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-vietnamese-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-B4, U+B6-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-latin-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+31B, U+324, U+326-328, U+32E, U+394, U+3A9, U+3BC, U+3C0, U+2007, U+2010, U+2012, U+2015, U+2021, U+2030, U+2070, U+2074-2079, U+207D-2089, U+208D-208E, U+210A, U+2117, U+2120, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2202, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25A0, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-extra-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+251, U+259, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E0C-1E0F, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E36-1E3B, U+1E42-1E49, U+1E5A-1E63, U+1E6C-1E6F, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6-20A7, U+20AB, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2BC, U+303, U+331, U+E01-E3A, U+E3F-E5B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-thai-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-vietnamese-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-B4, U+B6-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+31B, U+324, U+326-328, U+32E, U+394, U+3A9, U+3BC, U+3C0, U+2007, U+2010, U+2012, U+2015, U+2021, U+2030, U+2070, U+2074-2079, U+207D-2089, U+208D-208E, U+210A, U+2117, U+2120, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2202, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25A0, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+251, U+259, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E0C-1E0F, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E36-1E3B, U+1E42-1E49, U+1E5A-1E63, U+1E6C-1E6F, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6-20A7, U+20AB, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-latin-ext-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2BC, U+303, U+331, U+E01-E3A, U+E3F-E5B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-thai-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-vietnamese-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-B4, U+B6-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-latin-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+31B, U+324, U+326-328, U+32E, U+394, U+3A9, U+3BC, U+3C0, U+2007, U+2010, U+2012, U+2015, U+2021, U+2030, U+2070, U+2074-2079, U+207D-2089, U+208D-208E, U+210A, U+2117, U+2120, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2202, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25A0, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-extra-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+251, U+259, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E0C-1E0F, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E36-1E3B, U+1E42-1E49, U+1E5A-1E63, U+1E6C-1E6F, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6-20A7, U+20AB, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-latin-ext-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2BC, U+303, U+331, U+E01-E3A, U+E3F-E5B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-thai-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-vietnamese-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-B4, U+B6-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+31B, U+324, U+326-328, U+32E, U+394, U+3A9, U+3BC, U+3C0, U+2007, U+2010, U+2012, U+2015, U+2021, U+2030, U+2070, U+2074-2079, U+207D-2089, U+208D-208E, U+210A, U+2117, U+2120, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2202, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25A0, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+251, U+259, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E0C-1E0F, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E36-1E3B, U+1E42-1E49, U+1E5A-1E63, U+1E6C-1E6F, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6-20A7, U+20AB, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-latin-ext-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2BC, U+303, U+331, U+E01-E3A, U+E3F-E5B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-thai-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-vietnamese-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-B4, U+B6-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-latin-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+31B, U+324, U+326-328, U+32E, U+394, U+3A9, U+3BC, U+3C0, U+2007, U+2010, U+2012, U+2015, U+2021, U+2030, U+2070, U+2074-2079, U+207D-2089, U+208D-208E, U+210A, U+2117, U+2120, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2202, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25A0, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-extra-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+251, U+259, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E0C-1E0F, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E36-1E3B, U+1E42-1E49, U+1E5A-1E63, U+1E6C-1E6F, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6-20A7, U+20AB, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-latin-ext-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2BC, U+303, U+331, U+E01-E3A, U+E3F-E5B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-thai-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-vietnamese-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-B4, U+B6-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-latin-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+31B, U+324, U+326-328, U+32E, U+394, U+3A9, U+3BC, U+3C0, U+2007, U+2010, U+2012, U+2015, U+2021, U+2030, U+2070, U+2074-2079, U+207D-2089, U+208D-208E, U+210A, U+2117, U+2120, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2202, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25A0, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-extra-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+251, U+259, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E0C-1E0F, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E36-1E3B, U+1E42-1E49, U+1E5A-1E63, U+1E6C-1E6F, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6-20A7, U+20AB, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-latin-ext-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2BC, U+303, U+331, U+E01-E3A, U+E3F-E5B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-thai-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-vietnamese-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-B4, U+B6-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-latin-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+31B, U+324, U+326-328, U+32E, U+394, U+3A9, U+3BC, U+3C0, U+2007, U+2010, U+2012, U+2015, U+2021, U+2030, U+2070, U+2074-2079, U+207D-2089, U+208D-208E, U+210A, U+2117, U+2120, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2202, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25A0, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-extra-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+100-130, U+132-151, U+154-17E, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1FA-1FF, U+218-21B, U+237, U+251, U+259, U+2BC, U+2BE-2BF, U+2C7-2CC, U+2DD, U+300-301, U+303-304, U+308-309, U+323, U+1E0C-1E0F, U+1E20-1E21, U+1E24-1E25, U+1E2A-1E2B, U+1E36-1E3B, U+1E42-1E49, U+1E5A-1E63, U+1E6C-1E6F, U+1E80-1E85, U+1E8E-1E8F, U+1E92-1E93, U+1E97, U+1E9E, U+1EF2-1EF9, U+2020, U+20A1, U+20A4, U+20A6-20A7, U+20AB, U+20B1-20B2, U+20B5, U+20B9-20BA, U+20BD, U+2113",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-latin-ext-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+2BC, U+303, U+331, U+E01-E3A, U+E3F-E5B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-thai-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "vietnamese",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-vietnamese-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-B4, U+B6-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+31B, U+324, U+326-328, U+32E, U+394, U+3A9, U+3BC, U+3C0, U+2007, U+2010, U+2012, U+2015, U+2021, U+2030, U+2070, U+2074-2079, U+207D-2089, U+208D-208E, U+210A, U+2117, U+2120, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2202, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+25A0, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6, U+25CA, U+F8FF, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mali-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "200-italic.css": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "latin-ext-italic.css": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        50
+      ],
+      "latin-ext-200-italic.css": [
+        0
+      ],
+      "thai-italic.css": [
+        1,
+        11,
+        21,
+        31,
+        41,
+        51
+      ],
+      "thai-200-italic.css": [
+        1
+      ],
+      "vietnamese-italic.css": [
+        2,
+        12,
+        22,
+        32,
+        42,
+        52
+      ],
+      "vietnamese-200-italic.css": [
+        2
+      ],
+      "latin-italic.css": [
+        3,
+        13,
+        23,
+        33,
+        43,
+        53
+      ],
+      "latin-200-italic.css": [
+        3
+      ],
+      "extra-italic.css": [
+        4,
+        14,
+        24,
+        34,
+        44,
+        54
+      ],
+      "extra-200-italic.css": [
+        4
+      ],
+      "200.css": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "latin-ext.css": [
+        5,
+        15,
+        25,
+        35,
+        45,
+        55
+      ],
+      "latin-ext-200.css": [
+        5
+      ],
+      "thai.css": [
+        6,
+        16,
+        26,
+        36,
+        46,
+        56
+      ],
+      "thai-200.css": [
+        6
+      ],
+      "vietnamese.css": [
+        7,
+        17,
+        27,
+        37,
+        47,
+        57
+      ],
+      "vietnamese-200.css": [
+        7
+      ],
+      "latin.css": [
+        8,
+        18,
+        28,
+        38,
+        48,
+        58
+      ],
+      "latin-200.css": [
+        8
+      ],
+      "extra.css": [
+        9,
+        19,
+        29,
+        39,
+        49,
+        59
+      ],
+      "extra-200.css": [
+        9
+      ],
+      "300-italic.css": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "latin-ext-300-italic.css": [
+        10
+      ],
+      "thai-300-italic.css": [
+        11
+      ],
+      "vietnamese-300-italic.css": [
+        12
+      ],
+      "latin-300-italic.css": [
+        13
+      ],
+      "extra-300-italic.css": [
+        14
+      ],
+      "300.css": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "latin-ext-300.css": [
+        15
+      ],
+      "thai-300.css": [
+        16
+      ],
+      "vietnamese-300.css": [
+        17
+      ],
+      "latin-300.css": [
+        18
+      ],
+      "extra-300.css": [
+        19
+      ],
+      "400-italic.css": [
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "latin-ext-400-italic.css": [
+        20
+      ],
+      "thai-400-italic.css": [
+        21
+      ],
+      "vietnamese-400-italic.css": [
+        22
+      ],
+      "latin-400-italic.css": [
+        23
+      ],
+      "extra-400-italic.css": [
+        24
+      ],
+      "400.css": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "latin-ext-400.css": [
+        25
+      ],
+      "thai-400.css": [
+        26
+      ],
+      "vietnamese-400.css": [
+        27
+      ],
+      "latin-400.css": [
+        28
+      ],
+      "extra-400.css": [
+        29
+      ],
+      "500-italic.css": [
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "latin-ext-500-italic.css": [
+        30
+      ],
+      "thai-500-italic.css": [
+        31
+      ],
+      "vietnamese-500-italic.css": [
+        32
+      ],
+      "latin-500-italic.css": [
+        33
+      ],
+      "extra-500-italic.css": [
+        34
+      ],
+      "500.css": [
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "latin-ext-500.css": [
+        35
+      ],
+      "thai-500.css": [
+        36
+      ],
+      "vietnamese-500.css": [
+        37
+      ],
+      "latin-500.css": [
+        38
+      ],
+      "extra-500.css": [
+        39
+      ],
+      "600-italic.css": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "latin-ext-600-italic.css": [
+        40
+      ],
+      "thai-600-italic.css": [
+        41
+      ],
+      "vietnamese-600-italic.css": [
+        42
+      ],
+      "latin-600-italic.css": [
+        43
+      ],
+      "extra-600-italic.css": [
+        44
+      ],
+      "600.css": [
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "latin-ext-600.css": [
+        45
+      ],
+      "thai-600.css": [
+        46
+      ],
+      "vietnamese-600.css": [
+        47
+      ],
+      "latin-600.css": [
+        48
+      ],
+      "extra-600.css": [
+        49
+      ],
+      "700-italic.css": [
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "latin-ext-700-italic.css": [
+        50
+      ],
+      "thai-700-italic.css": [
+        51
+      ],
+      "vietnamese-700-italic.css": [
+        52
+      ],
+      "latin-700-italic.css": [
+        53
+      ],
+      "extra-700-italic.css": [
+        54
+      ],
+      "700.css": [
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "latin-ext-700.css": [
+        55
+      ],
+      "thai-700.css": [
+        56
+      ],
+      "vietnamese-700.css": [
+        57
+      ],
+      "latin-700.css": [
+        58
+      ],
+      "extra-700.css": [
+        59
+      ],
+      "index.css": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ]
+    }
+  },
+  "files": {
+    "files/mali-extra-200-italic.woff2": {
+      "sha256": "5ae1ca084d9a8d8f1b1448bb19b4b2d7e1ac1b8949dc371f6089a45b12724b89",
+      "size": 6232
+    },
+    "files/mali-extra-200-normal.woff2": {
+      "sha256": "14e1169ba3c56a72f333d2e0d30b6da9d963fc1e57b4080c2df2794e1d5509f5",
+      "size": 5888
+    },
+    "files/mali-extra-300-italic.woff2": {
+      "sha256": "d5e596cefb01bc7be13a133d8d05734e7a9035f51c181094f1cc61ccfa4644b9",
+      "size": 6624
+    },
+    "files/mali-extra-300-normal.woff2": {
+      "sha256": "8644d0d8c5997d0ccf3d0afd72eea7047adef091da9eac228798d8b587c440bb",
+      "size": 6216
+    },
+    "files/mali-extra-400-italic.woff2": {
+      "sha256": "ebc50147e368fcc7367698d5aa402b2acd12d1b2e2c034ac8a03eddd4fd0bbb9",
+      "size": 6316
+    },
+    "files/mali-extra-400-normal.woff2": {
+      "sha256": "6b8e2ca5f0ad15d41b0b23ab12345fae4a4fc2ac9e868d356ab767d8c4988057",
+      "size": 6120
+    },
+    "files/mali-extra-500-italic.woff2": {
+      "sha256": "b6b1fb9586d65fe772cec39b4a90bddf6da90f9576dbfa020c4eb127d0a42d21",
+      "size": 6560
+    },
+    "files/mali-extra-500-normal.woff2": {
+      "sha256": "1f65ec87646ea3405404bf1d83b889ce583ee903fbd71d41ba977f8376ace248",
+      "size": 6316
+    },
+    "files/mali-extra-600-italic.woff2": {
+      "sha256": "cb5cc4bb5740f6f0c394d058d0e6cc02b8ff618dd496fc35c5b9d71c836c47b6",
+      "size": 6624
+    },
+    "files/mali-extra-600-normal.woff2": {
+      "sha256": "92867d3bae60d697f076071c1f245a80b2b20f9d99e9dec73e25fd8c45bbdf0c",
+      "size": 6424
+    },
+    "files/mali-extra-700-italic.woff2": {
+      "sha256": "b87c0ba2f1961c4496d7d1fc108f4bc03c9a4e63b9a570de852c88e5c65fa598",
+      "size": 6356
+    },
+    "files/mali-extra-700-normal.woff2": {
+      "sha256": "83595aba509aad738c1637dc4d5ccdeabfb215aa3085f0a144f03da9c6f6a056",
+      "size": 6140
+    },
+    "files/mali-latin-200-italic.woff2": {
+      "sha256": "822aeffeabd435a6451563d2e9f6a46d76e076ce88e7414f5acbf62c92db19c5",
+      "size": 17904
+    },
+    "files/mali-latin-200-normal.woff2": {
+      "sha256": "a6a27df61fbd491c0a3ac68ea9489361a1da66f57f14115286c85a8e4554df94",
+      "size": 16976
+    },
+    "files/mali-latin-300-italic.woff2": {
+      "sha256": "cccee75d2e0a21a62d194c03153bf80cb0bc05c2a99a65c98580648ec6509be6",
+      "size": 18536
+    },
+    "files/mali-latin-300-normal.woff2": {
+      "sha256": "f48fa6c29043bae3790c6b6915203f0127be075116cbd603c6e7d9a6fffb862e",
+      "size": 17692
+    },
+    "files/mali-latin-400-italic.woff2": {
+      "sha256": "61ae70e928856b0f24954479d0d7c12f826aa3b3d1a3db0735a76f86b8f0883e",
+      "size": 18224
+    },
+    "files/mali-latin-400-normal.woff2": {
+      "sha256": "06de09da888f5c728cdddc74652cdb64b0146b5b5561146dc38deaff62ee9c20",
+      "size": 17588
+    },
+    "files/mali-latin-500-italic.woff2": {
+      "sha256": "7b9ca2733f22d8855d625444c1dcc06c07558ebcf8030858408721ac83ef98ee",
+      "size": 18516
+    },
+    "files/mali-latin-500-normal.woff2": {
+      "sha256": "a3cd56aec1dd3c52a5d9710a87678cc28a2b2b7598243cead901d2e3d37005c2",
+      "size": 17664
+    },
+    "files/mali-latin-600-italic.woff2": {
+      "sha256": "bc289d3ee1b0fa682e355cb2ccf78043a430819548456eba389bb11625d50e73",
+      "size": 18476
+    },
+    "files/mali-latin-600-normal.woff2": {
+      "sha256": "b96f692c8bfc7174a3a40df365a751ed36e527644c418ce091e2323705670fa8",
+      "size": 17688
+    },
+    "files/mali-latin-700-italic.woff2": {
+      "sha256": "047ed0832da74c7328fef4595efb12d9d5b7030397ff58f1cb00d929d219b776",
+      "size": 18148
+    },
+    "files/mali-latin-700-normal.woff2": {
+      "sha256": "c8488f8bce6063c87705b2998a6ffe91862c1e7e06b114e02f020debd852fc31",
+      "size": 17412
+    },
+    "files/mali-latin-ext-200-italic.woff2": {
+      "sha256": "86cbe2da0eac14f896e8d68bfabf15d2828e6afb9541497627a421a75636ced8",
+      "size": 14084
+    },
+    "files/mali-latin-ext-200-normal.woff2": {
+      "sha256": "cd1bf74f049d3540a4f77c3e5481f8daf6368deff91c2443edb510184f35be00",
+      "size": 13588
+    },
+    "files/mali-latin-ext-300-italic.woff2": {
+      "sha256": "689b15bfd8b8a0e9c84607d97ae4bbdcd9066e9b3ff732ade6ed1241d606e505",
+      "size": 14452
+    },
+    "files/mali-latin-ext-300-normal.woff2": {
+      "sha256": "d75ad5ee061df5145d982b7a541321d74d5cc81f1744045bfb3e6d401cff6fac",
+      "size": 14040
+    },
+    "files/mali-latin-ext-400-italic.woff2": {
+      "sha256": "70780840abf29ee1a088d58969f6feed928eea92792e19b04b555be8fa39d7c6",
+      "size": 14388
+    },
+    "files/mali-latin-ext-400-normal.woff2": {
+      "sha256": "04091741b06eeb9b474c0f3b155d1e5535411b544b2a3417728765b294a8f3fe",
+      "size": 13952
+    },
+    "files/mali-latin-ext-500-italic.woff2": {
+      "sha256": "c16634e0e81c9170de0ac53dfb87576700274c84a9e11241ce84cf68fff0af30",
+      "size": 14644
+    },
+    "files/mali-latin-ext-500-normal.woff2": {
+      "sha256": "fa334539fd00ca38bc425c0b5c08cc70ce37d25049bc50d6438bae6e6013059c",
+      "size": 14140
+    },
+    "files/mali-latin-ext-600-italic.woff2": {
+      "sha256": "130f63febce9d98e5ebc1f3d030286bccc3f174b55568a3a8975236fe31a72bf",
+      "size": 14644
+    },
+    "files/mali-latin-ext-600-normal.woff2": {
+      "sha256": "ce2e474444e968e0c01c4c101d96d98b6b7ca2a3103613fc89d4234e8ebaddeb",
+      "size": 14192
+    },
+    "files/mali-latin-ext-700-italic.woff2": {
+      "sha256": "2b08f330f2ef8afb1e3e0f9e674e90637d70ec5290eea957e00e708ae0b2fb78",
+      "size": 14492
+    },
+    "files/mali-latin-ext-700-normal.woff2": {
+      "sha256": "517fd560c95581a8472ea42ea7090577c24f27aba58914da62dab4f4545b1c55",
+      "size": 14008
+    },
+    "files/mali-thai-200-italic.woff2": {
+      "sha256": "336bde105440ca1f800e71b475e3e3dcf00d9ea450954fb81968313e76b3ba4a",
+      "size": 15552
+    },
+    "files/mali-thai-200-normal.woff2": {
+      "sha256": "0d24fa12f0e074ac43bd25fdd9c23e942bd256e8b5399b713460be0452f8d195",
+      "size": 13760
+    },
+    "files/mali-thai-300-italic.woff2": {
+      "sha256": "f0de0ebb785be708a661319d0ea9822e421eec9092af27345ed0e30aa1bd40f7",
+      "size": 15488
+    },
+    "files/mali-thai-300-normal.woff2": {
+      "sha256": "e9e12bf9570413ae7d88ccb8ef943f5ffc5390ca7e18c21c3ae2efb72d4cb07e",
+      "size": 14320
+    },
+    "files/mali-thai-400-italic.woff2": {
+      "sha256": "6382619b733532d477b314114341f0bfcee55c1433730f6e417476ab2ff7e371",
+      "size": 15168
+    },
+    "files/mali-thai-400-normal.woff2": {
+      "sha256": "c3a94175a2a8efb7c10da1dbd80c2cefead34fbb205c0c3a4903c1ad69489b97",
+      "size": 14180
+    },
+    "files/mali-thai-500-italic.woff2": {
+      "sha256": "342e63380bfd359b3293a3356852c5e7afe444ab32ff703bf17b9fccb84a4c34",
+      "size": 15444
+    },
+    "files/mali-thai-500-normal.woff2": {
+      "sha256": "ecc3400ce416579d1077a561538007122783ada506e436d9867f4ea9d969187f",
+      "size": 14352
+    },
+    "files/mali-thai-600-italic.woff2": {
+      "sha256": "075e396066546112b2407f69297f7404a7e433c9ba0761f525a0030d87a9b9d1",
+      "size": 15388
+    },
+    "files/mali-thai-600-normal.woff2": {
+      "sha256": "113b6f08bb6ab5565a0051aa1ec18373c6cae45bb80a8784f7e0647e7bbaccb9",
+      "size": 14196
+    },
+    "files/mali-thai-700-italic.woff2": {
+      "sha256": "65a234a0ce8de9f96dc09d583f7a33a45716ff67b7f0330fb3602d22418b4b7a",
+      "size": 15292
+    },
+    "files/mali-thai-700-normal.woff2": {
+      "sha256": "88b1bfc533ac31e8007f15adfdd12da9e775d7440eba439f6cfe5ce7c9850973",
+      "size": 13588
+    },
+    "files/mali-vietnamese-200-italic.woff2": {
+      "sha256": "a1621b421f0bad3dc7e6d87c4e75f25b1385fc05687e66c93d6f45551bce13f1",
+      "size": 4812
+    },
+    "files/mali-vietnamese-200-normal.woff2": {
+      "sha256": "24d9c2ef2cd0fd73b039f6bb480cedd3329589c5a2249fa0bd81cb50cf5a4a7b",
+      "size": 4596
+    },
+    "files/mali-vietnamese-300-italic.woff2": {
+      "sha256": "de2d8fc8c2b14f88c0f5c55400c77348436b7a1dd9fb7b1ea75a159902662805",
+      "size": 4960
+    },
+    "files/mali-vietnamese-300-normal.woff2": {
+      "sha256": "096879804bd6403d3ddb5a8408be8e4e01d2e972c751eac9afb8264a204f448b",
+      "size": 4788
+    },
+    "files/mali-vietnamese-400-italic.woff2": {
+      "sha256": "bfca77f05c9a2e7345c1536377c83baccd0687f8ed3bf0e8dfa6e7e976a505db",
+      "size": 4948
+    },
+    "files/mali-vietnamese-400-normal.woff2": {
+      "sha256": "b7d6558f845ecf461afd1c555ce79147d6ce5d0938da3c6a105aced0c699cb3b",
+      "size": 4756
+    },
+    "files/mali-vietnamese-500-italic.woff2": {
+      "sha256": "23b789aedbc747470c82f39f400835391240593554639723a7f743a21e7e106c",
+      "size": 5024
+    },
+    "files/mali-vietnamese-500-normal.woff2": {
+      "sha256": "d35077a8511f11351369b16894ff87b2149773dded18af3bada396c02f5508b5",
+      "size": 4820
+    },
+    "files/mali-vietnamese-600-italic.woff2": {
+      "sha256": "d4fcfccba7299c507fea1c2fc69c063d09484c26669d1d4186fc7cf3ad22aaca",
+      "size": 5084
+    },
+    "files/mali-vietnamese-600-normal.woff2": {
+      "sha256": "f9ef8f64212e9d8fda0fbf064d99ecfc4be8113631465a35c6540c010afd8731",
+      "size": 4856
+    },
+    "files/mali-vietnamese-700-italic.woff2": {
+      "sha256": "bb6fc2cf5cf2aa8b3f828a2c9d8c39b7a1c5c25f28d3de6c4799b8172da8d24c",
+      "size": 4952
+    },
+    "files/mali-vietnamese-700-normal.woff2": {
+      "sha256": "3db71d2fde082f805ee3b9ff9b49e97c4b732fd6fc6214cfc7e9561483336a6d",
+      "size": 4648
+    }
+  }
+}

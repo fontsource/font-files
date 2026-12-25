@@ -6,22 +6,23 @@ import { join, resolve } from "node:path";
 const kinds = ["static", "variable"] as const;
 const v6 = (version?: string) => version && Number.parseInt(version, 10) >= 6;
 
-// The publisher verifies confirmed packages. Check the reverse direction too: no
-// local v6 descriptor or inventory may silently fall outside the index.
+// Every provider package needs an inventory. Only a confirmed version
+// replaces its flat predecessor; a preview can coexist with it.
 export async function selectPackages(repository: string) {
 	const json = async (path: string) => JSON.parse(await readFile(join(repository, path), "utf8"));
 	const config = await json("font-publish.json");
 	const published: Record<string, { static?: string; variable?: string }> =
 		await json("metadata/published.json");
+	const remaining = new Set<string>();
 	const expected = new Set<string>();
 	for (const [id, versions] of Object.entries(published)) {
 		for (const kind of kinds) {
-			if (v6(versions[kind])) expected.add(join(kind, `${id}.json`));
+			if (versions[kind]) remaining.add(join(kind, id));
 		}
 	}
 	const legacy: string[] = [];
-	const remaining = new Set(expected);
 	const seen = new Set<string>();
+	const previews = new Set<string>();
 	const nested = new Map<string, (typeof kinds)[number]>();
 	for (const provider of ["google", "google-icons", "fontsource"]) {
 		for (const kind of kinds) nested.set(join("fonts", provider, kind), kind);
@@ -40,13 +41,19 @@ export async function selectPackages(repository: string) {
 			const kind = name === `@fontsource-variable/${id}` ? "variable" : "static";
 			if (kind === "static" && name !== `@fontsource/${id}`)
 				throw new Error(`Unexpected package: ${name}`);
-			if (seen.has(name)) throw new Error(`Duplicate package: ${name}`);
-			seen.add(name);
 			if (nested.get(root) !== (v6(version) ? kind : undefined))
 				throw new Error(`Unexpected provider package: ${name}`);
+			const confirmed = published[id]?.[kind];
+			const preview = v6(version) && !v6(confirmed);
+			const names = preview ? previews : seen;
+			if (names.has(name)) throw new Error(`Duplicate package: ${name}`);
+			names.add(name);
+			if (!preview && confirmed) {
+				if (confirmed !== version) throw new Error(`Unconfirmed package: ${name}@${version}`);
+				remaining.delete(join(kind, id));
+			}
 			if (v6(version)) {
-				if (published[id]?.[kind] !== version || !remaining.delete(join(kind, `${id}.json`)))
-					throw new Error(`Unconfirmed package: ${name}@${version}`);
+				expected.add(join(kind, `${id}.json`));
 			} else if (resolve(root) === resolve("fonts/other")) {
 				legacy.push(id);
 			}

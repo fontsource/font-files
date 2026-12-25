@@ -1,0 +1,494 @@
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-latin-400-normal.woff2) format(woff2);
+  unicode-range: U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303, U+308, U+2002, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-latin-ext-400-normal.woff2) format(woff2);
+  unicode-range: U+D, U+20, U+A0, U+141-142, U+160-161, U+178, U+17D-17E, U+1C0, U+300-301, U+303, U+308, U+2020;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-1.woff2) format(woff2);
+  unicode-range: U+20, U+3001-3002, U+3041-307F, U+3081-308F, U+3091-3093, U+30A1-30E1, U+30E3-30ED, U+30EF-30F0, U+30F2-30F4, U+30FB-30FC;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-2.woff2) format(woff2);
+  unicode-range: U+21-22, U+27-2A, U+2C-3B, U+3F, U+41-4D, U+4F-5D, U+61-7B, U+7D, U+AB, U+AE, U+B2-B3, U+B7, U+BB, U+C9, U+CD, U+D6, U+D8, U+DC, U+E0-E5, U+E7-ED, U+EF, U+F1-F4, U+F6, U+F8, U+FA, U+FC-FD, U+300-301, U+2013-2014, U+201C-201D, U+2039-203A, U+2122;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-3.woff2) format(woff2);
+  unicode-range: U+4E, U+A0, U+3000, U+300C-300D;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-4.woff2) format(woff2);
+  unicode-range: U+A9, U+3010-3011, U+30E2;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-5.woff2) format(woff2);
+  unicode-range: U+7C, U+3080;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-6.woff2) format(woff2);
+  unicode-range: U+3E;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-7.woff2) format(woff2);
+  unicode-range: U+26, U+5F, U+2026, U+203B;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-9.woff2) format(woff2);
+  unicode-range: U+2B, U+D7, U+300E-300F;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-10.woff2) format(woff2);
+  unicode-range: U+40;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-12.woff2) format(woff2);
+  unicode-range: U+301C;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-13.woff2) format(woff2);
+  unicode-range: U+23, U+3C, U+2192;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-14.woff2) format(woff2);
+  unicode-range: U+30F6;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-15.woff2) format(woff2);
+  unicode-range: U+25, U+25A0;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-18.woff2) format(woff2);
+  unicode-range: U+3D, U+5E, U+25CF;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-19.woff2) format(woff2);
+  unicode-range: U+25BC, U+3012;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-21.woff2) format(woff2);
+  unicode-range: U+2191;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-22.woff2) format(woff2);
+  unicode-range: U+25CB;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-23.woff2) format(woff2);
+  unicode-range: U+7E, U+B4, U+25C6;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-25.woff2) format(woff2);
+  unicode-range: U+2193, U+25B2;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-26.woff2) format(woff2);
+  unicode-range: U+2015, U+2190;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-27.woff2) format(woff2);
+  unicode-range: U+21D2, U+25CE, U+300A-300B;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-29.woff2) format(woff2);
+  unicode-range: U+60, U+2200, U+226B;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-31.woff2) format(woff2);
+  unicode-range: U+A5;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-32.woff2) format(woff2);
+  unicode-range: U+25BD;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-33.woff2) format(woff2);
+  unicode-range: U+B0, U+226A;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-34.woff2) format(woff2);
+  unicode-range: U+24, U+2022, U+2212;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-35.woff2) format(woff2);
+  unicode-range: U+25C7, U+3007;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-36.woff2) format(woff2);
+  unicode-range: U+3014-3015;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-37.woff2) format(woff2);
+  unicode-range: U+3008-3009;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-38.woff2) format(woff2);
+  unicode-range: U+2103;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-39.woff2) format(woff2);
+  unicode-range: U+2010;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-40.woff2) format(woff2);
+  unicode-range: U+25A1;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-41.woff2) format(woff2);
+  unicode-range: U+25B3, U+30F5;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-43.woff2) format(woff2);
+  unicode-range: U+2207, U+25EF, U+309C;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-44.woff2) format(woff2);
+  unicode-range: U+2266-2267;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-46.woff2) format(woff2);
+  unicode-range: U+2002, U+2025;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-47.woff2) format(woff2);
+  unicode-range: U+221E;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-49.woff2) format(woff2);
+  unicode-range: U+AF;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-50.woff2) format(woff2);
+  unicode-range: U+FE43;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-51.woff2) format(woff2);
+  unicode-range: U+2003;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-54.woff2) format(woff2);
+  unicode-range: U+2020;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-55.woff2) format(woff2);
+  unicode-range: U+B1, U+309B;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-57.woff2) format(woff2);
+  unicode-range: U+2229, U+266F;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-58.woff2) format(woff2);
+  unicode-range: U+21D4, U+301D;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-59.woff2) format(woff2);
+  unicode-range: U+A8, U+2032, U+2261, U+3090, U+30F1;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-60.woff2) format(woff2);
+  unicode-range: U+2227, U+301F;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-61.woff2) format(woff2);
+  unicode-range: U+A1-A4, U+A6-A7, U+AA, U+AC-AD, U+B5-B6, U+B8-BA, U+BC-C8, U+CA-CC, U+CE-D5, U+D9-DB, U+DD-DF, U+E6, U+EE, U+F0, U+F5, U+F7, U+F9, U+FB, U+FE-FF, U+152-153, U+307, U+30C, U+2011-2012, U+2016, U+2018-201A, U+201E, U+2021, U+2030, U+2033, U+2074, U+20AC, U+20DD;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-62.woff2) format(woff2);
+  unicode-range: U+2109, U+2126, U+2194-2195, U+2202-2203, U+2215, U+221A, U+221D, U+2225, U+2228, U+222A-222B, U+223D, U+2260, U+22A5, U+22EF;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-63.woff2) format(woff2);
+  unicode-range: U+2571-2573;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-65.woff2) format(woff2);
+  unicode-range: U+3013;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-66.woff2) format(woff2);
+  unicode-range: U+3094, U+30EE, U+30F7-30FA;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-japanese-400-normal-117.woff2) format(woff2);
+  unicode-range: U+FB01-FB02, U+FE30-FE32, U+FE39-FE42, U+FE44;
+}
+
+@font-face {
+  font-family: 'Monomaniac One';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+  src: url(./files/monomaniac-one-extra-400-normal.woff2) format(woff2);
+  unicode-range: U+302, U+305-306, U+30A-30B, U+327-328, U+332, U+336, U+203E, U+2070, U+217F, U+223C, U+2252, U+22EE;
+}
