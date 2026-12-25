@@ -1,0 +1,1 @@
+Liberation Mono fits the same number of characters on a line as Courier New. In this adaptation of Steve Matteson’s Cousine, a broad foot fills out the narrow lowercase l, while a dot in the middle of the zero sets it apart from the capital O.
