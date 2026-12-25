@@ -7,8 +7,10 @@ on:
 permissions: {}
 
 jobs:
-  notify:
+  select:
     runs-on: ubuntu-latest
+    outputs:
+      changed: ${{ steps.changes.outputs.changed }}
     steps:
       # GitHub path filters stop at 300 files. Compare trees without downloading fonts.
       - name: Select update
@@ -26,8 +28,19 @@ jobs:
             echo 'changed=true' >> "$GITHUB_OUTPUT"
           fi
 
+  # Debounce only relevant pushes. The catalog reads the latest main.
+  notify:
+    needs: select
+    if: needs.select.outputs.changed == 'true'
+    concurrency:
+      group: notify-catalog
+      cancel-in-progress: true
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait for consecutive merges to settle
+        run: sleep 30
+
       - name: Create catalog dispatch token
-        if: steps.changes.outputs.changed == 'true'
         id: app-token
         uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         with:
@@ -38,7 +51,6 @@ jobs:
           permission-actions: write
 
       - name: Request catalog update
-        if: steps.changes.outputs.changed == 'true'
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
         run: gh workflow run catalog.yml --repo fontsource/fontsource --ref main

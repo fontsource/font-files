@@ -7,6 +7,11 @@ on:
 permissions:
   contents: read
 
+# Each check verifies the entire tree, not just the last push.
+concurrency:
+  group: package-verifier-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   registry:
     uses: fontsource/fontsource/.github/workflows/registry-check.yml@main
