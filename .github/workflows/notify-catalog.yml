@@ -6,9 +6,15 @@ on:
 
 permissions: {}
 
+# Only identical before/after diffs can supersede each other.
+concurrency:
+  group: notify-catalog-${{ github.event.before }}-${{ github.sha }}
+  cancel-in-progress: false
+
 jobs:
   select:
-    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    runs-on: ubuntu-24.04
     outputs:
       changed: ${{ steps.changes.outputs.changed }}
     steps:
@@ -35,7 +41,8 @@ jobs:
     concurrency:
       group: notify-catalog
       cancel-in-progress: true
-    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    runs-on: ubuntu-24.04
     steps:
       - name: Wait for consecutive merges to settle
         run: sleep 30

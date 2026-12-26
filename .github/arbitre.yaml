@@ -1,0 +1,6 @@
+rules:
+  unpinned-uses:
+    level: error
+    policies:
+      # The registry check follows the same main branch as setup-tooling.
+      fontsource/fontsource/.github/workflows/registry-check.yml: ref-pin
