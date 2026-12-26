@@ -28,11 +28,10 @@ automatically to npm `latest`. Finish licensing, coverage and size review before
 
 In the catalog entry, list only the weights and styles the designer released. In the description, tell readers what distinguishes the font: a detail from the designer’s notes or specimen is more useful than a list of weights.
 
-For each new family, check whether you can [track its GitHub release](#track-an-existing-github-release).
-Prefer the designer’s official release ZIP when it contains the intended originals
-and matching OFL notice. Include a recipe and generated lock if the release
-passes the checks below. A recipe is optional: if the designer only publishes
-loose files, for example, note that in the PR and submit the family as usual.
+Prefer an official GitHub release ZIP if it contains the intended originals
+and matching OFL notice. [Add a recipe](#track-an-existing-github-release)
+when the release passes the checks below. A recipe isn’t required to submit
+a font. If the designer only publishes loose files, for example, say so in the PR.
 
 ## Track an existing GitHub release
 
@@ -41,12 +40,9 @@ absolute path of a reviewed Fontsource checkout. In that checkout, run
 `pnpm install --frozen-lockfile` and `pnpm --filter '@fontsource-utils/cli...' build`.
 The task uses the private recipes workspace and that CLI build.
 
-Look in `recipes/` for the family ID and repository first. If the family is
-already tracked, replay its recipe. To add a family to a shared ZIP, verify
-the existing lock first. In a separate checkout, stage the expanded family list
-without a lock using `--tag` with the locked tag. Check that the only change
-to the generated lock is the new family’s originals. Never discard a failing
-pin or change a source revision to qualify.
+Look in `recipes/` for the family ID and repository first. Replay an existing
+recipe for the family, or [extend a shared recipe](#extend-a-shared-recipe)
+if it tracks the same ZIP.
 
 For a new recipe, add `recipes/<name>.toml` listing the repository
 and family IDs sharing one release ZIP. For example, for `recipes/0xproto.toml`:
@@ -72,13 +68,8 @@ notice's directory. Other editions are not imported. Check additional
 license notices manually rather than stripping them to make a recipe work.
 
 The first run requires the accepted revision and byte-identical originals.
-Use `--tag <tag>` if that release is not the latest. Review and commit the
-generated `recipes/<name>.lock` with the recipe. Before submitting, run
-`mise run update-fonts --check <name>` with the lock in place. The lock pins the release, tag
-commit, ZIP checksum and each original's SHA-256. Updates recheck the
-accepted originals and the locked release before staging a newer one.
-A moved tag or replaced ZIP fails even if a newer release exists. Reissuing
-identical ZIP bytes at the same commit under a later tag produces no update.
+Use `--tag <tag>` if that release is not the latest. The generated
+`recipes/<name>.lock` pins the tag, commit, ZIP checksum and each original’s SHA-256.
 
 The task runs OTS before building each family and again before verifying the
 generated packages. It prints a temporary review directory with the proposed
@@ -87,7 +78,21 @@ unchanged `--update`. Review the diff, notices, coverage, styles, axes and
 package sizes before accepting an update. Copy only reviewed files and the
 matching lock together. Remove the temporary directory after review.
 
+Run `mise run update-fonts --check <name>` with the reviewed lock in place.
+Commit the recipe and lock together.
+
+### Extend a shared recipe
+
+Verify the existing lock first. In a separate checkout, stage the expanded
+family list without a lock using `--tag` with the locked tag. Check that the
+only change to the generated lock is the new family’s originals. Never
+discard a failing pin or change a source revision to qualify.
+
 ### Check recipe health
+
+Updates recheck the accepted originals and locked release. A moved tag or
+replaced ZIP fails even if a newer release exists. A later tag for the same
+commit and identical ZIP produces no update.
 
 `mise run update-fonts --check` replays every locked recipe, then checks the
 latest release for each one. It reports available updates, discards all
