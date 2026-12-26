@@ -76,6 +76,7 @@ matching lock together. Remove the temporary directory after review.
 Run `mise install` to install OpenType Sanitizer (OTS) and use the [v6-compatible CLI](https://github.com/fontsource/fontsource/tree/main/packages/cli#working-from-the-repository). Replace `0xproto` with your ID. Use a new output directory outside the checkout:
 
 ```sh
+export FONTSOURCE_TOOLING=/absolute/path/to/fontsource
 out=$(mktemp -d) &&
 mise run check-ots ./sources/0xproto &&
 fontsource verify ./sources/0xproto &&
