@@ -1,4 +1,22 @@
+profile: pedantic
+
+ignores:
+  - rule: self-repository
+    uses: ./.github/actions/setup-tooling
+    reason: Use the event checkout because $/ downloads the entire font archive before the job starts.
+
 rules:
+  forbidden-uses:
+    allow:
+      - actions/checkout
+      - actions/create-github-app-token
+      - actions/download-artifact
+      - actions/setup-node
+      - actions/upload-artifact
+      - fontsource/fontsource/.github/workflows/registry-check.yml@main
+      - jdx/mise-action
+    images-allow:
+      - ghcr.io/jdx/arbitre
   unpinned-uses:
     level: error
     policies:
