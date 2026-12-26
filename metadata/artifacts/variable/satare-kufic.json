@@ -1,0 +1,98 @@
+{
+  "artifact": "ee09b1c8b6f0d7078a94e391c02e9d6c8822725846cf0a70c2f605c0574a825e",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "satare-kufic",
+    "family": "Satare KUFIC",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 The Satare KUFIC Project Authors (https://github.com/PIIIX-org/satare-kufic)",
+    "category": "display",
+    "variable": true,
+    "weights": [
+      "100 900"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "arabic",
+      "extra"
+    ],
+    "defaultSubset": "arabic"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Satare KUFIC",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "arabic",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+60C, U+61B-61C, U+61F, U+621-63A, U+640-655, U+660-669, U+670, U+67E, U+686, U+698, U+6A4, U+6A9, U+6AF, U+6CC, U+6F0-6F9, U+200C-200E, U+FB56-FB59, U+FB6A-FB6D, U+FB7A-FB7D, U+FB8A-FB8B, U+FB8E-FB95, U+FBE8-FBE9, U+FBFC-FBFF, U+FE80-FEFC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "satare-kufic-arabic-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+21, U+28-29, U+2C-2E, U+30-3A, U+3F, U+AB, U+BB, U+200F, U+202A-202E, U+2066-2069",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "satare-kufic-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/satare-kufic-arabic-wght-normal.woff2": {
+      "sha256": "15ab4ad4fb78f94501abb7f6a89200dde8d0c2dc088cfe6d5772c12e58476bc4",
+      "size": 7876
+    },
+    "files/satare-kufic-extra-wght-normal.woff2": {
+      "sha256": "c624270917f17b44e5ac91a987b1f9638425075a1ad83a21a6d052e26c2c2a43",
+      "size": 1572
+    }
+  }
+}

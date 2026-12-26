@@ -1,0 +1,60 @@
+{
+  "name": "@fontsource-variable/dinh-tuong",
+  "version": "6.0.0",
+  "description": "Self-host the Dinh Tuong font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "dinh-tuong",
+    "Dinh Tuong",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/dinh-tuong",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/fontsource/variable/dinh-tuong"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "3b2fd264ff111da5f28881d8fd9f7e837d5cb310830f19ee63ef8520fb105fba",
+  "publishHash": "fe7188e82cbe22a7fd26604702b3805fa73a81fa09b007063ed3e3864db310c5",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

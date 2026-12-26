@@ -1,0 +1,24 @@
+$metadata: (
+  'id': 'yfm',
+  'family': 'Y.F.M',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('latin', 'cyrillic', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-3A, U+3D, U+3F-5D, U+5F-7A, U+7C, U+7E, U+AB, U+BB, U+2014', 'sources': (('filename': 'yfm-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'cyrillic', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20, U+404, U+406-407, U+410-429, U+42C, U+42E-449, U+44C, U+44E-44F, U+454, U+456-457, U+490-491', 'sources': (('filename': 'yfm-cyrillic-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+391-39D, U+39F-3A1, U+3A4, U+3A6-3A7, U+3AA, U+2010-2011, U+2605-2606, U+2661, U+2665, U+266A', 'sources': (('filename': 'yfm-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1, 2,),
+    'latin.css': (0,),
+    'latin-400.css': (0,),
+    'cyrillic.css': (1,),
+    'cyrillic-400.css': (1,),
+    'extra.css': (2,),
+    'extra-400.css': (2,),
+    'index.css': (0, 1, 2,),
+  ),
+) !default;

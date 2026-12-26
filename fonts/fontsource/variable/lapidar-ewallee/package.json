@@ -1,0 +1,60 @@
+{
+  "name": "@fontsource-variable/lapidar-ewallee",
+  "version": "6.0.0",
+  "description": "Self-host the Lapidar-Ewallee font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "lapidar-ewallee",
+    "Lapidar-Ewallee",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/lapidar-ewallee",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/fontsource/variable/lapidar-ewallee"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "2e43253412dd97fff75041fd7f72da2810b0820c76a9bdf6cb19dcca75edd07d",
+  "publishHash": "5bb4cb51ed411ccdd26a6d1d564b2cd67f76c2cf2a538056dca4da95697f275d",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

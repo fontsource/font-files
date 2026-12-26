@@ -1,0 +1,120 @@
+{
+  "artifact": "fc38eec29ceaf225a96e100baff9b80a67860a656e822bc95c4256b41f40d59d",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "dasa",
+    "family": "Dasa",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2016 Dan Reynolds.",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "gurmukhi",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Dasa",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A1-A9, U+AB-AC, U+AE-B4, U+B6-B9, U+BB-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "dasa-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "gurmukhi",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+964-965, U+A01-A03, U+A05-A0A, U+A0F-A10, U+A13-A28, U+A2A-A30, U+A32-A33, U+A35-A36, U+A38-A39, U+A3C, U+A3E-A42, U+A47-A48, U+A4B-A4D, U+A51, U+A59-A5C, U+A5E, U+A66-A75, U+200B, U+20B9, U+25CC, U+262C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "dasa-gurmukhi-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+136-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-15B, U+15E-167, U+16A-16B, U+16E-17E, U+1FC-1FD, U+218-21B, U+237, U+259, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+312, U+326, U+1E80-1E85, U+1EF2-1EF3, U+2020-2021, U+2030, U+2202, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "dasa-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "gurmukhi.css": [
+        1
+      ],
+      "gurmukhi-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/dasa-extra-400-normal.woff2": {
+      "sha256": "c530c2f41ebbd1706f3043b6fd285a3afd5797e685bdf074ce890ed63861e59b",
+      "size": 11880
+    },
+    "files/dasa-gurmukhi-400-normal.woff2": {
+      "sha256": "9ebd3babcc74ab0cbaf21118b8d70746874b1d399c4149e6bd02733fefaded7d",
+      "size": 15388
+    },
+    "files/dasa-latin-400-normal.woff2": {
+      "sha256": "ae8e7d43e7f1ebb5062ce40cc0e03d5d1adf2baa4b76372e3902f7a493bb161e",
+      "size": 20092
+    }
+  }
+}

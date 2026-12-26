@@ -1,0 +1,24 @@
+$metadata: (
+  'id': 'thyra-13',
+  'family': 'Thyra 13',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('latin', 'greek', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-22, U+27-29, U+2B-3B, U+3F, U+41-5A, U+61-7A, U+A0, U+AB, U+B7, U+BB, U+CF, U+EF, U+FF, U+2013-2014, U+2018-2019, U+201C-201D', 'sources': (('filename': 'thyra-13-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'greek', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20, U+A0, U+386, U+388-38A, U+38C, U+38E-3A1, U+3A3-3CE', 'sources': (('filename': 'thyra-13-greek-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+178', 'sources': (('filename': 'thyra-13-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1, 2,),
+    'latin.css': (0,),
+    'latin-400.css': (0,),
+    'greek.css': (1,),
+    'greek-400.css': (1,),
+    'extra.css': (2,),
+    'extra-400.css': (2,),
+    'index.css': (0, 1, 2,),
+  ),
+) !default;

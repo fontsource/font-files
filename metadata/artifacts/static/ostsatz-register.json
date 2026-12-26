@@ -1,0 +1,92 @@
+{
+  "artifact": "d30aa521e4ed298d650e088a04c0235ffd3dd1c4e1beb5c407e68f2cb5701040",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "ostsatz-register",
+    "family": "Ostsatz Register",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2026, civico GmbH",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Ostsatz Register",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ostsatz-register-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-101, U+106-10D, U+112-113, U+116-117, U+11A-11D, U+120-121, U+128-12B, U+130, U+139-13A, U+13D-13E, U+141-144, U+147-148, U+14C-14D, U+154-155, U+158-161, U+168-16B, U+16E-16F, U+176-17E, U+237, U+2C7, U+2D9, U+1E9E, U+2010-2011, U+202F, U+2190, U+2192",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ostsatz-register-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/ostsatz-register-extra-400-normal.woff2": {
+      "sha256": "6e243b159b275cc64212fa756cee1b9acfd66d84d40ccd49190212d4f124087a",
+      "size": 3252
+    },
+    "files/ostsatz-register-latin-400-normal.woff2": {
+      "sha256": "f8e7be2f9a07b2bc6a092047b5c1998eb3373db5f5018ef69a3d641c0b4f34b1",
+      "size": 8436
+    }
+  }
+}

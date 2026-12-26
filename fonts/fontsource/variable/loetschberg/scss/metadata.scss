@@ -1,0 +1,21 @@
+$metadata: (
+  'id': 'loetschberg',
+  'family': 'Lötschberg',
+  'variable': true,
+  'defaults': ('weight': 100 900, 'style': 'normal', 'axis': 'wght'),
+  'subsets': ('latin',),
+  'styles': ('normal',),
+  'weights': ('100 900',),
+  'axisTags': ('standard.css': ('wdth', 'wght',), 'wdth.css': ('wdth', 'wght',), 'wght.css': ('wght',), 'index.css': ('wght',)),
+  'faces': (
+    ('subset': 'latin', 'axisKey': 'standard', 'weight': 100 900, 'style': 'normal', 'stretch': '75% 125%', 'unicodeRange': 'U+20-7E, U+A0-FF, U+131', 'sources': (('filename': 'loetschberg-latin-standard-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin', 'axisKey': 'wdth', 'weight': 100 900, 'style': 'normal', 'stretch': '75% 125%', 'unicodeRange': 'U+20-7E, U+A0-FF, U+131', 'sources': (('filename': 'loetschberg-latin-wdth-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin', 'axisKey': 'wght', 'weight': 100 900, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+A0-FF, U+131', 'sources': (('filename': 'loetschberg-latin-wght-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    'standard.css': (0,),
+    'wdth.css': (1,),
+    'wght.css': (2,),
+    'index.css': (2,),
+  ),
+) !default;

@@ -1,0 +1,24 @@
+$metadata: (
+  'id': 'sans-normalcy',
+  'family': 'Sans Normalcy',
+  'variable': false,
+  'defaults': ('weight': 700, 'style': 'normal', 'axis': null),
+  'subsets': ('latin', 'cyrillic', 'extra',),
+  'styles': ('normal',),
+  'weights': (700,),
+  'faces': (
+    ('subset': 'latin', 'weight': 700, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+A1, U+AA-AB, U+AF-B0, U+B5, U+BA-BB, U+BF-D6, U+D9-DD, U+DF-F6, U+F9-FD, U+FF, U+152-153', 'sources': (('filename': 'sans-normalcy-latin-700-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'cyrillic', 'weight': 700, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20, U+400-408, U+410-458, U+490-491', 'sources': (('filename': 'sans-normalcy-cyrillic-700-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 700, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+100-107, U+10C-111, U+118-11B, U+128-129, U+141-144, U+147-148, U+158-15B, U+160-161, U+164-165, U+16E-16F, U+179-17E, U+18F, U+1A0-1A1, U+1AF-1B0, U+1E2-1E3, U+1FC-1FD, U+391-3A1, U+3A3-3A9, U+3B1-3C9, U+1E9E, U+1EA0-1EF9, U+2260', 'sources': (('filename': 'sans-normalcy-extra-700-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '700.css': (0, 1, 2,),
+    'latin.css': (0,),
+    'latin-700.css': (0,),
+    'cyrillic.css': (1,),
+    'cyrillic-700.css': (1,),
+    'extra.css': (2,),
+    'extra-700.css': (2,),
+    'index.css': (0, 1, 2,),
+  ),
+) !default;

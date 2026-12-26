@@ -1,0 +1,143 @@
+{
+  "artifact": "f75df28b8e192fb5895a835cab2074ea5feca8174c23347e55c684256115ed2a",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "mimikro",
+    "family": "Mimikro",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2020 Matthias Roggo (bskp@posteo.ch)",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      300,
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Mimikro",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20-22, U+27-29, U+2C-2E, U+3A-3B, U+3F, U+41-5A, U+60-7A, U+A8, U+B4, U+B8, U+C0-C1, U+C4, U+C7-C9, U+CC-CD, U+D2-D4, U+D6, U+D9-DA, U+DC, U+E0-E1, U+E4, U+E7-E9, U+EC-ED, U+F2-F4, U+F6, U+F9-FA, U+FC, U+131, U+2C6, U+300-301, U+308, U+2013, U+2018-201A, U+201C-201E, U+2026",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mimikro-latin-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+1DB-1DC, U+302, U+327",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mimikro-extra-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-22, U+27-29, U+2C-2E, U+33, U+3A-3B, U+3F, U+41-5A, U+60-7A, U+A8, U+B4, U+B8, U+C0-C1, U+C4, U+C7-C9, U+CC-CD, U+D2-D4, U+D6, U+D9-DA, U+DC, U+E0-E1, U+E4, U+E7-E9, U+EC-ED, U+F2-F4, U+F6, U+F9-FA, U+FC, U+131, U+2C6, U+300-301, U+308, U+2013, U+2018-201A, U+201C-201E, U+2026",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mimikro-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+1DB-1DC, U+302, U+327",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mimikro-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "300.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0,
+        2
+      ],
+      "latin-300.css": [
+        0
+      ],
+      "extra.css": [
+        1,
+        3
+      ],
+      "extra-300.css": [
+        1
+      ],
+      "400.css": [
+        2,
+        3
+      ],
+      "latin-400.css": [
+        2
+      ],
+      "extra-400.css": [
+        3
+      ],
+      "index.css": [
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/mimikro-extra-300-normal.woff2": {
+      "sha256": "0e0874c916104d5e974032f253d421fc9b2c8e61a80c77fd3a3381475bd69b12",
+      "size": 2056
+    },
+    "files/mimikro-extra-400-normal.woff2": {
+      "sha256": "2e15ed75b00bfb2008fdbf85664a3332e6830474970cefe380d8b81537c52a03",
+      "size": 2176
+    },
+    "files/mimikro-latin-300-normal.woff2": {
+      "sha256": "0f5e5d4577aa512446f58bbd0481f963fd0175232cbec18696cb1d9985846ef9",
+      "size": 25816
+    },
+    "files/mimikro-latin-400-normal.woff2": {
+      "sha256": "00e57a20a039e39a01040a48b8f71b16027af2b76a10c7c724aa617202a9625d",
+      "size": 26020
+    }
+  }
+}

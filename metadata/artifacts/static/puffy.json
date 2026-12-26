@@ -1,0 +1,92 @@
+{
+  "artifact": "4dfdecfa52bd88afb2d0973f8a8aacc88ae1eefb18cdb7af6d2168bb77d07618",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "puffy",
+    "family": "Puffy",
+    "provider": "fontsource",
+    "attribution": "Copyright 2023, Stefie Justprince. Puffy (https://github.com/eifetx)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Puffy",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A1-A3, U+A5-AB, U+AE-B0, U+B2-B4, U+B6-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "puffy-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-12B, U+12E-130, U+134-149, U+14C-151, U+154-17E, U+218-21B, U+237, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+326, U+394, U+3BC, U+3C0, U+1E80-1E85, U+2020-2021, U+2030, U+20A3-20A4, U+220F, U+2211, U+2219, U+221E, U+2248, U+2260, U+25CA",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "puffy-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/puffy-extra-400-normal.woff2": {
+      "sha256": "dae3dabbaf6470d9eaa0d86e901052678ce981c26a9d737e50ba764c8e2ca4fe",
+      "size": 8392
+    },
+    "files/puffy-latin-400-normal.woff2": {
+      "sha256": "80060d77fb32b082bbd341fab67f66148bcc0b8aebba2b5dba4eb5d39271a536",
+      "size": 15332
+    }
+  }
+}

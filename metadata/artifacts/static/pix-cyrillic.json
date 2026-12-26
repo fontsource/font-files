@@ -1,0 +1,120 @@
+{
+  "artifact": "b0ec7b0c43a9624295e426ded6b548130fb4c7c4cb7a99e68f3161cd0bbbd9cd",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "pix-cyrillic",
+    "family": "Pix Cyrillic",
+    "provider": "fontsource",
+    "attribution": "2023 zedseven, lotva\nBased on Pixellari (https://github.com/zedseven/Pixellari)\nZacchary Dempsey-Plante (zedseven)\nZaccharyDempseyP",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      500
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Pix Cyrillic",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2014, U+201C, U+201E, U+20AC, U+2191, U+2193",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "pix-cyrillic-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+401, U+404, U+406-407, U+40E, U+410-44F, U+451, U+454, U+456-457, U+45E, U+490-491",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "pix-cyrillic-cyrillic-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17E, U+20BD, U+2190, U+2192, U+3000",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "pix-cyrillic-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "500.css": [
+        0,
+        1,
+        2
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-500.css": [
+        0
+      ],
+      "cyrillic.css": [
+        1
+      ],
+      "cyrillic-500.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-500.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/pix-cyrillic-cyrillic-500-normal.woff2": {
+      "sha256": "18e49bb8cc018847aa9d463cc657b277ab60212271e5b2dc7912b8af480e15fc",
+      "size": 1968
+    },
+    "files/pix-cyrillic-extra-500-normal.woff2": {
+      "sha256": "c92e52d2ca0e12537f68e2041350077c32107ce50ee57091b94a945c3aed3c4e",
+      "size": 2760
+    },
+    "files/pix-cyrillic-latin-500-normal.woff2": {
+      "sha256": "69568ebe2f6d81fd5c77c11ec9efd7d1c987e9480702c39a3183a9b8111df2b4",
+      "size": 3692
+    }
+  }
+}

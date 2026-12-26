@@ -1,0 +1,19 @@
+$metadata: (
+  'id': 'lapidar-ewallee',
+  'family': 'Lapidar-Ewallee',
+  'variable': true,
+  'defaults': ('weight': 400 900, 'style': 'normal', 'axis': 'wght'),
+  'subsets': ('latin', 'cyrillic', 'extra',),
+  'styles': ('normal',),
+  'weights': ('400 900',),
+  'axisTags': ('wght.css': ('wght',), 'index.css': ('wght',)),
+  'faces': (
+    ('subset': 'latin', 'axisKey': 'wght', 'weight': 400 900, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-22, U+27-29, U+2C-3B, U+3F, U+41-5B, U+5D, U+61-7A, U+A0, U+AB, U+B7, U+BB, U+D7, U+2013-2014, U+2018-201A, U+201C-201E, U+2039-203A', 'sources': (('filename': 'lapidar-ewallee-latin-wght-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'cyrillic', 'axisKey': 'wght', 'weight': 400 900, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20, U+A0, U+401, U+410-44F, U+451, U+2116', 'sources': (('filename': 'lapidar-ewallee-cyrillic-wght-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'axisKey': 'wght', 'weight': 400 900, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20BD', 'sources': (('filename': 'lapidar-ewallee-extra-wght-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    'wght.css': (0, 1, 2,),
+    'index.css': (0, 1, 2,),
+  ),
+) !default;

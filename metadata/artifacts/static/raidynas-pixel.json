@@ -1,0 +1,92 @@
+{
+  "artifact": "5a720991cf81a3e6fbbd742103a2a2855199a01bf77c414582e38e697005a026",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "raidynas-pixel",
+    "family": "Raidynas Pixel",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 Justas (https://kokybiskasvetaine.lt/)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Raidynas Pixel",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+AB, U+B0, U+B7, U+BB, U+C4, U+D5-D6, U+DC, U+DF, U+E4, U+F5-F6, U+FC, U+131, U+2013-2014, U+201C-201E, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "raidynas-pixel-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-101, U+104-105, U+10C-10D, U+112-113, U+116-119, U+122-123, U+12A-12B, U+12E-12F, U+136-137, U+13B-13C, U+145-146, U+160-161, U+16A-16B, U+172-173, U+17D-17E",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "raidynas-pixel-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/raidynas-pixel-extra-400-normal.woff2": {
+      "sha256": "9beab55ee1c13eb3850d33b72d43046a78c1e551d8c24ae51ad877ae3de3ef8c",
+      "size": 1012
+    },
+    "files/raidynas-pixel-latin-400-normal.woff2": {
+      "sha256": "334b09acf4d469f71256e4fab99b2d0a42dae1e62a65d1283d9a6646d195d0bd",
+      "size": 1832
+    }
+  }
+}

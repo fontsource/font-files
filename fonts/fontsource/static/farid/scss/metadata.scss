@@ -1,0 +1,24 @@
+$metadata: (
+  'id': 'farid',
+  'family': 'Farid',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('latin', 'arabic', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+20-7E, U+A1-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212', 'sources': (('filename': 'farid-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'arabic', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+0, U+20, U+609-60A, U+60C, U+61B, U+61F, U+621-63A, U+640-656, U+66A, U+66D, U+670, U+674, U+67E, U+686, U+698, U+6A9, U+6AF, U+6C0, U+6CC, U+6F0-6F9, U+FB56-FB59, U+FB7A-FB7D, U+FB8A-FB8B, U+FB8E-FB95, U+FBA4-FBA5, U+FBE8-FBE9, U+FBFC-FBFF, U+FC5E-FC63, U+FE80-FEFC', 'sources': (('filename': 'farid-arabic-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+100-113, U+116-12B, U+12E-130, U+134-13E, U+141-148, U+14A-14D, U+150-151, U+154-17E, U+192, U+218-21B, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+1E02-1E03, U+1E0A-1E0B, U+1E1E-1E1F, U+1E40-1E41, U+1E56-1E57, U+1E60-1E61, U+1E6A-1E6B, U+1E80-1E85, U+1EF2-1EF3, U+2015, U+2020-2021, U+2030-2031, U+203B, U+2070, U+2074-2079, U+2126, U+2150-215F, U+221A, U+221E, U+2260, U+2264-2265', 'sources': (('filename': 'farid-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1, 2,),
+    'latin.css': (0,),
+    'latin-400.css': (0,),
+    'arabic.css': (1,),
+    'arabic-400.css': (1,),
+    'extra.css': (2,),
+    'extra-400.css': (2,),
+    'index.css': (0, 1, 2,),
+  ),
+) !default;

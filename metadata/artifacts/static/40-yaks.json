@@ -1,0 +1,92 @@
+{
+  "artifact": "7951a8625cdca98f3c3e3fac7543615453f70e38df47c4dc938e20f40014d4c0",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "40-yaks",
+    "family": "40 Yaks",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2026 Andrew White (https://github.com/andrew-dougie)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      900
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "40 Yaks",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+B7, U+D7, U+F7, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "40-yaks-latin-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+2010-2011",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "40-yaks-extra-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "900.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-900.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-900.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/40-yaks-extra-900-normal.woff2": {
+      "sha256": "bb5ccfbb6d990bb76e8c8186474bd94cfe7a538c308b369ca9b587d85fae94b3",
+      "size": 404
+    },
+    "files/40-yaks-latin-900-normal.woff2": {
+      "sha256": "1a6108ac6e2590e31d1aae64eb1653f073f3dadacaa2e95b732deb0842408ce7",
+      "size": 2840
+    }
+  }
+}

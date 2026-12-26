@@ -1,0 +1,98 @@
+{
+  "artifact": "e98e1dba935bb7b3897da4bb8c3b5ba5d968baa420cd7069d0ad1334b3f9e986",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "paperf",
+    "family": "Paperf",
+    "provider": "fontsource",
+    "attribution": "Copyright 2023 The Funnel Project Authors (https://github.com/Dicotype/Funnel)\nCopyright 2026 The Paperf Project Authors (https://universalpaper.org)",
+    "category": "sans-serif",
+    "variable": true,
+    "weights": [
+      "300 800"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Paperf",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "300 800",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-B4, U+B6-FF, U+131, U+152-153, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 800,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "paperf-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "300 800",
+        "style": "normal",
+        "unicodeRange": "U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-15B, U+15E-161, U+164-165, U+16A-17E, U+192, U+218-21B, U+237, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2020-2021, U+2030",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 800,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "paperf-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/paperf-extra-wght-normal.woff2": {
+      "sha256": "d211407aabd7d2d3c2d5eff5b41e2fda381ed34057869b9365bc658c0261d6f1",
+      "size": 8292
+    },
+    "files/paperf-latin-wght-normal.woff2": {
+      "sha256": "aa2a253535feaebd96696dd18b5fb3631dd7368157a9e12d85b60bf7dc394b0f",
+      "size": 17360
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "artifact": "3bfa6fd551ee7c25f3d3c29edaa82e0441d4a3721ad890997c45191d0cc00a24",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "kubet-mono",
+    "family": "Kubet Mono",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 Vukasin Kubet (https://github.com/kubet/kubet-mono)",
+    "category": "monospace",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Kubet Mono",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+300-301, U+303-304, U+308, U+2022, U+2026, U+2191, U+2193",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "kubet-mono-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "kubet-mono-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+1C4-1CC, U+302, U+306-307, U+30A-30C, U+327-328, U+2190, U+2192, U+2194-2195, U+21D0, U+21D2, U+21D4, U+221E, U+2248, U+2260, U+2264-2265, U+2500-259F, U+2713, U+2717, U+2800-28FF, U+E0A0-E0A3, U+E0B0-E0B3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "kubet-mono-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "cyrillic.css": [
+        1
+      ],
+      "cyrillic-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/kubet-mono-cyrillic-400-normal.woff2": {
+      "sha256": "03dab38349c7f1c04024ef2ed9729f014270be6a01c06294f5a96e41c93e2d9f",
+      "size": 6560
+    },
+    "files/kubet-mono-extra-400-normal.woff2": {
+      "sha256": "b0c1f7fbf74f2677b42ca1cd095be3573e516db6c00eb386a586096dac66f816",
+      "size": 13460
+    },
+    "files/kubet-mono-latin-400-normal.woff2": {
+      "sha256": "ea2f1ffc7fd4cc56f6481fd27274ca9d46fe6973d7c925b35769d219425ad8a3",
+      "size": 14756
+    }
+  }
+}

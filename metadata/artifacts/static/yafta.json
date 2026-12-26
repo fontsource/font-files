@@ -1,0 +1,120 @@
+{
+  "artifact": "05e7f4c65615c66cabb19bf1c1c906d1157b4302c908336e5f98828d7c7fc47a",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "yafta",
+    "family": "Yafta",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 The Yafta Project Authors (https://github.com/elalmy/yafta)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "arabic",
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Yafta",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "yafta-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+609, U+60C-60D, U+615, U+61B, U+61F, U+621-63A, U+640-656, U+658, U+660-671, U+679, U+67E, U+686, U+688, U+691, U+698, U+6A1, U+6A4, U+6A9, U+6AF, U+6BA, U+6BE, U+6C1, U+6CC, U+6D2, U+6D4, U+6DB, U+6F0-6F9, U+763, U+200C-200E, U+FD3E-FD3F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "yafta-arabic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+14A-14B, U+150-151, U+154-155, U+158-15B, U+15E-167, U+16A-16B, U+16E-17E, U+218-21B, U+237, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+302, U+306-307, U+30A-30C, U+312, U+326-328, U+331, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+200F, U+2028-2029, U+20B9, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "yafta-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "arabic.css": [
+        1
+      ],
+      "arabic-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/yafta-arabic-400-normal.woff2": {
+      "sha256": "449cc553edd5b7bfac8e7e2575d46f32de75c2dce71f66d20ec8bfc0e3123d24",
+      "size": 13368
+    },
+    "files/yafta-extra-400-normal.woff2": {
+      "sha256": "7ff6658b3531962e7b9ed52b0d733d21565752b62b7fd224d4d28fcc235e35b1",
+      "size": 7864
+    },
+    "files/yafta-latin-400-normal.woff2": {
+      "sha256": "52e81b064caec9439cc15e646335cb91957be6d396a2478a31c352ebf90bc611",
+      "size": 13704
+    }
+  }
+}

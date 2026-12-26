@@ -1,0 +1,135 @@
+{
+  "artifact": "265eeb3d95ec48911f9a04fecc4d137a4593c9e44e846654813ad1c5c7b66731",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "korab-reveal",
+    "family": "Korab Reveal",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 The Korab Blur Project Authors (https://korab.design)\nKorab Blur is made for korab.design from Aileron 0.102 by Sora Sagano (dot colon),\nwhich is dedicated to the public domain under CC0 1.0 Universal.\nAileron: https://dotcolon.net/fonts/aileron/",
+    "category": "display",
+    "variable": true,
+    "weights": [
+      "400"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Korab Reveal",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A9, U+AB-AC, U+AE-B1, U+B4, U+B6-B8, U+BB, U+BF-FF, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+2039-203A, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "BLUR",
+        "axes": [
+          {
+            "tag": "BLUR",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "korab-reveal-latin-blur-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A9, U+AB-AC, U+AE-B1, U+B4, U+B6-B8, U+BB, U+BF-FF, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+2039-203A, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "BLUR",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          },
+          {
+            "tag": "opsz",
+            "min": 18,
+            "max": 96,
+            "default": 96
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "korab-reveal-latin-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A9, U+AB-AC, U+AE-B1, U+B4, U+B6-B8, U+BB, U+BF-FF, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+2039-203A, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 18,
+            "max": 96,
+            "default": 96
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "korab-reveal-latin-opsz-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "blur.css": [
+        0
+      ],
+      "full.css": [
+        1
+      ],
+      "opsz.css": [
+        2
+      ],
+      "index.css": [
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/korab-reveal-latin-blur-normal.woff2": {
+      "sha256": "a5023e13936b7450b1059a1199a2c08cc67b3980c6c4fee6ee08100df13464c6",
+      "size": 65392
+    },
+    "files/korab-reveal-latin-full-normal.woff2": {
+      "sha256": "9c4cfe5680db088101c02e1e61fbda0beaaf53e56ffd4296d176cfed6085364a",
+      "size": 127568
+    },
+    "files/korab-reveal-latin-opsz-normal.woff2": {
+      "sha256": "59ba14d1724c150c513d6aa4ad0ede17d72a8b81d97656a03add724638f3cfbe",
+      "size": 65332
+    }
+  }
+}

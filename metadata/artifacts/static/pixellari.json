@@ -1,0 +1,92 @@
+{
+  "artifact": "81efe2c1549b4fd24cad707cadf3a6086b2fd2bd07bf60f8b8b064f50a4a1f2a",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "pixellari",
+    "family": "Pixellari",
+    "provider": "fontsource",
+    "attribution": "Zacchary Dempsey-Plante (zedseven)\nZaccharyDempseyP",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      500
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Pixellari",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "pixellari-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17E, U+3000",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "pixellari-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "500.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-500.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-500.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/pixellari-extra-500-normal.woff2": {
+      "sha256": "1df2cccaf3fcf234b8fb1d0070ce8b16a10e36ab61b5afd35b1fd42a7409e315",
+      "size": 2484
+    },
+    "files/pixellari-latin-500-normal.woff2": {
+      "sha256": "86c4f37efd4a23882707615d669e0a5f161d919d5dc7a35d7d0fd3df944b8b78",
+      "size": 3364
+    }
+  }
+}

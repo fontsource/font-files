@@ -1,0 +1,92 @@
+{
+  "artifact": "e6416e6ca1d4b17b0fd13ce3412aa4477d8472221a3450de1111bff12dbeb8b0",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "putnik",
+    "family": "Putnik",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2020, la-ninpre (leobrekalini@gmail.com)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "extra"
+    ],
+    "defaultSubset": "cyrillic"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Putnik",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+401, U+410-44F, U+451",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "putnik-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+21-22, U+28-2A, U+2C-3B, U+3D, U+3F, U+5C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "putnik-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "cyrillic.css": [
+        0
+      ],
+      "cyrillic-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/putnik-cyrillic-400-normal.woff2": {
+      "sha256": "8625e117d69e09878cfe76b28cdce50f1223bf86d1746986f59eb7570bdb0e79",
+      "size": 9008
+    },
+    "files/putnik-extra-400-normal.woff2": {
+      "sha256": "6b7bf53ecfe76a66e95411d51fd60062af974ecd0b26c8e2dac9a264ed91faae",
+      "size": 5668
+    }
+  }
+}

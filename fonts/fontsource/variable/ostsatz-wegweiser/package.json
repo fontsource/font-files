@@ -1,0 +1,60 @@
+{
+  "name": "@fontsource-variable/ostsatz-wegweiser",
+  "version": "6.0.0",
+  "description": "Self-host the Ostsatz Wegweiser font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "ostsatz-wegweiser",
+    "Ostsatz Wegweiser",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/ostsatz-wegweiser",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/fontsource/variable/ostsatz-wegweiser"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "c9467f652a9f7c4abec60ffbe182c39202f08d25a4526466d85eb072093ae6cc",
+  "publishHash": "4d3a4bf8233579618b4fb96e3459c9f0003cbf0f9141e1f62943bb1453c53f65",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "artifact": "700a25d4e7f1d500cc9f98f8666d1fc58ea1f268f7d66b5a24526f0b832442af",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "thyra-13",
+    "family": "Thyra 13",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 The Thyra 13 Project Authors (Konstantinos Prepis, GEFYRA studio)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "greek",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Thyra 13",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-22, U+27-29, U+2B-3B, U+3F, U+41-5A, U+61-7A, U+A0, U+AB, U+B7, U+BB, U+CF, U+EF, U+FF, U+2013-2014, U+2018-2019, U+201C-201D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "thyra-13-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+386, U+388-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "thyra-13-greek-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+178",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "thyra-13-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "greek.css": [
+        1
+      ],
+      "greek-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/thyra-13-extra-400-normal.woff2": {
+      "sha256": "02caecc370d007a476032dc68886d8c17b1d4b3eea5b32203059c4d538724d14",
+      "size": 476
+    },
+    "files/thyra-13-greek-400-normal.woff2": {
+      "sha256": "c55793afccb329134e6bcc0ea57680066351a5f47c02bc3c7817549ebe9916b3",
+      "size": 1492
+    },
+    "files/thyra-13-latin-400-normal.woff2": {
+      "sha256": "a89a1cd1796dec29262d12a0a347a2939dc4b438567165cd167b2475a9f46c32",
+      "size": 2712
+    }
+  }
+}

@@ -1,0 +1,21 @@
+$metadata: (
+  'id': 'raidynas-pixel',
+  'family': 'Raidynas Pixel',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('latin', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+AB, U+B0, U+B7, U+BB, U+C4, U+D5-D6, U+DC, U+DF, U+E4, U+F5-F6, U+FC, U+131, U+2013-2014, U+201C-201E, U+20AC', 'sources': (('filename': 'raidynas-pixel-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+100-101, U+104-105, U+10C-10D, U+112-113, U+116-119, U+122-123, U+12A-12B, U+12E-12F, U+136-137, U+13B-13C, U+145-146, U+160-161, U+16A-16B, U+172-173, U+17D-17E', 'sources': (('filename': 'raidynas-pixel-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1,),
+    'latin.css': (0,),
+    'latin-400.css': (0,),
+    'extra.css': (1,),
+    'extra-400.css': (1,),
+    'index.css': (0, 1,),
+  ),
+) !default;

@@ -1,0 +1,21 @@
+$metadata: (
+  'id': '40-yaks',
+  'family': '40 Yaks',
+  'variable': false,
+  'defaults': ('weight': 900, 'style': 'normal', 'axis': null),
+  'subsets': ('latin', 'extra',),
+  'styles': ('normal',),
+  'weights': (900,),
+  'faces': (
+    ('subset': 'latin', 'weight': 900, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+A0, U+B7, U+D7, U+F7, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+2212', 'sources': (('filename': '40-yaks-latin-900-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 900, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+2010-2011', 'sources': (('filename': '40-yaks-extra-900-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '900.css': (0, 1,),
+    'latin.css': (0,),
+    'latin-900.css': (0,),
+    'extra.css': (1,),
+    'extra-900.css': (1,),
+    'index.css': (0, 1,),
+  ),
+) !default;

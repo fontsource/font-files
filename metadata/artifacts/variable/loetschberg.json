@@ -1,0 +1,141 @@
+{
+  "artifact": "749e9493f781edc269063cc0d2c68c248c36918130b7fb275707ff03e67049ca",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "loetschberg",
+    "family": "Lötschberg",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2026 ADCV",
+    "category": "display",
+    "variable": true,
+    "weights": [
+      "100 900"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Lötschberg",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 125,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 125%",
+        "sources": [
+          {
+            "filename": "loetschberg-latin-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 125,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 125%",
+        "sources": [
+          {
+            "filename": "loetschberg-latin-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "loetschberg-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "standard.css": [
+        0
+      ],
+      "wdth.css": [
+        1
+      ],
+      "wght.css": [
+        2
+      ],
+      "index.css": [
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/loetschberg-latin-standard-normal.woff2": {
+      "sha256": "40c92986df9c2ac20423ba08d6ebb8496c7f0f687e7ad91d523767c4f66308e7",
+      "size": 161332
+    },
+    "files/loetschberg-latin-wdth-normal.woff2": {
+      "sha256": "40c92986df9c2ac20423ba08d6ebb8496c7f0f687e7ad91d523767c4f66308e7",
+      "size": 161332
+    },
+    "files/loetschberg-latin-wght-normal.woff2": {
+      "sha256": "a7b83b68a8a183b8394b4cf72356cf4c64b79346fdd0eebd1fc48453a273a1d5",
+      "size": 66916
+    }
+  }
+}

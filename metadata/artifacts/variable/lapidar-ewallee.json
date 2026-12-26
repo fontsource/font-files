@@ -1,0 +1,129 @@
+{
+  "artifact": "bd8f04a4709c2d9a167d5f248d20edaaa4ce2c378782f45c6d45113a08fe45e4",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "lapidar-ewallee",
+    "family": "Lapidar-Ewallee",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 Ewallee",
+    "category": "display",
+    "variable": true,
+    "weights": [
+      "400 900"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Lapidar-Ewallee",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "400 900",
+        "style": "normal",
+        "unicodeRange": "U+20-22, U+27-29, U+2C-3B, U+3F, U+41-5B, U+5D, U+61-7A, U+A0, U+AB, U+B7, U+BB, U+D7, U+2013-2014, U+2018-201A, U+201C-201E, U+2039-203A",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lapidar-ewallee-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "400 900",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+401, U+410-44F, U+451, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lapidar-ewallee-cyrillic-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400 900",
+        "style": "normal",
+        "unicodeRange": "U+20BD",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lapidar-ewallee-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1,
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/lapidar-ewallee-cyrillic-wght-normal.woff2": {
+      "sha256": "a41f35a80c53dfc1f2c4dd7b64935769ea2aa4430ef45965e0b7441b3bd9dda4",
+      "size": 25816
+    },
+    "files/lapidar-ewallee-extra-wght-normal.woff2": {
+      "sha256": "d790403e8bdd2881c96dd772503746cede70ded788bfa124bebd5fdd1659a0f1",
+      "size": 1376
+    },
+    "files/lapidar-ewallee-latin-wght-normal.woff2": {
+      "sha256": "3cd71ded2683c6f419e35a07abec2fbaadc4489a1d5cd9afc49931b15056cde4",
+      "size": 28240
+    }
+  }
+}

@@ -1,0 +1,21 @@
+$metadata: (
+  'id': 'putnik',
+  'family': 'Putnik',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('cyrillic', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'cyrillic', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20, U+401, U+410-44F, U+451', 'sources': (('filename': 'putnik-cyrillic-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+21-22, U+28-2A, U+2C-3B, U+3D, U+3F, U+5C', 'sources': (('filename': 'putnik-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1,),
+    'cyrillic.css': (0,),
+    'cyrillic-400.css': (0,),
+    'extra.css': (1,),
+    'extra-400.css': (1,),
+    'index.css': (0, 1,),
+  ),
+) !default;

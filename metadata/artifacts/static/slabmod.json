@@ -1,0 +1,92 @@
+{
+  "artifact": "6347d7960c356de7ba6c0ceac375d4547a2baa91041dc475953a08b535ac62ce",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "slabmod",
+    "family": "SlabMod",
+    "provider": "fontsource",
+    "attribution": "Copyright 2021 LXGW (https://github.com/lxgw/SlabMod)\nCopyright 2013 Tiro Typeworks Ltd (www.tiro.com)",
+    "category": "serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "SlabMod",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "slabmod-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+1D, U+100-130, U+132-137, U+139-148, U+14A-151, U+154-17E, U+192, U+1CE, U+1D0, U+1D2, U+1D4, U+1D6, U+1D8, U+1DA, U+1DC, U+1F9, U+218-21B, U+237, U+251, U+261, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+302, U+306-307, U+30A-30C, U+312, U+315, U+326-328, U+1E80-1E85, U+1EF2-1EF3, U+2020-2021, U+2030, U+2070, U+2074, U+FB00-FB04",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "slabmod-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/slabmod-extra-400-normal.woff2": {
+      "sha256": "8fa9d9cca8269cbdc06ad63e4fe2c59867afce01f83acbe9eb49cf15bb771953",
+      "size": 9732
+    },
+    "files/slabmod-latin-400-normal.woff2": {
+      "sha256": "8d7a86e8d12b884af217747874fc6a9491f7dee38c04bd5a76d4385157f40164",
+      "size": 16004
+    }
+  }
+}

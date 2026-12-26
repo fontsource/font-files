@@ -1,0 +1,92 @@
+{
+  "artifact": "99e395bfffb755217ea9c465d2025f3e7bf415c42d80d43131d96cb1e61d7c86",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "jiva-mono",
+    "family": "Jiva Mono",
+    "provider": "fontsource",
+    "attribution": "Copyright 2025 Abhimanyu Rana @planetabhi (https://planetabhi.com/)",
+    "category": "monospace",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Jiva Mono",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A1-A3, U+A6, U+A8-A9, U+AB, U+AE, U+B0-B1, U+B7, U+BB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jiva-mono-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+1, U+20B9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jiva-mono-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/jiva-mono-extra-400-normal.woff2": {
+      "sha256": "8adb88041d438d32ac538e049f209b94bdc8f4fefd1fbff0ed7a5761805dada4",
+      "size": 624
+    },
+    "files/jiva-mono-latin-400-normal.woff2": {
+      "sha256": "9399606b488046010f023f84af129dab0b2320052a234d166fff55b6c37d480a",
+      "size": 2448
+    }
+  }
+}

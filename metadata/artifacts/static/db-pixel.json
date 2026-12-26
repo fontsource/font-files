@@ -1,0 +1,92 @@
+{
+  "artifact": "69a3fbae6390d111a4c47490a748736616411f0630f96156d30c76cc037df1b0",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "db-pixel",
+    "family": "db-pixel",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2025, Daan Blom (https://github.com/daanblom/db-pixel)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "db-pixel",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "db-pixel-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+80",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "db-pixel-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/db-pixel-extra-400-normal.woff2": {
+      "sha256": "28dccb58c2411a10db3e2cf9fea19e6697a3517c8384606d68f48bc7e726d854",
+      "size": 572
+    },
+    "files/db-pixel-latin-400-normal.woff2": {
+      "sha256": "ac92db3fff74333e5ba820609d3a07589d9c5b80e00a8420ae94f82639ae8e6d",
+      "size": 9272
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "@fontsource-variable/glf-cikutra",
+  "version": "6.0.0",
+  "description": "Self-host the GLF Cikutra font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "glf-cikutra",
+    "GLF Cikutra",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/glf-cikutra",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/fontsource/variable/glf-cikutra"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "9ece40ffbc505ceb65d191db613a5feb7283b56ced6fe75887acf7f0abbc6dae",
+  "publishHash": "4dd2f5981bc66ca87ac0a962da90c2a31dee92366c005500dee4f3ccb04718c5",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

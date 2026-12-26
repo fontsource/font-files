@@ -1,0 +1,19 @@
+$metadata: (
+  'id': 'korab-morph',
+  'family': 'Korab Morph',
+  'variable': true,
+  'defaults': ('weight': 700, 'style': 'normal', 'axis': 'blur'),
+  'subsets': ('latin',),
+  'styles': ('normal',),
+  'weights': ('700',),
+  'axisTags': ('blur.css': ('blur',), 'full.css': ('blur',), 'index.css': ('blur',)),
+  'faces': (
+    ('subset': 'latin', 'axisKey': 'blur', 'weight': 700, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+A0, U+2013-2014, U+2018-2019, U+201C-201D', 'sources': (('filename': 'korab-morph-latin-blur-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin', 'axisKey': 'full', 'weight': 700, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+A0, U+2013-2014, U+2018-2019, U+201C-201D', 'sources': (('filename': 'korab-morph-latin-full-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    'blur.css': (0,),
+    'full.css': (1,),
+    'index.css': (0,),
+  ),
+) !default;

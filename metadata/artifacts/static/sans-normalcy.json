@@ -1,0 +1,120 @@
+{
+  "artifact": "062f2d3c2ac5895f066f994540d3ee905c34fde2a7dd29fcf07eb9583e4ef3c4",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "sans-normalcy",
+    "family": "Sans Normalcy",
+    "provider": "fontsource",
+    "attribution": "Copyright 2022-2023 SYwaves, EN SCP Wiki Technical Team (https://github.com/scpwiki/normalcy-sans)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      700
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Sans Normalcy",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A1, U+AA-AB, U+AF-B0, U+B5, U+BA-BB, U+BF-D6, U+D9-DD, U+DF-F6, U+F9-FD, U+FF, U+152-153",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "sans-normalcy-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+400-408, U+410-458, U+490-491",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "sans-normalcy-cyrillic-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+100-107, U+10C-111, U+118-11B, U+128-129, U+141-144, U+147-148, U+158-15B, U+160-161, U+164-165, U+16E-16F, U+179-17E, U+18F, U+1A0-1A1, U+1AF-1B0, U+1E2-1E3, U+1FC-1FD, U+391-3A1, U+3A3-3A9, U+3B1-3C9, U+1E9E, U+1EA0-1EF9, U+2260",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "sans-normalcy-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "700.css": [
+        0,
+        1,
+        2
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-700.css": [
+        0
+      ],
+      "cyrillic.css": [
+        1
+      ],
+      "cyrillic-700.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-700.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/sans-normalcy-cyrillic-700-normal.woff2": {
+      "sha256": "9954475e088417858f312e6714143228f087e4e9b2c6979211ee97149eca697e",
+      "size": 5364
+    },
+    "files/sans-normalcy-extra-700-normal.woff2": {
+      "sha256": "4c8e33b511f24326c763a204009b0fdd7be5d51c98e8bceb7296884c6aa5b2d8",
+      "size": 10208
+    },
+    "files/sans-normalcy-latin-700-normal.woff2": {
+      "sha256": "8651d722653a92de41b1a7a2fbc169a2f4a8e92f78aa2a2cc2503fe519667e5e",
+      "size": 8116
+    }
+  }
+}

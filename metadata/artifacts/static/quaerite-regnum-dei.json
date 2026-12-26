@@ -1,0 +1,92 @@
+{
+  "artifact": "a2d04cfff364c6d9dec1798cc231ad0f4d2e462f472e67d5c55d3fd1cf756b76",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "quaerite-regnum-dei",
+    "family": "Quaerite Regnum Dei",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2018, Fredrick R. Brennan (<copypaste@kittens.ph>),",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Quaerite Regnum Dei",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+2DC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "quaerite-regnum-dei-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+17F, U+204A, U+2116, U+A75B, U+A75D, U+A779-A77A, U+E8BF, U+EBA6-EBA7, U+EED6, U+EEE1, U+F1A6, U+FB00-FB02, U+FB05",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "quaerite-regnum-dei-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/quaerite-regnum-dei-extra-400-normal.woff2": {
+      "sha256": "ed614cd2352b14bef67f8b44f1917c3e4b4f114362772e24d808e5cda1fd82f8",
+      "size": 6996
+    },
+    "files/quaerite-regnum-dei-latin-400-normal.woff2": {
+      "sha256": "492b09e5ae7e9f86a6502fbc518b5c813c0e6f09a5a21287e97ec076d4ed5b11",
+      "size": 66864
+    }
+  }
+}

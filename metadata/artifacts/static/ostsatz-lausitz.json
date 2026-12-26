@@ -1,0 +1,120 @@
+{
+  "artifact": "8769fe0652bde075c384055d02d6b3d2bf87e054887efc546618c9e499eb7fb6",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "ostsatz-lausitz",
+    "family": "Ostsatz Lausitz",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2026, civico GmbH",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Ostsatz Lausitz",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ostsatz-lausitz-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+400-401, U+404, U+406-407, U+40D-40E, U+410-451, U+454, U+456-457, U+45D-45E, U+490-491, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ostsatz-lausitz-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-101, U+104-10D, U+112-113, U+116-11D, U+120-121, U+128-12B, U+130, U+139-13A, U+13D-13E, U+141-144, U+147-148, U+14C-14D, U+154-155, U+158-161, U+168-16B, U+16E-16F, U+176-17E, U+237, U+2C7, U+2D9, U+1E9E, U+2010-2011, U+202F, U+2190, U+2192",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ostsatz-lausitz-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "cyrillic.css": [
+        1
+      ],
+      "cyrillic-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/ostsatz-lausitz-cyrillic-400-normal.woff2": {
+      "sha256": "41d956b07fc781a8f5bd621eab3e14997fb56da6a41ba8c28e08c24073df0ae0",
+      "size": 3260
+    },
+    "files/ostsatz-lausitz-extra-400-normal.woff2": {
+      "sha256": "0bf867b3a6feba0a9b1ea5ee6390c99fe520386b17549bbf84e265c7d08f017d",
+      "size": 3020
+    },
+    "files/ostsatz-lausitz-latin-400-normal.woff2": {
+      "sha256": "58ce190815ea0dfb85d75ca0e2908d8316688b94cafc12bc4b317dbfbb5ac680",
+      "size": 7632
+    }
+  }
+}

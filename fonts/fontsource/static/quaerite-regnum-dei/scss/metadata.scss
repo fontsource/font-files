@@ -1,0 +1,21 @@
+$metadata: (
+  'id': 'quaerite-regnum-dei',
+  'family': 'Quaerite Regnum Dei',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('latin', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+2DC', 'sources': (('filename': 'quaerite-regnum-dei-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+17F, U+204A, U+2116, U+A75B, U+A75D, U+A779-A77A, U+E8BF, U+EBA6-EBA7, U+EED6, U+EEE1, U+F1A6, U+FB00-FB02, U+FB05', 'sources': (('filename': 'quaerite-regnum-dei-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1,),
+    'latin.css': (0,),
+    'latin-400.css': (0,),
+    'extra.css': (1,),
+    'extra-400.css': (1,),
+    'index.css': (0, 1,),
+  ),
+) !default;

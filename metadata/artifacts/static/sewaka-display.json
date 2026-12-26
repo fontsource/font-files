@@ -1,0 +1,92 @@
+{
+  "artifact": "1e4e78c9677887f5710f7743f3ee060150cd3e05596bbc8e055342cf67fe18d6",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "sewaka-display",
+    "family": "Sewaka Display",
+    "provider": "fontsource",
+    "attribution": "Copyright 2020 Sewaka Typeface Family Author (https://github.com/budapatrayasa/Sewaka-Typeface-Family)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Sewaka Display",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-5F, U+61-7E, U+A1-A3, U+A5, U+A9, U+AB, U+AD-AE, U+B0-B1, U+B6-B7, U+BB, U+BF, U+D7, U+F7, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "sewaka-display-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2D9, U+2030, U+2219, U+2260, U+2264-2265",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "sewaka-display-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/sewaka-display-extra-400-normal.woff2": {
+      "sha256": "88a50a6cffe5e79a519520abbee7f696e67c811e77aced372d061bad71cbfba0",
+      "size": 1260
+    },
+    "files/sewaka-display-latin-400-normal.woff2": {
+      "sha256": "c5da29263d3b12e5b4b1199d2a930572f00045913645a61a97b1a1b58052026a",
+      "size": 10868
+    }
+  }
+}

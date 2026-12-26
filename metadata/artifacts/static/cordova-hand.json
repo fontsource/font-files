@@ -1,0 +1,92 @@
+{
+  "artifact": "89c68c4274aec835f2943e57604f59c94914054c842ba26e7dc03fa78451dc00",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "cordova-hand",
+    "family": "Cordova Hand",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2026 Andrew White (https://github.com/andrew-dougie)",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      450
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Cordova Hand",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 450,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cordova-hand-latin-450-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 450,
+        "style": "normal",
+        "unicodeRange": "U+100-125, U+128-130, U+134-137, U+139-13E, U+141-148, U+14C-151, U+154-17E, U+2190, U+2192",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cordova-hand-extra-450-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "450.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-450.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-450.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/cordova-hand-extra-450-normal.woff2": {
+      "sha256": "61676df77fa1c568bccd48cb29550216badd94d2440c07302f92ce256d99f236",
+      "size": 7880
+    },
+    "files/cordova-hand-latin-450-normal.woff2": {
+      "sha256": "96a031f14521e52897397c99d957f34c2f96cd2396ba6a0d73e119f797dc4432",
+      "size": 21100
+    }
+  }
+}

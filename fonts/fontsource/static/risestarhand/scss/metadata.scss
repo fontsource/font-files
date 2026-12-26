@@ -1,0 +1,27 @@
+$metadata: (
+  'id': 'risestarhand',
+  'family': 'RiseStarHand',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('latin', 'extra',),
+  'styles': ('normal',),
+  'weights': (300, 400, 600,),
+  'faces': (
+    ('subset': 'latin', 'weight': 300, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+A2-A3, U+A5, U+A7, U+A9, U+AE, U+B0-B3, U+B5, U+B7, U+BC-BD, U+D7, U+F7-F8, U+2018-2019, U+201C-201D', 'sources': (('filename': 'risestarhand-latin-300-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 300, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+394', 'sources': (('filename': 'risestarhand-extra-300-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-23, U+26-29, U+2B-3B, U+3D, U+3F-5A, U+61-7A, U+2018-2019, U+201C-201D', 'sources': (('filename': 'risestarhand-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin', 'weight': 600, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-23, U+26-29, U+2B-3B, U+3D, U+3F-5A, U+61-7A, U+2018-2019, U+201C-201D', 'sources': (('filename': 'risestarhand-latin-600-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '300.css': (0, 1,),
+    'latin.css': (0, 2, 3,),
+    'latin-300.css': (0,),
+    'extra.css': (1,),
+    'extra-300.css': (1,),
+    '400.css': (2,),
+    'latin-400.css': (2,),
+    '600.css': (3,),
+    'latin-600.css': (3,),
+    'index.css': (2,),
+  ),
+) !default;

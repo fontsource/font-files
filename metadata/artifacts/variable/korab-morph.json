@@ -1,0 +1,98 @@
+{
+  "artifact": "9f95ddf998e1c0844e187002a26ee47a76d453ed3272b030f1f6ba40f3d257f6",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "korab-morph",
+    "family": "Korab Morph",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 The Korab Blur Project Authors (https://korab.design)\nKorab Blur is made for korab.design from Aileron 0.102 by Sora Sagano (dot colon),\nwhich is dedicated to the public domain under CC0 1.0 Universal.\nAileron: https://dotcolon.net/fonts/aileron/",
+    "category": "display",
+    "variable": true,
+    "weights": [
+      "700"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Korab Morph",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "700",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+2013-2014, U+2018-2019, U+201C-201D",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "BLUR",
+        "axes": [
+          {
+            "tag": "BLUR",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "korab-morph-latin-blur-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "700",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+2013-2014, U+2018-2019, U+201C-201D",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "full",
+        "axes": [
+          {
+            "tag": "BLUR",
+            "min": 0,
+            "max": 100,
+            "default": 0
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "korab-morph-latin-full-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "blur.css": [
+        0
+      ],
+      "full.css": [
+        1
+      ],
+      "index.css": [
+        0
+      ]
+    }
+  },
+  "files": {
+    "files/korab-morph-latin-blur-normal.woff2": {
+      "sha256": "56afe3d80ba079d78909572c3dbcfae35a71b468656b81a5b3220cdcd8d05007",
+      "size": 37596
+    },
+    "files/korab-morph-latin-full-normal.woff2": {
+      "sha256": "56afe3d80ba079d78909572c3dbcfae35a71b468656b81a5b3220cdcd8d05007",
+      "size": 37596
+    }
+  }
+}
