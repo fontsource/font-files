@@ -37,3 +37,7 @@ run = "node scripts/check-ots.ts"
 [tasks.check-sources]
 description = "Build and verify fonts changed since a base commit"
 run = "node scripts/check-sources.ts"
+
+[tasks.update-fonts]
+description = "Stage a checked GitHub release for review without changing accepted fonts"
+run = "node scripts/update-fonts.ts"

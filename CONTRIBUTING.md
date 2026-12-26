@@ -28,6 +28,49 @@ automatically to npm `latest`. Finish licensing, coverage and size review before
 
 In the catalog entry, list only the weights and styles the designer released. In the description, tell readers what distinguishes the font: a detail from the designer’s notes or specimen is more useful than a list of weights.
 
+## Track an existing GitHub release
+
+From this checkout, run `mise install` and set `FONTSOURCE_TOOLING` to the
+absolute path of a reviewed Fontsource checkout. In that checkout, run
+`pnpm install --frozen-lockfile` and `pnpm --filter '@fontsource-utils/cli...' build`.
+The task uses the private recipes workspace and that CLI build.
+
+For an accepted submission, add `recipes/<name>.toml` listing the repository
+and family IDs sharing one release ZIP. For example, for `recipes/0xproto.toml`:
+
+```toml
+repository = "0xType/0xProto"
+families = ["0xproto"]
+license = "LICENSE"
+```
+
+```sh
+mise run update-fonts 0xproto           # establish or replay the accepted tag
+mise run update-fonts 0xproto --update  # check the latest release
+```
+
+Use the `asset` glob to select exactly one ZIP (default `"*.zip"`)
+and `license` to name its OFL 1.1 notice (default `"OFL.txt"`). The notice must
+match the repository root at the tagged commit and preserve the accepted credits.
+Each filename in `metadata.json` must occur exactly once under the bundled
+notice's directory. Other editions are not imported. Check additional
+license notices manually rather than stripping them to make a recipe work.
+
+The first run requires the accepted revision and byte-identical originals.
+Use `--tag <tag>` if that release is not the latest. Review and commit the
+generated `recipes/<name>.lock` with the recipe. It pins the release, tag
+commit, ZIP checksum and each original's SHA-256. Updates recheck the
+accepted originals and the locked release before staging a newer one.
+A moved tag or replaced ZIP fails even if a newer release exists. Reissuing
+identical ZIP bytes at the same commit under a later tag produces no update.
+
+The task runs OTS before building each family and again before verifying the
+generated packages. It prints a temporary review directory with the proposed
+lock and sources, never edits this checkout, and produces no candidate for an
+unchanged `--update`. Review the diff, notices, coverage, styles, axes and
+package sizes before accepting an update. Copy only reviewed files and the
+matching lock together. Remove the temporary directory after review.
+
 ## Check and submit
 
 Run `mise install` to install OpenType Sanitizer (OTS) and use the [v6-compatible CLI](https://github.com/fontsource/fontsource/tree/main/packages/cli#working-from-the-repository). Replace `0xproto` with your ID. Use a new output directory outside the checkout:
