@@ -51,7 +51,9 @@ mise run update-fonts 0xproto --update  # check the latest release
 
 Use the `asset` glob to select exactly one ZIP (default `"*.zip"`)
 and `license` to name its OFL 1.1 notice (default `"OFL.txt"`). The notice must
-match the repository root at the tagged commit and preserve the accepted credits.
+match both the repository root at the tagged commit and the accepted notice.
+Comparison ignores CRLF versus LF, trailing spaces and tabs on each line,
+and final blank lines. The accepted file stays unchanged.
 Each filename in `metadata.json` must occur exactly once under the bundled
 notice's directory. Other editions are not imported. Check additional
 license notices manually rather than stripping them to make a recipe work.
@@ -70,6 +72,20 @@ lock and sources, never edits this checkout, and produces no candidate for an
 unchanged `--update`. Review the diff, notices, coverage, styles, axes and
 package sizes before accepting an update. Copy only reviewed files and the
 matching lock together. Remove the temporary directory after review.
+
+### Check recipe health
+
+`mise run update-fonts --check` replays every locked recipe, then checks the
+latest release for each one. It reports available updates, discards all
+temporary results and exits unsuccessfully if any check fails. A missing
+recipe or lock also fails. Set `FONTSOURCE_GITHUB_TOKEN` to a read-only
+GitHub token for a full run to avoid the anonymous API limit.
+
+The **Recipe health** workflow runs weekly and on demand. Check the run
+summary for failing names and the log for the error. To retry one recipe,
+run `mise run update-fonts --check 0xproto`. If the pinned release changed
+or the notice no longer matches, review the upstream change rather than
+regenerating the lock. Use `--update` separately to keep a candidate for review.
 
 ## Check and submit
 

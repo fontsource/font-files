@@ -1,0 +1,52 @@
+name: Recipe health
+on:
+  schedule:
+    - cron: '23 5 * * 3'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: recipe-health
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  check:
+    name: Replay recipes and check upstream releases
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      FONTSOURCE_TOOLING: ${{ github.workspace }}/.fontsource/tooling
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            .github
+            recipes
+            scripts
+            sources
+
+      - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
+        with:
+          version: '2026.12.16'
+          sha256: 18b1203efc742337a38bac69d0ad0e083ac1209c1f0f5ba63d69cce79d5cc3c5
+          cache: false
+
+      - uses: ./.github/actions/setup-tooling
+
+      - name: Build the reviewed CLI and install recipe dependencies
+        working-directory: .fontsource/tooling
+        run: |
+          pnpm --filter '@fontsource-utils/cli...' --filter '@fontsource-utils/recipes...' install --frozen-lockfile --ignore-scripts
+          pnpm --filter '@fontsource-utils/cli' build
+
+      - name: Check every locked recipe
+        env:
+          FONTSOURCE_GITHUB_TOKEN: ${{ github.token }}
+        run: mise run update-fonts --check
