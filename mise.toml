@@ -1,4 +1,5 @@
 [tools]
+"github:khaledhosny/ots" = "9.3.0"
 node = "26.15.0"
 pnpm = "12.29.0"
 
@@ -28,3 +29,7 @@ run = "pnpm test:unit"
 [tasks.check-packages]
 description = "Run script tests and verify the complete font checkout"
 run = "pnpm test"
+
+[tasks.check-ots]
+description = "Check a directory of fonts with OpenType Sanitizer"
+run = "node scripts/check-ots.ts"

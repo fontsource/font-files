@@ -1,10 +1,10 @@
 # Contributing to Fontsource
 
-Thanks for helping bring a font to Fontsource. If you’d like to request one, [open an issue](https://github.com/fontsource/font-files/issues/new/choose) with the family name, the styles you want, and links to the designer’s download and license. You don’t need to package it yourself.
+Thanks for helping bring a font to Fontsource. If you’d like to request one, [open an issue](https://github.com/fontsource/font-files/issues/new/choose) with the family name, the styles you want, and links to the designer’s download and license. Please don’t attach font files or open a pull request. Maintainers download the originals directly from the designer.
+
+## For maintainers
 
 If you use a coding agent, ask it to use this repository’s [font-onboarding skill](.agents/skills/font-onboarding/SKILL.md). For example: “Help me package this font using the font-onboarding skill,” followed by the designer’s release link.
-
-## Before you start
 
 Search [Fontsource](https://fontsource.org/fonts) and the [open requests](https://github.com/fontsource/font-files/issues). If the family is already there, check whether it’s missing a particular style or language. If [Google Fonts](https://fonts.google.com/) already distributes it, let us know what’s missing rather than adding a second copy here.
 
@@ -30,12 +30,14 @@ In the catalog entry, list only the weights and styles the designer released. In
 
 ## Check and submit
 
-Use Node.js 24.24 or later and the [v6-compatible CLI](https://github.com/fontsource/fontsource/tree/main/packages/cli#working-from-the-repository), not the older verifier installed in this repository. Replace `0xproto` with your ID. Use a new output directory outside the checkout:
+Run `mise install` to install OpenType Sanitizer (OTS) and use the [v6-compatible CLI](https://github.com/fontsource/fontsource/tree/main/packages/cli#working-from-the-repository). Replace `0xproto` with your ID. Use a new output directory outside the checkout:
 
 ```sh
-out=$(mktemp -d)
-fontsource verify ./sources/0xproto
-fontsource build ./sources/0xproto --out "$out/preview"
+out=$(mktemp -d) &&
+mise run check-ots ./sources/0xproto &&
+fontsource verify ./sources/0xproto &&
+fontsource build ./sources/0xproto --out "$out/preview" &&
+mise run check-ots "$out/preview" &&
 fontsource verify "$out/preview"
 ```
 

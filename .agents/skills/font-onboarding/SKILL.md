@@ -16,7 +16,8 @@ Use only the steps the request needs. For an audit, stop after step 1. For a des
 
 ## 2. Package the family
 
-- [ ] If a PR already covers the request, check its latest commit and whether you may edit the branch. Never force-push to a contributor’s branch. Companion families from one release can share a PR but need distinct IDs.
+- [ ] Verify the designer’s release independently and download the originals from there, not from issue attachments. Companion families from one release can share a PR but need distinct IDs.
+- [ ] Follow the [build steps](../../../CONTRIBUTING.md#check-and-submit). Run `mise run check-ots` before inspecting the originals and again before verifying or previewing the generated webfonts. If OTS fails or can’t run, stop and report the error. Don’t rewrite the originals. Note any warnings in the PR.
 - [ ] Commit only the family under `sources/<id>/`. Build its static and variable packages outside the checkout with the CLI in the contribution guide. Keep the original license and notices intact.
 - [ ] Record only the faces present in the originals. Report any differences from the designer’s webfonts in the PR.
 
