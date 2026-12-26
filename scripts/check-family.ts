@@ -1,21 +1,16 @@
-import { execFileSync } from "node:child_process";
 import { mkdtempDisposable } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
+import { checkFonts, runTool } from "./tooling.ts";
 
-function run(script: string, ...args: string[]) {
-	execFileSync(process.execPath, [script, ...args], { stdio: "inherit" });
-}
-
-export async function checkFamily(tooling: string, directory: string) {
-	const cli = join(tooling, "packages/cli/dist/cli.mjs");
-	const ots = join(import.meta.dirname, "check-ots.ts");
+export async function checkFamily(directory: string) {
+	const cli = "cli/dist/cli.mjs";
 	const source = resolve(directory);
 	await using temp = await mkdtempDisposable(join(tmpdir(), "fontsource-"));
 	const preview = join(temp.path, "preview");
-	run(ots, source);
-	run(cli, "verify", source);
-	run(cli, "build", source, "--out", preview);
-	run(ots, preview);
-	run(cli, "verify", preview);
+	checkFonts(source);
+	runTool(cli, "verify", source);
+	runTool(cli, "build", source, "--out", preview);
+	checkFonts(preview);
+	runTool(cli, "verify", preview);
 }
