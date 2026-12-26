@@ -1,0 +1,847 @@
+{
+  "artifact": "a545b89fcff48570caed2f9f6bc911bc53fe5d343b6128c0e350a78ce52e7e06",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "orlo-sans",
+    "family": "Orlo Sans",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 The Orlo Project Authors (https://github.com/farhan-syah/orlo-fonts); Copyright (c) 2023 Vercel, in collaboration with basement.studio; Copyright 2026 The Geist Project Authors (https://github.com/vercel/geist-font); Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter)",
+    "category": "sans-serif",
+    "variable": true,
+    "weights": [
+      "100 900"
+    ],
+    "styles": [
+      "italic",
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "extra",
+      "greek",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Orlo Sans",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 10,
+            "max": 14,
+            "default": 14
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orlo-sans-latin-opsz-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 10,
+            "max": 14,
+            "default": 14
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orlo-sans-cyrillic-opsz-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 10,
+            "max": 14,
+            "default": 14
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orlo-sans-greek-opsz-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E9, U+1F4-1F5, U+218-21B, U+237, U+259, U+2B9-2BA, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+302, U+306-307, U+30A-30C, U+31B, U+326-328, U+492-493, U+496-497, U+49A-49B, U+4A0-4A3, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+E3F, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2000-2001, U+2003-2008, U+200A, U+200C-2012, U+2015, U+2020-2021, U+2023-2025, U+2028-2029, U+202F-2031, U+203C-203D, U+2043, U+2047-2049, U+205F-2060, U+2070-2071, U+2074-208E, U+2090-209C, U+20A1, U+20A3-20A4, U+20A6-20AB, U+20AD, U+20B1-20B5, U+20B8-20BA, U+20BC-20BD, U+20BF, U+2103, U+2109, U+2113, U+2120, U+2126, U+212E, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A5, U+21A7, U+21A9-21AA, U+21B5, U+21BA-21BB, U+21C4-21C5, U+21D0-21D5, U+21E4-21E5, U+21E7, U+21EA, U+2200, U+2202-2209, U+220B, U+220F, U+2211, U+2213, U+2218-221A, U+221E-2220, U+2225, U+2227-222B, U+222E, U+2234-2236, U+223C, U+2245, U+2248, U+2260-2262, U+2264-2267, U+226A-226B, U+2282-2287, U+2295, U+2297, U+22A5, U+22C5, U+22EE-22EF, U+2300, U+2303, U+2312-2313, U+2316, U+2318, U+2325-2326, U+232B, U+232D, U+232F-2330, U+2332, U+2334-2335, U+238B, U+23CE, U+23E5, U+2423, U+2460-2469, U+24BB, U+24C1-24C2, U+24C5, U+24C8-24CA, U+24EA, U+2500-25A1, U+25AA-25AB, U+25B1-25B9, U+25BC-25C3, U+25C6-25C7, U+25C9, U+25CB-25CC, U+25CE-25D5, U+2605-2606, U+2610-2612, U+2699, U+26A0-26A1, U+26AA-26AB, U+2713-2718, U+276E-276F, U+2776-277E, U+27C2, U+27F2-27F3, U+2912-2913, U+2AFD, U+FB00-FB06",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 10,
+            "max": 14,
+            "default": 14
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orlo-sans-extra-opsz-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 10,
+            "max": 14,
+            "default": 14
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orlo-sans-latin-opsz-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 10,
+            "max": 14,
+            "default": 14
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orlo-sans-cyrillic-opsz-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 10,
+            "max": 14,
+            "default": 14
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orlo-sans-greek-opsz-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E9, U+1F4-1F5, U+218-21B, U+237, U+259, U+2B9-2BA, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+302, U+306-307, U+30A-30C, U+31B, U+326-328, U+492-493, U+496-497, U+49A-49B, U+4A0-4A3, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+E3F, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2000-2001, U+2003-2008, U+200A, U+200C-2012, U+2015, U+2020-2021, U+2023-2025, U+2028-2029, U+202F-2031, U+203C-203D, U+2043, U+2047-2049, U+205F-2060, U+2070-2071, U+2074-208E, U+2090-209C, U+20A1, U+20A3-20A4, U+20A6-20AB, U+20AD, U+20B1-20B5, U+20B8-20BA, U+20BC-20BD, U+20BF, U+2103, U+2109, U+2113, U+2120, U+2126, U+212E, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A5, U+21A7, U+21A9-21AA, U+21B5, U+21BA-21BB, U+21C4-21C5, U+21D0-21D5, U+21E4-21E5, U+21E7, U+21EA, U+2200, U+2202-2209, U+220B, U+220F, U+2211, U+2213, U+2218-221A, U+221E-2220, U+2225, U+2227-222B, U+222E, U+2234-2236, U+223C, U+2245, U+2248, U+2260-2262, U+2264-2267, U+226A-226B, U+2282-2287, U+2295, U+2297, U+22A5, U+22C5, U+22EE-22EF, U+2300, U+2303, U+2312-2313, U+2316, U+2318, U+2325-2326, U+232B, U+232D, U+232F-2330, U+2332, U+2334-2335, U+238B, U+23CE, U+23E5, U+2423, U+2460-2469, U+24BB, U+24C1-24C2, U+24C5, U+24C8-24CA, U+24EA, U+2500-25A1, U+25AA-25AB, U+25B1-25B9, U+25BC-25C3, U+25C6-25C7, U+25C9, U+25CB-25CC, U+25CE-25D5, U+2605-2606, U+2610-2612, U+2699, U+26A0-26A1, U+26AA-26AB, U+2713-2718, U+276E-276F, U+2776-277E, U+27C2, U+27F2-27F3, U+2912-2913, U+2AFD, U+FB00-FB06",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 10,
+            "max": 14,
+            "default": 14
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orlo-sans-extra-opsz-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 10,
+            "max": 14,
+            "default": 14
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orlo-sans-latin-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 10,
+            "max": 14,
+            "default": 14
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orlo-sans-cyrillic-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 10,
+            "max": 14,
+            "default": 14
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orlo-sans-greek-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E9, U+1F4-1F5, U+218-21B, U+237, U+259, U+2B9-2BA, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+302, U+306-307, U+30A-30C, U+31B, U+326-328, U+492-493, U+496-497, U+49A-49B, U+4A0-4A3, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+E3F, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2000-2001, U+2003-2008, U+200A, U+200C-2012, U+2015, U+2020-2021, U+2023-2025, U+2028-2029, U+202F-2031, U+203C-203D, U+2043, U+2047-2049, U+205F-2060, U+2070-2071, U+2074-208E, U+2090-209C, U+20A1, U+20A3-20A4, U+20A6-20AB, U+20AD, U+20B1-20B5, U+20B8-20BA, U+20BC-20BD, U+20BF, U+2103, U+2109, U+2113, U+2120, U+2126, U+212E, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A5, U+21A7, U+21A9-21AA, U+21B5, U+21BA-21BB, U+21C4-21C5, U+21D0-21D5, U+21E4-21E5, U+21E7, U+21EA, U+2200, U+2202-2209, U+220B, U+220F, U+2211, U+2213, U+2218-221A, U+221E-2220, U+2225, U+2227-222B, U+222E, U+2234-2236, U+223C, U+2245, U+2248, U+2260-2262, U+2264-2267, U+226A-226B, U+2282-2287, U+2295, U+2297, U+22A5, U+22C5, U+22EE-22EF, U+2300, U+2303, U+2312-2313, U+2316, U+2318, U+2325-2326, U+232B, U+232D, U+232F-2330, U+2332, U+2334-2335, U+238B, U+23CE, U+23E5, U+2423, U+2460-2469, U+24BB, U+24C1-24C2, U+24C5, U+24C8-24CA, U+24EA, U+2500-25A1, U+25AA-25AB, U+25B1-25B9, U+25BC-25C3, U+25C6-25C7, U+25C9, U+25CB-25CC, U+25CE-25D5, U+2605-2606, U+2610-2612, U+2699, U+26A0-26A1, U+26AA-26AB, U+2713-2718, U+276E-276F, U+2776-277E, U+27C2, U+27F2-27F3, U+2912-2913, U+2AFD, U+FB00-FB06",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 10,
+            "max": 14,
+            "default": 14
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orlo-sans-extra-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 10,
+            "max": 14,
+            "default": 14
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orlo-sans-latin-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 10,
+            "max": 14,
+            "default": 14
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orlo-sans-cyrillic-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 10,
+            "max": 14,
+            "default": 14
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orlo-sans-greek-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E9, U+1F4-1F5, U+218-21B, U+237, U+259, U+2B9-2BA, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+302, U+306-307, U+30A-30C, U+31B, U+326-328, U+492-493, U+496-497, U+49A-49B, U+4A0-4A3, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+E3F, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2000-2001, U+2003-2008, U+200A, U+200C-2012, U+2015, U+2020-2021, U+2023-2025, U+2028-2029, U+202F-2031, U+203C-203D, U+2043, U+2047-2049, U+205F-2060, U+2070-2071, U+2074-208E, U+2090-209C, U+20A1, U+20A3-20A4, U+20A6-20AB, U+20AD, U+20B1-20B5, U+20B8-20BA, U+20BC-20BD, U+20BF, U+2103, U+2109, U+2113, U+2120, U+2126, U+212E, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A5, U+21A7, U+21A9-21AA, U+21B5, U+21BA-21BB, U+21C4-21C5, U+21D0-21D5, U+21E4-21E5, U+21E7, U+21EA, U+2200, U+2202-2209, U+220B, U+220F, U+2211, U+2213, U+2218-221A, U+221E-2220, U+2225, U+2227-222B, U+222E, U+2234-2236, U+223C, U+2245, U+2248, U+2260-2262, U+2264-2267, U+226A-226B, U+2282-2287, U+2295, U+2297, U+22A5, U+22C5, U+22EE-22EF, U+2300, U+2303, U+2312-2313, U+2316, U+2318, U+2325-2326, U+232B, U+232D, U+232F-2330, U+2332, U+2334-2335, U+238B, U+23CE, U+23E5, U+2423, U+2460-2469, U+24BB, U+24C1-24C2, U+24C5, U+24C8-24CA, U+24EA, U+2500-25A1, U+25AA-25AB, U+25B1-25B9, U+25BC-25C3, U+25C6-25C7, U+25C9, U+25CB-25CC, U+25CE-25D5, U+2605-2606, U+2610-2612, U+2699, U+26A0-26A1, U+26AA-26AB, U+2713-2718, U+276E-276F, U+2776-277E, U+27C2, U+27F2-27F3, U+2912-2913, U+2AFD, U+FB00-FB06",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 10,
+            "max": 14,
+            "default": 14
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orlo-sans-extra-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orlo-sans-latin-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orlo-sans-cyrillic-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orlo-sans-greek-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E9, U+1F4-1F5, U+218-21B, U+237, U+259, U+2B9-2BA, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+302, U+306-307, U+30A-30C, U+31B, U+326-328, U+492-493, U+496-497, U+49A-49B, U+4A0-4A3, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+E3F, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2000-2001, U+2003-2008, U+200A, U+200C-2012, U+2015, U+2020-2021, U+2023-2025, U+2028-2029, U+202F-2031, U+203C-203D, U+2043, U+2047-2049, U+205F-2060, U+2070-2071, U+2074-208E, U+2090-209C, U+20A1, U+20A3-20A4, U+20A6-20AB, U+20AD, U+20B1-20B5, U+20B8-20BA, U+20BC-20BD, U+20BF, U+2103, U+2109, U+2113, U+2120, U+2126, U+212E, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A5, U+21A7, U+21A9-21AA, U+21B5, U+21BA-21BB, U+21C4-21C5, U+21D0-21D5, U+21E4-21E5, U+21E7, U+21EA, U+2200, U+2202-2209, U+220B, U+220F, U+2211, U+2213, U+2218-221A, U+221E-2220, U+2225, U+2227-222B, U+222E, U+2234-2236, U+223C, U+2245, U+2248, U+2260-2262, U+2264-2267, U+226A-226B, U+2282-2287, U+2295, U+2297, U+22A5, U+22C5, U+22EE-22EF, U+2300, U+2303, U+2312-2313, U+2316, U+2318, U+2325-2326, U+232B, U+232D, U+232F-2330, U+2332, U+2334-2335, U+238B, U+23CE, U+23E5, U+2423, U+2460-2469, U+24BB, U+24C1-24C2, U+24C5, U+24C8-24CA, U+24EA, U+2500-25A1, U+25AA-25AB, U+25B1-25B9, U+25BC-25C3, U+25C6-25C7, U+25C9, U+25CB-25CC, U+25CE-25D5, U+2605-2606, U+2610-2612, U+2699, U+26A0-26A1, U+26AA-26AB, U+2713-2718, U+276E-276F, U+2776-277E, U+27C2, U+27F2-27F3, U+2912-2913, U+2AFD, U+FB00-FB06",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orlo-sans-extra-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orlo-sans-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orlo-sans-cyrillic-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orlo-sans-greek-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+1C4-1DC, U+1E6-1E9, U+1F4-1F5, U+218-21B, U+237, U+259, U+2B9-2BA, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+302, U+306-307, U+30A-30C, U+31B, U+326-328, U+492-493, U+496-497, U+49A-49B, U+4A0-4A3, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+E3F, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2000-2001, U+2003-2008, U+200A, U+200C-2012, U+2015, U+2020-2021, U+2023-2025, U+2028-2029, U+202F-2031, U+203C-203D, U+2043, U+2047-2049, U+205F-2060, U+2070-2071, U+2074-208E, U+2090-209C, U+20A1, U+20A3-20A4, U+20A6-20AB, U+20AD, U+20B1-20B5, U+20B8-20BA, U+20BC-20BD, U+20BF, U+2103, U+2109, U+2113, U+2120, U+2126, U+212E, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A5, U+21A7, U+21A9-21AA, U+21B5, U+21BA-21BB, U+21C4-21C5, U+21D0-21D5, U+21E4-21E5, U+21E7, U+21EA, U+2200, U+2202-2209, U+220B, U+220F, U+2211, U+2213, U+2218-221A, U+221E-2220, U+2225, U+2227-222B, U+222E, U+2234-2236, U+223C, U+2245, U+2248, U+2260-2262, U+2264-2267, U+226A-226B, U+2282-2287, U+2295, U+2297, U+22A5, U+22C5, U+22EE-22EF, U+2300, U+2303, U+2312-2313, U+2316, U+2318, U+2325-2326, U+232B, U+232D, U+232F-2330, U+2332, U+2334-2335, U+238B, U+23CE, U+23E5, U+2423, U+2460-2469, U+24BB, U+24C1-24C2, U+24C5, U+24C8-24CA, U+24EA, U+2500-25A1, U+25AA-25AB, U+25B1-25B9, U+25BC-25C3, U+25C6-25C7, U+25C9, U+25CB-25CC, U+25CE-25D5, U+2605-2606, U+2610-2612, U+2699, U+26A0-26A1, U+26AA-26AB, U+2713-2718, U+276E-276F, U+2776-277E, U+27C2, U+27F2-27F3, U+2912-2913, U+2AFD, U+FB00-FB06",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "orlo-sans-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "opsz-italic.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "opsz.css": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "standard-italic.css": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "standard.css": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "wght-italic.css": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "wght.css": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "index.css": [
+        20,
+        21,
+        22,
+        23
+      ]
+    }
+  },
+  "files": {
+    "files/orlo-sans-cyrillic-opsz-italic.woff2": {
+      "sha256": "f814efdcf55a3c4b5add9b4bc5cbcf930f143481ef2a4feec992a5eea0a14f28",
+      "size": 21716
+    },
+    "files/orlo-sans-cyrillic-opsz-normal.woff2": {
+      "sha256": "8482efc89bd71f2b44ec8eac85830b6159fee419d539172cef0be775df20ef05",
+      "size": 18700
+    },
+    "files/orlo-sans-cyrillic-standard-italic.woff2": {
+      "sha256": "f814efdcf55a3c4b5add9b4bc5cbcf930f143481ef2a4feec992a5eea0a14f28",
+      "size": 21716
+    },
+    "files/orlo-sans-cyrillic-standard-normal.woff2": {
+      "sha256": "8482efc89bd71f2b44ec8eac85830b6159fee419d539172cef0be775df20ef05",
+      "size": 18700
+    },
+    "files/orlo-sans-cyrillic-wght-italic.woff2": {
+      "sha256": "c24b2379eb4f6473508f36f43fc76620af6112a18013bc9dbdf3801d0d57f3e0",
+      "size": 17492
+    },
+    "files/orlo-sans-cyrillic-wght-normal.woff2": {
+      "sha256": "537bae09458a05e63b8a8f32f91af56fd385dfdc1709277fc2a29bbd3f4392c1",
+      "size": 16112
+    },
+    "files/orlo-sans-extra-opsz-italic.woff2": {
+      "sha256": "fc6824d6d6e4400df0d1e6943f5feb721d119d56e87c5cdd9878d3fd26359653",
+      "size": 84960
+    },
+    "files/orlo-sans-extra-opsz-normal.woff2": {
+      "sha256": "d19f3fa7039b346e5c8b67f649d4d988cdbd6e2dd4815aee5fb12e11439e435b",
+      "size": 75864
+    },
+    "files/orlo-sans-extra-standard-italic.woff2": {
+      "sha256": "fc6824d6d6e4400df0d1e6943f5feb721d119d56e87c5cdd9878d3fd26359653",
+      "size": 84960
+    },
+    "files/orlo-sans-extra-standard-normal.woff2": {
+      "sha256": "d19f3fa7039b346e5c8b67f649d4d988cdbd6e2dd4815aee5fb12e11439e435b",
+      "size": 75864
+    },
+    "files/orlo-sans-extra-wght-italic.woff2": {
+      "sha256": "53c6bf48a32faeaa3b191f24c1d2101e167378efd13c375c3728b4a65aa03d29",
+      "size": 76664
+    },
+    "files/orlo-sans-extra-wght-normal.woff2": {
+      "sha256": "6163e24d2ea88258a93ad51397a3973b38c80d325c956deeaf8cca07632283e8",
+      "size": 70140
+    },
+    "files/orlo-sans-greek-opsz-italic.woff2": {
+      "sha256": "bd4d5b6a208fcd6536ed266a95314230c66fb4727d0fa358708e00a851e6221c",
+      "size": 16068
+    },
+    "files/orlo-sans-greek-opsz-normal.woff2": {
+      "sha256": "297eb88fb9d6a532b53675f76e57b0aa5c2432d60e85dfef2d3f4572623932b3",
+      "size": 13796
+    },
+    "files/orlo-sans-greek-standard-italic.woff2": {
+      "sha256": "bd4d5b6a208fcd6536ed266a95314230c66fb4727d0fa358708e00a851e6221c",
+      "size": 16068
+    },
+    "files/orlo-sans-greek-standard-normal.woff2": {
+      "sha256": "297eb88fb9d6a532b53675f76e57b0aa5c2432d60e85dfef2d3f4572623932b3",
+      "size": 13796
+    },
+    "files/orlo-sans-greek-wght-italic.woff2": {
+      "sha256": "604e7cdfcf5ff30d573e211c673c5cf6980a3dc03a2462c623519919901f879c",
+      "size": 12724
+    },
+    "files/orlo-sans-greek-wght-normal.woff2": {
+      "sha256": "e25062c3d5fce2593a414b3fdfebeeb2a92c983f13f6e56ea807077382148450",
+      "size": 11776
+    },
+    "files/orlo-sans-latin-opsz-italic.woff2": {
+      "sha256": "22d84f297679128bc499637c39716cd8273e9e4a6d11969df3c730ae7ff0e399",
+      "size": 41648
+    },
+    "files/orlo-sans-latin-opsz-normal.woff2": {
+      "sha256": "f1aa232ccb5a12a580b808da1593d2336c00f85190465e65e118b75ecba6de4d",
+      "size": 36212
+    },
+    "files/orlo-sans-latin-standard-italic.woff2": {
+      "sha256": "22d84f297679128bc499637c39716cd8273e9e4a6d11969df3c730ae7ff0e399",
+      "size": 41648
+    },
+    "files/orlo-sans-latin-standard-normal.woff2": {
+      "sha256": "f1aa232ccb5a12a580b808da1593d2336c00f85190465e65e118b75ecba6de4d",
+      "size": 36212
+    },
+    "files/orlo-sans-latin-wght-italic.woff2": {
+      "sha256": "cc5198c3ff0a3c9e47270c31e9b725d6f4df6b1be0997214fb526f12341e3b56",
+      "size": 37104
+    },
+    "files/orlo-sans-latin-wght-normal.woff2": {
+      "sha256": "f91fcfd646e88e8ba8727955a3a0a48106cf2e6909aec7cc9b995cd816782103",
+      "size": 33276
+    }
+  }
+}
