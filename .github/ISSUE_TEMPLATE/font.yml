@@ -1,30 +1,32 @@
 name: ➕ Font request
-description: Request a font or an update
+description: Request a new Open Source font
 labels: ["font request"]
 title: "Font Request: "
 body:
   - type: markdown
     attributes:
       value: |
-        Search [existing requests](https://github.com/fontsource/font-files/issues) first.
-        Please link to the designer’s release instead of attaching font files.
+        Thanks for taking the time to fill out this issue 🙏.
+        Before you submit, please search the issue tracker to prevent duplicates as a similar request might already exist.
   - type: textarea
     id: name
     attributes:
-      label: Font family and requested styles
+      label: Font Name
+      description: Ensure it is an Open Source downloadable font.
     validations:
       required: true
   - type: textarea
     id: source
     attributes:
-      label: Official release or project website
+      label: Link to font source
+      description: Preferably Github, however, main website is also acceptable.
     validations:
       required: true
   - type: textarea
     id: license
     attributes:
       label: Link to font license
-      description: See the [accepted licenses](https://github.com/fontsource/font-files/blob/main/CONTRIBUTING.md#check-the-license).
+      description: Accepted licenses are SIL OFL, Apache 2, MIT and Ubuntu Font License 1.0.
     validations:
       required: true
   - type: textarea
