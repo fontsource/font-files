@@ -1,6 +1,7 @@
 import { execFileSync } from "node:child_process";
-import { existsSync } from "node:fs";
+import { lstatSync } from "node:fs";
 import { checkFamily } from "./check-family.ts";
+import { toolingRoot } from "./tooling.ts";
 
 const base = process.argv[2];
 if (!base) throw new Error("Usage: mise run check-sources <base>");
@@ -24,15 +25,14 @@ if (!families.size) process.exit(0);
 if (git("config", "--bool", "--default", "false", "core.sparseCheckout").trim() === "true") {
 	git("sparse-checkout", "add", ...families);
 }
-// Deleted families have nothing left to build.
-const sources = [...families].filter(existsSync);
+// Skip deletions, but keep broken symlinks for the sanitizer to reject.
+const sources = [...families].filter(path => lstatSync(path, { throwIfNoEntry: false }));
 if (!sources.length) process.exit(0);
 
-const tooling = process.env.FONTSOURCE_TOOLING;
-if (!tooling) throw new Error("Set FONTSOURCE_TOOLING to the reviewed Fontsource checkout");
+const tooling = toolingRoot();
 const pnpm = (...args: string[]) =>
 	execFileSync("pnpm", args, { cwd: tooling, stdio: "inherit" });
 pnpm("--filter", "@fontsource-utils/cli...", "install", "--frozen-lockfile", "--ignore-scripts");
 pnpm("--filter", "@fontsource-utils/cli", "build");
 
-for (const source of sources) await checkFamily(tooling, source);
+for (const source of sources) await checkFamily(source);
