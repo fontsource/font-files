@@ -33,3 +33,7 @@ run = "pnpm test"
 [tasks.check-ots]
 description = "Check a directory of fonts with OpenType Sanitizer"
 run = "node scripts/check-ots.ts"
+
+[tasks.check-sources]
+description = "Build and verify fonts changed since a base commit"
+run = "node scripts/check-sources.ts"

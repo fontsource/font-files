@@ -7,7 +7,6 @@ on:
 permissions:
   contents: read
 
-# Each check verifies the entire tree, not just the last push.
 concurrency:
   group: package-verifier-${{ github.ref }}
   cancel-in-progress: true
@@ -23,13 +22,16 @@ jobs:
   build:
     name: Verify font packages
     timeout-minutes: 60
+    env:
+      FONTSOURCE_TOOLING: ${{ github.workspace }}/.fontsource/tooling
     runs-on: ubuntu-24.04
     steps:
       - name: Check out font-files
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-          # The registry job checks sources and their history separately.
+          # Compare the PR merge commit with its first parent (the base).
+          fetch-depth: 2
           sparse-checkout: |
             .github
             fonts
@@ -48,9 +50,11 @@ jobs:
         run: pnpm install --frozen-lockfile --ignore-scripts
 
       - uses: ./.github/actions/setup-tooling
-        if: ${{ hashFiles('metadata/artifacts/**/*.json') != '' }}
+        if: ${{ github.event_name == 'pull_request' || hashFiles('metadata/artifacts/**/*.json') != '' }}
 
       - name: Verify packages and publication checks
-        env:
-          FONTSOURCE_TOOLING: ${{ github.workspace }}/.fontsource/tooling
         run: mise run check-packages
+
+      - name: Build and verify changed fonts
+        if: ${{ github.event_name == 'pull_request' }}
+        run: mise run check-sources HEAD^
