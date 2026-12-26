@@ -7,7 +7,6 @@ on:
 permissions:
   contents: read
 
-# Each check verifies the entire tree, not just the last push.
 concurrency:
   group: package-verifier-${{ github.ref }}
   cancel-in-progress: true
@@ -29,7 +28,8 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-          # The registry job checks sources and their history separately.
+          # Compare the PR merge commit with its first parent (the base).
+          fetch-depth: 2
           sparse-checkout: |
             .github
             fonts
@@ -47,10 +47,41 @@ jobs:
       - name: Install
         run: pnpm install --frozen-lockfile --ignore-scripts
 
+      - name: Select changed source families
+        if: ${{ github.event_name == 'pull_request' }}
+        id: sources
+        run: |
+          git diff --no-renames --name-only -z HEAD^ HEAD -- sources/ |
+            cut -z -d/ -f1,2 | sort -zu > "$RUNNER_TEMP/families"
+          if [[ -s "$RUNNER_TEMP/families" ]]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
       - uses: ./.github/actions/setup-tooling
-        if: ${{ hashFiles('metadata/artifacts/**/*.json') != '' }}
+        if: ${{ steps.sources.outputs.changed == 'true' || hashFiles('metadata/artifacts/**/*.json') != '' }}
 
       - name: Verify packages and publication checks
         env:
           FONTSOURCE_TOOLING: ${{ github.workspace }}/.fontsource/tooling
         run: mise run check-packages
+
+      - name: Build and verify changed fonts
+        if: ${{ steps.sources.outputs.changed == 'true' }}
+        run: |
+          tooling=.fontsource/tooling
+          pnpm --dir "$tooling" --filter '@fontsource-utils/cli...' install --frozen-lockfile --ignore-scripts
+          pnpm --dir "$tooling" --filter '@fontsource-utils/cli' build
+          cli="$tooling/packages/cli/dist/cli.mjs"
+
+          while IFS= read -r -d '' family; do
+            [[ "$family" =~ ^sources/[a-z0-9-]+$ ]] || exit 1
+            git sparse-checkout add "$family"
+            # A complete deletion has no fonts to build.
+            if [[ ! -d "$family" ]]; then continue; fi
+            mise run check-ots "$family"
+            node "$cli" verify "./$family"
+            node "$cli" build "./$family" --out "$RUNNER_TEMP/preview"
+            mise run check-ots "$RUNNER_TEMP/preview"
+            node "$cli" verify "$RUNNER_TEMP/preview"
+            rm -rf "$RUNNER_TEMP/preview"
+          done < "$RUNNER_TEMP/families"
