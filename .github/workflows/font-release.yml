@@ -13,6 +13,7 @@ concurrency:
 
 env:
   REVISION: ${{ github.event.client_payload.revision }}
+  CATALOG_FILES: ${{ github.event.client_payload.files }}
 
 defaults:
   run:
@@ -69,26 +70,15 @@ jobs:
             /fonts/*/*/package.json
             /fonts/*/*/*/package.json
 
-      # Each new submission, publication or policy change triggers its own update.
-      - name: Skip superseded releases
-        id: inputs
-        run: |
-          git fetch --depth=1 --filter=blob:none origin refs/heads/main
-          changed=$(git diff --no-renames --name-only HEAD FETCH_HEAD -- \
-            sources/ metadata/published.json font-publish.json)
-          if [[ -z "$changed" ]]; then echo 'current=true' >> "$GITHUB_OUTPUT"; fi
-
       - run: test -n "$BUILDER"
         env:
           BUILDER: ${{ needs.tooling.outputs.builder }}
       - uses: ./.github/actions/setup-tooling
-        if: ${{ steps.inputs.outputs.current == 'true' }}
         with:
           ref: ${{ needs.tooling.outputs.builder }}
 
       - name: Prepare changed packages from the promoted registry
         id: pack
-        if: ${{ steps.inputs.outputs.current == 'true' }}
         run: node .fontsource/tooling/packages/publish/src/release.ts
 
       - name: Keep the verified archives for recovery
@@ -144,16 +134,12 @@ jobs:
           merge-multiple: true
           path: ${{ runner.temp }}/release
 
-      - name: Check the sealed baseline and live registry
+      - name: Check the sealed baseline, live registry and release inputs
+        id: check
         run: node "$RUNNER_TEMP/tools/check-release.mjs"
 
-      - name: Reject new inputs before publishing
-        run: |
-          git fetch --depth=1 --filter=blob:none origin refs/heads/main
-          git diff-tree -r --quiet --no-renames HEAD FETCH_HEAD -- \
-            ':(exclude)metadata/api/' ':(exclude)README.md'
-
       - name: Verify and publish to npm latest
+        if: ${{ steps.check.outputs.current == 'true' }}
         id: npm
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
@@ -231,7 +217,7 @@ jobs:
           for attempt in 1 2 3; do
             git fetch --depth=1 --filter=blob:none origin refs/heads/main
             git diff-tree -r --quiet --no-renames HEAD^ FETCH_HEAD -- \
-              ':(exclude)sources/' ':(exclude)metadata/api/' ':(exclude)README.md'
+              fonts/ metadata/artifacts/ metadata/published.json metadata/fontsource.json FONTLIST.json font-publish.json
             git rebase --onto FETCH_HEAD HEAD^
             if git -c credential.helper='!gh auth git-credential' push origin HEAD:main; then exit 0; fi
             echo "Confirmation push failed (attempt $attempt of 3)."
