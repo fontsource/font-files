@@ -6,7 +6,8 @@
 	"private": true,
 	"packageManager": "pnpm@12.29.0",
 	"scripts": {
-		"test": "node --test scripts/*.test.ts && node scripts/verify.ts",
+		"test": "pnpm test:unit && node scripts/verify.ts",
+		"test:unit": "node --test scripts/*.test.ts",
 		"published": "node scripts/published.ts"
 	},
 	"author": "Ayuhito <hello@ayuhito.com>",
