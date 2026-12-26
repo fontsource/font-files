@@ -1,0 +1,23 @@
+$metadata: (
+  'id': 'nin',
+  'family': 'Nin',
+  'variable': true,
+  'defaults': ('weight': 100 900, 'style': 'normal', 'axis': 'wght'),
+  'subsets': ('latin', 'armenian', 'extra',),
+  'styles': ('italic', 'normal',),
+  'weights': ('100 900',),
+  'axisTags': ('wght-italic.css': ('wght',), 'wght.css': ('wght',), 'index.css': ('wght',)),
+  'faces': (
+    ('subset': 'latin', 'axisKey': 'wght', 'weight': 100 900, 'style': 'italic', 'stretch': null, 'unicodeRange': 'U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212', 'sources': (('filename': 'nin-latin-wght-italic.woff2', 'format': 'woff2'),)),
+    ('subset': 'armenian', 'axisKey': 'wght', 'weight': 100 900, 'style': 'italic', 'stretch': null, 'unicodeRange': 'U+20, U+2D, U+A0, U+308, U+531-556, U+55A-55F, U+561-587, U+589-58A, U+58F', 'sources': (('filename': 'nin-armenian-wght-italic.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'axisKey': 'wght', 'weight': 100 900, 'style': 'italic', 'stretch': null, 'unicodeRange': 'U+102', 'sources': (('filename': 'nin-extra-wght-italic.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin', 'axisKey': 'wght', 'weight': 100 900, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212', 'sources': (('filename': 'nin-latin-wght-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'armenian', 'axisKey': 'wght', 'weight': 100 900, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20, U+2D, U+A0, U+308, U+531-556, U+55A-55F, U+561-587, U+589-58A, U+58F', 'sources': (('filename': 'nin-armenian-wght-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'axisKey': 'wght', 'weight': 100 900, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+102', 'sources': (('filename': 'nin-extra-wght-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    'wght-italic.css': (0, 1, 2,),
+    'wght.css': (3, 4, 5,),
+    'index.css': (3, 4, 5,),
+  ),
+) !default;
