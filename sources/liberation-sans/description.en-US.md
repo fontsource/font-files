@@ -1,0 +1,1 @@
+Liberation Sans matches the character widths of Arial so that a change of typeface can leave a document’s line breaks in place. Based on Steve Matteson’s Arimo, it pairs a two-storey a with a single-storey g whose tail curves back under the bowl.

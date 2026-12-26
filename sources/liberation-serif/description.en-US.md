@@ -1,0 +1,1 @@
+Liberation Serif follows the spacing of Times New Roman to help keep paragraphs on the same lines across computers. Based on Steve Matteson’s Tinos, it gives the lowercase a and g two storeys in the upright face. Both letters take a simpler, single-storey form in the italic.
