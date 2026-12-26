@@ -28,6 +28,12 @@ automatically to npm `latest`. Finish licensing, coverage and size review before
 
 In the catalog entry, list only the weights and styles the designer released. In the description, tell readers what distinguishes the font: a detail from the designer’s notes or specimen is more useful than a list of weights.
 
+For each new family, check whether you can [track its GitHub release](#track-an-existing-github-release).
+Prefer the designer’s official release ZIP when it contains the intended originals
+and matching OFL notice. Include a recipe and generated lock if the release
+passes the checks below. A recipe is optional: if the designer only publishes
+loose files, for example, note that in the PR and submit the family as usual.
+
 ## Track an existing GitHub release
 
 From this checkout, run `mise install` and set `FONTSOURCE_TOOLING` to the
@@ -35,7 +41,14 @@ absolute path of a reviewed Fontsource checkout. In that checkout, run
 `pnpm install --frozen-lockfile` and `pnpm --filter '@fontsource-utils/cli...' build`.
 The task uses the private recipes workspace and that CLI build.
 
-For an accepted submission, add `recipes/<name>.toml` listing the repository
+Look in `recipes/` for the family ID and repository first. If the family is
+already tracked, replay its recipe. To add a family to a shared ZIP, verify
+the existing lock first. In a separate checkout, stage the expanded family list
+without a lock using `--tag` with the locked tag. Check that the only change
+to the generated lock is the new family’s originals. Never discard a failing
+pin or change a source revision to qualify.
+
+For a new recipe, add `recipes/<name>.toml` listing the repository
 and family IDs sharing one release ZIP. For example, for `recipes/0xproto.toml`:
 
 ```toml
@@ -60,7 +73,8 @@ license notices manually rather than stripping them to make a recipe work.
 
 The first run requires the accepted revision and byte-identical originals.
 Use `--tag <tag>` if that release is not the latest. Review and commit the
-generated `recipes/<name>.lock` with the recipe. It pins the release, tag
+generated `recipes/<name>.lock` with the recipe. Before submitting, run
+`mise run update-fonts --check <name>` with the lock in place. The lock pins the release, tag
 commit, ZIP checksum and each original's SHA-256. Updates recheck the
 accepted originals and the locked release before staging a newer one.
 A moved tag or replaced ZIP fails even if a newer release exists. Reissuing
@@ -110,6 +124,9 @@ wc -c "$out"/*.tgz
 ```
 
 Include each package’s name and byte count in the PR. **Ask for a size review at 150 MB (150,000,000 bytes) or more.** This is a project guideline, not a guarantee of npm acceptance. Flag smaller tarballs too if the estimated upload reaches 150 MB: npm sends `4 × ceil(compressed bytes / 3)` bytes of base64 data plus metadata and any provenance. For a large collection, try one edition first. For CC BY or mixed licenses, check that `package/LICENSE` inside the archive has the same notices as the catalog copy.
+
+In the PR, list each new family’s recipe name (new or existing), or explain
+why it is ineligible or needs review.
 
 Open your PR against `main`. Link the request, release, and license, mention any missing styles, and wait for the package and registry checks. Please follow our [Code of Conduct](https://github.com/fontsource/fontsource/blob/main/CODE_OF_CONDUCT.md).
 
