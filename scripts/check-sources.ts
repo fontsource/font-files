@@ -1,8 +1,6 @@
 import { execFileSync } from "node:child_process";
 import { existsSync } from "node:fs";
-import { mkdtemp, rm } from "node:fs/promises";
-import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { checkFamily } from "./check-family.ts";
 
 const base = process.argv[2];
 if (!base) throw new Error("Usage: mise run check-sources <base>");
@@ -37,21 +35,4 @@ const pnpm = (...args: string[]) =>
 pnpm("--filter", "@fontsource-utils/cli...", "install", "--frozen-lockfile", "--ignore-scripts");
 pnpm("--filter", "@fontsource-utils/cli", "build");
 
-const cli = join(tooling, "packages/cli/dist/cli.mjs");
-function run(script: string, ...args: string[]) {
-	execFileSync(process.execPath, [script, ...args], { stdio: "inherit" });
-}
-
-for (const source of sources) {
-	const temp = await mkdtemp(join(tmpdir(), "fontsource-"));
-	const preview = join(temp, "preview");
-	try {
-		run("scripts/check-ots.ts", source);
-		run(cli, "verify", `./${source}`);
-		run(cli, "build", `./${source}`, "--out", preview);
-		run("scripts/check-ots.ts", preview);
-		run(cli, "verify", preview);
-	} finally {
-		await rm(temp, { recursive: true, force: true });
-	}
-}
+for (const source of sources) await checkFamily(tooling, source);
