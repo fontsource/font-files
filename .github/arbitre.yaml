@@ -1,5 +1,10 @@
 profile: pedantic
 
+ignores:
+  - rule: self-repository
+    uses: ./.github/actions/setup-tooling
+    reason: Use the event checkout because $/ downloads the entire font archive before the job starts.
+
 rules:
   forbidden-uses:
     allow:

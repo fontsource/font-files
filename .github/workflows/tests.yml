@@ -29,6 +29,12 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          # The registry job checks sources and their history separately.
+          sparse-checkout: |
+            .github
+            fonts
+            metadata
+            scripts
 
       - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
         with:
@@ -41,7 +47,7 @@ jobs:
       - name: Install
         run: pnpm install --frozen-lockfile --ignore-scripts
 
-      - uses: $/.github/actions/setup-tooling
+      - uses: ./.github/actions/setup-tooling
         if: ${{ hashFiles('metadata/artifacts/**/*.json') != '' }}
 
       - name: Verify packages and publication checks
