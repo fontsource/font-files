@@ -31,7 +31,12 @@ jobs:
       builder: ${{ steps.builder.outputs.commit }}
       artifact: ${{ steps.upload.outputs.artifact-id }}
     steps:
-      - uses: $/.github/actions/setup-tooling
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: /.github/actions/setup-tooling/
+      - uses: ./.github/actions/setup-tooling
         id: builder
       - run: pnpm --dir .fontsource/tooling/packages/publish run bundle:release
       - id: upload
@@ -57,6 +62,7 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
+            /.github/actions/setup-tooling/
             /font-publish.json
             /metadata/published.json
             /fonts/*/*/package.json
@@ -74,7 +80,7 @@ jobs:
       - run: test -n "$BUILDER"
         env:
           BUILDER: ${{ needs.tooling.outputs.builder }}
-      - uses: $/.github/actions/setup-tooling
+      - uses: ./.github/actions/setup-tooling
         if: ${{ steps.inputs.outputs.current == 'true' }}
         with:
           ref: ${{ needs.tooling.outputs.builder }}
