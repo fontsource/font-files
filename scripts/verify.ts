@@ -1,6 +1,5 @@
-import { execFileSync } from "node:child_process";
-import { join } from "node:path";
 import { selectPackages } from "./inventory.ts";
+import { runTool } from "./tooling.ts";
 
 async function verifyPackages() {
 	if (process.argv.length > 2) throw new Error("Usage: pnpm test");
@@ -16,9 +15,7 @@ async function verifyPackages() {
 	}
 	if (errors.length) throw new AggregateError(errors, "Invalid v5 packages");
 	if (!mixed) return;
-	const tooling = process.env.FONTSOURCE_TOOLING;
-	if (!tooling) throw new Error("Set FONTSOURCE_TOOLING to the reviewed Fontsource checkout");
-	execFileSync("node", [join(tooling, "packages/publish/src/verify.ts")], { stdio: "inherit" });
+	runTool("publish/src/verify.ts");
 }
 
 await verifyPackages();
