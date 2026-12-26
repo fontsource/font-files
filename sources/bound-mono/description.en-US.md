@@ -1,0 +1,1 @@
+Bound Mono keeps the fixed pitch of IBM Plex Mono, with each character occupying three fifths of an em. A separate grade control adjusts stroke thickness so that a change of theme need not disturb the alignment of a code listing.

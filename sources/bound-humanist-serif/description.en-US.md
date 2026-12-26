@@ -1,0 +1,1 @@
+Bound Humanist Serif builds on the optical sizes of Source Serif 4. The same family can set a small caption and a large headline, with a separate grade axis for fine adjustments to the darkness of the text.

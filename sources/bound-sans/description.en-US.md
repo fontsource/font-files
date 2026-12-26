@@ -1,0 +1,1 @@
+Bound Sans adapts IBM Plex Sans for interfaces where a bold label needs to fit the same space as a regular one. Its width axis narrows the letters to three quarters of their usual width, making room for longer labels in a table or navigation bar.
