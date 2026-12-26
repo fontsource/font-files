@@ -22,6 +22,8 @@ jobs:
   build:
     name: Verify font packages
     timeout-minutes: 60
+    env:
+      FONTSOURCE_TOOLING: ${{ github.workspace }}/.fontsource/tooling
     runs-on: ubuntu-24.04
     steps:
       - name: Check out font-files
@@ -47,41 +49,12 @@ jobs:
       - name: Install
         run: pnpm install --frozen-lockfile --ignore-scripts
 
-      - name: Select changed source families
-        if: ${{ github.event_name == 'pull_request' }}
-        id: sources
-        run: |
-          git diff --no-renames --name-only -z HEAD^ HEAD -- sources/ |
-            cut -z -d/ -f1,2 | sort -zu > "$RUNNER_TEMP/families"
-          if [[ -s "$RUNNER_TEMP/families" ]]; then
-            echo "changed=true" >> "$GITHUB_OUTPUT"
-          fi
-
       - uses: ./.github/actions/setup-tooling
-        if: ${{ steps.sources.outputs.changed == 'true' || hashFiles('metadata/artifacts/**/*.json') != '' }}
+        if: ${{ github.event_name == 'pull_request' || hashFiles('metadata/artifacts/**/*.json') != '' }}
 
       - name: Verify packages and publication checks
-        env:
-          FONTSOURCE_TOOLING: ${{ github.workspace }}/.fontsource/tooling
         run: mise run check-packages
 
       - name: Build and verify changed fonts
-        if: ${{ steps.sources.outputs.changed == 'true' }}
-        run: |
-          tooling=.fontsource/tooling
-          pnpm --dir "$tooling" --filter '@fontsource-utils/cli...' install --frozen-lockfile --ignore-scripts
-          pnpm --dir "$tooling" --filter '@fontsource-utils/cli' build
-          cli="$tooling/packages/cli/dist/cli.mjs"
-
-          while IFS= read -r -d '' family; do
-            [[ "$family" =~ ^sources/[a-z0-9-]+$ ]] || exit 1
-            git sparse-checkout add "$family"
-            # A complete deletion has no fonts to build.
-            if [[ ! -d "$family" ]]; then continue; fi
-            mise run check-ots "$family"
-            node "$cli" verify "./$family"
-            node "$cli" build "./$family" --out "$RUNNER_TEMP/preview"
-            mise run check-ots "$RUNNER_TEMP/preview"
-            node "$cli" verify "$RUNNER_TEMP/preview"
-            rm -rf "$RUNNER_TEMP/preview"
-          done < "$RUNNER_TEMP/families"
+        if: ${{ github.event_name == 'pull_request' }}
+        run: mise run check-sources HEAD^
