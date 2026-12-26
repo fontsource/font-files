@@ -1,24 +1,25 @@
 ---
 name: font-onboarding
-description: Review font requests, package custom fonts for Fontsource, write catalog descriptions, and check onboarding PRs.
+description: Review font requests, package fonts for Fontsource with OTS checks, write catalog descriptions, and review maintainer PRs.
 ---
 
 # Font onboarding
 
-Use only the steps the request needs. For an audit, stop after step 1. For a description change, start at step 3. [CONTRIBUTING.md](../../../CONTRIBUTING.md) has the accepted licenses, directory examples and commands.
+Contributors request fonts through issues. Only maintainers package fonts and open PRs. For an audit, stop after step 1. For a description edit, use step 3.
 
 ## 1. Decide what to do
 
 - [ ] Check the exact family, styles and character coverage in Fontsource and on npm. Search open and closed issues and PRs, including alternate family names.
 - [ ] Check the Google Fonts catalog, then search `google/fonts` for open issues and PRs. Link what you found. A request there doesn’t mean the font is available; compare releases before deciding whether to package it here first.
-- [ ] Identify the official release, commit and download. Read the license inside that release. Note any Reserved Font Names, borrowed glyphs or edition-specific terms. Stop if you cannot establish permission to distribute the files.
+- [ ] Confirm the designer’s official project independently of the issue. Record the latest stable release, commit and download URL. Read the license in the release and check [redistribution terms](../../../CONTRIBUTING.md#check-the-license), including reserved names and borrowed glyphs. Hold the request if the source or permission is unclear.
 - [ ] Recommend an action: already fulfilled, update, add, coordinate with Google Fonts, or hold. For a batch, give one row per family with the catalog results, relevant tickets, release, license and next step. Report popularity only if asked; repository stars are not a condition for inclusion.
 
 ## 2. Package the family
 
-- [ ] If a PR already covers the request, check its latest commit and whether you may edit the branch. Never force-push to a contributor’s branch. Companion families from one release can share a PR but need distinct IDs.
-- [ ] Commit only the family under `sources/<id>/`. Build its static and variable packages outside the checkout with the CLI in the contribution guide. Keep the original license and notices intact.
-- [ ] Record only the faces present in the originals. Report any differences from the designer’s webfonts in the PR.
+- [ ] Download the originals from the verified release. Never use issue attachments or contributor-provided binaries. Keep the originals and license notices intact under `sources/<id>/`.
+- [ ] Follow [the verification and build commands](../../../CONTRIBUTING.md#check-and-submit) in order. Run `mise run check-ots` on every TTF and OTF before inspection or verification, then on every generated WOFF2 before verifying or previewing the build.
+- [ ] If OTS fails or cannot run, stop. Report the file and diagnostic. Don’t repair or replace the originals. Include warnings in the PR even when OTS succeeds.
+- [ ] Commit only the requested families. Companion families can share a PR but need distinct IDs. List only the faces in the originals and note differences from the designer’s webfonts.
 
 ## 3. Describe the design
 

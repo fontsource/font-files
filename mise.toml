@@ -28,3 +28,8 @@ run = "pnpm test:unit"
 [tasks.check-packages]
 description = "Run script tests and verify the complete font checkout"
 run = "pnpm test"
+
+[tasks.check-ots]
+description = "Check fonts in a source or preview directory with OpenType Sanitizer"
+tools = { "github:khaledhosny/ots" = "9.3.0" }
+run = "node scripts/check-ots.ts"
