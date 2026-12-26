@@ -28,6 +28,11 @@ automatically to npm `latest`. Finish licensing, coverage and size review before
 
 In the catalog entry, list only the weights and styles the designer released. In the description, tell readers what distinguishes the font: a detail from the designer’s notes or specimen is more useful than a list of weights.
 
+Prefer an official GitHub release ZIP if it contains the intended originals
+and matching OFL notice. [Add a recipe](#track-an-existing-github-release)
+when the release passes the checks below. A recipe isn’t required to submit
+a font. If the designer only publishes loose files, for example, say so in the PR.
+
 ## Track an existing GitHub release
 
 From this checkout, run `mise install` and set `FONTSOURCE_TOOLING` to the
@@ -35,7 +40,11 @@ absolute path of a reviewed Fontsource checkout. In that checkout, run
 `pnpm install --frozen-lockfile` and `pnpm --filter '@fontsource-utils/cli...' build`.
 The task uses the private recipes workspace and that CLI build.
 
-For an accepted submission, add `recipes/<name>.toml` listing the repository
+Look in `recipes/` for the family ID and repository first. Replay an existing
+recipe for the family, or [extend a shared recipe](#extend-a-shared-recipe)
+if it tracks the same ZIP.
+
+For a new recipe, add `recipes/<name>.toml` listing the repository
 and family IDs sharing one release ZIP. For example, for `recipes/0xproto.toml`:
 
 ```toml
@@ -51,18 +60,16 @@ mise run update-fonts 0xproto --update  # check the latest release
 
 Use the `asset` glob to select exactly one ZIP (default `"*.zip"`)
 and `license` to name its OFL 1.1 notice (default `"OFL.txt"`). The notice must
-match the repository root at the tagged commit and preserve the accepted credits.
+match both the repository root at the tagged commit and the accepted notice.
+Comparison ignores CRLF versus LF, trailing spaces and tabs on each line,
+and final blank lines. The accepted file stays unchanged.
 Each filename in `metadata.json` must occur exactly once under the bundled
 notice's directory. Other editions are not imported. Check additional
 license notices manually rather than stripping them to make a recipe work.
 
 The first run requires the accepted revision and byte-identical originals.
-Use `--tag <tag>` if that release is not the latest. Review and commit the
-generated `recipes/<name>.lock` with the recipe. It pins the release, tag
-commit, ZIP checksum and each original's SHA-256. Updates recheck the
-accepted originals and the locked release before staging a newer one.
-A moved tag or replaced ZIP fails even if a newer release exists. Reissuing
-identical ZIP bytes at the same commit under a later tag produces no update.
+Use `--tag <tag>` if that release is not the latest. The generated
+`recipes/<name>.lock` pins the tag, commit, ZIP checksum and each original’s SHA-256.
 
 The task runs OTS before building each family and again before verifying the
 generated packages. It prints a temporary review directory with the proposed
@@ -70,6 +77,34 @@ lock and sources, never edits this checkout, and produces no candidate for an
 unchanged `--update`. Review the diff, notices, coverage, styles, axes and
 package sizes before accepting an update. Copy only reviewed files and the
 matching lock together. Remove the temporary directory after review.
+
+Run `mise run update-fonts --check <name>` with the reviewed lock in place.
+Commit the recipe and lock together.
+
+### Extend a shared recipe
+
+Verify the existing lock first. In a separate checkout, stage the expanded
+family list without a lock using `--tag` with the locked tag. Check that the
+only change to the generated lock is the new family’s originals. Never
+discard a failing pin or change a source revision to qualify.
+
+### Check recipe health
+
+Updates recheck the accepted originals and locked release. A moved tag or
+replaced ZIP fails even if a newer release exists. A later tag for the same
+commit and identical ZIP produces no update.
+
+`mise run update-fonts --check` replays every locked recipe, then checks the
+latest release for each one. It reports available updates, discards all
+temporary results and exits unsuccessfully if any check fails. A missing
+recipe or lock also fails. Set `FONTSOURCE_GITHUB_TOKEN` to a read-only
+GitHub token for a full run to avoid the anonymous API limit.
+
+The **Recipe health** workflow runs weekly and on demand. Check the run
+summary for failing names and the log for the error. To retry one recipe,
+run `mise run update-fonts --check 0xproto`. If the pinned release changed
+or the notice no longer matches, review the upstream change rather than
+regenerating the lock. Use `--update` separately to keep a candidate for review.
 
 ## Check and submit
 
@@ -94,6 +129,9 @@ wc -c "$out"/*.tgz
 ```
 
 Include each package’s name and byte count in the PR. **Ask for a size review at 150 MB (150,000,000 bytes) or more.** This is a project guideline, not a guarantee of npm acceptance. Flag smaller tarballs too if the estimated upload reaches 150 MB: npm sends `4 × ceil(compressed bytes / 3)` bytes of base64 data plus metadata and any provenance. For a large collection, try one edition first. For CC BY or mixed licenses, check that `package/LICENSE` inside the archive has the same notices as the catalog copy.
+
+In the PR, list each new family’s recipe name (new or existing), or explain
+why it is ineligible or needs review.
 
 Open your PR against `main`. Link the request, release, and license, mention any missing styles, and wait for the package and registry checks. Please follow our [Code of Conduct](https://github.com/fontsource/fontsource/blob/main/CODE_OF_CONDUCT.md).
 
