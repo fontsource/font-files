@@ -1,36 +1,24 @@
 # Request a font
 
-Search [Fontsource](https://fontsource.org/fonts) and [existing requests](https://github.com/fontsource/font-files/issues) first. If a family is missing or needs an update, [open an issue](https://github.com/fontsource/font-files/issues/new/choose) with:
+Check [Fontsource](https://fontsource.org/fonts) and [existing requests](https://github.com/fontsource/font-files/issues) first. To request a font or an update, [open an issue](https://github.com/fontsource/font-files/issues/new/choose) with the family name, the styles you need and links to the designer’s release and license.
 
-- The family name and the styles or languages you need.
-- Links to the designer’s release and license.
-
-Please don’t attach font files or open a pull request. Maintainers download the originals directly from the designer. Please follow our [Code of Conduct](https://github.com/fontsource/fontsource/blob/main/CODE_OF_CONDUCT.md).
+Please don’t attach files or open a pull request. We download fonts directly from the designer.
 
 ## For maintainers
 
-Use the [font-onboarding skill](.agents/skills/font-onboarding/SKILL.md) to review the request. Check whether [Google Fonts](https://fonts.google.com/) already covers the request. Confirm the designer’s official project independently, then record the latest stable release, commit and download URL.
+Review the request with the [font-onboarding skill](.agents/skills/font-onboarding/SKILL.md). Find the designer’s official site or repository and download the latest stable release.
 
 ### Check the license
 
-We accept OFL 1.1, Apache 2.0, Ubuntu Font License 1.0, MIT, and CC BY 4.0. Read the license **in the download** and keep its notices, including credits for borrowed letters or icons. If the font combines licenses or uses one not listed here (including CC0), ask before packaging it.
+Read the license that ships with the font. We accept OFL 1.1, Apache 2.0, Ubuntu Font License 1.0, MIT and CC BY 4.0. Ask before packaging a font with mixed or unlisted licenses.
 
-- **OFL:** If the license reserves a font name, check whether you can keep that name when converting the font or removing characters.
-- **CC BY 4.0:** Say which parts it covers, credit the creators, and link to the source and license. Keep the supplied notices and disclaimers, including notes about earlier changes, and say what Fontsource changed.
-
-### Add the files
-
-Follow [0xProto](sources/0xproto/). Use a lowercase, hyphenated ID. Put the original TTF or OTF files in `sources/<id>/files/` and keep `metadata.json`, `license.txt` and `description.en-US.md` in `sources/<id>/`.
-
-Commit only the source family. Catalog Update processes merged changes, and Font Release can publish eligible packages to npm `latest` automatically. Finish licensing, coverage and size review before merging.
-
-In the catalog entry, list only the weights and styles the designer released. In the description, tell readers what distinguishes the font: a detail from the designer’s notes or specimen is more useful than a list of weights.
+Keep all notices and credits, including those for borrowed glyphs. For OFL, check whether you can keep the font’s name after conversion or subsetting. For CC BY, identify the parts covered, link to the source and license, and document any changes.
 
 ### Check and submit
 
-Use the Node.js version pinned in `mise.toml` and the [v6-compatible CLI](https://github.com/fontsource/fontsource/tree/main/packages/cli#working-from-the-repository), not the legacy verifier installed here. Replace `0xproto` with the family ID.
+Use [0xProto](sources/0xproto/) as a template. Put the original TTF or OTF files in `sources/<id>/files/` and the metadata, license and description in `sources/<id>/`.
 
-`mise run check-ots` installs [OpenType Sanitizer](https://github.com/khaledhosny/ots) on first use and checks each file without rewriting it. Check all originals before inspection and all generated webfonts before preview. Stop on failure and report the file and diagnostic.
+Run `mise install` to install Node.js, pnpm and OpenType Sanitizer (OTS). Set up the [Fontsource CLI](https://github.com/fontsource/fontsource/tree/main/packages/cli#working-from-the-repository), then replace `0xproto` with your family ID below.
 
 ```sh
 out=$(mktemp -d) &&
@@ -41,32 +29,23 @@ mise run check-ots "$out/preview" &&
 fontsource verify "$out/preview"
 ```
 
-Try the generated CSS in a browser. Check the styles, languages and any ligatures you are adding. From each generated package directory (`$out/preview/static/<id>` or `$out/preview/variable/<id>`), pack it and measure the compressed file:
+Try the CSS in a browser. From each package directory under `$out/preview`, measure the compressed size:
 
 ```sh
-out=$(mktemp -d)
-npm pack --ignore-scripts --pack-destination "$out"
-wc -c "$out"/*.tgz
+dest=$(mktemp -d)
+npm pack --ignore-scripts --pack-destination "$dest"
+wc -c "$dest"/*.tgz
 ```
 
-Include each package’s name and byte count in the PR. **Ask for a size review at 150 MB (150,000,000 bytes) or more.** This is a project guideline, not a guarantee of npm acceptance. Flag smaller tarballs too if the estimated upload reaches 150 MB: npm sends `4 × ceil(compressed bytes / 3)` bytes of base64 data plus metadata and any provenance. For a large collection, try one edition first. For CC BY or mixed licenses, check that `package/LICENSE` inside the archive has the same notices as the catalog copy.
+Ask for review if a package or its upload could reach 150 MB. Commit only `sources/<id>/`. In the PR, link the request, release and license. Include the compressed sizes, missing styles and OTS warnings.
 
-Open a maintainer PR against `main`. Link the request, release and license. Note any OTS warnings or missing styles and wait for the package and registry checks.
+Merging can publish to npm automatically. Wait for the package and registry checks to pass.
 
 ### Local checks
 
-Package text lives under `fonts/<provider>/<static|variable>/<id>/`, with file inventories in `metadata/artifacts/`. A dry run can add a preview alongside a flat legacy package. Check [the publication index](metadata/published.json) for confirmed versions.
+Run `pnpm install --frozen-lockfile`, then choose the check for your checkout:
 
-CI uses Arbitre’s pedantic profile and the action allowlist in `.github/arbitre.yaml`. The registry check follows Fontsource main; publisher tools are built separately at one pinned commit per run.
+- **Full:** Set `FONTSOURCE_TOOLING` to the absolute path of a built Fontsource checkout and run `mise run check`.
+- **Sparse:** Run `mise run test`.
 
-Keep publication credentials in the `npm` environment and GitHub App credentials in `release`. Restrict both environments to the `main` branch, not tags or other branches.
-
-From a full checkout, run:
-
-```sh
-mise install
-pnpm install --frozen-lockfile
-mise run check
-```
-
-In a sparse checkout, `mise run test` exercises inventory and reconciliation with local fixtures. Use `mise run lint-workflows` or `mise run check-packages` separately for a focused check. Set `FONTSOURCE_TOOLING` to the absolute path of a built Fontsource main checkout to verify packages with inventories. CI separately checks committed submissions against the registry. To reproduce that check, run `mise run check-font-files /absolute/path/to/font-files` from an installed Fontsource main checkout.
+To check the registry, run `mise run check-font-files /absolute/path/to/font-files` from the Fontsource checkout.
