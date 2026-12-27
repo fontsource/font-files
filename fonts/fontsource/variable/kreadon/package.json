@@ -1,0 +1,60 @@
+{
+  "name": "@fontsource-variable/kreadon",
+  "version": "6.0.0",
+  "description": "Self-host the Kreadon font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "kreadon",
+    "Kreadon",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/kreadon",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/fontsource/variable/kreadon"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "fccc634e18d83c9022f164a585ccc1c0cd45a98e9ae554b8a75df250d0b0075c",
+  "publishHash": "6c76bdb98d5ae7965b3f1c3de397c54fb99b17d53e4227e60d7b0c8e833c45fb",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

@@ -1,0 +1,21 @@
+$metadata: (
+  'id': 'pixel12x10-mono',
+  'family': 'Pixel12x10 Mono',
+  'variable': false,
+  'defaults': ('weight': 500, 'style': 'normal', 'axis': null),
+  'subsets': ('latin', 'extra',),
+  'styles': ('normal',),
+  'weights': (500,),
+  'faces': (
+    ('subset': 'latin', 'weight': 500, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+A0-AC, U+AE-FF, U+152-153, U+2002, U+2009, U+20AC', 'sources': (('filename': 'pixel12x10-mono-latin-500-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 500, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+178, U+2000-2001, U+2003-2008, U+200A, U+3000', 'sources': (('filename': 'pixel12x10-mono-extra-500-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '500.css': (0, 1,),
+    'latin.css': (0,),
+    'latin-500.css': (0,),
+    'extra.css': (1,),
+    'extra-500.css': (1,),
+    'index.css': (0, 1,),
+  ),
+) !default;

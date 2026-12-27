@@ -1,0 +1,60 @@
+{
+  "name": "@fontsource-variable/lytkin",
+  "version": "6.0.0",
+  "description": "Self-host the Lytkin font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "lytkin",
+    "Lytkin",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/lytkin",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/fontsource/variable/lytkin"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "9dd916db418b622fa839b226408314d6f73dce63165b799114bfb445fcbd7273",
+  "publishHash": "8806d47635f5c8cceddf1ffc10fccb85bb8db3b9931aa00ab9ff6a9f999e4e5e",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

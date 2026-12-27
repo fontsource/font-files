@@ -1,0 +1,92 @@
+{
+  "artifact": "50f842cb30696515f336440b317bd9e73939773b6fa247fd42ac80ff1af280da",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "chomsky",
+    "family": "Chomsky",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2018, Fredrick R. Brennan (<copypaste@kittens.ph>),",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Chomsky",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A1-BB, U+BF-FF, U+131, U+152-153, U+300-301, U+303-304, U+308, U+2002, U+2009, U+2018-2019, U+201C-201D, U+2026, U+2044",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "chomsky-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-125, U+128-130, U+132-148, U+14C-151, U+154-165, U+168-17F, U+18F, U+1BF, U+1F7, U+237, U+259, U+302, U+305-307, U+30A-30C, U+30F, U+315, U+327-328, U+364, U+2003, U+2070, U+2074-2079, U+2080-2089, U+20BF, U+20DD, U+2E17, U+A75B, U+E500-E513, U+F100-F106, U+FB00-FB04",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "chomsky-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/chomsky-extra-400-normal.woff2": {
+      "sha256": "8e3fdc913fad7da5c0df60cf75a7960d8d383cd6248a660103bff81560707654",
+      "size": 28976
+    },
+    "files/chomsky-latin-400-normal.woff2": {
+      "sha256": "34a60e683e307efb568cab57ac31b5481f508b6bc865ac6e9bea97b3a5471cc7",
+      "size": 39640
+    }
+  }
+}

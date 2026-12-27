@@ -1,0 +1,98 @@
+{
+  "artifact": "65cae8caaa2ee004243b5d721b141b9544a94bb300089ad6e441dcfd6a219078",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "silent-way",
+    "family": "Silent Way",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 The Silent Way Project Authors",
+    "category": "sans-serif",
+    "variable": true,
+    "weights": [
+      "300 800"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Silent Way",
+    "sourceModified": "2026-12-27",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "300 800",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+C0-C5, U+C7-CF, U+D1-D6, U+D9-DD, U+E0-E5, U+E7-EF, U+F1-F6, U+F9-FD, U+FF, U+2013-2014, U+2018-2019, U+201C-201D, U+2026",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 800,
+            "default": 700
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "silent-way-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "300 800",
+        "style": "normal",
+        "unicodeRange": "U+178",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 800,
+            "default": 700
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "silent-way-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/silent-way-extra-wght-normal.woff2": {
+      "sha256": "da863c1020658e86f0d349380f2d1761f75d83959b13268b2fa5e357c3deeb28",
+      "size": 832
+    },
+    "files/silent-way-latin-wght-normal.woff2": {
+      "sha256": "55464685e6861384b75780ba99bf57a34e7f3a5582b12640ee4d6e2f07557483",
+      "size": 18128
+    }
+  }
+}

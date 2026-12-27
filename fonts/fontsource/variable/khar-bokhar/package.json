@@ -1,0 +1,60 @@
+{
+  "name": "@fontsource-variable/khar-bokhar",
+  "version": "6.0.0",
+  "description": "Self-host the Khar Bokhar font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "khar-bokhar",
+    "Khar Bokhar",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/khar-bokhar",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/fontsource/variable/khar-bokhar"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "81268ec4343c8b391465f3ffee7e1a415850ea9a96343ed42ea297720942f57f",
+  "publishHash": "ba9e6cddcd0757cbc4603d013b352b516be2d8f10496c1e8bd0d8a2a1ac247c2",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

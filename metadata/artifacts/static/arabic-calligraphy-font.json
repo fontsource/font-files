@@ -1,0 +1,92 @@
+{
+  "artifact": "913cd8cab4dcb1e1a64354f393b6edde42f1e511cacc96d8d90813f616164b46",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "arabic-calligraphy-font",
+    "family": "Arabic Calligraphy Font",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 Arabic Calligraphy",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "arabic",
+      "extra"
+    ],
+    "defaultSubset": "arabic"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Arabic Calligraphy Font",
+    "sourceModified": "2026-12-27",
+    "faces": [
+      {
+        "subset": "arabic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+60C, U+61B, U+61F, U+621-63A, U+640-652, U+660-669, U+670, U+200C-200D, U+FE80-FEFC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "arabic-calligraphy-font-arabic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+21, U+28-29, U+2D-2E, U+3A",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "arabic-calligraphy-font-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "arabic.css": [
+        0
+      ],
+      "arabic-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/arabic-calligraphy-font-arabic-400-normal.woff2": {
+      "sha256": "a42e17b89b6d549a4558065ba14b01e3aef67d9a5d7788afe614400bd0331c06",
+      "size": 10212
+    },
+    "files/arabic-calligraphy-font-extra-400-normal.woff2": {
+      "sha256": "2bfbe7f723c40a3d269aa366c5c8fc8fcfcad7e2b9506b16bb5fc7cf2820fa42",
+      "size": 748
+    }
+  }
+}

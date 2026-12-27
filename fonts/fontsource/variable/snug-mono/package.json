@@ -1,0 +1,68 @@
+{
+  "name": "@fontsource-variable/snug-mono",
+  "version": "6.0.0",
+  "description": "Self-host the Snug Mono font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "snug-mono",
+    "Snug Mono",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/snug-mono",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/fontsource/variable/snug-mono"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "3a4ee46b76affe1af2fe9716e574f5a58de48bce50fd65c07bc355efed019129",
+  "publishHash": "962c529866a3439479bba1bd944f89624994149be7d23a830a56fb6e9683a468",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght-italic.css"
+    },
+    "./wght-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./wght-italic.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

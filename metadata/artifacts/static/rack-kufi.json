@@ -1,0 +1,120 @@
+{
+  "artifact": "42588386f87b313030f8258b0da63af7bdb987c4833e2e63e504876c2ef9bf49",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "rack-kufi",
+    "family": "Rack Kufi",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 ArabyHost (https://arabyhost.com)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "arabic",
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Rack Kufi",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "rack-kufi-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+60C, U+61B, U+61F, U+621-63A, U+640-652, U+660-66A, U+670-671, U+67E, U+686, U+698, U+6A4, U+6A9, U+6AF, U+6CC, U+200C-200E, U+2010-2011",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "rack-kufi-arabic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+160-161, U+178, U+17D-17E, U+237, U+200F, U+2219",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "rack-kufi-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "arabic.css": [
+        1
+      ],
+      "arabic-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/rack-kufi-arabic-400-normal.woff2": {
+      "sha256": "ca6be4c9fe4cf9575614dd131d7459b70ed12cbe085a1e5303dd941e2f60118e",
+      "size": 5260
+    },
+    "files/rack-kufi-extra-400-normal.woff2": {
+      "sha256": "412ea57ee6d03d5fbf405bb48e9332d753d2299de39f041669afc040a3958327",
+      "size": 880
+    },
+    "files/rack-kufi-latin-400-normal.woff2": {
+      "sha256": "66a8b797eb0119d1e0663aabf675ccb11dcfe4c9bf2eef071ba15b9ebc6920c6",
+      "size": 5568
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "artifact": "9ec665572559da64f44766d8a7d99c48702f6fdbed6d3b553d42c9a0e8cf4422",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "fourteen-segment",
+    "family": "Fourteen Segment",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2014, Max Bruckner (https://github.com/FSMaxB/FourteenSegments),",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Fourteen Segment",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+24, U+2C-3B, U+41-5D, U+5F, U+61-7D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "fourteen-segment-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+1",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "fourteen-segment-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/fourteen-segment-extra-400-normal.woff2": {
+      "sha256": "fb4a21234941b80639f499662e7795d71600fd4030ef92e13565c06abfe4ad90",
+      "size": 480
+    },
+    "files/fourteen-segment-latin-400-normal.woff2": {
+      "sha256": "ddde5e8a101d82d8c0671d15f74aa38b6acce6956ccbcbc41465800565c689ca",
+      "size": 1508
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "artifact": "ffbf9bc40e83afe85fd4d7a88e052cc75b3055b0ee046737ebe26b8179e5319a",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "ans-mono",
+    "family": "Ans Mono",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 David Bowman",
+    "category": "monospace",
+    "variable": true,
+    "weights": [
+      "400"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Ans Mono",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+A2-A3, U+A5, U+B0-B3, U+B7, U+B9, U+D7, U+F7, U+2002, U+2009, U+2013, U+2026, U+20AC, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 8,
+            "max": 144,
+            "default": 8
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ans-mono-latin-opsz-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400",
+        "style": "normal",
+        "unicodeRange": "U+3A3, U+3B8, U+3BC, U+3C0, U+1D07, U+2003-2008, U+200A, U+202F, U+205F, U+207B, U+2190, U+2192, U+221A, U+222B, U+2260, U+2264-2265, U+2580-259F, U+25B6, U+1FB70-1FB7B, U+1FB82-1FB8B",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 8,
+            "max": 144,
+            "default": 8
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ans-mono-extra-opsz-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "opsz.css": [
+        0,
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/ans-mono-extra-opsz-normal.woff2": {
+      "sha256": "8b40e2c0fc190a337ef0238409f6474519f8bf9a23abe423fe950d0b06ad5905",
+      "size": 2460
+    },
+    "files/ans-mono-latin-opsz-normal.woff2": {
+      "sha256": "a6f13426eefd57172b94491fd70c9934436ab96a144b0c0479084e76e55595b6",
+      "size": 3140
+    }
+  }
+}

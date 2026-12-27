@@ -1,0 +1,92 @@
+{
+  "artifact": "1830168a891ea7c60823516031544bf5720e58dab5bd3afa1e2e2293d6a0f1d1",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "chess-mono-fen",
+    "family": "Chess Mono FEN",
+    "provider": "fontsource",
+    "attribution": "Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font) Copyright 2026 Blake Cyze (https://github.com/blakecyze/smart-fonts) Copyright 2026 Aaroh Mankad (https://github.com/aarohmankad/chess-mono); Copyright (c) 2023 Vercel, in collaboration with basement.studio",
+    "category": "monospace",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Chess Mono FEN",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+152-153, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "chess-mono-fen-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2190, U+2192, U+21E7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "chess-mono-fen-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/chess-mono-fen-extra-400-normal.woff2": {
+      "sha256": "42f7ad9f126f93142622a9236b0ca49799defccfafcd47dee7e6d4c061647c38",
+      "size": 640
+    },
+    "files/chess-mono-fen-latin-400-normal.woff2": {
+      "sha256": "d490ead18acdd1fe11a6cc4a1e0cf45c43ff234c3bdc7a5bdf032cca10bfe5a8",
+      "size": 30412
+    }
+  }
+}

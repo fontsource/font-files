@@ -1,0 +1,92 @@
+{
+  "artifact": "d38aa188c7863e3ee713366b4d8614f38f3b63f02d5c6707e82a568f2a27d5c0",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "pixel12x10",
+    "family": "Pixel12x10",
+    "provider": "fontsource",
+    "attribution": "Copyright 2019-2023 The Pixel12x10 Project Authors (https://github.com/Corne2Plum3/Pixel12x10)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      500
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Pixel12x10",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+152-153, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "pixel12x10-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+178, U+3000",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "pixel12x10-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "500.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-500.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-500.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/pixel12x10-extra-500-normal.woff2": {
+      "sha256": "ae4615893e1ff8a4d5d98810f37006c6d8beed73550385a3829469ccf7ec8a42",
+      "size": 424
+    },
+    "files/pixel12x10-latin-500-normal.woff2": {
+      "sha256": "d5ac11ff9eba32fe93cfe95c056b6844573a3484150b330a0e56db5b20ed6fbb",
+      "size": 3504
+    }
+  }
+}

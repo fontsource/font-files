@@ -1,0 +1,143 @@
+{
+  "artifact": "457faf4235992712821cc04f5dbe5fb63ef566de1b3fd4ca10a16ac3ace250d0",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "quantum",
+    "family": "Quantum",
+    "provider": "fontsource",
+    "attribution": "Copyright 2023 Brad Neil (https://github.com/FriedOrange/Quantum-font)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400,
+      700
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Quantum",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+A3, U+A6-A7, U+A9, U+AB-AC, U+B0-B1, U+B5-B7, U+BB-BE, U+D7, U+F7, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+2032-2033, U+2039-203A, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "quantum-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2020-2021, U+E650-E66C, U+E66E-E67E, U+10450-1047F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "quantum-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+A3, U+A6-A7, U+A9, U+AB-AC, U+B0-B1, U+B5-B7, U+BB-BE, U+D7, U+F7, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+2032-2033, U+2039-203A, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "quantum-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+2020-2021, U+E650-E66C, U+E66E-E67E, U+10450-1047F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "quantum-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0,
+        2
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1,
+        3
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "700.css": [
+        2,
+        3
+      ],
+      "latin-700.css": [
+        2
+      ],
+      "extra-700.css": [
+        3
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/quantum-extra-400-normal.woff2": {
+      "sha256": "6014b197e3a57d7135672ceae3b75e653ef43b40e8a3160653751e38336a2089",
+      "size": 1988
+    },
+    "files/quantum-extra-700-normal.woff2": {
+      "sha256": "943005d2ab30cf00d14ba3ff83a4e7af2613dc92e96cdec201204c6c8abc2f97",
+      "size": 1996
+    },
+    "files/quantum-latin-400-normal.woff2": {
+      "sha256": "9c75e9189e0af36f536ea8a2486a3206fcf6bc9437d2fa665def319494344ea7",
+      "size": 2500
+    },
+    "files/quantum-latin-700-normal.woff2": {
+      "sha256": "7c9954a169264e4a7c83b583d59a75dafc428ecafd358f70e098708f8f472bb8",
+      "size": 2444
+    }
+  }
+}

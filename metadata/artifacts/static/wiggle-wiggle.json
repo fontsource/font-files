@@ -1,0 +1,118 @@
+{
+  "artifact": "a7492c9c229c4c094d12daeed58c60a71e291c93af4d2f2eeeee90f4f3a7c1aa",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "wiggle-wiggle",
+    "family": "Wiggle Wiggle",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 Zihan Huang (https://github.com/bravohenry/wiggle-wiggle)",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      300,
+      400,
+      700
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Wiggle Wiggle",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+B7, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "wiggle-wiggle-latin-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+B7, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "wiggle-wiggle-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+B7, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "wiggle-wiggle-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "300.css": [
+        0
+      ],
+      "latin.css": [
+        0,
+        1,
+        2
+      ],
+      "latin-300.css": [
+        0
+      ],
+      "400.css": [
+        1
+      ],
+      "latin-400.css": [
+        1
+      ],
+      "700.css": [
+        2
+      ],
+      "latin-700.css": [
+        2
+      ],
+      "index.css": [
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/wiggle-wiggle-latin-300-normal.woff2": {
+      "sha256": "3d2cca7d2d26a955ad55ce11cfb9ed6324ab95bc77499e766afdcef9c97fa0a5",
+      "size": 45604
+    },
+    "files/wiggle-wiggle-latin-400-normal.woff2": {
+      "sha256": "da27e85ee3a1b6b7bb1ebfab2b6e06a7b1d77322303c55dbbcaa46748e77b146",
+      "size": 48916
+    },
+    "files/wiggle-wiggle-latin-700-normal.woff2": {
+      "sha256": "eaaf543f0c5d0537587d5ede7b18ea490fdc20668ace123ed6b2124b6b5f359f",
+      "size": 54196
+    }
+  }
+}

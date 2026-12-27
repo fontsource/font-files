@@ -1,5 +1,5 @@
 {
-  "artifact": "630055861919735e34e9bec952ac58a6ed117945519746455ba5f9e438023574",
+  "artifact": "b59f6ea6aa301deecd636fb4e50e07da8df60c3ce0993ec62d6810083bf9090d",
   "metadata": {
     "schemaVersion": 1,
     "id": "noto-color-emoji",
@@ -35,7 +35,13 @@
         "sources": [
           {
             "filename": "noto-color-emoji-emoji-400-normal.woff2",
-            "format": "woff2"
+            "format": "woff2",
+            "tech": "color-COLRv1"
+          },
+          {
+            "filename": "noto-color-emoji-emoji-400-normal-svg.woff2",
+            "format": "woff2",
+            "tech": "color-SVG"
           }
         ]
       }
@@ -56,6 +62,10 @@
     }
   },
   "files": {
+    "files/noto-color-emoji-emoji-400-normal-svg.woff2": {
+      "sha256": "e807a338202d816aefb900da410539bbd173308436732c0b11ac6d6ae70dcccf",
+      "size": 3782300
+    },
     "files/noto-color-emoji-emoji-400-normal.woff2": {
       "sha256": "138d4015116a588597948a5e78764c70c5505261b63623f5e90231652e53595b",
       "size": 1999420

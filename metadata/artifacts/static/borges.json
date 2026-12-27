@@ -1,0 +1,92 @@
+{
+  "artifact": "adb3474e2e260076acef0b3bc14d8dfbc795296203c6b246d59342bf513db6cd",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "borges",
+    "family": "Borges",
+    "provider": "fontsource",
+    "attribution": "Copyright © 2025, Matteo Bertin (https://www.matteobertin.it/ | info@matteobertin.it)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Borges",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "borges-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-12B, U+12E-130, U+132-133, U+136-137, U+139-13E, U+141-148, U+14C-14D, U+150-151, U+154-15B, U+15E-165, U+168-16B, U+16E-17E, U+18F, U+192, U+200-201, U+204-205, U+208-209, U+20C-20D, U+214-215, U+218-21B, U+237, U+259, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+302, U+306-307, U+30A-30C, U+312, U+326-328, U+1E20-1E21, U+1E80-1E85, U+1E9E, U+1EBC-1EBD, U+1EF2-1EF3, U+1EF8-1EF9, U+2020-2021, U+2030, U+2070, U+2248, U+2260, U+2264-2265, U+A78B-A78C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "borges-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/borges-extra-400-normal.woff2": {
+      "sha256": "8413653c6c97a1c5e17a2a258c316de393ffef8d05e0c29074bed17a13e229b5",
+      "size": 5288
+    },
+    "files/borges-latin-400-normal.woff2": {
+      "sha256": "f3fe75db1232733fc1a4f82c23d895013335081ef4b2f1067897caa8f2768533",
+      "size": 8096
+    }
+  }
+}

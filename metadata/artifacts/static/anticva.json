@@ -1,0 +1,92 @@
+{
+  "artifact": "74c1251ac74e5f6ddc52201ace7cdd2e2d4cf9a2c30c6b93d391fb47bddf4ab7",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "anticva",
+    "family": "Anticva",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2021 Konstantin Krastev (https://github.com/KonstatinKrastev/Anticva-Font)",
+    "category": "serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Anticva",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A1-B4, U+B6-FF, U+201C",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anticva-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+401, U+410-44F, U+451, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anticva-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "cyrillic.css": [
+        1
+      ],
+      "cyrillic-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/anticva-cyrillic-400-normal.woff2": {
+      "sha256": "451e0c083043b11569ef7f28f8b5419e9aa8b2e10f87b0ba73f9aec5d913c1e8",
+      "size": 6932
+    },
+    "files/anticva-latin-400-normal.woff2": {
+      "sha256": "19bba74b8d601f677d1712ebd7e5a6d895b3d556c554155a280ee1b2c0de5fa2",
+      "size": 14900
+    }
+  }
+}

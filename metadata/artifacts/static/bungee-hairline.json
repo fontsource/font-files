@@ -1,5 +1,5 @@
 {
-  "artifact": "79be1d5378184dc62de0fc2f5161472cbf0c1b635cb0cfc1b6698e084b39b4d6",
+  "artifact": "52ab88a0aeb159df66e18d62553ef3f3f8d9066f419d96b000a5b3d0ff292271",
   "metadata": {
     "schemaVersion": 1,
     "id": "bungee-hairline",
@@ -46,7 +46,7 @@
         "subset": "vietnamese",
         "weight": 400,
         "style": "normal",
-        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+306, U+308-309, U+31B, U+323, U+1EA0-1EF9, U+20AB",
         "sliceIndex": 0,
         "isVariable": false,
         "stretch": null,
@@ -61,7 +61,7 @@
         "subset": "latin",
         "weight": 400,
         "style": "normal",
-        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+1D5-1D8, U+1DB-1DC, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-309, U+323, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2002, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
         "sliceIndex": 0,
         "isVariable": false,
         "stretch": null,
@@ -76,7 +76,7 @@
         "subset": "extra",
         "weight": 400,
         "style": "normal",
-        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+31B, U+324, U+326-328, U+32E, U+331, U+394, U+3A9, U+3BC, U+3C0, U+2000-2001, U+2003, U+2007, U+2010, U+2012, U+2015, U+2021, U+2030, U+2070, U+2074-2079, U+207D-2089, U+208D-208E, U+2117, U+2120, U+2126, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2196-2199, U+21AA-21AB, U+21B0-21B3, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+2588, U+25A0, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6, U+25CA, U+25D6-25D7, U+25DC-25DF, U+261A-261F, U+27A1, U+2B1B, U+2B24, U+E100-E135, U+E138-E155, U+E157-E224, U+E227-E25E, U+F6C3, U+FB01-FB02, U+FF01-FF02, U+FF05-FF07, U+FF0A, U+FF10-FF1B, U+FF1F, U+FF21-FF3E, U+FF41-FF5A",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+307, U+30A-30C, U+312, U+324, U+326-328, U+32E, U+331, U+394, U+3A9, U+3BC, U+3C0, U+2000-2001, U+2003, U+2007, U+2010, U+2012, U+2015, U+2021, U+2030, U+2070, U+2074-2079, U+207D-2089, U+208D-208E, U+2117, U+2120, U+2126, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2196-2199, U+21AA-21AB, U+21B0-21B3, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+2588, U+25A0, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6, U+25CA, U+25D6-25D7, U+25DC-25DF, U+261A-261F, U+27A1, U+2B1B, U+2B24, U+E100-E135, U+E138-E155, U+E157-E224, U+E227-E25E, U+F6C3, U+FB01-FB02, U+FF01-FF02, U+FF05-FF07, U+FF0A, U+FF10-FF1B, U+FF1F, U+FF21-FF3E, U+FF41-FF5A",
         "sliceIndex": 0,
         "isVariable": false,
         "stretch": null,
@@ -129,20 +129,20 @@
   },
   "files": {
     "files/bungee-hairline-extra-400-normal.woff2": {
-      "sha256": "d172d3733ea7d6ae224a91a1fcde7c4d45a66cc9479b060cc2c91e322669199f",
-      "size": 17508
+      "sha256": "1a10efe983cc56d91530faddebc0aade35f239839f4fdcacc453eb064e4eff45",
+      "size": 17452
     },
     "files/bungee-hairline-latin-400-normal.woff2": {
-      "sha256": "7d986389e963a116b2c1a9d496026744b806543e9aa600b4a26ed444aeac042b",
-      "size": 12404
+      "sha256": "fb8c38de627bc484010b6a63fb870212576f5640972c3856e38d030d457adcf6",
+      "size": 12948
     },
     "files/bungee-hairline-latin-ext-400-normal.woff2": {
       "sha256": "c6ae33d1f3c10e22484ae0e661d5c6662318c4c707d4aeed7d12e4d922645e40",
       "size": 8952
     },
     "files/bungee-hairline-vietnamese-400-normal.woff2": {
-      "sha256": "42cdd8d171d9e7fba8b483d1ff566344b33dcd81834f2b38eb068911d4b7d143",
-      "size": 3296
+      "sha256": "368aa6ffdc8f55caee035f51892055b46ae7302f6f9180766224b4c6e7a19575",
+      "size": 3336
     }
   }
 }

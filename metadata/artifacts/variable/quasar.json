@@ -1,0 +1,98 @@
+{
+  "artifact": "bc8b27028193585289dd663c011d84be278b252f3ca81d749eb4e4e7dd036d18",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "quasar",
+    "family": "Quasar",
+    "provider": "fontsource",
+    "attribution": "Copyright 2024 Brad Neil (https://github.com/FriedOrange/Quasar-font)",
+    "category": "sans-serif",
+    "variable": true,
+    "weights": [
+      "100 900"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Quasar",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+A3, U+A6-A7, U+AC, U+B0-B1, U+B7, U+D7, U+DF, U+F7, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+2032-2033, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "quasar-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+19C, U+261, U+26F, U+2020-2021, U+E650-E66C, U+E66E-E67E",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "quasar-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/quasar-extra-wght-normal.woff2": {
+      "sha256": "ab34c29076a0035f4839f26efe395d2e2a729bc401decb9581f1e8e4c369d279",
+      "size": 7140
+    },
+    "files/quasar-latin-wght-normal.woff2": {
+      "sha256": "c771f0a46c973b20b5a9c0fa6d1d8b147d03b203302cf14cfecd2890e93cf1dd",
+      "size": 11804
+    }
+  }
+}

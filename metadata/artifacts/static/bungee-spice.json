@@ -1,5 +1,5 @@
 {
-  "artifact": "8c21ad54952c6f2bdd128b1262113919d3b7078edeb3ef43fd7617fe64886de1",
+  "artifact": "ce94246004120252c1b93c771c02fd47e15d7c3d4e1ef94f6f86e1b83909cb3b",
   "metadata": {
     "schemaVersion": 1,
     "id": "bungee-spice",
@@ -46,7 +46,7 @@
         "subset": "vietnamese",
         "weight": 400,
         "style": "normal",
-        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+308-309, U+323, U+1EA0-1EF9, U+20AB",
+        "unicodeRange": "U+20, U+A0, U+102-103, U+110-111, U+128-129, U+168-169, U+1A0-1A1, U+1AF-1B0, U+300-301, U+303-304, U+306, U+308-309, U+31B, U+323, U+1EA0-1EF9, U+20AB",
         "sliceIndex": 0,
         "isVariable": false,
         "stretch": null,
@@ -61,7 +61,7 @@
         "subset": "latin",
         "weight": 400,
         "style": "normal",
-        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+1D5-1D8, U+1DB-1DC, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-304, U+308-309, U+323, U+1EA0-1EA1, U+1EA4-1EAD, U+1EB8-1EB9, U+1EBE-1EC7, U+1ECC-1ECD, U+1ED0-1ED9, U+2002, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
         "sliceIndex": 0,
         "isVariable": false,
         "stretch": null,
@@ -76,7 +76,7 @@
         "subset": "extra",
         "weight": 400,
         "style": "normal",
-        "unicodeRange": "U+2D8-2D9, U+2DB, U+302, U+306-307, U+30A-30C, U+312, U+31B, U+324, U+326-328, U+32E, U+331, U+394, U+3A9, U+3BC, U+3C0, U+2000-2001, U+2003, U+2007, U+2010, U+2012, U+2015, U+2021, U+2030, U+2070, U+2074-2079, U+207D-2089, U+208D-208E, U+2117, U+2120, U+2126, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2196-2199, U+21AA-21AB, U+21B0-21B3, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+2588, U+25A0, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6, U+25CA, U+25D6-25D7, U+25DC-25DF, U+261A-261F, U+27A1, U+2B1B, U+2B24, U+E100-E135, U+E138-E155, U+E157-E224, U+E227-E25E, U+F6C3, U+FB01-FB02, U+FF01-FF02, U+FF05-FF07, U+FF0A, U+FF10-FF1B, U+FF1F, U+FF21-FF3E, U+FF41-FF5A",
+        "unicodeRange": "U+2D8-2D9, U+2DB, U+307, U+30A-30C, U+312, U+324, U+326-328, U+32E, U+331, U+394, U+3A9, U+3BC, U+3C0, U+2000-2001, U+2003, U+2007, U+2010, U+2012, U+2015, U+2021, U+2030, U+2070, U+2074-2079, U+207D-2089, U+208D-208E, U+2117, U+2120, U+2126, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2196-2199, U+21AA-21AB, U+21B0-21B3, U+2202, U+2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+2588, U+25A0, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6, U+25CA, U+25D6-25D7, U+25DC-25DF, U+261A-261F, U+27A1, U+2B1B, U+2B24, U+E100-E135, U+E138-E155, U+E157-E224, U+E227-E25E, U+F6C3, U+FB01-FB02, U+FF01-FF02, U+FF05-FF07, U+FF0A, U+FF10-FF1B, U+FF1F, U+FF21-FF3E, U+FF41-FF5A",
         "sliceIndex": 0,
         "isVariable": false,
         "stretch": null,
@@ -129,20 +129,20 @@
   },
   "files": {
     "files/bungee-spice-extra-400-normal.woff2": {
-      "sha256": "c700a2e5e96ad1cc8062e6174ee987e04f071cc1e1f8ce4c1c630a26bf571ca9",
-      "size": 44096
+      "sha256": "876f66e54760e33dfd33f1b903b16e5b71d3e98507722d442ca806e080c8e567",
+      "size": 44028
     },
     "files/bungee-spice-latin-400-normal.woff2": {
-      "sha256": "da230176c2b87d53adefbf1d6095f2562202f7df7e9f6684da04dc85afc98f23",
-      "size": 27628
+      "sha256": "c57162d5adfd7ac48fdaf651f58f7e8f03786d65e372a7366bd5dbd4962ce265",
+      "size": 29220
     },
     "files/bungee-spice-latin-ext-400-normal.woff2": {
       "sha256": "304ea8c29169da998eb131ea58ea04b249b7e67946c3d3a65a6143ed712f5a1d",
       "size": 20088
     },
     "files/bungee-spice-vietnamese-400-normal.woff2": {
-      "sha256": "148838b8844dfcc9a84617d12b3d9746cc9c2ffbf30b5867d2dd4637d2121d65",
-      "size": 7068
+      "sha256": "3f31447e1b64561c80eab7e684f608015261c65f46a59a138c243265499a0497",
+      "size": 7100
     }
   }
 }

@@ -1,0 +1,791 @@
+{
+  "artifact": "bcf56eac6c5daadff9cbc50b253361ab87e483e4debd029f9596a0644ef7672e",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "ramz-mono",
+    "family": "Ramz Mono",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2026, Mohamed Elshiekh (https://github.com/m7mdra/ramz-mono) Copyright (c) 2014, The Fira Code Project Authors (https://github.com/tonsky/FiraCode) Copyright (c) 2019 - Present, Microsoft Corporation, with Reserved Font Name Cascadia Code.; Copyright (c) 2026, Mohamed Elshiekh (https://github.com/m7mdra/ramz-mono). Latin: Copyright 2014-2021 The Fira Code Project Authors (https://github.com/tonsky/FiraCode). Arabic: Copyright (c) 2019 - Present, Microsoft Corporation, with Reserved Font Name Cascadia Code",
+    "category": "monospace",
+    "variable": false,
+    "weights": [
+      300,
+      400,
+      450,
+      500,
+      600,
+      700
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "arabic",
+      "cyrillic",
+      "extra",
+      "greek",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Ramz Mono",
+    "sourceModified": "2026-12-27",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-latin-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-cyrillic-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3E1, U+3F0-3FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-greek-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+600-609, U+60B-60F, U+61B, U+61E-658, U+65A-65B, U+65F-6D5, U+6DD-6DE, U+6E2, U+6E8, U+6EE-6FF, U+750-77F, U+8A0-8AC, U+8AE-8B4, U+8B6-8B8, U+8BA, U+8BC-8BD, U+200C-200E, U+2010, U+FBBC, U+FBC0, U+FC5B-FC5D, U+FC90, U+FCD9, U+FD3C-FD3F, U+FDF2",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-arabic-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17E, U+192, U+1FC-1FF, U+218-21B, U+237, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+302, U+305-307, U+30A-30C, U+30F, U+313-314, U+326-327, U+335-336, U+342, U+345, U+460-479, U+48A-48F, U+492-4AF, U+4B2-52F, U+1405, U+140A, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE, U+2007-2008, U+200F, U+2012, U+2015-2017, U+2020-2021, U+2030, U+204A, U+2070, U+2074-208E, U+20AF, U+20B9-20BA, U+20BD, U+20C1, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2153-215F, U+218A-218B, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21DE-21DF, U+21E4-21EA, U+2200, U+2202-220F, U+2211, U+2217, U+2219-221A, U+221E, U+2227-222B, U+2234-2237, U+2241-224B, U+2260-2262, U+2264-2265, U+2282-228B, U+229C, U+22A2-22AF, U+2300, U+2302-2306, U+2310, U+2318, U+2320-2321, U+2324-2328, U+232B, U+2387-2388, U+238B, U+239B-23AD, U+23CE-23CF, U+2400-2426, U+2500-25AF, U+25B2, U+25B6, U+25BA, U+25BC, U+25C0, U+25C4, U+25C6-25C7, U+25C9-25CC, U+25CE-25D3, U+25D5-25D7, U+25D9-25E5, U+25E7-25EB, U+25EF-25F7, U+2610-2612, U+2620, U+2630-2637, U+2639-263C, U+2640, U+2642, U+2660, U+2663, U+2665-2666, U+266A-266B, U+2713, U+2770-2771, U+27A1, U+27E8-27E9, U+27F0-27FF, U+2B05-2B07, U+2E3A-2E3B, U+300C-300D, U+E000-E003, U+E0A0-E0A2, U+E0B0-E0B3, U+EE00-EE0B, U+FF62-FF63, U+1D539, U+1F10D-1F10F, U+1F16D-1F16F, U+1F1AD, U+1F310",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-extra-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3E1, U+3F0-3FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-greek-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+600-609, U+60B-60F, U+61B, U+61E-658, U+65A-65B, U+65F-6D5, U+6DD-6DE, U+6E2, U+6E8, U+6EE-6FF, U+750-77F, U+8A0-8AC, U+8AE-8B4, U+8B6-8B8, U+8BA, U+8BC-8BD, U+200C-200E, U+2010, U+FBBC, U+FBC0, U+FC5B-FC5D, U+FC90, U+FCD9, U+FD3C-FD3F, U+FDF2",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-arabic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17E, U+192, U+1FC-1FF, U+218-21B, U+237, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+302, U+305-307, U+30A-30C, U+30F, U+313-314, U+326-327, U+335-336, U+342, U+345, U+460-479, U+48A-48F, U+492-4AF, U+4B2-52F, U+1405, U+140A, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE, U+2007-2008, U+200F, U+2012, U+2015-2017, U+2020-2021, U+2030, U+204A, U+2070, U+2074-208E, U+20AF, U+20B9-20BA, U+20BD, U+20C1, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2153-215F, U+218A-218B, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21DE-21DF, U+21E4-21EA, U+2200, U+2202-220F, U+2211, U+2217, U+2219-221A, U+221E, U+2227-222B, U+2234-2237, U+2241-224B, U+2260-2262, U+2264-2265, U+2282-228B, U+229C, U+22A2-22AF, U+2300, U+2302-2306, U+2310, U+2318, U+2320-2321, U+2324-2328, U+232B, U+2387-2388, U+238B, U+239B-23AD, U+23CE-23CF, U+2400-2426, U+2500-25AF, U+25B2, U+25B6, U+25BA, U+25BC, U+25C0, U+25C4, U+25C6-25C7, U+25C9-25CC, U+25CE-25D3, U+25D5-25D7, U+25D9-25E5, U+25E7-25EB, U+25EF-25F7, U+2610-2612, U+2620, U+2630-2637, U+2639-263C, U+2640, U+2642, U+2660, U+2663, U+2665-2666, U+266A-266B, U+2713, U+2770-2771, U+27A1, U+27E8-27E9, U+27F0-27FF, U+2B05-2B07, U+2E3A-2E3B, U+300C-300D, U+E000-E003, U+E0A0-E0A2, U+E0B0-E0B3, U+EE00-EE0B, U+FF62-FF63, U+1D539, U+1F10D-1F10F, U+1F16D-1F16F, U+1F1AD, U+1F310",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 450,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-latin-450-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 450,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-cyrillic-450-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 450,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3E1, U+3F0-3FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-greek-450-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 450,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+600-609, U+60B-60F, U+61B, U+61E-658, U+65A-65B, U+65F-6D5, U+6DD-6DE, U+6E2, U+6E8, U+6EE-6FF, U+750-77F, U+8A0-8AC, U+8AE-8B4, U+8B6-8B8, U+8BA, U+8BC-8BD, U+200C-200E, U+2010, U+FBBC, U+FBC0, U+FC5B-FC5D, U+FC90, U+FCD9, U+FD3C-FD3F, U+FDF2",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-arabic-450-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 450,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17E, U+192, U+1FC-1FF, U+218-21B, U+237, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+302, U+305-307, U+30A-30C, U+30F, U+313-314, U+326-327, U+335-336, U+342, U+345, U+460-479, U+48A-48F, U+492-4AF, U+4B2-52F, U+1405, U+140A, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE, U+2007-2008, U+200F, U+2012, U+2015-2017, U+2020-2021, U+2030, U+204A, U+2070, U+2074-208E, U+20AF, U+20B9-20BA, U+20BD, U+20C1, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2153-215F, U+218A-218B, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21DE-21DF, U+21E4-21EA, U+2200, U+2202-220F, U+2211, U+2217, U+2219-221A, U+221E, U+2227-222B, U+2234-2237, U+2241-224B, U+2260-2262, U+2264-2265, U+2282-228B, U+229C, U+22A2-22AF, U+2300, U+2302-2306, U+2310, U+2318, U+2320-2321, U+2324-2328, U+232B, U+2387-2388, U+238B, U+239B-23AD, U+23CE-23CF, U+2400-2426, U+2500-25AF, U+25B2, U+25B6, U+25BA, U+25BC, U+25C0, U+25C4, U+25C6-25C7, U+25C9-25CC, U+25CE-25D3, U+25D5-25D7, U+25D9-25E5, U+25E7-25EB, U+25EF-25F7, U+2610-2612, U+2620, U+2630-2637, U+2639-263C, U+2640, U+2642, U+2660, U+2663, U+2665-2666, U+266A-266B, U+2713, U+2770-2771, U+27A1, U+27E8-27E9, U+27F0-27FF, U+2B05-2B07, U+2E3A-2E3B, U+300C-300D, U+E000-E003, U+E0A0-E0A2, U+E0B0-E0B3, U+EE00-EE0B, U+FF62-FF63, U+1D539, U+1F10D-1F10F, U+1F16D-1F16F, U+1F1AD, U+1F310",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-extra-450-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-cyrillic-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3E1, U+3F0-3FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-greek-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+600-609, U+60B-60F, U+61B, U+61E-658, U+65A-65B, U+65F-6D5, U+6DD-6DE, U+6E2, U+6E8, U+6EE-6FF, U+750-77F, U+8A0-8AC, U+8AE-8B4, U+8B6-8B8, U+8BA, U+8BC-8BD, U+200C-200E, U+2010, U+FBBC, U+FBC0, U+FC5B-FC5D, U+FC90, U+FCD9, U+FD3C-FD3F, U+FDF2",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-arabic-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17E, U+192, U+1FC-1FF, U+218-21B, U+237, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+302, U+305-307, U+30A-30C, U+30F, U+313-314, U+326-327, U+335-336, U+342, U+345, U+460-479, U+48A-48F, U+492-4AF, U+4B2-52F, U+1405, U+140A, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE, U+2007-2008, U+200F, U+2012, U+2015-2017, U+2020-2021, U+2030, U+204A, U+2070, U+2074-208E, U+20AF, U+20B9-20BA, U+20BD, U+20C1, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2153-215F, U+218A-218B, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21DE-21DF, U+21E4-21EA, U+2200, U+2202-220F, U+2211, U+2217, U+2219-221A, U+221E, U+2227-222B, U+2234-2237, U+2241-224B, U+2260-2262, U+2264-2265, U+2282-228B, U+229C, U+22A2-22AF, U+2300, U+2302-2306, U+2310, U+2318, U+2320-2321, U+2324-2328, U+232B, U+2387-2388, U+238B, U+239B-23AD, U+23CE-23CF, U+2400-2426, U+2500-25AF, U+25B2, U+25B6, U+25BA, U+25BC, U+25C0, U+25C4, U+25C6-25C7, U+25C9-25CC, U+25CE-25D3, U+25D5-25D7, U+25D9-25E5, U+25E7-25EB, U+25EF-25F7, U+2610-2612, U+2620, U+2630-2637, U+2639-263C, U+2640, U+2642, U+2660, U+2663, U+2665-2666, U+266A-266B, U+2713, U+2770-2771, U+27A1, U+27E8-27E9, U+27F0-27FF, U+2B05-2B07, U+2E3A-2E3B, U+300C-300D, U+E000-E003, U+E0A0-E0A2, U+E0B0-E0B3, U+EE00-EE0B, U+FF62-FF63, U+1D539, U+1F10D-1F10F, U+1F16D-1F16F, U+1F1AD, U+1F310",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-latin-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-cyrillic-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3E1, U+3F0-3FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-greek-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+600-609, U+60B-60F, U+61B, U+61E-658, U+65A-65B, U+65F-6D5, U+6DD-6DE, U+6E2, U+6E8, U+6EE-6FF, U+750-77F, U+8A0-8AC, U+8AE-8B4, U+8B6-8B8, U+8BA, U+8BC-8BD, U+200C-200E, U+2010, U+FBBC, U+FBC0, U+FC5B-FC5D, U+FC90, U+FCD9, U+FD3C-FD3F, U+FDF2",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-arabic-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17E, U+192, U+1FC-1FF, U+218-21B, U+237, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+302, U+305-307, U+30A-30C, U+30F, U+313-314, U+326-327, U+335-336, U+342, U+345, U+460-479, U+48A-48F, U+492-4AF, U+4B2-52F, U+1405, U+140A, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE, U+2007-2008, U+200F, U+2012, U+2015-2017, U+2020-2021, U+2030, U+204A, U+2070, U+2074-208E, U+20AF, U+20B9-20BA, U+20BD, U+20C1, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2153-215F, U+218A-218B, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21DE-21DF, U+21E4-21EA, U+2200, U+2202-220F, U+2211, U+2217, U+2219-221A, U+221E, U+2227-222B, U+2234-2237, U+2241-224B, U+2260-2262, U+2264-2265, U+2282-228B, U+229C, U+22A2-22AF, U+2300, U+2302-2306, U+2310, U+2318, U+2320-2321, U+2324-2328, U+232B, U+2387-2388, U+238B, U+239B-23AD, U+23CE-23CF, U+2400-2426, U+2500-25AF, U+25B2, U+25B6, U+25BA, U+25BC, U+25C0, U+25C4, U+25C6-25C7, U+25C9-25CC, U+25CE-25D3, U+25D5-25D7, U+25D9-25E5, U+25E7-25EB, U+25EF-25F7, U+2610-2612, U+2620, U+2630-2637, U+2639-263C, U+2640, U+2642, U+2660, U+2663, U+2665-2666, U+266A-266B, U+2713, U+2770-2771, U+27A1, U+27E8-27E9, U+27F0-27FF, U+2B05-2B07, U+2E3A-2E3B, U+300C-300D, U+E000-E003, U+E0A0-E0A2, U+E0B0-E0B3, U+EE00-EE0B, U+FF62-FF63, U+1D539, U+1F10D-1F10F, U+1F16D-1F16F, U+1F1AD, U+1F310",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-extra-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-cyrillic-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3E1, U+3F0-3FF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-greek-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+600-609, U+60B-60F, U+61B, U+61E-658, U+65A-65B, U+65F-6D5, U+6DD-6DE, U+6E2, U+6E8, U+6EE-6FF, U+750-77F, U+8A0-8AC, U+8AE-8B4, U+8B6-8B8, U+8BA, U+8BC-8BD, U+200C-200E, U+2010, U+FBBC, U+FBC0, U+FC5B-FC5D, U+FC90, U+FCD9, U+FD3C-FD3F, U+FDF2",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-arabic-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17E, U+192, U+1FC-1FF, U+218-21B, U+237, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+302, U+305-307, U+30A-30C, U+30F, U+313-314, U+326-327, U+335-336, U+342, U+345, U+460-479, U+48A-48F, U+492-4AF, U+4B2-52F, U+1405, U+140A, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE, U+2007-2008, U+200F, U+2012, U+2015-2017, U+2020-2021, U+2030, U+204A, U+2070, U+2074-208E, U+20AF, U+20B9-20BA, U+20BD, U+20C1, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2153-215F, U+218A-218B, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B3, U+21DE-21DF, U+21E4-21EA, U+2200, U+2202-220F, U+2211, U+2217, U+2219-221A, U+221E, U+2227-222B, U+2234-2237, U+2241-224B, U+2260-2262, U+2264-2265, U+2282-228B, U+229C, U+22A2-22AF, U+2300, U+2302-2306, U+2310, U+2318, U+2320-2321, U+2324-2328, U+232B, U+2387-2388, U+238B, U+239B-23AD, U+23CE-23CF, U+2400-2426, U+2500-25AF, U+25B2, U+25B6, U+25BA, U+25BC, U+25C0, U+25C4, U+25C6-25C7, U+25C9-25CC, U+25CE-25D3, U+25D5-25D7, U+25D9-25E5, U+25E7-25EB, U+25EF-25F7, U+2610-2612, U+2620, U+2630-2637, U+2639-263C, U+2640, U+2642, U+2660, U+2663, U+2665-2666, U+266A-266B, U+2713, U+2770-2771, U+27A1, U+27E8-27E9, U+27F0-27FF, U+2B05-2B07, U+2E3A-2E3B, U+300C-300D, U+E000-E003, U+E0A0-E0A2, U+E0B0-E0B3, U+EE00-EE0B, U+FF62-FF63, U+1D539, U+1F10D-1F10F, U+1F16D-1F16F, U+1F1AD, U+1F310",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "ramz-mono-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "300.css": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "latin.css": [
+        0,
+        5,
+        10,
+        15,
+        20,
+        25
+      ],
+      "latin-300.css": [
+        0
+      ],
+      "cyrillic.css": [
+        1,
+        6,
+        11,
+        16,
+        21,
+        26
+      ],
+      "cyrillic-300.css": [
+        1
+      ],
+      "greek.css": [
+        2,
+        7,
+        12,
+        17,
+        22,
+        27
+      ],
+      "greek-300.css": [
+        2
+      ],
+      "arabic.css": [
+        3,
+        8,
+        13,
+        18,
+        23,
+        28
+      ],
+      "arabic-300.css": [
+        3
+      ],
+      "extra.css": [
+        4,
+        9,
+        14,
+        19,
+        24,
+        29
+      ],
+      "extra-300.css": [
+        4
+      ],
+      "400.css": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "latin-400.css": [
+        5
+      ],
+      "cyrillic-400.css": [
+        6
+      ],
+      "greek-400.css": [
+        7
+      ],
+      "arabic-400.css": [
+        8
+      ],
+      "extra-400.css": [
+        9
+      ],
+      "450.css": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "latin-450.css": [
+        10
+      ],
+      "cyrillic-450.css": [
+        11
+      ],
+      "greek-450.css": [
+        12
+      ],
+      "arabic-450.css": [
+        13
+      ],
+      "extra-450.css": [
+        14
+      ],
+      "500.css": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "latin-500.css": [
+        15
+      ],
+      "cyrillic-500.css": [
+        16
+      ],
+      "greek-500.css": [
+        17
+      ],
+      "arabic-500.css": [
+        18
+      ],
+      "extra-500.css": [
+        19
+      ],
+      "600.css": [
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "latin-600.css": [
+        20
+      ],
+      "cyrillic-600.css": [
+        21
+      ],
+      "greek-600.css": [
+        22
+      ],
+      "arabic-600.css": [
+        23
+      ],
+      "extra-600.css": [
+        24
+      ],
+      "700.css": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "latin-700.css": [
+        25
+      ],
+      "cyrillic-700.css": [
+        26
+      ],
+      "greek-700.css": [
+        27
+      ],
+      "arabic-700.css": [
+        28
+      ],
+      "extra-700.css": [
+        29
+      ],
+      "index.css": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  },
+  "files": {
+    "files/ramz-mono-arabic-300-normal.woff2": {
+      "sha256": "3b98ceedada2b4f4512c8a1320d337e4c93b1db3ef7d689c183954e63da6875b",
+      "size": 32868
+    },
+    "files/ramz-mono-arabic-400-normal.woff2": {
+      "sha256": "6e5267e31204fb5ef358b5b283f3484c2b47f39c6f1319440032514e4c31bd8c",
+      "size": 31380
+    },
+    "files/ramz-mono-arabic-450-normal.woff2": {
+      "sha256": "793c0b8f659801fd88af74719b315aa22a1741c8375dde6fdd5c6d6c441583a5",
+      "size": 32752
+    },
+    "files/ramz-mono-arabic-500-normal.woff2": {
+      "sha256": "61a68072557ed3177a9eff4976cb3d90cfe7ad25a9e443cd14eb306ee6beebc9",
+      "size": 32612
+    },
+    "files/ramz-mono-arabic-600-normal.woff2": {
+      "sha256": "7d722c5357ba4675ee782a9f99dd0e094c77165be45f3481399e42c3720e6ec0",
+      "size": 32460
+    },
+    "files/ramz-mono-arabic-700-normal.woff2": {
+      "sha256": "ee3d4a3688441123398c57c94d537ae6e1bea62489d22bdaf3275bf94e8bbbc5",
+      "size": 31488
+    },
+    "files/ramz-mono-cyrillic-300-normal.woff2": {
+      "sha256": "318399386812b3b2e5d333f874227ff7a8ee5d193dc311b0f0c58f49608d207f",
+      "size": 10116
+    },
+    "files/ramz-mono-cyrillic-400-normal.woff2": {
+      "sha256": "6c8f0896358bd9571826a1091f128875ec47359ea5a2b739fc1712812f9c51a4",
+      "size": 10012
+    },
+    "files/ramz-mono-cyrillic-450-normal.woff2": {
+      "sha256": "ba6861eb7840f69ab6956621f20ec63c1e4ea6a6ff5ad68bbfc8353980337ab2",
+      "size": 9956
+    },
+    "files/ramz-mono-cyrillic-500-normal.woff2": {
+      "sha256": "418a3dc1f5f05c86265d114357868e7827b8197a523407a2c5b1814784c9668e",
+      "size": 10012
+    },
+    "files/ramz-mono-cyrillic-600-normal.woff2": {
+      "sha256": "d0cba8fb5abf5b0587bdbb1626d7fe560e71db9207aeb613274e16ebdf9d3c1a",
+      "size": 10948
+    },
+    "files/ramz-mono-cyrillic-700-normal.woff2": {
+      "sha256": "14fa31e3b38275f05a5de63661a4f378dc51ca24997c3594e13eadadb0a5ce15",
+      "size": 11376
+    },
+    "files/ramz-mono-extra-300-normal.woff2": {
+      "sha256": "3a0186b08806f30055d6987921765176d21bd3cf1d6bb3d44bc4e1501201617b",
+      "size": 59564
+    },
+    "files/ramz-mono-extra-400-normal.woff2": {
+      "sha256": "bc727f2aab77d3890b28d452a24cad2941c1bf6f1082b6bb4ede74ed6a5c3908",
+      "size": 59964
+    },
+    "files/ramz-mono-extra-450-normal.woff2": {
+      "sha256": "7df61ccbd2d8ac651220046198026ad4ebf249c2509bf34bbda279c9db3a0e79",
+      "size": 59252
+    },
+    "files/ramz-mono-extra-500-normal.woff2": {
+      "sha256": "0b19ab221fcf9b25fc9f7d83548aecc775ac04bd94e0a9e6bada2cb6d92a8215",
+      "size": 59716
+    },
+    "files/ramz-mono-extra-600-normal.woff2": {
+      "sha256": "54b9ebf513e9abe1ab5ee7cc13ba16eee44a8c0b96c8eb9c95df18ff5ba1a571",
+      "size": 62308
+    },
+    "files/ramz-mono-extra-700-normal.woff2": {
+      "sha256": "837b5cf92eca194ff6306e813853639340507235af61c50f3ea5fd2ef4c0f6cc",
+      "size": 62844
+    },
+    "files/ramz-mono-greek-300-normal.woff2": {
+      "sha256": "efb8b1445e3ea9ff105819dcc7b6f0db2792b4fa7206ca0a42c8bea24ff38dc6",
+      "size": 11340
+    },
+    "files/ramz-mono-greek-400-normal.woff2": {
+      "sha256": "fe11ee50404081ae5f079dd0f63efbfa3c97fc0946f79a3408e4f0b90260d4d0",
+      "size": 11248
+    },
+    "files/ramz-mono-greek-450-normal.woff2": {
+      "sha256": "858da10284f937f9bb7c84b1f5932f985e5de5bb46b8e16d66c7ceec630d7a97",
+      "size": 11184
+    },
+    "files/ramz-mono-greek-500-normal.woff2": {
+      "sha256": "4a3666838dbc4feb5ef69f7b50ebb2ae9e2908af914b0289dabaa85e5420e4fd",
+      "size": 11124
+    },
+    "files/ramz-mono-greek-600-normal.woff2": {
+      "sha256": "f7053c059ed5a8c6abbc4f4dd126b84a39213af3d4aa99f8c69d12d1dcdf8d45",
+      "size": 11832
+    },
+    "files/ramz-mono-greek-700-normal.woff2": {
+      "sha256": "de490dad45330314e0b5ce90fb66e0b1c367c938f36961231974607ffbf8e346",
+      "size": 12116
+    },
+    "files/ramz-mono-latin-300-normal.woff2": {
+      "sha256": "2bd26c01a04ca9695bb18193e4588e616e62e3f1b0155a2d3dc8a6697f39cbd3",
+      "size": 31264
+    },
+    "files/ramz-mono-latin-400-normal.woff2": {
+      "sha256": "0c41027fa3b10fcc7c3bef8a29fdf59c441b76c5b1cd7ca00cb84fab53dd8513",
+      "size": 31092
+    },
+    "files/ramz-mono-latin-450-normal.woff2": {
+      "sha256": "9fdd44b617639e50ffa299e238785664ea59b9787b75375e523d78d9806e79ee",
+      "size": 30664
+    },
+    "files/ramz-mono-latin-500-normal.woff2": {
+      "sha256": "c35d3b7c1651c6b3d34f9a81c5bec1ff7f289252bd693fcdf4e63a3861a4d6a7",
+      "size": 30716
+    },
+    "files/ramz-mono-latin-600-normal.woff2": {
+      "sha256": "29a2778c6d03de76e81d9c0ec19976d45f125479046bb4a50e4604dd68468928",
+      "size": 32372
+    },
+    "files/ramz-mono-latin-700-normal.woff2": {
+      "sha256": "68ce151ba4134d2f70db9164c9755afaf98f604ad96a4d3064c1cb0014834ec6",
+      "size": 32900
+    }
+  }
+}

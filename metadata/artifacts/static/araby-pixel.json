@@ -1,0 +1,120 @@
+{
+  "artifact": "ebf25f3c69ae3288aad80e05e8c5fa4b7d2696de6a6c6c3f811557faee51fa63",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "araby-pixel",
+    "family": "Araby Pixel",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 ArabyBot (https://arabybot.com)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "arabic",
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Araby Pixel",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "araby-pixel-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+60C, U+61B, U+61F, U+621-63A, U+640-652, U+660-66A, U+670-671, U+67E, U+686, U+698, U+6A4, U+6A9, U+6AF, U+6CC, U+200C-200E, U+2010-2011",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "araby-pixel-arabic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+160-161, U+178, U+17D-17E, U+237, U+200F, U+2190, U+2192, U+2219, U+2260, U+2264-2265, U+2605, U+2665, U+2713-2714, U+2764, U+2B50, U+1F4AC, U+1F5E8, U+1F5F8, U+1F916",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "araby-pixel-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "arabic.css": [
+        1
+      ],
+      "arabic-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/araby-pixel-arabic-400-normal.woff2": {
+      "sha256": "f418cf30159960686c37bff4adff132716cb1ccf521d08c2b6431c90050e83be",
+      "size": 3944
+    },
+    "files/araby-pixel-extra-400-normal.woff2": {
+      "sha256": "c0d61ed9f676fda4e2fb53b96ac673ba3bb92ff1ff5ed7bd3a96fb070b900af0",
+      "size": 1120
+    },
+    "files/araby-pixel-latin-400-normal.woff2": {
+      "sha256": "bbb6c69275ffd5a537d7d312834d10ba909f7c9b2ef6537c46c77669202589d7",
+      "size": 3576
+    }
+  }
+}

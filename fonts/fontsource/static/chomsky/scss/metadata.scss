@@ -1,0 +1,21 @@
+$metadata: (
+  'id': 'chomsky',
+  'family': 'Chomsky',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('latin', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+A1-BB, U+BF-FF, U+131, U+152-153, U+300-301, U+303-304, U+308, U+2002, U+2009, U+2018-2019, U+201C-201D, U+2026, U+2044', 'sources': (('filename': 'chomsky-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+100-125, U+128-130, U+132-148, U+14C-151, U+154-165, U+168-17F, U+18F, U+1BF, U+1F7, U+237, U+259, U+302, U+305-307, U+30A-30C, U+30F, U+315, U+327-328, U+364, U+2003, U+2070, U+2074-2079, U+2080-2089, U+20BF, U+20DD, U+2E17, U+A75B, U+E500-E513, U+F100-F106, U+FB00-FB04', 'sources': (('filename': 'chomsky-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1,),
+    'latin.css': (0,),
+    'latin-400.css': (0,),
+    'extra.css': (1,),
+    'extra-400.css': (1,),
+    'index.css': (0, 1,),
+  ),
+) !default;

@@ -1,0 +1,92 @@
+{
+  "artifact": "6a4b04e0d4ef67c591ee5dc6970bf47efac12edbe7014151bf175bd9b6477f86",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "mattern",
+    "family": "Mattern",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2025 The Mattern Project Author (https://github.com/ahmadfawaid/Mattern)",
+    "category": "serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Mattern",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AB, U+AE-B1, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mattern-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-113, U+116-12B, U+12E-130, U+132-137, U+139-13E, U+141-148, U+14A-151, U+154-17E, U+192, U+1FC-1FF, U+218-21B, U+237, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+302, U+306-307, U+30A-30C, U+312, U+326-328, U+1E80-1E85, U+1E9E, U+1EBC-1EBD, U+1EF2-1EF3, U+1EF8-1EF9, U+2260",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mattern-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/mattern-extra-400-normal.woff2": {
+      "sha256": "d1db0631a0420fb5ef6410490881acf93d2dc06ab0c02c09b91bfac9435c3bed",
+      "size": 11384
+    },
+    "files/mattern-latin-400-normal.woff2": {
+      "sha256": "0ac21ba6f77098292e17dad6ee20b2c1b6a7992477d042fe9b01f07dc3eb4d87",
+      "size": 17336
+    }
+  }
+}

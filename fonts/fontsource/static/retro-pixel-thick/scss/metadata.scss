@@ -1,0 +1,21 @@
+$metadata: (
+  'id': 'retro-pixel-thick',
+  'family': 'Retro Pixel Thick',
+  'variable': false,
+  'defaults': ('weight': 700, 'style': 'normal', 'axis': null),
+  'subsets': ('latin', 'extra',),
+  'styles': ('normal',),
+  'weights': (700,),
+  'faces': (
+    ('subset': 'latin', 'weight': 700, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+A1, U+A6, U+B1, U+B6-B7, U+BF, U+D7, U+F7, U+2018-2019, U+201C-201D', 'sources': (('filename': 'retro-pixel-thick-latin-700-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 700, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+204B-204D', 'sources': (('filename': 'retro-pixel-thick-extra-700-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '700.css': (0, 1,),
+    'latin.css': (0,),
+    'latin-700.css': (0,),
+    'extra.css': (1,),
+    'extra-700.css': (1,),
+    'index.css': (0, 1,),
+  ),
+) !default;

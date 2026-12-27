@@ -1,0 +1,24 @@
+$metadata: (
+  'id': 'wiggle-wiggle',
+  'family': 'Wiggle Wiggle',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('latin',),
+  'styles': ('normal',),
+  'weights': (300, 400, 700,),
+  'faces': (
+    ('subset': 'latin', 'weight': 300, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+A0, U+B7, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026', 'sources': (('filename': 'wiggle-wiggle-latin-300-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+A0, U+B7, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026', 'sources': (('filename': 'wiggle-wiggle-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin', 'weight': 700, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+A0, U+B7, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026', 'sources': (('filename': 'wiggle-wiggle-latin-700-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '300.css': (0,),
+    'latin.css': (0, 1, 2,),
+    'latin-300.css': (0,),
+    '400.css': (1,),
+    'latin-400.css': (1,),
+    '700.css': (2,),
+    'latin-700.css': (2,),
+    'index.css': (1,),
+  ),
+) !default;

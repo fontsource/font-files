@@ -1,0 +1,92 @@
+{
+  "artifact": "9660adfed060dbaff78a5d5e0d74b2ea6cc6cf99bdf36e9817cf9218ae2f189a",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "retro-pixel-thick",
+    "family": "Retro Pixel Thick",
+    "provider": "fontsource",
+    "attribution": "Retro Pixel Font https://github.com/TakWolf/retro-pixel-font Copyright (c) 2023, TakWolf (https://takwolf.com).",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      700
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Retro Pixel Thick",
+    "sourceModified": "2026-12-27",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A1, U+A6, U+B1, U+B6-B7, U+BF, U+D7, U+F7, U+2018-2019, U+201C-201D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "retro-pixel-thick-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+204B-204D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "retro-pixel-thick-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "700.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-700.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-700.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/retro-pixel-thick-extra-700-normal.woff2": {
+      "sha256": "8ba7aa0aa1c3f09799d3aea7b95343eaf7cc31bf8acc18a9a355c9250051a93a",
+      "size": 528
+    },
+    "files/retro-pixel-thick-latin-700-normal.woff2": {
+      "sha256": "c1f6fe4be26bdaa637beeb896eec248e8f4916b8b77869e250d9c69073798cb5",
+      "size": 2156
+    }
+  }
+}

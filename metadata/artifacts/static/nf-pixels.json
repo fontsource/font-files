@@ -1,0 +1,92 @@
+{
+  "artifact": "2f18cd29a407f1ab59ef3cfc634c78c28cc711f06d55c3cc77aadb0814564080",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "nf-pixels",
+    "family": "NF Pixels",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2020 Steve Gigou (steve@gigou.fr)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "NF Pixels",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7D, U+A1-A3, U+A5, U+A7-A9, U+AB, U+AE, U+B0-B4, U+B7-BB, U+BF-CF, U+D1-DD, U+DF-EF, U+F1-FD, U+FF, U+131, U+152-153, U+2C6, U+2DC, U+300-301, U+303, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nf-pixels-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+160-161, U+178, U+17E, U+302, U+327, U+2030, U+2260",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nf-pixels-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/nf-pixels-extra-400-normal.woff2": {
+      "sha256": "054b4a4e5120b137660996b94f606e67939f8e1bee09e1e8d33f71adcbd659aa",
+      "size": 3168
+    },
+    "files/nf-pixels-latin-400-normal.woff2": {
+      "sha256": "c464f70a0d6c9232f8b7d1b9263599f9fe232e99524cd9bdb070df4284532b5e",
+      "size": 8872
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "artifact": "278f9373f71b85216599ed7850d7e55201df1c3ad557a6f1b0130257c0f29323",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "runion-basic",
+    "family": "Runion Basic",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 The Runion Basic Project Authors (https://github.com/OneManMobile/Runion-Font)",
+    "category": "monospace",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "runic"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Runion Basic",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "runion-basic-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "runic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+16A0, U+16A2, U+16A6-16A8, U+16AF, U+16B1-16B3, U+16B7, U+16B9-16BB, U+16BE, U+16C1, U+16C3, U+16C5, U+16C7-16CB, U+16CF, U+16D2, U+16D6-16D7, U+16DA, U+16DC-16DF, U+16EB-16ED",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "runion-basic-runic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+136-137, U+139-13E, U+141-148, U+14A-14B, U+150-151, U+154-155, U+158-15B, U+15E-161, U+164-165, U+16A-16B, U+16E-17E, U+218-21B, U+237, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+302, U+306-307, U+30A-30C, U+326-328, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "runion-basic-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1,
+        2
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "runic.css": [
+        1
+      ],
+      "runic-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/runion-basic-extra-400-normal.woff2": {
+      "sha256": "da217a0fcbc692dff42f7376b10412f98461fcb5728d7dab9ab78c787935e206",
+      "size": 2944
+    },
+    "files/runion-basic-latin-400-normal.woff2": {
+      "sha256": "97e1e5e4a24500e91a1e9b5a61ef62015a6ec830b68fa347e19cdc7e42868831",
+      "size": 4276
+    },
+    "files/runion-basic-runic-400-normal.woff2": {
+      "sha256": "09c82eea3625a8a8542545a805a8397f8539beca7d16192ff41ba837ff0ad8f0",
+      "size": 1420
+    }
+  }
+}

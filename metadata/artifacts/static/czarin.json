@@ -1,0 +1,92 @@
+{
+  "artifact": "f4e86e47fd43a6c65c61e4368b24f0578fe6e13dbfc75a04a6a87f8de281aa16",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "czarin",
+    "family": "Czarin",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2025, Jérôme Knebusch",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      500
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Czarin",
+    "sourceModified": "2026-12-26",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20-5D, U+5F-7D, U+A0-A3, U+A5, U+A9, U+AB, U+AE, U+B0, U+B7, U+BB, U+BF, U+D7, U+E6, U+F7, U+153, U+2C6, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "czarin-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "czarin-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "500.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-500.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-500.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/czarin-extra-500-normal.woff2": {
+      "sha256": "7b7be65ec05263dfa449b72e14d0bd41716d741392266f345969c82570df73bc",
+      "size": 2652
+    },
+    "files/czarin-latin-500-normal.woff2": {
+      "sha256": "e82fcc37211271ff35b0c880e35917e505f41d3b89e3e004d88f8f3e78b26829",
+      "size": 14572
+    }
+  }
+}
