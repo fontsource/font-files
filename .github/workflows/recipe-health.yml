@@ -17,9 +17,13 @@ defaults:
 
 jobs:
   check:
+    if: ${{ github.repository == 'fontsource/font-files' && github.ref == 'refs/heads/main' }}
     name: Replay recipes and check upstream releases
     runs-on: ubuntu-24.04
+    environment: release
     timeout-minutes: 90
+    outputs:
+      review: ${{ steps.upload.outputs.artifact-id }}
     env:
       FONTSOURCE_TOOLING: ${{ github.workspace }}/.fontsource/tooling
     steps:
@@ -46,7 +50,77 @@ jobs:
           pnpm --filter '@fontsource-utils/cli...' --filter '@fontsource-utils/recipes...' install --frozen-lockfile --ignore-scripts
           pnpm --filter '@fontsource-utils/cli' build
 
-      - name: Check every locked recipe
+      - name: Create a read-only release token
+        id: reader
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ secrets.RELEASE_APP_CLIENT_ID }}
+          private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
+          permission-contents: read
+
+      - name: Discover updates or replay all locks
+        timeout-minutes: 57 # Installation tokens expire after one hour.
         env:
-          FONTSOURCE_GITHUB_TOKEN: ${{ github.token }}
-        run: mise run update-fonts --check
+          FONTSOURCE_GITHUB_TOKEN: ${{ steps.reader.outputs.token }}
+        run: |
+          result="$RUNNER_TEMP/recipe-result"
+          review="$RUNNER_TEMP/recipe-review"
+          mkdir "$review"
+          # First Wednesday of the month and manual dispatches run a full audit.
+          options=()
+          if [[ "$GITHUB_EVENT_NAME" == schedule && $(date -u +%-d) -gt 7 ]]; then
+            options+=(--discover)
+          fi
+          if ! mise run update-fonts --check --report "$result" "${options[@]}"; then
+            # A complete report distinguishes individual failures from an interrupted scan.
+            test -f "$result/report.md" || exit 1
+            touch "$review/failed"
+          fi
+          cp "$result/report.md" "$review/"
+          if [[ -d "$result/updates" ]]; then
+            cp -R "$result/updates/." .
+            git diff --binary -- recipes sources > "$review/updates.patch"
+            test -s "$review/updates.patch"
+          fi
+      - id: upload
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: recipe-review-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/recipe-review
+          if-no-files-found: error
+          retention-days: 1
+
+  review:
+    name: Refresh the recipe draft
+    needs: check
+    environment: release
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: .github
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          artifact-ids: ${{ needs.check.outputs.review }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/recipe-review
+      - name: Create a separate token for the automation branch and draft
+        id: writer
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ secrets.RELEASE_APP_CLIENT_ID }}
+          private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
+      - name: Open, refresh or close the draft
+        env:
+          GH_TOKEN: ${{ steps.writer.outputs.token }}
+        run: |
+          gh auth setup-git
+          bash .github/recipe-pr.sh
+          if [[ -f "$RUNNER_TEMP/recipe-review/failed" ]]; then
+            echo '::error::Some recipe checks failed. See the scan summary.'
+            exit 1
+          fi
