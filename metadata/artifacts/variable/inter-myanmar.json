@@ -1,0 +1,98 @@
+{
+  "artifact": "559e0e2e5661956d244cf2aaac00583aeac43aa4bd24a6c46d7eae013ff8c082",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "inter-myanmar",
+    "family": "Inter Myanmar",
+    "provider": "fontsource",
+    "attribution": "Copyright 2024 The Inter Font Extensions Project Authors (https://github.com/grab/inter-font-extensions); Copyright 2024 The Inter Myanmar Project Authors (https://github.com/grab/inter-font-extensions)",
+    "category": "sans-serif",
+    "variable": true,
+    "weights": [
+      "100 900"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Inter Myanmar",
+    "sourceModified": "2026-12-27",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+20-7E, U+A0-A3, U+A5, U+A7-AB, U+AE-B0, U+B4, U+B6-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "inter-myanmar-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+100-107, U+10A-113, U+116-11B, U+11E-123, U+126-127, U+12A-12B, U+12E-130, U+136-137, U+139-13E, U+141-148, U+150-151, U+154-155, U+158-15B, U+15E-165, U+16A-16B, U+16E-17E, U+189, U+218-21B, U+237, U+256, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+2EE, U+302, U+306-307, U+30A-30C, U+326-328, U+1000-109F, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+200A, U+200C-200D, U+25CB-25CC, U+A92E, U+A9E0-A9FE, U+AA60-AA7F, U+E04C, U+EE07, U+EE9F, U+EEA1-EEA3, U+EEA7, U+EED6, U+EEE0-EEE1, U+F6C3, U+116D0-116D9",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "inter-myanmar-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/inter-myanmar-extra-wght-normal.woff2": {
+      "sha256": "e74a0ed770f80caaa894f25404d74e6cd72ce5ce9ece22bef21ca1a34c64520a",
+      "size": 106168
+    },
+    "files/inter-myanmar-latin-wght-normal.woff2": {
+      "sha256": "8d5993d0a30e9a8462f97248b1ddf21f51d904e7d5c3681176ac352673ede885",
+      "size": 30648
+    }
+  }
+}

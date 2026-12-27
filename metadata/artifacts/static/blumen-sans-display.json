@@ -1,0 +1,92 @@
+{
+  "artifact": "b22d782e3429500edabaa7f39b82ef3a3452f816a13abe2fb299daa196f66264",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "blumen-sans-display",
+    "family": "BLUMEN Sans Display",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 The BLUMEN Sans Project Authors (https://github.com/lean-cmd/blumen-sans)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "BLUMEN Sans Display",
+    "sourceModified": "2026-12-27",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A1, U+A3, U+A5, U+AB, U+B0, U+B7, U+BB, U+BF-CF, U+D1-DC, U+DF-EF, U+F1-FC, U+FF, U+152-153, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "blumen-sans-display-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+10C-10D, U+160-161, U+178, U+17D-17E, U+1E9E",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "blumen-sans-display-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/blumen-sans-display-extra-400-normal.woff2": {
+      "sha256": "5bb94bbaa3b8c68da359bd83a0ab11d49584f29df61dbddaae73c1aafac19463",
+      "size": 1476
+    },
+    "files/blumen-sans-display-latin-400-normal.woff2": {
+      "sha256": "6a3aaf9c5e4069b2c3937528cc2cba3603e4ad2fec8d5ba33caf590fcdadd709",
+      "size": 11124
+    }
+  }
+}

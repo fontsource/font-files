@@ -1,0 +1,92 @@
+{
+  "artifact": "a55f1d8fec872a15888a5dfe2769d1e8ff32a83c02fbd955c4271d9ab6ee2278",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "blumen-sans-narrow",
+    "family": "BLUMEN Sans Narrow",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 The BLUMEN Sans Project Authors (https://github.com/lean-cmd/blumen-sans)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "BLUMEN Sans Narrow",
+    "sourceModified": "2026-12-27",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A1, U+A3, U+A5, U+AB, U+B0, U+B7, U+BB, U+BF-CF, U+D1-DC, U+DF-EF, U+F1-FC, U+FF, U+152-153, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "blumen-sans-narrow-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+10C-10D, U+160-161, U+178, U+17D-17E, U+1E9E",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "blumen-sans-narrow-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/blumen-sans-narrow-extra-400-normal.woff2": {
+      "sha256": "2b7537a3b7dfaf00d39553190f1c4524a369d81673addbcc2ce0cd224b4a78a8",
+      "size": 1632
+    },
+    "files/blumen-sans-narrow-latin-400-normal.woff2": {
+      "sha256": "e88457d8e4cf9a4d1f7ae0303e6458032cee8dd9d84b97832c68bdf62c3e9f13",
+      "size": 21836
+    }
+  }
+}

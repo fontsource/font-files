@@ -1,0 +1,92 @@
+{
+  "artifact": "a1ddf42c9eb8e1ce718b711a47b27e8a6453abb2ea874dc2daf9a8b2846d5bb7",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "blumen-sans-display-narrow",
+    "family": "BLUMEN Sans Display Narrow",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 The BLUMEN Sans Project Authors (https://github.com/lean-cmd/blumen-sans)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "BLUMEN Sans Display Narrow",
+    "sourceModified": "2026-12-27",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A1, U+A3, U+A5, U+AB, U+B0, U+B7, U+BB, U+BF-CF, U+D1-DC, U+DF-EF, U+F1-FC, U+FF, U+152-153, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "blumen-sans-display-narrow-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+10C-10D, U+160-161, U+178, U+17D-17E, U+1E9E",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "blumen-sans-display-narrow-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/blumen-sans-display-narrow-extra-400-normal.woff2": {
+      "sha256": "aa495801f5db12411b4f0d27a6a7cfa8e29f2b63b3b5755181dfe7e06528b5b9",
+      "size": 1460
+    },
+    "files/blumen-sans-display-narrow-latin-400-normal.woff2": {
+      "sha256": "2b54b3395a87cef2e28b13a19fc5962f077097d497cbca4a757ccd157b3b2daa",
+      "size": 11088
+    }
+  }
+}
