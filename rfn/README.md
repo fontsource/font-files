@@ -39,32 +39,55 @@ contact authors or change publication.
 
 ## Get permission
 
-Search the shared mailbox for the project and holder first. For new requests
-use a unique reference like `RFN-0042` in the subject. List the actual family
-and reserved names, and replace the placeholders below.
+Search the shared mailbox for the project and holder first. Replace the
+bracketed text and give each request a unique reference in the signature.
+If you’re writing about several families, list each one with its upstream
+link and reserved names, and adjust the subject and wording to match.
+Where possible, mention something you appreciate about the typeface or
+why someone requested it.
 
-> Subject: [RFN-0042] May Fontsource keep the name [name] for webfonts?
->
-> Hi [name],
->
-> Fontsource helps people self-host open-source fonts. We'd like to offer
-> [families and upstream links] under their original names. We make smaller
-> webfonts for different languages and browsers.
->
-> If you're authorized to give permission on behalf of [copyright holder]
-> and agree to the following, please reply with this confirmation:
->
-> I authorize the Fontsource project and its maintainers to retain the
-> Reserved Font Names [names] for current and future releases of [families],
-> including their styles and weights, when converting to webfonts, subsetting,
-> optimizing and generating static instances or variable axis ranges.
-> This ongoing permission covers distribution through Fontsource's packages,
-> website, APIs and CDNs, and redistribution and self-hosting of the resulting
-> files unchanged by downstream users.
->
-> We keep correspondence private. We record the public copyright holder,
-> names, families, approval date and reference in our public repository.
-> Thank you!
+```md
+Subject: May we share [family] on Fontsource under its original name?
+
+Hi [first name],
+
+I’m [your name], a maintainer of Fontsource (https://fontsource.org).
+We’re an open-source project that helps developers host fonts on their
+own websites instead of loading them from a third-party service.
+
+Thank you for sharing [family] under the SIL Open Font License. We’d love
+to keep the name you chose so people who find the font on Fontsource can
+easily recognize your work and find your original project: [upstream link]
+
+To keep downloads small, we convert fonts to web formats and split them
+into smaller files by writing system or style. Because this modifies the
+font and the license reserves the name “[reserved name]”, we’re asking
+for your written permission to keep using that name.
+
+If you’re authorized to grant permission on behalf of [copyright holder]
+and are happy to do so, please reply with the two paragraphs below:
+
+On behalf of [copyright holder], I authorize Fontsource and its maintainers
+to retain the Reserved Font Name “[reserved name]” for current and future
+releases of [family], including all styles and weights, when converting to
+webfonts, subsetting, optimizing and generating static instances or variable
+axis ranges.
+
+This ongoing permission covers distribution through Fontsource’s packages,
+website, APIs and CDNs. It also allows others to redistribute and self-host
+the resulting webfont files unchanged.
+
+We’ll keep our correspondence private. Our public record will list the
+copyright holder, the family and reserved names, the approval date and
+the request reference.
+
+Thank you for your time and for making [family] available to everyone.
+
+Best wishes,
+[your name]
+Fontsource
+Reference: [RFN-0000]
+```
 
 ## Record an agreement
 
