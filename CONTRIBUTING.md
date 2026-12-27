@@ -100,8 +100,34 @@ temporary results and exits unsuccessfully if any check fails. A missing
 recipe or lock also fails. Set `FONTSOURCE_GITHUB_TOKEN` to a read-only
 GitHub token for a full run to avoid the anonymous API limit.
 
-The **Recipe health** workflow runs weekly and on demand. Check the run
-summary for failing names and the log for the error. To retry one recipe,
+### Review automated updates
+
+**Recipe health** runs weekly from `main`. The first Wednesday of the month
+and manual runs replay every lock. Other Wednesdays use `--check --discover`
+to compare the latest release, tag commit, publication time and ZIP digest
+in GraphQL batches of up to 25 repositories. Changed or incomplete results
+still require a full replay. Matching metadata does not verify the actual
+bytes or local files; those checks wait for the next audit.
+
+The Release App uses separate tokens for read-only discovery and for the
+branch and PR. It opens one draft
+on `automation/font-recipes` with verified updates, links to the releases
+and a list of failed checks. A failed check still fails the workflow. If
+nothing verified, check the run summary: an existing draft keeps its old diff
+with a warning, but no empty PR is opened. A clean scan with no updates
+closes the draft.
+
+Review the files and notices as
+for a manual update. Mark the PR ready or push your own changes to take over:
+automation won't refresh or close it then. Nothing merges automatically.
+
+For a local preview, add `--report <new-directory>` to `--check`. Review
+`report.md` and the verified originals, metadata and locks under `updates/`.
+An interrupted or rate-limited scan must not be used: it leaves the draft
+untouched. Wait for the reset in the log before rerunning. The scan queries
+GitHub directly by repository and tag, not through Search.
+
+To retry one recipe,
 run `mise run update-fonts --check 0xproto`. If the pinned release changed
 or the notice no longer matches, review the upstream change rather than
 regenerating the lock. Use `--update` separately to keep a candidate for review.
