@@ -110,20 +110,20 @@ still require a full replay. Matching metadata does not verify the actual
 bytes or local files; those checks wait for the next audit.
 
 The Release App uses separate tokens for read-only discovery and for the
-branch and PR. It opens one draft
+branch and PR. It opens one ready-for-review PR titled `chore(fonts): update recipes`
 on `automation/font-recipes` with verified updates, links to the releases
 and a list of failed checks. A failed check still fails the workflow. If
-nothing verified, check the run summary: an existing draft keeps its old diff
+nothing verified, check the run summary: an existing PR keeps its old diff
 with a warning, but no empty PR is opened. A clean scan with no updates
-closes the draft.
+closes the PR.
 
-Review the files and notices as
-for a manual update. Mark the PR ready or push your own changes to take over:
+Review the files and notices as for a manual update. Convert the PR to a
+draft or push your own changes to take over:
 automation won't refresh or close it then. Nothing merges automatically.
 
 For a local preview, add `--report <new-directory>` to `--check`. Review
 `report.md` and the verified originals, metadata and locks under `updates/`.
-An interrupted or rate-limited scan must not be used: it leaves the draft
+An interrupted or rate-limited scan must not be used: it leaves the PR
 untouched. Wait for the reset in the log before rerunning. The scan queries
 GitHub directly by repository and tag, not through Search.
 
