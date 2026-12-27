@@ -1,0 +1,1 @@
+Cal Sans Text brings the original Cal Sans shapes into running text. Its text-size proportions and spacing let a paragraph sit alongside the tighter display design without changing its overall character.

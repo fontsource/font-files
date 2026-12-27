@@ -1,0 +1,1 @@
+Cal Sans Micro UI is the small-size companion to Cal Sans UI. Its letterforms sit between A11y and the original Cal Sans on the geometry scale, with spacing tailored to fine print and compact controls.

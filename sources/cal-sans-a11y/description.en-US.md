@@ -1,0 +1,1 @@
+Cal Sans A11y sits at the least geometric end of Mark Davis’s Cal Sans family. It gives letters that might otherwise share the same construction more individual shapes, especially useful in labels and navigation.
