@@ -1,0 +1,1 @@
+Eli Heuer redrew Jean-Baptiste Morizot’s Bluu Next with quadratic curves and extended the weight range. The resulting Blue Ocean keeps the pointed serifs of its source while giving the outlines a softer, phototypeset quality.
