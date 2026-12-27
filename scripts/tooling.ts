@@ -13,5 +13,5 @@ export function runTool(script: string, ...args: string[]) {
 }
 
 export function checkFonts(...args: string[]) {
-	runTool("sanitizer/check.ts", ...args);
+	runTool("registry/scripts/check-ots.ts", ...args);
 }
