@@ -14,7 +14,7 @@ Use the designer’s latest stable release. Keep a link to the exact download an
 
 We accept OFL 1.1, Apache 2.0, Ubuntu Font License 1.0, MIT, and CC BY 4.0. Read the license **in the download** and keep its notices, including credits for borrowed letters or icons. If the font combines licenses or uses one not listed here (including CC0), ask before packaging it.
 
-- **OFL:** If the license reserves a font name, check whether you can keep that name when converting the font or removing characters.
+- **OFL:** If the license reserves a font name, [check existing permissions](rfn/README.md) before converting the font or removing characters. Follow the same guide to request and record permission.
 - **CC BY 4.0:** Say which parts it covers, credit the creators, and link to the source and license. Keep the supplied notices and disclaimers, including notes about earlier changes, and say what Fontsource changed.
 
 ## Add the files
