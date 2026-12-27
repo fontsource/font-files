@@ -134,6 +134,10 @@ regenerating the lock. Use `--update` separately to keep a candidate for review.
 
 ## Check and submit
 
+Report OTS warnings in the PR. If OTS discards a table, ask upstream for a
+fixed release rather than replacing the original with sanitized output.
+Only unchanged binaries with the same reviewed errors can pass that check.
+
 Run `mise install` to install OpenType Sanitizer (OTS) and use the [v6-compatible CLI](https://github.com/fontsource/fontsource/tree/main/packages/cli#working-from-the-repository). Replace `0xproto` with your ID. Use a new output directory outside the checkout:
 
 ```sh
