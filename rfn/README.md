@@ -47,7 +47,7 @@ Where possible, mention something you appreciate about the typeface or
 why someone requested it.
 
 ```md
-Subject: May we share [family] on Fontsource under its original name?
+Subject: Fontsource: Reserved Font Name Request for [Family]
 
 Hi [first name],
 
