@@ -2,7 +2,9 @@
 # Only the write job runs this script. Never check out a PR or execute artifact contents.
 set -euo pipefail
 branch=automation/font-recipes
-title='chore(fonts): update tracked font releases'
+title='chore(fonts): update recipes'
+# Keep the bot commit subject stable: it identifies existing automation branches.
+subject='chore(fonts): update tracked font releases'
 dir="$RUNNER_TEMP/recipe-review"
 report="$dir/report.md"
 run="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
@@ -16,23 +18,23 @@ previous=$(git ls-remote --heads origin "refs/heads/$branch" | cut -f1)
 # A maintainer can take over during the scan. Recheck before each write;
 # unlike a Git push, a PR edit does not support a head SHA lease.
 expected=$previous
-check_draft() {
+check_pr() {
   [[ $(git ls-remote --heads origin "refs/heads/$branch" | cut -f1) == "$expected" ]]
   if [[ -z "$number" ]]; then return; fi
   gh api "$api/pulls/$number" | jq -e --arg sha "$expected" '
-    .state == "open" and .base.ref == "main" and .draft and
+    .state == "open" and .base.ref == "main" and .draft == false and
     .user.login == "fontsource-release[bot]" and .head.sha == $sha and
     (.body | contains("<!-- recipe-health -->"))' >/dev/null || {
-    echo '::error::The recipe PR changed ownership, is no longer a draft or has moved.'
+    echo '::error::The recipe PR changed ownership, was converted to draft or has moved.'
     exit 1
   }
 }
 
 previous_tree=
 if [[ -n "$previous" ]]; then
-  # A maintainer may have added commits to the draft since our last run.
+  # A maintainer may have added commits to the PR since our last run.
   previous_tree=$(gh api "$api/commits/$previous" |
-    jq -er --arg title "$title" 'select(.author.login == "fontsource-release[bot]" and .commit.message == $title) | .commit.tree.sha')
+    jq -er --arg subject "$subject" 'select(.author.login == "fontsource-release[bot]" and .commit.message == $subject) | .commit.tree.sha')
 fi
 
 # Never present stale results from a run queued before another merge.
@@ -43,7 +45,7 @@ fi
 
 if [[ ! -s "$dir/updates.patch" && ! -f "$dir/failed" ]]; then
   if [[ -n "$number" ]]; then
-    check_draft
+    check_pr
     gh api --silent -X PATCH "$api/pulls/$number" -f state=closed
   fi
   exit 0
@@ -76,19 +78,19 @@ if [[ -s "$dir/updates.patch" ]]; then
   done < <(git diff --cached --name-only -z)
 
   if [[ $(git write-tree) != "$previous_tree" ]]; then
-    git -c user.name='fontsource-release[bot]' -c user.email='306564713+fontsource-release[bot]@users.noreply.github.com' commit -qm "$title"
-    check_draft
+    git -c user.name='fontsource-release[bot]' -c user.email='306564713+fontsource-release[bot]@users.noreply.github.com' commit -qm "$subject"
+    check_pr
     git push --force-with-lease="refs/heads/$branch:$previous" origin "HEAD:refs/heads/$branch"
     expected=$(git rev-parse HEAD)
   fi
   if [[ -z "$number" ]]; then
-    check_draft
-    gh api "$api/pulls" -f title="$title" -f head="$branch" -f base=main -F draft=true -F body=@"$body" --jq .html_url
+    check_pr
+    gh api "$api/pulls" -f title="$title" -f head="$branch" -f base=main -F draft=false -F body=@"$body" --jq .html_url
     exit 0
   fi
 fi
 
 if [[ -n "$number" ]]; then
-  check_draft
+  check_pr
   gh api -X PATCH "$api/pulls/$number" -F body=@"$body" --jq .html_url
 fi
