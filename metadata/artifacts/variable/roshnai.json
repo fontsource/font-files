@@ -1,0 +1,129 @@
+{
+  "artifact": "12f428870acb333381e6d6051fa9dc5d9bd527b4350c88b1d7c7afcdf0cc4538",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "roshnai",
+    "family": "Roshnai",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 The Roshnai Project Authors (https://github.com/sherazahmad720/roshnai) Copyright 2022 The Noto Project Authors (https://github.com/notofonts/nastaliq) Copyright (c) 2016 The Inter Project Authors (https://github.com/rsms/inter) Copyright 2022 The Alexandria Project Authors (https://github.com/Gue3bara/Alexandria)",
+    "category": "handwriting",
+    "variable": true,
+    "weights": [
+      "400 700"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "arabic",
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Roshnai",
+    "sourceModified": "2026-12-28",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-AC, U+AE-FF, U+200B, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "roshnai-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+600-604, U+609-615, U+61B-61C, U+61E-65B, U+65D-673, U+679-6A1, U+6A3-6A9, U+6AB-6D5, U+6DD-6DE, U+6E0-6E1, U+6E9, U+6EE-6F9, U+6FF, U+750-77D, U+8A0-8B4, U+8B6-8C8, U+8E3-8FF, U+200C-200E, U+2010-2011, U+FBB2-FBC1, U+FD3E-FD3F, U+FDF2, U+FDF4, U+FDFA-FDFD, U+FEAE, U+FEEE",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "roshnai-arabic-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+200F, U+2025, U+20A8, U+20B9, U+2190, U+2192, U+25CC, U+2713",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "roshnai-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1,
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/roshnai-arabic-wght-normal.woff2": {
+      "sha256": "bc64e7b59f19ad8bf077cc3e3ef71413cad1ed692944a4304925c5722bfa5b43",
+      "size": 124608
+    },
+    "files/roshnai-extra-wght-normal.woff2": {
+      "sha256": "b266a9b035af6efd06b2667ded98664ba960a0c0c7ebc7fa830a7fe87a7f283e",
+      "size": 1932
+    },
+    "files/roshnai-latin-wght-normal.woff2": {
+      "sha256": "380fa61691376b32040cd6cc1b5d48e460f1a450ecb8da580e7a9a2b99e39925",
+      "size": 19452
+    }
+  }
+}

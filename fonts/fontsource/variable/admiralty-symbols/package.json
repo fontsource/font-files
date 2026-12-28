@@ -1,0 +1,60 @@
+{
+  "name": "@fontsource-variable/admiralty-symbols",
+  "version": "6.0.0",
+  "description": "Self-host the Admiralty Symbols font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "admiralty-symbols",
+    "Admiralty Symbols",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/admiralty-symbols",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/fontsource/variable/admiralty-symbols"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "d55f57cb714908b7f363056a0c4f9c309293daf42af60cf1a5dd73c4b36ece5d",
+  "publishHash": "00913d8226dd391f77653e4da42a875cc9c4b6be08c5291529f58b73365184bf",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

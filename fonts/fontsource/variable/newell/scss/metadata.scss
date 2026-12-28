@@ -1,0 +1,18 @@
+$metadata: (
+  'id': 'newell',
+  'family': 'Newell',
+  'variable': true,
+  'defaults': ('weight': 300 900, 'style': 'normal', 'axis': 'wght'),
+  'subsets': ('latin', 'extra',),
+  'styles': ('normal',),
+  'weights': ('300 900',),
+  'axisTags': ('wght.css': ('wght',), 'index.css': ('wght',)),
+  'faces': (
+    ('subset': 'latin', 'axisKey': 'wght', 'weight': 300 900, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-21, U+23-26, U+28-29, U+2B-5B, U+5D-5E, U+61-7B, U+7D-7E, U+A3, U+A5, U+B7, U+D7, U+F7, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+20AC', 'sources': (('filename': 'newell-latin-wght-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'axisKey': 'wght', 'weight': 300 900, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+2190, U+2192, U+2248, U+2260, U+2605-2606, U+26A1, U+2717', 'sources': (('filename': 'newell-extra-wght-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    'wght.css': (0, 1,),
+    'index.css': (0, 1,),
+  ),
+) !default;

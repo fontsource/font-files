@@ -1,0 +1,98 @@
+{
+  "artifact": "f610f8817539bd4faf050ada549a59c7be41dd846352027619c639f238f724f7",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "breadot",
+    "family": "Breadot",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 BreadCrumb Studio (https://github.com/paulzheng116/breadot)",
+    "category": "display",
+    "variable": true,
+    "weights": [
+      "400 700"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Breadot",
+    "sourceModified": "2026-12-28",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+B0, U+B7, U+D7, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "breadot-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+2588, U+258C, U+258F, U+2591-2593",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "breadot-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/breadot-extra-wght-normal.woff2": {
+      "sha256": "b93300e899134f232d90829fbf64127e36268ea602467097b06ff05549aa66fb",
+      "size": 824
+    },
+    "files/breadot-latin-wght-normal.woff2": {
+      "sha256": "6801556ea9a27cd54f6ec2d6bee06f072e108731453bd8d264999109ea874c7f",
+      "size": 2708
+    }
+  }
+}
