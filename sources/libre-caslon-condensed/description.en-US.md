@@ -1,3 +1,1 @@
-Libre Caslon Condensed is an open-source condensed serif family created by modifying Libre Caslon Text. Ertekin Erdin designed it to help fill the gap in freely available, high-quality condensed serif typefaces.
-
-The family carries Caslon’s balance of elegance and readability into narrower proportions, offering a traditional serif voice with a more economical fit.
+Ertekin Erdin wanted more choice among freely available condensed serifs. He narrowed the letters of Libre Caslon Text so more words could fit on a line at the same type size.

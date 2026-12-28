@@ -18,6 +18,8 @@ for (const path of paths.split("\0")) {
 	if (!path) continue;
 	const id = path.split("/")[1];
 	if (!/^[a-z0-9-]+$/.test(id)) throw new Error(`Invalid source path: ${path}`);
+	// Registry checks still ingest catalog prose. Any other change in this family needs a build.
+	if (path === `sources/${id}/description.en-US.md` || path === `sources/${id}/article.en-US.md`) continue;
 	families.add(`sources/${id}`);
 }
 if (!families.size) process.exit(0);

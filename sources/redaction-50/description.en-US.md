@@ -1,1 +1,1 @@
-Redaction 50 sits at the midpoint of the family’s degraded grades, where familiar serif forms become visibly bloated, warped, and pixelated. It evokes the transformation of legal documents through repeated copying and scanning.
+Halfway along Redaction’s scale of distortion, the curves of a book serif start to look like blocks of ink. In the regular cut of Redaction 50, long flat sides interrupt the curve of the capital O, as if a copier had lost the finer changes in its outline.
