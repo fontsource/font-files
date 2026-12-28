@@ -1,1 +1,1 @@
-Redaction 20 advances the Redaction family’s typographic degradation, adding visible bitmap distortion while keeping the text readily recognizable. The series reflects how legal documents lose detail through repeated reproduction.
+Redaction 20 evokes the fine grain of a photocopied court document. The effect is clearest on round letters such as O, where the steps along the inside of the curve are as visible as those on the outside.
