@@ -23,6 +23,12 @@ Use only the steps the request needs. For a font request audit, stop after step 
 - [ ] For eligible families, follow the [recipe instructions](../../../CONTRIBUTING.md#track-an-existing-github-release). Verify the originals and OFL notices, include the recipe and generated lock together, and run `mise run update-fonts --check <name>`. Report failures or sanitizer warnings for review rather than changing sources to make a recipe pass.
 - [ ] Record only the faces present in the originals. Report any differences from the designer’s webfonts in the PR.
 
+### Record the family website
+
+- [ ] Look for the designer’s official typeface page or interactive specimen in the upstream README, repository website and designer’s release notes. Open the link and verify that it still describes the family and edition being added. For a shared site, check each family separately.
+- [ ] Set `project.homepage` in `sources/<id>/metadata.json` to the verified HTTPS page, keeping `project.repository` and `project.revision` for the source. For example, Hibana and Hibana SC share [one specimen](https://pygmalion.xyz/typefaces/hibana).
+- [ ] Omit the field if there is no distinct, verified site. Don’t use a generic profile, catalog listing, download or repository URL. Recheck the destination on updates.
+
 ## 3. Describe the design
 
 Start with the designer’s account of **this family and edition**. Look for an official description on the designer’s site, in the upstream README or in a specimen. Check the Google Fonts description for the same family if available. Compare the text with the release we package, especially when several editions share a page.
