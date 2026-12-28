@@ -1,11 +1,11 @@
 ---
 name: font-onboarding
-description: Review font requests, package custom fonts for Fontsource, write catalog descriptions, and check onboarding PRs.
+description: Review font requests, package custom fonts for Fontsource, write or review catalog descriptions, and check onboarding PRs.
 ---
 
 # Font onboarding
 
-Use only the steps the request needs. For an audit, stop after step 1. For a description change, start at step 3. [CONTRIBUTING.md](../../../CONTRIBUTING.md) has the accepted licenses, directory examples and commands.
+Use only the steps the request needs. For a font request audit, stop after step 1. For a description-only review or edit, use step 3. [CONTRIBUTING.md](../../../CONTRIBUTING.md) has the accepted licenses, directory examples and commands.
 
 ## 1. Decide what to do
 
@@ -25,9 +25,15 @@ Use only the steps the request needs. For an audit, stop after step 1. For a des
 
 ## 3. Describe the design
 
-Read the upstream README or specimen for **this family and edition**. Use nearby Fontsource descriptions or Google Fonts specimens as a guide to tone, not as a source of facts about a different face.
+Start with the designer’s account of **this family and edition**. Look for an official description on the designer’s site, in the upstream README or in a specimen. Check the Google Fonts description for the same family if available. Compare the text with the release we package, especially when several editions share a page.
 
-Write a paragraph that connects the designer’s aim to a detail the reader can see. For example, Sixrow’s italic steps sideways because each of its six rows shifts a little farther than the row above. That explains more than “a display face with italics.” Give the story room when the source has one; don’t invent a backstory when it doesn’t. Leave installation and licensing to the package docs.
+If the original already reads well, keep it with as little editing as possible. Before copying or adapting prose, including a translation, check that its terms permit that use and retain required credits. Don’t assume the font’s OFL covers the writing. If permission is unclear, explain the verified facts in your own words.
+
+Preserve what the designer emphasizes: the reason for the design, where it came from, or how the letters look and work together. Translate faithfully, switch to third person where useful, and cut sales pitches, installation instructions and feature lists that repeat the catalog. Let the source determine the length. If there’s little to go on, describe what you can verify in the specimen without inventing a story or recommending unsupported uses.
+
+For example, [Hibana’s designer](https://github.com/pygmalion-y/hibana/blob/7d77052721ae0d83eb209922bd868ff9b0b003d1/README.md) recalls watching fireworks over Victoria Harbour and explains how the typeface got its name. That story and the broad proportions shared by its three scripts tell readers more about Hibana than how its colon shifts in a timestamp. A single detail can be the point, though: Sixrow’s italic steps sideways because each row shifts a little farther than the one above.
+
+Before finishing, compare `description.en-US.md` with the source. Does it still tell the same story? For a batch, read neighboring entries together and remove repeated formulas. Link the source for each family in the PR or review notes and flag any uncertainty about reuse.
 
 ## 4. Check the result
 
