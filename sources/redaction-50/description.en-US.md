@@ -1,1 +1,1 @@
-Halfway along Redaction’s scale of distortion, the curves of a book serif start to look like blocks of ink. In the regular cut of Redaction 50, long flat sides interrupt the curve of the capital O, as if a copier had lost the finer changes in its outline.
+In Redaction 50, halfway along the family’s scale of distortion, the curves of a book serif start to look like blocks of ink. In the regular cut of Redaction 50, long flat sides interrupt the curve of the capital O, as if a copier had lost the finer changes in its outline.
