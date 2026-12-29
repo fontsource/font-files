@@ -1,5 +1,5 @@
 {
-  "artifact": "a4d238def9c79ba36181ad4868bd455d894bec3374c7e216a68f24e0c0712795",
+  "artifact": "4287d6e0787bdc120101fd05691f890ec3ac092dfb0c631131268e6ec0d06cb5",
   "metadata": {
     "schemaVersion": 1,
     "id": "poor-story",
@@ -25,36 +25,6 @@
     "family": "Poor Story",
     "sourceModified": "2026-11-04",
     "faces": [
-      {
-        "subset": "korean",
-        "weight": 400,
-        "style": "normal",
-        "unicodeRange": "U+20, U+3131-3163, U+3165-318E, U+3200-321B, U+3260-327B, U+AC00-D7A3",
-        "sliceIndex": 0,
-        "isVariable": false,
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "poor-story-korean-400-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
-      {
-        "subset": "latin",
-        "weight": 400,
-        "style": "normal",
-        "unicodeRange": "U+20-7E, U+A1, U+A4, U+A7, U+A9, U+AB, U+AF-B3, U+B6-B7, U+B9, U+BB-BF, U+D7, U+F7, U+2018-2019, U+201C-201D, U+2026, U+2122",
-        "sliceIndex": 0,
-        "isVariable": false,
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "poor-story-latin-400-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
       {
         "subset": "korean",
         "weight": 400,
@@ -1419,16 +1389,41 @@
             "format": "woff2"
           }
         ]
+      },
+      {
+        "subset": "korean",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+3131-3163, U+3165-318E, U+3200-321B, U+3260-327B, U+AC00-D7A3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "poor-story-korean-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A1, U+A4, U+A7, U+A9, U+AB, U+AF-B3, U+B6-B7, U+B9, U+BB-BF, U+D7, U+F7, U+2018-2019, U+201C-201D, U+2026, U+2122",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "poor-story-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
       }
     ],
     "entrypoints": {
-      "korean.css": [
-        0
-      ],
-      "korean-400.css": [
-        0
-      ],
       "400.css": [
+        0,
         1,
         2,
         3,
@@ -1519,16 +1514,22 @@
         88,
         89,
         90,
-        91,
         92
       ],
+      "korean.css": [
+        91
+      ],
+      "korean-400.css": [
+        91
+      ],
       "latin.css": [
-        1
+        92
       ],
       "latin-400.css": [
-        1
+        92
       ],
       "index.css": [
+        0,
         1,
         2,
         3,
@@ -1619,7 +1620,6 @@
         88,
         89,
         90,
-        91,
         92
       ]
     }
