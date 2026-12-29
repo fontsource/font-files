@@ -1,6 +1,6 @@
 {
   "name": "@fontsource-variable/waka-sans",
-  "version": "6.0.2",
+  "version": "6.0.3",
   "description": "Self-host the Waka Sans font.",
   "license": "OFL-1.1",
   "keywords": [
@@ -26,14 +26,46 @@
     "directory": "fonts/fontsource/variable/waka-sans"
   },
   "funding": "https://github.com/sponsors/ayuhito",
-  "fontsource": "f89c38945c5a555faa4b316c25907ec77d11d161020ee6ef30e2283107580269",
-  "publishHash": "bb293c50584c1dbb7d80433ce91d6411671ffe3cf21a7cd08a8037b3caa31401",
+  "fontsource": "efc60a65b11abfdcd063ec44ac76098f52f60b13596c53b58f5b6d2d0a953bde",
+  "publishHash": "1d4c2522ec8946bd36fd7105d8a7a586382c846ebddcf18ac4e2460221a35092",
   "main": "index.css",
   "types": "index.d.css.ts",
   "exports": {
     ".": {
       "types": "./index.d.css.ts",
       "default": "./index.css"
+    },
+    "./full-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./full-italic.css"
+    },
+    "./full-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./full-italic.css"
+    },
+    "./full.css": {
+      "types": "./index.d.css.ts",
+      "default": "./full.css"
+    },
+    "./full": {
+      "types": "./index.d.css.ts",
+      "default": "./full.css"
+    },
+    "./grad-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./grad-italic.css"
+    },
+    "./grad-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./grad-italic.css"
+    },
+    "./grad.css": {
+      "types": "./index.d.css.ts",
+      "default": "./grad.css"
+    },
+    "./grad": {
+      "types": "./index.d.css.ts",
+      "default": "./grad.css"
     },
     "./index.css": {
       "types": "./index.d.css.ts",

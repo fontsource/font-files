@@ -1,6 +1,6 @@
 {
   "name": "@fontsource-variable/lumeo-sans",
-  "version": "6.0.0",
+  "version": "6.0.1",
   "description": "Self-host the Lumeo Sans font.",
   "license": "OFL-1.1",
   "keywords": [
@@ -26,8 +26,8 @@
     "directory": "fonts/fontsource/variable/lumeo-sans"
   },
   "funding": "https://github.com/sponsors/ayuhito",
-  "fontsource": "48cea4e91dcee5ff4130bb9f557efc45d73b6fea2c13bac35c0741ab65621f8f",
-  "publishHash": "7285db95f53e6ada19942c122d4fa3df8cb863b95a550fa9e4c43eba29925e5e",
+  "fontsource": "d2971ff42fa0b5f3969c91c480746bb217995d258e8915012bbba05b2adec2d9",
+  "publishHash": "2c2eb903b6801fb6af273e9c5a4a5ab42ce1f7d3215f90087546f3b63cb51a37",
   "main": "index.css",
   "types": "index.d.css.ts",
   "exports": {
@@ -42,6 +42,38 @@
     "./index": {
       "types": "./index.d.css.ts",
       "default": "./index.css"
+    },
+    "./opsz-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./opsz-italic.css"
+    },
+    "./opsz-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./opsz-italic.css"
+    },
+    "./opsz.css": {
+      "types": "./index.d.css.ts",
+      "default": "./opsz.css"
+    },
+    "./opsz": {
+      "types": "./index.d.css.ts",
+      "default": "./opsz.css"
+    },
+    "./standard-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./standard-italic.css"
+    },
+    "./standard-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./standard-italic.css"
+    },
+    "./standard.css": {
+      "types": "./index.d.css.ts",
+      "default": "./standard.css"
+    },
+    "./standard": {
+      "types": "./index.d.css.ts",
+      "default": "./standard.css"
     },
     "./wght-italic.css": {
       "types": "./index.d.css.ts",

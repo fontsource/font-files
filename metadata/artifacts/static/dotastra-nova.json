@@ -1,5 +1,5 @@
 {
-  "artifact": "55c73ac66ed4f4e34964d5459fb8c1786c98c8b2847e693de5cb8d98fb9f98f5",
+  "artifact": "bbd0860e04c910424f6154d27c405d18053e1953e1dc193530f4fd6187835d30",
   "metadata": {
     "schemaVersion": 1,
     "id": "dotastra-nova",
@@ -23,6 +23,7 @@
       "normal"
     ],
     "subsets": [
+      "extra",
       "latin"
     ],
     "defaultSubset": "latin"
@@ -30,7 +31,7 @@
   "manifest": {
     "schemaVersion": 1,
     "family": "Dotastra Nova",
-    "sourceModified": "2026-12-28",
+    "sourceModified": "2026-12-29",
     "faces": [
       {
         "subset": "latin",
@@ -43,6 +44,21 @@
         "sources": [
           {
             "filename": "dotastra-nova-latin-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+3042, U+3044, U+3046, U+3048, U+304A-304B, U+304D, U+304F, U+3051, U+3053, U+3055, U+3057, U+3059, U+305B, U+305D, U+305F, U+3061, U+3064, U+3066, U+3068, U+306A-306F, U+3072, U+3075, U+3078, U+307B, U+307E-3082, U+3084, U+3086, U+3088-308D, U+308F, U+3092-3093",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "dotastra-nova-extra-100-normal.woff2",
             "format": "woff2"
           }
         ]
@@ -63,6 +79,21 @@
         ]
       },
       {
+        "subset": "extra",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+3042, U+3044, U+3046, U+3048, U+304A-304B, U+304D, U+304F, U+3051, U+3053, U+3055, U+3057, U+3059, U+305B, U+305D, U+305F, U+3061, U+3064, U+3066, U+3068, U+306A-306F, U+3072, U+3075, U+3078, U+307B, U+307E-3082, U+3084, U+3086, U+3088-308D, U+308F, U+3092-3093",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "dotastra-nova-extra-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
         "subset": "latin",
         "weight": 300,
         "style": "normal",
@@ -73,6 +104,21 @@
         "sources": [
           {
             "filename": "dotastra-nova-latin-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+3042, U+3044, U+3046, U+3048, U+304A-304B, U+304D, U+304F, U+3051, U+3053, U+3055, U+3057, U+3059, U+305B, U+305D, U+305F, U+3061, U+3064, U+3066, U+3068, U+306A-306F, U+3072, U+3075, U+3078, U+307B, U+307E-3082, U+3084, U+3086, U+3088-308D, U+308F, U+3092-3093",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "dotastra-nova-extra-300-normal.woff2",
             "format": "woff2"
           }
         ]
@@ -93,6 +139,21 @@
         ]
       },
       {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+3042, U+3044, U+3046, U+3048, U+304A-304B, U+304D, U+304F, U+3051, U+3053, U+3055, U+3057, U+3059, U+305B, U+305D, U+305F, U+3061, U+3064, U+3066, U+3068, U+306A-306F, U+3072, U+3075, U+3078, U+307B, U+307E-3082, U+3084, U+3086, U+3088-308D, U+308F, U+3092-3093",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "dotastra-nova-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
         "subset": "latin",
         "weight": 500,
         "style": "normal",
@@ -103,6 +164,21 @@
         "sources": [
           {
             "filename": "dotastra-nova-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+3042, U+3044, U+3046, U+3048, U+304A-304B, U+304D, U+304F, U+3051, U+3053, U+3055, U+3057, U+3059, U+305B, U+305D, U+305F, U+3061, U+3064, U+3066, U+3068, U+306A-306F, U+3072, U+3075, U+3078, U+307B, U+307E-3082, U+3084, U+3086, U+3088-308D, U+308F, U+3092-3093",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "dotastra-nova-extra-500-normal.woff2",
             "format": "woff2"
           }
         ]
@@ -123,6 +199,21 @@
         ]
       },
       {
+        "subset": "extra",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+3042, U+3044, U+3046, U+3048, U+304A-304B, U+304D, U+304F, U+3051, U+3053, U+3055, U+3057, U+3059, U+305B, U+305D, U+305F, U+3061, U+3064, U+3066, U+3068, U+306A-306F, U+3072, U+3075, U+3078, U+307B, U+307E-3082, U+3084, U+3086, U+3088-308D, U+308F, U+3092-3093",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "dotastra-nova-extra-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
         "subset": "latin",
         "weight": 700,
         "style": "normal",
@@ -133,6 +224,21 @@
         "sources": [
           {
             "filename": "dotastra-nova-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+3042, U+3044, U+3046, U+3048, U+304A-304B, U+304D, U+304F, U+3051, U+3053, U+3055, U+3057, U+3059, U+305B, U+305D, U+305F, U+3061, U+3064, U+3066, U+3068, U+306A-306F, U+3072, U+3075, U+3078, U+307B, U+307E-3082, U+3084, U+3086, U+3088-308D, U+308F, U+3092-3093",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "dotastra-nova-extra-700-normal.woff2",
             "format": "woff2"
           }
         ]
@@ -153,6 +259,21 @@
         ]
       },
       {
+        "subset": "extra",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+3042, U+3044, U+3046, U+3048, U+304A-304B, U+304D, U+304F, U+3051, U+3053, U+3055, U+3057, U+3059, U+305B, U+305D, U+305F, U+3061, U+3064, U+3066, U+3068, U+306A-306F, U+3072, U+3075, U+3078, U+307B, U+307E-3082, U+3084, U+3086, U+3088-308D, U+308F, U+3092-3093",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "dotastra-nova-extra-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
         "subset": "latin",
         "weight": 900,
         "style": "normal",
@@ -166,115 +287,214 @@
             "format": "woff2"
           }
         ]
+      },
+      {
+        "subset": "extra",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+3042, U+3044, U+3046, U+3048, U+304A-304B, U+304D, U+304F, U+3051, U+3053, U+3055, U+3057, U+3059, U+305B, U+305D, U+305F, U+3061, U+3064, U+3066, U+3068, U+306A-306F, U+3072, U+3075, U+3078, U+307B, U+307E-3082, U+3084, U+3086, U+3088-308D, U+308F, U+3092-3093",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "dotastra-nova-extra-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
       }
     ],
     "entrypoints": {
       "100.css": [
-        0
+        0,
+        1
       ],
       "latin.css": [
         0,
-        1,
         2,
-        3,
         4,
-        5,
         6,
-        7,
-        8
+        8,
+        10,
+        12,
+        14,
+        16
       ],
       "latin-100.css": [
         0
       ],
-      "200.css": [
+      "extra.css": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17
+      ],
+      "extra-100.css": [
         1
+      ],
+      "200.css": [
+        2,
+        3
       ],
       "latin-200.css": [
-        1
+        2
+      ],
+      "extra-200.css": [
+        3
       ],
       "300.css": [
-        2
+        4,
+        5
       ],
       "latin-300.css": [
-        2
+        4
+      ],
+      "extra-300.css": [
+        5
       ],
       "400.css": [
-        3
+        6,
+        7
       ],
       "latin-400.css": [
-        3
+        6
+      ],
+      "extra-400.css": [
+        7
       ],
       "500.css": [
-        4
+        8,
+        9
       ],
       "latin-500.css": [
-        4
+        8
+      ],
+      "extra-500.css": [
+        9
       ],
       "600.css": [
-        5
+        10,
+        11
       ],
       "latin-600.css": [
-        5
+        10
+      ],
+      "extra-600.css": [
+        11
       ],
       "700.css": [
-        6
+        12,
+        13
       ],
       "latin-700.css": [
-        6
+        12
+      ],
+      "extra-700.css": [
+        13
       ],
       "800.css": [
-        7
+        14,
+        15
       ],
       "latin-800.css": [
-        7
+        14
+      ],
+      "extra-800.css": [
+        15
       ],
       "900.css": [
-        8
+        16,
+        17
       ],
       "latin-900.css": [
-        8
+        16
+      ],
+      "extra-900.css": [
+        17
       ],
       "index.css": [
-        3
+        6,
+        7
       ]
     }
   },
   "files": {
+    "files/dotastra-nova-extra-100-normal.woff2": {
+      "sha256": "41a0ddfd0f89d347d85b6abe0ee15b96a0edc9ca07efec3268c2593eb7b93e9a",
+      "size": 1928
+    },
+    "files/dotastra-nova-extra-200-normal.woff2": {
+      "sha256": "421341c5eaeeab86c1cbd5d0c6895b60b96b52d87d113b5d04fea22ac87aac60",
+      "size": 1952
+    },
+    "files/dotastra-nova-extra-300-normal.woff2": {
+      "sha256": "3dc81ec356b94f5d8c89dd1db96918563902f6e6beda02093e24f4eec63a1c09",
+      "size": 2092
+    },
+    "files/dotastra-nova-extra-400-normal.woff2": {
+      "sha256": "fbac52f4fecafbb4c1425ee4974c35c533beffb34ec02f7072031f3c7983f716",
+      "size": 1996
+    },
+    "files/dotastra-nova-extra-500-normal.woff2": {
+      "sha256": "6e18082f480cd14e13e7a72697d64abe2c2e157f59f0e213e693d4d6e606cd1b",
+      "size": 2156
+    },
+    "files/dotastra-nova-extra-600-normal.woff2": {
+      "sha256": "94be1b9e0f18109f1d7c17e4cf66ecf5d137035a4ddb810091fd2f38143880f5",
+      "size": 2156
+    },
+    "files/dotastra-nova-extra-700-normal.woff2": {
+      "sha256": "4e0c284d42f688fd96009f13b85fe4a514a5caaa1616d25214cbe141ab6bbbb3",
+      "size": 2116
+    },
+    "files/dotastra-nova-extra-800-normal.woff2": {
+      "sha256": "58f9d025bcd24f39810d5b5dc927871f52d38f06b50456ce729fe5ab852f0915",
+      "size": 2164
+    },
+    "files/dotastra-nova-extra-900-normal.woff2": {
+      "sha256": "6757b46a3550f58233331fe9a2116730967859ebc1eeca1b1f9a68da06d83858",
+      "size": 2144
+    },
     "files/dotastra-nova-latin-100-normal.woff2": {
-      "sha256": "6cdd4313d66168e76e8dcbbdada5b5ab3e29e02a0bcc0143084a52203b6225dc",
-      "size": 1268
+      "sha256": "0fa4900a14cf99fdbc23874529a4e5ec35f54168ac8959cc05fea8afee7687eb",
+      "size": 1288
     },
     "files/dotastra-nova-latin-200-normal.woff2": {
-      "sha256": "04b155d4245540cce7cf1a83a172854f64e0458797cd21eb849cd2747fcfa6e6",
-      "size": 1196
+      "sha256": "320897cd8c536b1bbdd2212cf651585d1f73238779b8d3d5502ce19103ef1a69",
+      "size": 1208
     },
     "files/dotastra-nova-latin-300-normal.woff2": {
-      "sha256": "dfbd9a355c2671f72c7c4183dc9c14285974a3e24a1ad30767576af8dee9df26",
-      "size": 1284
+      "sha256": "b2ab65557139cb5ad2fbe1e7fbed17347dbe83ac8f4971c830d664c7d91daff5",
+      "size": 1276
     },
     "files/dotastra-nova-latin-400-normal.woff2": {
-      "sha256": "6280907e3c57b0c2bb32462cc0fc7adddf66e65c4153251a5072af6383fffcac",
+      "sha256": "22c9e877b9f7c8db2beea636d834680a5253cd1f5d3e86fcfa6c0512e920ef86",
       "size": 1236
     },
     "files/dotastra-nova-latin-500-normal.woff2": {
-      "sha256": "2f870952880a7cdc19aa2baf8cfc9f0d831ef0d408bdf5eb31fa685bfcffc5da",
-      "size": 1332
+      "sha256": "fb1f6fdf0bc244c39d742d5926c5ceb941e4a9727eefcd148d3660abe9c08ac4",
+      "size": 1344
     },
     "files/dotastra-nova-latin-600-normal.woff2": {
-      "sha256": "89d77ea79cca560a32c957a2384203f75994c84446c340ab57f9d2f893d944dc",
-      "size": 1280
+      "sha256": "dde1a9f8342bd8de36ffc415044262f0cbf18538818e97cbee7fb48747b2e5c0",
+      "size": 1288
     },
     "files/dotastra-nova-latin-700-normal.woff2": {
-      "sha256": "d8079bc7af91e1d2cc134486bee588e3b51dbb72d58c27b3713f034c4fb3db7d",
-      "size": 1240
+      "sha256": "a8174cef5cc93b1aa4917c9acf01ab9b2d82c75696b4add9ff3377ac75e1af59",
+      "size": 1244
     },
     "files/dotastra-nova-latin-800-normal.woff2": {
-      "sha256": "b477953a060bca7c61e8d8794af715cdc31b5dda9afe2be398d040f07cac82b9",
-      "size": 1304
+      "sha256": "af468a15c11396030c86fefd4277bb02758817999bac467e15ebd5a7c9d6a470",
+      "size": 1316
     },
     "files/dotastra-nova-latin-900-normal.woff2": {
-      "sha256": "b08c2cdc42313dc8bf17d7338adf6d567984eb3dd577abfb16e3a046fc63b365",
-      "size": 1332
+      "sha256": "22175fe117d7a9c29da700c1d19e0fca18054143c1b41f0f325590a9cc1d8c4d",
+      "size": 1340
     }
   }
 }
