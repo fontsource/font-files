@@ -1,1 +1,1 @@
-Ertekin Erdin wanted more choice among freely available condensed serifs. He narrowed the letters of Libre Caslon Text so more words could fit on a line at the same type size.
+Libre Caslon Condensed narrows the letters of Libre Caslon Text to fit more words on a line at the same type size. Ertekin Erdin wanted more choice among freely available condensed serifs.
