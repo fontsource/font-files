@@ -37,7 +37,11 @@ If the original already reads well, keep it with as little editing as possible. 
 
 Preserve what the designer emphasizes: the reason for the design, where it came from, or how the letters look and work together. Translate faithfully, switch to third person where useful, and cut sales pitches, installation instructions and feature lists that repeat the catalog. Let the source determine the length. If there’s little to go on, describe what you can verify in the specimen without inventing a story or recommending unsupported uses.
 
-For example, [Hibana’s designer](https://github.com/pygmalion-y/hibana/blob/7d77052721ae0d83eb209922bd868ff9b0b003d1/README.md) recalls watching fireworks over Victoria Harbour and explains how the typeface got its name. That story and the broad proportions shared by its three scripts tell readers more about Hibana than how its colon shifts in a timestamp. A single detail can be the point, though: Sixrow’s italic steps sideways because each row shifts a little farther than the one above.
+Write an opening sentence that works on its own. Fontsource uses the first sentence of `description.en-US.md` in search and social metadata if it fits in 140 characters. Name the family and give readers something they can see in the type. For a companion edition, lead with what changes.
+
+For example: “Shichao Yang’s Hibana is a broad sans serif with an even rhythm across Latin, Greek and Cyrillic.” Then tell [Yang’s story](https://github.com/pygmalion-y/hibana/blob/7d77052721ae0d83eb209922bd868ff9b0b003d1/README.md) about the hush before the last firework burst over Victoria Harbour and explain where the name came from. For Hibana SC, explain how typing lowercase letters produces small capitals even without a small caps setting.
+
+Keep a short story in the description. If it needs more room, continue in `article.en-US.md` without repeating the introduction. Sometimes one detail tells the whole story: Sixrow’s italic steps sideways because each row shifts a little farther than the one above.
 
 Before finishing, compare `description.en-US.md` with the source. Does it still tell the same story? For a batch, read neighboring entries together and remove repeated formulas. Link the source for each family in the PR or review notes and flag any uncertainty about reuse.
 
