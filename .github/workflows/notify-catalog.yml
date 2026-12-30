@@ -34,7 +34,7 @@ jobs:
           git fetch --depth=1 --filter=blob:none origin "$BEFORE" "$GITHUB_SHA"
 
           changed=$(git diff --no-renames --name-only "$BEFORE" "$GITHUB_SHA" -- \
-            sources/ metadata/published.json font-publish.json)
+            sources/ rfn/ metadata/published.json font-publish.json)
           if [[ -n "$changed" ]]; then
             echo 'changed=true' >> "$GITHUB_OUTPUT"
           fi
