@@ -1,5 +1,5 @@
 {
-  "artifact": "881357277422aa29a7909d5e574a66036724f2c058e00dc8822d8a535371f3ba",
+  "artifact": "d0951b5bab089e8674c5aca23d96ce953e65f875fda091d96cc72d678a597231",
   "metadata": {
     "schemaVersion": 1,
     "id": "yuji-hentaigana-akari",
@@ -27,51 +27,6 @@
     "family": "Yuji Hentaigana Akari",
     "sourceModified": "2026-03-12",
     "faces": [
-      {
-        "subset": "japanese",
-        "weight": 400,
-        "style": "normal",
-        "unicodeRange": "U+D, U+20, U+A0, U+3000-3002, U+3041-3096, U+309B-309C, U+30FC, U+4EEE, U+4F51, U+4F53, U+540D, U+5909, U+5B57, U+706F",
-        "sliceIndex": 0,
-        "isVariable": false,
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "yuji-hentaigana-akari-japanese-400-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
-      {
-        "subset": "latin",
-        "weight": 400,
-        "style": "normal",
-        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+301, U+308, U+2002, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
-        "sliceIndex": 0,
-        "isVariable": false,
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "yuji-hentaigana-akari-latin-400-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
-      {
-        "subset": "latin-ext",
-        "weight": 400,
-        "style": "normal",
-        "unicodeRange": "U+D, U+20, U+A0, U+141-142, U+160-161, U+178, U+17D-17E, U+192, U+301, U+308",
-        "sliceIndex": 0,
-        "isVariable": false,
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "yuji-hentaigana-akari-latin-ext-400-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
       {
         "subset": "japanese",
         "weight": 400,
@@ -493,6 +448,51 @@
         ]
       },
       {
+        "subset": "japanese",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+3000-3002, U+3041-3096, U+309B-309C, U+30FC, U+4EEE, U+4F51, U+4F53, U+540D, U+5909, U+5B57, U+706F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "yuji-hentaigana-akari-japanese-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+141-142, U+160-161, U+178, U+17D-17E, U+192, U+301, U+308",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "yuji-hentaigana-akari-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+301, U+308, U+2002, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "yuji-hentaigana-akari-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
         "subset": "extra",
         "weight": 400,
         "style": "normal",
@@ -509,13 +509,8 @@
       }
     ],
     "entrypoints": {
-      "japanese.css": [
-        0
-      ],
-      "japanese-400.css": [
-        0
-      ],
       "400.css": [
+        0,
         1,
         2,
         3,
@@ -543,22 +538,27 @@
         25,
         26,
         27,
-        28,
         29,
         30,
         31
       ],
-      "latin.css": [
-        1
+      "japanese.css": [
+        28
       ],
-      "latin-400.css": [
-        1
+      "japanese-400.css": [
+        28
       ],
       "latin-ext.css": [
-        2
+        29
       ],
       "latin-ext-400.css": [
-        2
+        29
+      ],
+      "latin.css": [
+        30
+      ],
+      "latin-400.css": [
+        30
       ],
       "extra.css": [
         31
@@ -567,6 +567,7 @@
         31
       ],
       "index.css": [
+        0,
         1,
         2,
         3,
@@ -594,7 +595,6 @@
         25,
         26,
         27,
-        28,
         29,
         30,
         31

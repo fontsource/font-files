@@ -1,5 +1,5 @@
 {
-  "artifact": "13a14dacaa6756b3d81edfb911968eb6b89559b13a90e5a757e608b22f1fc11e",
+  "artifact": "d27bb9266a67d1ff7a1529fe7373c7062515278bb88ba0abcfd2ac7f4bdefae1",
   "metadata": {
     "schemaVersion": 1,
     "id": "nanum-pen-script",
@@ -25,36 +25,6 @@
     "family": "Nanum Pen Script",
     "sourceModified": "2026-11-04",
     "faces": [
-      {
-        "subset": "korean",
-        "weight": 400,
-        "style": "normal",
-        "unicodeRange": "U+20, U+3131-3163, U+3165-318E, U+3200-321C, U+3260-327B, U+AC00-D7A3",
-        "sliceIndex": 0,
-        "isVariable": false,
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "nanum-pen-script-korean-400-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
-      {
-        "subset": "latin",
-        "weight": 400,
-        "style": "normal",
-        "unicodeRange": "U+20-7E, U+A2-A3, U+A5, U+A7, U+A9, U+B0-B1, U+B6, U+D7, U+F7, U+2018-2019, U+201C-201D, U+2122",
-        "sliceIndex": 0,
-        "isVariable": false,
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "nanum-pen-script-latin-400-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
       {
         "subset": "korean",
         "weight": 400,
@@ -1434,16 +1404,41 @@
             "format": "woff2"
           }
         ]
+      },
+      {
+        "subset": "korean",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+3131-3163, U+3165-318E, U+3200-321C, U+3260-327B, U+AC00-D7A3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nanum-pen-script-korean-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A2-A3, U+A5, U+A7, U+A9, U+B0-B1, U+B6, U+D7, U+F7, U+2018-2019, U+201C-201D, U+2122",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nanum-pen-script-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
       }
     ],
     "entrypoints": {
-      "korean.css": [
-        0
-      ],
-      "korean-400.css": [
-        0
-      ],
       "400.css": [
+        0,
         1,
         2,
         3,
@@ -1535,16 +1530,22 @@
         89,
         90,
         91,
-        92,
         93
       ],
+      "korean.css": [
+        92
+      ],
+      "korean-400.css": [
+        92
+      ],
       "latin.css": [
-        1
+        93
       ],
       "latin-400.css": [
-        1
+        93
       ],
       "index.css": [
+        0,
         1,
         2,
         3,
@@ -1636,7 +1637,6 @@
         89,
         90,
         91,
-        92,
         93
       ]
     }

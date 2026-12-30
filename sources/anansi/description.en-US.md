@@ -1,1 +1,1 @@
-Anansi flares gently at the ends of its strokes. Straight, angled cuts bring the curves to a crisp stop, giving titles a sharp edge without adding serifs.
+Anansi’s strokes flare gently in place of serifs, with straight, angled cuts that bring the curves to a sharp stop. The family takes its name from the spider who keeps the world’s stories in Akan folklore.

@@ -1,5 +1,5 @@
 {
-  "artifact": "761bd1f0bd7b32543c9260be1eac19b4c927d8df779ba51f4ccc72099acdbb1e",
+  "artifact": "d19e8865572bc54c4d80868e0840a1b42b4cb921a93501bcd756166aa0a64a2c",
   "metadata": {
     "schemaVersion": 1,
     "id": "black-and-white-picture",
@@ -25,36 +25,6 @@
     "family": "Black And White Picture",
     "sourceModified": "2026-11-04",
     "faces": [
-      {
-        "subset": "korean",
-        "weight": 400,
-        "style": "normal",
-        "unicodeRange": "U+20, U+3131-3163, U+3165-318E, U+AC00-D7A3",
-        "sliceIndex": 0,
-        "isVariable": false,
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "black-and-white-picture-korean-400-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
-      {
-        "subset": "latin",
-        "weight": 400,
-        "style": "normal",
-        "unicodeRange": "U+20-5F, U+61-7E, U+A9, U+D7, U+F7, U+2018-2019, U+201C-201D",
-        "sliceIndex": 0,
-        "isVariable": false,
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "black-and-white-picture-latin-400-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
       {
         "subset": "korean",
         "weight": 400,
@@ -1359,16 +1329,41 @@
             "format": "woff2"
           }
         ]
+      },
+      {
+        "subset": "korean",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+3131-3163, U+3165-318E, U+AC00-D7A3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "black-and-white-picture-korean-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-5F, U+61-7E, U+A9, U+D7, U+F7, U+2018-2019, U+201C-201D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "black-and-white-picture-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
       }
     ],
     "entrypoints": {
-      "korean.css": [
-        0
-      ],
-      "korean-400.css": [
-        0
-      ],
       "400.css": [
+        0,
         1,
         2,
         3,
@@ -1455,16 +1450,22 @@
         84,
         85,
         86,
-        87,
         88
       ],
+      "korean.css": [
+        87
+      ],
+      "korean-400.css": [
+        87
+      ],
       "latin.css": [
-        1
+        88
       ],
       "latin-400.css": [
-        1
+        88
       ],
       "index.css": [
+        0,
         1,
         2,
         3,
@@ -1551,7 +1552,6 @@
         84,
         85,
         86,
-        87,
         88
       ]
     }

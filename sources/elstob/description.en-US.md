@@ -1,1 +1,1 @@
-Elstob reworks the seventeenth-century Double Pica commissioned by John Fell for reading on screen. Peter S. Baker gave it optical sizes from fine print to headlines and a grade control that darkens the strokes without reflowing the text.
+Elstob takes its letterforms from the seventeenth-century Double Pica commissioned by Bishop John Fell. Peter S. Baker named the typeface after Elizabeth Elstob, an eighteenth-century scholar of Old English. Baker’s web design ranges from fine print to headlines and can grow darker without changing the line breaks.

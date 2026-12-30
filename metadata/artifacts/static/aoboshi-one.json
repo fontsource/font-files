@@ -1,5 +1,5 @@
 {
-  "artifact": "13c92869042cae34183bfed263823f58f7a0dafebca43fdc55646f59bb0893c4",
+  "artifact": "ff4b98370e4f8800f57e8e79e5d083eeb29f28735c9d8093f3fbd68d85638680",
   "metadata": {
     "schemaVersion": 1,
     "id": "aoboshi-one",
@@ -27,51 +27,6 @@
     "family": "Aoboshi One",
     "sourceModified": "2026-12-02",
     "faces": [
-      {
-        "subset": "japanese",
-        "weight": 400,
-        "style": "normal",
-        "unicodeRange": "U+20, U+A0, U+3000-3002, U+300C-300D, U+3012, U+301C, U+3041-3094, U+3099-309A, U+309D-309E, U+30A1-30FD, U+FF01, U+FF05-FF06, U+FF08-FF0A, U+FF0F-FF19, U+FF1F-FF3B, U+FF3D, U+FF3F, U+FF41-FF5A, U+FFE5",
-        "sliceIndex": 0,
-        "isVariable": false,
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "aoboshi-one-japanese-400-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
-      {
-        "subset": "latin",
-        "weight": 400,
-        "style": "normal",
-        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303, U+308, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
-        "sliceIndex": 0,
-        "isVariable": false,
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "aoboshi-one-latin-400-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
-      {
-        "subset": "latin-ext",
-        "weight": 400,
-        "style": "normal",
-        "unicodeRange": "U+20, U+A0, U+174-178, U+2BC, U+300-301, U+303, U+308, U+1E80-1E85, U+1EF2-1EF3",
-        "sliceIndex": 0,
-        "isVariable": false,
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "aoboshi-one-latin-ext-400-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
       {
         "subset": "japanese",
         "weight": 400,
@@ -883,6 +838,51 @@
         ]
       },
       {
+        "subset": "japanese",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+3000-3002, U+300C-300D, U+3012, U+301C, U+3041-3094, U+3099-309A, U+309D-309E, U+30A1-30FD, U+FF01, U+FF05-FF06, U+FF08-FF0A, U+FF0F-FF19, U+FF1F-FF3B, U+FF3D, U+FF3F, U+FF41-FF5A, U+FFE5",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "aoboshi-one-japanese-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+174-178, U+2BC, U+300-301, U+303, U+308, U+1E80-1E85, U+1EF2-1EF3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "aoboshi-one-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303, U+308, U+2002, U+2009, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "aoboshi-one-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
         "subset": "extra",
         "weight": 400,
         "style": "normal",
@@ -899,13 +899,8 @@
       }
     ],
     "entrypoints": {
-      "japanese.css": [
-        0
-      ],
-      "japanese-400.css": [
-        0
-      ],
       "400.css": [
+        0,
         1,
         2,
         3,
@@ -959,22 +954,27 @@
         51,
         52,
         53,
-        54,
         55,
         56,
         57
       ],
-      "latin.css": [
-        1
+      "japanese.css": [
+        54
       ],
-      "latin-400.css": [
-        1
+      "japanese-400.css": [
+        54
       ],
       "latin-ext.css": [
-        2
+        55
       ],
       "latin-ext-400.css": [
-        2
+        55
+      ],
+      "latin.css": [
+        56
+      ],
+      "latin-400.css": [
+        56
       ],
       "extra.css": [
         57
@@ -983,6 +983,7 @@
         57
       ],
       "index.css": [
+        0,
         1,
         2,
         3,
@@ -1036,7 +1037,6 @@
         51,
         52,
         53,
-        54,
         55,
         56,
         57

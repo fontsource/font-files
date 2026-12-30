@@ -1,0 +1,1 @@
+Vydno Mono extends the regular spacing of the family’s digits to letters and punctuation. A short identifier and a series of readings can share the same grid, with a dot inside zero to distinguish it from O.

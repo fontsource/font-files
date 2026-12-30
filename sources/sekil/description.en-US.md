@@ -1,1 +1,1 @@
-Sekil builds letters from repeated pixel elements. Its element shape axis moves between six designs, changing the texture of a word without redrawing its basic grid.
+In Şekil, every pixel on Modul’s sixteen-pixel grid can change shape at once. Squares give way to dots, diamonds, plus signs, barcode bars and scanlines, with intermediate shapes all along the way. Şekil means “shape” in Turkish.

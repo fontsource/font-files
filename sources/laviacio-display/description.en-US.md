@@ -1,1 +1,1 @@
-Laviacio Display revives the heavy capitals of L’AVIACIÓ on a Catalan poster from the Spanish Civil War. Triangular openings and circular bowls give the headline its rhythm. Both cases type capitals.
+Laviacio Display expands the heavy hand lettering of L’AVIACIÓ on a Catalan recruiting poster into a full alphabet of capitals. Circular bowls and sharp triangular openings follow the letters Rafel Tona drew during the Spanish Civil War.

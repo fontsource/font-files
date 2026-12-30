@@ -36,7 +36,7 @@ body {
 - Weights: 100–1000
 - Styles: italic, normal
 - Subsets: extra, latin
-- Axes: opsz, wght
+- Axes: GRAD, opsz, wght
 
 See [all available variants](https://fontsource.org/fonts/waka-sans) or read the [installation guide](https://fontsource.org/docs/getting-started/install).
 

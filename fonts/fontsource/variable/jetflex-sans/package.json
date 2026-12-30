@@ -1,0 +1,68 @@
+{
+  "name": "@fontsource-variable/jetflex-sans",
+  "version": "6.0.0",
+  "description": "Self-host the JetFlex Sans font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "jetflex-sans",
+    "JetFlex Sans",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/jetflex-sans",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/fontsource/variable/jetflex-sans"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "90a657a1c67a5234017e19ed3ac04e8a2ec9c0a098d1207f0a868d7692ce0e65",
+  "publishHash": "18989783e9ab2d299fd62241827f4aa9daf001653ae68112f0524f66ab59f844",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght-italic.css"
+    },
+    "./wght-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./wght-italic.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

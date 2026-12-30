@@ -1,1 +1,1 @@
-Owen Earl took the even beat of a typewriter into Drafting Mono. An alternate zero and one echo older typewriter keyboards, while a separate set of symbols serves modern terminal prompts.
+Drafting Mono borrows the regular beat of a typewriter without copying the marks of any particular machine. Owen Earl wanted to suggest work still taking shape. He’d noticed how often monospaced letters appear in drafts, from a programmer’s code to a film crew’s script.

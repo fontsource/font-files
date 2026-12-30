@@ -1,0 +1,1 @@
+Tethera Mono gives the lowercase e of JetBrains Mono a rising crossbar. The family was drawn for Tethera Terminal. The o, zero and Mongolian Ө share a broad upper-left curve and a tighter turn on the right.

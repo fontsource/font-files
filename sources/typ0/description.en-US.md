@@ -1,0 +1,1 @@
+The straight sides and tall opening of the zero in typ0 echo a phone screen. The zero came first because it appears in the names of several apps by almost. Its shape repeats in the round Latin and Cyrillic letters.

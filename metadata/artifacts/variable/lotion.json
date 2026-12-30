@@ -1,0 +1,160 @@
+{
+  "artifact": "d155cc9c6bc1a410ff5f6d54eb75c41669c867808ce47b7fd2608e5a1c464c9a",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "lotion",
+    "family": "Lotion",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2019 Nina Belikova",
+    "category": "monospace",
+    "variable": true,
+    "weights": [
+      "100 500",
+      "400 900"
+    ],
+    "styles": [
+      "italic",
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Lotion",
+    "sourceModified": "2026-12-28",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "100 500",
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0, U+C0-C4, U+C7-CB, U+CD-CF, U+D1-D6, U+D9-DC, U+E0-E4, U+E7-EB, U+ED-EF, U+F1-F6, U+F9-FC, U+131, U+300-301, U+303, U+308, U+2013-2014, U+2019",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 500,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lotion-latin-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 500",
+        "style": "italic",
+        "unicodeRange": "U+128-129, U+168-169, U+302, U+307, U+327, U+1EBC-1EBD, U+1EF8-1EF9",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 500,
+            "default": 100
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lotion-extra-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "400 900",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+C0-C4, U+C7-CB, U+CD-CF, U+D1-D6, U+D9-DC, U+E0-E4, U+E7-EB, U+ED-EF, U+F1-F6, U+F9-FC, U+131, U+300-301, U+303, U+308, U+2013-2014, U+2019",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lotion-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400 900",
+        "style": "normal",
+        "unicodeRange": "U+128-129, U+168-169, U+302, U+307, U+327, U+1EBC-1EBD, U+1EF8-1EF9",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lotion-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght-italic.css": [
+        0,
+        1
+      ],
+      "wght.css": [
+        2,
+        3
+      ],
+      "index.css": [
+        2,
+        3
+      ]
+    }
+  },
+  "files": {
+    "files/lotion-extra-wght-italic.woff2": {
+      "sha256": "fe32546a9034f729b3c59865c3cc3ad876e4690a2089f92ef9bf8ba8c99b5e83",
+      "size": 1960
+    },
+    "files/lotion-extra-wght-normal.woff2": {
+      "sha256": "bf73816fd6da6d8e586fb2c3a57c750145ca6d743e4bd1ed80d05dc634e77c25",
+      "size": 1764
+    },
+    "files/lotion-latin-wght-italic.woff2": {
+      "sha256": "fda65f36d30a3461182e424164a253f4dc08b9cb40aeb518396ce2522a42ec06",
+      "size": 10708
+    },
+    "files/lotion-latin-wght-normal.woff2": {
+      "sha256": "6668d646b043218d6cad1ceb7fe30f44148e0a0db91b46848073a6c5cda2a7a0",
+      "size": 10016
+    }
+  }
+}

@@ -1,1 +1,3 @@
-Redaction is a bespoke serif commissioned by Titus Kaphar and Reginald Dwayne Betts for *The Redaction* at MoMA PS1. Designed by Jeremy Mickel as a typographic extension of the exhibition, its familiar forms and deliberate notches refer to the distortion accumulated as legal documents are faxed and photocopied.
+Redaction pairs rounded stroke endings with sharp hairlines in a serif inspired by American legal paperwork. Artist Titus Kaphar and poet and lawyer Reginald Dwayne Betts based *The Redaction*, their 2019 exhibition at MoMA PS1, on lawsuits brought for people jailed because they could not afford bail, fines or fees. Jeremy Mickel designed the typeface with creative direction from Forest Young.
+
+Mickel took two familiar faces of American legal paperwork, Times New Roman and Century Schoolbook, and pushed their contrasts further. Rounded stroke endings meet sharp hairlines, an echo of the olive branch and arrows held by the eagle on the presidential seal.

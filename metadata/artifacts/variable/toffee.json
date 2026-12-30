@@ -1,5 +1,5 @@
 {
-  "artifact": "c687788dc0eb15c0168dafddde81b4b326bdacbc32abea2aae70aa3f0d4b0d95",
+  "artifact": "16810af52c17c29716030038bc077ece7ba069acffa3a36f309acfcea3824638",
   "metadata": {
     "schemaVersion": 1,
     "id": "toffee",
@@ -24,7 +24,7 @@
   "manifest": {
     "schemaVersion": 1,
     "family": "Toffee",
-    "sourceModified": "2026-12-26",
+    "sourceModified": "2026-12-28",
     "faces": [
       {
         "subset": "latin",
@@ -59,6 +59,11 @@
         "sources": [
           {
             "filename": "toffee-latin-full-normal.woff2",
+            "format": "woff2",
+            "tech": "color-COLRv1"
+          },
+          {
+            "filename": "toffee-latin-full-normal-mono.woff2",
             "format": "woff2"
           }
         ]
@@ -96,6 +101,11 @@
         "sources": [
           {
             "filename": "toffee-extra-full-normal.woff2",
+            "format": "woff2",
+            "tech": "color-COLRv1"
+          },
+          {
+            "filename": "toffee-extra-full-normal-mono.woff2",
             "format": "woff2"
           }
         ]
@@ -126,6 +136,11 @@
         "sources": [
           {
             "filename": "toffee-latin-shdw-normal.woff2",
+            "format": "woff2",
+            "tech": "color-COLRv1"
+          },
+          {
+            "filename": "toffee-latin-shdw-normal-mono.woff2",
             "format": "woff2"
           }
         ]
@@ -156,6 +171,11 @@
         "sources": [
           {
             "filename": "toffee-extra-shdw-normal.woff2",
+            "format": "woff2",
+            "tech": "color-COLRv1"
+          },
+          {
+            "filename": "toffee-extra-shdw-normal-mono.woff2",
             "format": "woff2"
           }
         ]
@@ -187,6 +207,11 @@
         "sources": [
           {
             "filename": "toffee-latin-slnt-normal.woff2",
+            "format": "woff2",
+            "tech": "color-COLRv1"
+          },
+          {
+            "filename": "toffee-latin-slnt-normal-mono.woff2",
             "format": "woff2"
           }
         ]
@@ -218,6 +243,11 @@
         "sources": [
           {
             "filename": "toffee-extra-slnt-normal.woff2",
+            "format": "woff2",
+            "tech": "color-COLRv1"
+          },
+          {
+            "filename": "toffee-extra-slnt-normal-mono.woff2",
             "format": "woff2"
           }
         ]
@@ -249,6 +279,11 @@
         "sources": [
           {
             "filename": "toffee-latin-standard-normal.woff2",
+            "format": "woff2",
+            "tech": "color-COLRv1"
+          },
+          {
+            "filename": "toffee-latin-slnt-normal-mono.woff2",
             "format": "woff2"
           }
         ]
@@ -280,6 +315,11 @@
         "sources": [
           {
             "filename": "toffee-extra-standard-normal.woff2",
+            "format": "woff2",
+            "tech": "color-COLRv1"
+          },
+          {
+            "filename": "toffee-extra-slnt-normal-mono.woff2",
             "format": "woff2"
           }
         ]
@@ -304,6 +344,11 @@
         "sources": [
           {
             "filename": "toffee-latin-wght-normal.woff2",
+            "format": "woff2",
+            "tech": "color-COLRv1"
+          },
+          {
+            "filename": "toffee-latin-wght-normal-mono.woff2",
             "format": "woff2"
           }
         ]
@@ -328,6 +373,11 @@
         "sources": [
           {
             "filename": "toffee-extra-wght-normal.woff2",
+            "format": "woff2",
+            "tech": "color-COLRv1"
+          },
+          {
+            "filename": "toffee-extra-wght-normal-mono.woff2",
             "format": "woff2"
           }
         ]
@@ -361,13 +411,25 @@
     }
   },
   "files": {
+    "files/toffee-extra-full-normal-mono.woff2": {
+      "sha256": "69c01193e2bc3abf441fb9a15e7a198daaf58531d1584525c3c53f979e249d67",
+      "size": 132500
+    },
     "files/toffee-extra-full-normal.woff2": {
       "sha256": "7e8a7a8122b0a40f9bd03b3d2cbfaf928f349506708cd02801f30a9198e95484",
       "size": 269028
     },
+    "files/toffee-extra-shdw-normal-mono.woff2": {
+      "sha256": "b8e4586ac58873af807a7024b1a1851d93fd25bcbec7876fb55aa3f708b5abf5",
+      "size": 88468
+    },
     "files/toffee-extra-shdw-normal.woff2": {
       "sha256": "2b2c4b115463b66455a20dc2c509596ef3b3f18582093936382d39e821e490d3",
       "size": 176052
+    },
+    "files/toffee-extra-slnt-normal-mono.woff2": {
+      "sha256": "3172ef028e92e411099d4eb080dc46dad1dece4f862aac17e1fce22faebe46fb",
+      "size": 132276
     },
     "files/toffee-extra-slnt-normal.woff2": {
       "sha256": "29316cc8be5ca83b0be2354c35b301cc4a7ca3ad22362f87f508c10232adc8cf",
@@ -377,17 +439,33 @@
       "sha256": "29316cc8be5ca83b0be2354c35b301cc4a7ca3ad22362f87f508c10232adc8cf",
       "size": 267704
     },
+    "files/toffee-extra-wght-normal-mono.woff2": {
+      "sha256": "a0e849e76c0a17d9388837a1401848e26e373aa2c345f9d9f7efba025158a2de",
+      "size": 88216
+    },
     "files/toffee-extra-wght-normal.woff2": {
       "sha256": "fc14c407fbcffaa9dfff70b13914899f7e550c7fa78656be4e97de4305968a56",
       "size": 174232
+    },
+    "files/toffee-latin-full-normal-mono.woff2": {
+      "sha256": "da2eecc7164dfb2e9d4de520ab041263ad9dffaa1e93b6e3745ee037db2f4a9b",
+      "size": 247500
     },
     "files/toffee-latin-full-normal.woff2": {
       "sha256": "28164281cdfb0312ca3fa35a171218cf7d283bed0da7df9251ec48a2251a0f6b",
       "size": 500452
     },
+    "files/toffee-latin-shdw-normal-mono.woff2": {
+      "sha256": "931ca8be54c00375e9e3df1f914f8d8e41767cee9dc8fdf26f838cab3f7b6c3e",
+      "size": 163436
+    },
     "files/toffee-latin-shdw-normal.woff2": {
       "sha256": "7e7d24b0fb8165d9b4dd47800e5298d00c5aa1e26fd5cd29b8db94f8363f0166",
       "size": 323228
+    },
+    "files/toffee-latin-slnt-normal-mono.woff2": {
+      "sha256": "25581d0c5a1256846eae9e0ba57083b55821eaff896eca2c08b7f207dcf3a878",
+      "size": 245724
     },
     "files/toffee-latin-slnt-normal.woff2": {
       "sha256": "237a899e8d990b5659f5d3b6be28b8a47dc5e917929e35652c30e1d333d3966f",
@@ -396,6 +474,10 @@
     "files/toffee-latin-standard-normal.woff2": {
       "sha256": "237a899e8d990b5659f5d3b6be28b8a47dc5e917929e35652c30e1d333d3966f",
       "size": 494212
+    },
+    "files/toffee-latin-wght-normal-mono.woff2": {
+      "sha256": "3ae16d618b62013a9ff03fcddcd8cc69e9718fa899fa6bcab269f662258cf8eb",
+      "size": 163392
     },
     "files/toffee-latin-wght-normal.woff2": {
       "sha256": "df6d046618ce1b6de351b1591a04b0b9774430962ae96b2012c07a0879adce56",

@@ -1,5 +1,5 @@
 {
-  "artifact": "8d2a42ae4fd8deacb24a0c04122d92aa543d3c06704b2ef935b8f4059570787e",
+  "artifact": "be8ef3e165ec7ab8123730090bfe8dd44e640252fe7e98f62595f8c54170c8a3",
   "metadata": {
     "schemaVersion": 1,
     "id": "stylish",
@@ -25,21 +25,6 @@
     "family": "Stylish",
     "sourceModified": "2026-11-04",
     "faces": [
-      {
-        "subset": "korean",
-        "weight": 400,
-        "style": "normal",
-        "unicodeRange": "U+0, U+D, U+20, U+3131-3163, U+3165-318E, U+AC00-D7A3",
-        "sliceIndex": 0,
-        "isVariable": false,
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "stylish-korean-400-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
       {
         "subset": "korean",
         "weight": 400,
@@ -1346,6 +1331,21 @@
         ]
       },
       {
+        "subset": "korean",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+3131-3163, U+3165-318E, U+AC00-D7A3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "stylish-korean-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
         "subset": "extra",
         "weight": 400,
         "style": "normal",
@@ -1362,13 +1362,8 @@
       }
     ],
     "entrypoints": {
-      "korean.css": [
-        0
-      ],
-      "korean-400.css": [
-        0
-      ],
       "400.css": [
+        0,
         1,
         2,
         3,
@@ -1455,8 +1450,13 @@
         84,
         85,
         86,
-        87,
         88
+      ],
+      "korean.css": [
+        87
+      ],
+      "korean-400.css": [
+        87
       ],
       "extra.css": [
         88
@@ -1465,6 +1465,7 @@
         88
       ],
       "index.css": [
+        0,
         1,
         2,
         3,
@@ -1551,10 +1552,10 @@
         84,
         85,
         86,
-        87,
         88
       ],
       "latin-400.css": [
+        0,
         1,
         2,
         3,
@@ -1641,10 +1642,10 @@
         84,
         85,
         86,
-        87,
         88
       ],
       "latin.css": [
+        0,
         1,
         2,
         3,
@@ -1731,7 +1732,6 @@
         84,
         85,
         86,
-        87,
         88
       ]
     }

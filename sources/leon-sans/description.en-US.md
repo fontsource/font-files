@@ -1,0 +1,1 @@
+The geometric strokes of Leon Sans change continuously from fine lines to heavy shapes. The family grew out of an animated alphabet that Jongmin Kim programmed to celebrate the birth of his son Leon in 2019.

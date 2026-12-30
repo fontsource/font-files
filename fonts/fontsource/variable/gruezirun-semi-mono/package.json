@@ -1,0 +1,60 @@
+{
+  "name": "@fontsource-variable/gruezirun-semi-mono",
+  "version": "6.0.0",
+  "description": "Self-host the GrüeziRun semi-mono font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "gruezirun-semi-mono",
+    "GrüeziRun semi-mono",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/gruezirun-semi-mono",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/fontsource/variable/gruezirun-semi-mono"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "b84119cddd8f662ccf5e0a454b2521b399c9b2de53c48cbedd8f3d67fae6eb2c",
+  "publishHash": "5c2489f811cd9fc211bda4f71873307153266e50137f9bb593dbd413ae847dd4",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

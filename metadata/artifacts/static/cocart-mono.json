@@ -1,0 +1,3145 @@
+{
+  "artifact": "be0c967bed41f164dc3ef921645f8b428f37f2f88e3be57db3c872ac69a84b4f",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "cocart-mono",
+    "family": "CoCart Mono",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 CoCart Headless (https://cocartheadless.com)",
+    "category": "monospace",
+    "variable": false,
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900
+    ],
+    "styles": [
+      "italic",
+      "normal"
+    ],
+    "subsets": [
+      "armenian",
+      "cyrillic",
+      "extra",
+      "georgian",
+      "greek",
+      "latin",
+      "thai"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "CoCart Mono",
+    "sourceModified": "2026-12-28",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-latin-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-cyrillic-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-greek-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B, U+200B, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-thai-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+20, U+2D, U+A0, U+308, U+531-556, U+559-58A, U+58F, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-armenian-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "georgian",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+B7, U+589, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-georgian-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+218-21B, U+237, U+259, U+302, U+306-307, U+30A-30C, U+31B, U+326-328, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4BA-4BB, U+4D8-4D9, U+4E8-4E9, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2000-2001, U+2003-2008, U+200A, U+2011-2012, U+2015-2017, U+201B, U+201F-2021, U+2023, U+2025, U+2027, U+202F-2030, U+2034-2035, U+203C, U+2042-2043, U+205F-2060, U+2070-2071, U+2074-208E, U+2090-209C, U+20A0-20AB, U+20AD-20BF, U+2103, U+2109, U+2113, U+2126, U+212A-212B, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21D0-21D4, U+21E5, U+21E7, U+2200, U+2202-2203, U+2205-2209, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2227-222B, U+2248, U+2260-2261, U+2264-2265, U+2282-2283, U+2295, U+2297, U+22C5, U+2303, U+2318, U+2325-2326, U+232B, U+238B, U+23A1-23A6, U+23AF, U+23BF, U+23CE, U+23F3, U+23F5, U+23F8-23FA, U+2500-25A1, U+25AA, U+25B2-25B3, U+25B6-25B8, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CB, U+25CF-25D3, U+25EF, U+25FB-25FC, U+2605-2606, U+2661, U+2665, U+26A0-26A1, U+2713-2715, U+2717-2718, U+2722, U+2726-2727, U+2733, U+2736, U+273B, U+273D, U+276E-276F, U+27A1, U+2800-28FF, U+2B05-2B07",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-extra-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-latin-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-cyrillic-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-greek-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B, U+200B, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-thai-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20, U+2D, U+A0, U+308, U+531-556, U+559-58A, U+58F, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-armenian-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "georgian",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+B7, U+589, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-georgian-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+218-21B, U+237, U+259, U+302, U+306-307, U+30A-30C, U+31B, U+326-328, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4BA-4BB, U+4D8-4D9, U+4E8-4E9, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2000-2001, U+2003-2008, U+200A, U+2011-2012, U+2015-2017, U+201B, U+201F-2021, U+2023, U+2025, U+2027, U+202F-2030, U+2034-2035, U+203C, U+2042-2043, U+205F-2060, U+2070-2071, U+2074-208E, U+2090-209C, U+20A0-20AB, U+20AD-20BF, U+2103, U+2109, U+2113, U+2126, U+212A-212B, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21D0-21D4, U+21E5, U+21E7, U+2200, U+2202-2203, U+2205-2209, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2227-222B, U+2248, U+2260-2261, U+2264-2265, U+2282-2283, U+2295, U+2297, U+22C5, U+2303, U+2318, U+2325-2326, U+232B, U+238B, U+23A1-23A6, U+23AF, U+23BF, U+23CE, U+23F3, U+23F5, U+23F8-23FA, U+2500-25A1, U+25AA, U+25B2-25B3, U+25B6-25B8, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CB, U+25CF-25D3, U+25EF, U+25FB-25FC, U+2605-2606, U+2661, U+2665, U+26A0-26A1, U+2713-2715, U+2717-2718, U+2722, U+2726-2727, U+2733, U+2736, U+273B, U+273D, U+276E-276F, U+27A1, U+2800-28FF, U+2B05-2B07",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-extra-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-latin-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-cyrillic-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-greek-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B, U+200B, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-thai-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+20, U+2D, U+A0, U+308, U+531-556, U+559-58A, U+58F, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-armenian-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "georgian",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+B7, U+589, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-georgian-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+218-21B, U+237, U+259, U+302, U+306-307, U+30A-30C, U+31B, U+326-328, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4BA-4BB, U+4D8-4D9, U+4E8-4E9, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2000-2001, U+2003-2008, U+200A, U+2011-2012, U+2015-2017, U+201B, U+201F-2021, U+2023, U+2025, U+2027, U+202F-2030, U+2034-2035, U+203C, U+2042-2043, U+205F-2060, U+2070-2071, U+2074-208E, U+2090-209C, U+20A0-20AB, U+20AD-20BF, U+2103, U+2109, U+2113, U+2126, U+212A-212B, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21D0-21D4, U+21E5, U+21E7, U+2200, U+2202-2203, U+2205-2209, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2227-222B, U+2248, U+2260-2261, U+2264-2265, U+2282-2283, U+2295, U+2297, U+22C5, U+2303, U+2318, U+2325-2326, U+232B, U+238B, U+23A1-23A6, U+23AF, U+23BF, U+23CE, U+23F3, U+23F5, U+23F8-23FA, U+2500-25A1, U+25AA, U+25B2-25B3, U+25B6-25B8, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CB, U+25CF-25D3, U+25EF, U+25FB-25FC, U+2605-2606, U+2661, U+2665, U+26A0-26A1, U+2713-2715, U+2717-2718, U+2722, U+2726-2727, U+2733, U+2736, U+273B, U+273D, U+276E-276F, U+27A1, U+2800-28FF, U+2B05-2B07",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-extra-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-latin-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-cyrillic-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-greek-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B, U+200B, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-thai-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20, U+2D, U+A0, U+308, U+531-556, U+559-58A, U+58F, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-armenian-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "georgian",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+B7, U+589, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-georgian-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+218-21B, U+237, U+259, U+302, U+306-307, U+30A-30C, U+31B, U+326-328, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4BA-4BB, U+4D8-4D9, U+4E8-4E9, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2000-2001, U+2003-2008, U+200A, U+2011-2012, U+2015-2017, U+201B, U+201F-2021, U+2023, U+2025, U+2027, U+202F-2030, U+2034-2035, U+203C, U+2042-2043, U+205F-2060, U+2070-2071, U+2074-208E, U+2090-209C, U+20A0-20AB, U+20AD-20BF, U+2103, U+2109, U+2113, U+2126, U+212A-212B, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21D0-21D4, U+21E5, U+21E7, U+2200, U+2202-2203, U+2205-2209, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2227-222B, U+2248, U+2260-2261, U+2264-2265, U+2282-2283, U+2295, U+2297, U+22C5, U+2303, U+2318, U+2325-2326, U+232B, U+238B, U+23A1-23A6, U+23AF, U+23BF, U+23CE, U+23F3, U+23F5, U+23F8-23FA, U+2500-25A1, U+25AA, U+25B2-25B3, U+25B6-25B8, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CB, U+25CF-25D3, U+25EF, U+25FB-25FC, U+2605-2606, U+2661, U+2665, U+26A0-26A1, U+2713-2715, U+2717-2718, U+2722, U+2726-2727, U+2733, U+2736, U+273B, U+273D, U+276E-276F, U+27A1, U+2800-28FF, U+2B05-2B07",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-extra-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-latin-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-cyrillic-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-greek-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B, U+200B, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-thai-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+20, U+2D, U+A0, U+308, U+531-556, U+559-58A, U+58F, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-armenian-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "georgian",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+B7, U+589, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-georgian-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+218-21B, U+237, U+259, U+302, U+306-307, U+30A-30C, U+31B, U+326-328, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4BA-4BB, U+4D8-4D9, U+4E8-4E9, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2000-2001, U+2003-2008, U+200A, U+2011-2012, U+2015-2017, U+201B, U+201F-2021, U+2023, U+2025, U+2027, U+202F-2030, U+2034-2035, U+203C, U+2042-2043, U+205F-2060, U+2070-2071, U+2074-208E, U+2090-209C, U+20A0-20AB, U+20AD-20BF, U+2103, U+2109, U+2113, U+2126, U+212A-212B, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21D0-21D4, U+21E5, U+21E7, U+2200, U+2202-2203, U+2205-2209, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2227-222B, U+2248, U+2260-2261, U+2264-2265, U+2282-2283, U+2295, U+2297, U+22C5, U+2303, U+2318, U+2325-2326, U+232B, U+238B, U+23A1-23A6, U+23AF, U+23BF, U+23CE, U+23F3, U+23F5, U+23F8-23FA, U+2500-25A1, U+25AA, U+25B2-25B3, U+25B6-25B8, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CB, U+25CF-25D3, U+25EF, U+25FB-25FC, U+2605-2606, U+2661, U+2665, U+26A0-26A1, U+2713-2715, U+2717-2718, U+2722, U+2726-2727, U+2733, U+2736, U+273B, U+273D, U+276E-276F, U+27A1, U+2800-28FF, U+2B05-2B07",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-extra-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-latin-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-cyrillic-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-greek-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B, U+200B, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-thai-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20, U+2D, U+A0, U+308, U+531-556, U+559-58A, U+58F, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-armenian-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "georgian",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+B7, U+589, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-georgian-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+218-21B, U+237, U+259, U+302, U+306-307, U+30A-30C, U+31B, U+326-328, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4BA-4BB, U+4D8-4D9, U+4E8-4E9, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2000-2001, U+2003-2008, U+200A, U+2011-2012, U+2015-2017, U+201B, U+201F-2021, U+2023, U+2025, U+2027, U+202F-2030, U+2034-2035, U+203C, U+2042-2043, U+205F-2060, U+2070-2071, U+2074-208E, U+2090-209C, U+20A0-20AB, U+20AD-20BF, U+2103, U+2109, U+2113, U+2126, U+212A-212B, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21D0-21D4, U+21E5, U+21E7, U+2200, U+2202-2203, U+2205-2209, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2227-222B, U+2248, U+2260-2261, U+2264-2265, U+2282-2283, U+2295, U+2297, U+22C5, U+2303, U+2318, U+2325-2326, U+232B, U+238B, U+23A1-23A6, U+23AF, U+23BF, U+23CE, U+23F3, U+23F5, U+23F8-23FA, U+2500-25A1, U+25AA, U+25B2-25B3, U+25B6-25B8, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CB, U+25CF-25D3, U+25EF, U+25FB-25FC, U+2605-2606, U+2661, U+2665, U+26A0-26A1, U+2713-2715, U+2717-2718, U+2722, U+2726-2727, U+2733, U+2736, U+273B, U+273D, U+276E-276F, U+27A1, U+2800-28FF, U+2B05-2B07",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-extra-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-latin-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-cyrillic-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-greek-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B, U+200B, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-thai-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+20, U+2D, U+A0, U+308, U+531-556, U+559-58A, U+58F, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-armenian-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "georgian",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+B7, U+589, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-georgian-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+218-21B, U+237, U+259, U+302, U+306-307, U+30A-30C, U+31B, U+326-328, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4BA-4BB, U+4D8-4D9, U+4E8-4E9, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2000-2001, U+2003-2008, U+200A, U+2011-2012, U+2015-2017, U+201B, U+201F-2021, U+2023, U+2025, U+2027, U+202F-2030, U+2034-2035, U+203C, U+2042-2043, U+205F-2060, U+2070-2071, U+2074-208E, U+2090-209C, U+20A0-20AB, U+20AD-20BF, U+2103, U+2109, U+2113, U+2126, U+212A-212B, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21D0-21D4, U+21E5, U+21E7, U+2200, U+2202-2203, U+2205-2209, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2227-222B, U+2248, U+2260-2261, U+2264-2265, U+2282-2283, U+2295, U+2297, U+22C5, U+2303, U+2318, U+2325-2326, U+232B, U+238B, U+23A1-23A6, U+23AF, U+23BF, U+23CE, U+23F3, U+23F5, U+23F8-23FA, U+2500-25A1, U+25AA, U+25B2-25B3, U+25B6-25B8, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CB, U+25CF-25D3, U+25EF, U+25FB-25FC, U+2605-2606, U+2661, U+2665, U+26A0-26A1, U+2713-2715, U+2717-2718, U+2722, U+2726-2727, U+2733, U+2736, U+273B, U+273D, U+276E-276F, U+27A1, U+2800-28FF, U+2B05-2B07",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-extra-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-greek-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B, U+200B, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-thai-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+2D, U+A0, U+308, U+531-556, U+559-58A, U+58F, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-armenian-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "georgian",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+B7, U+589, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-georgian-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+218-21B, U+237, U+259, U+302, U+306-307, U+30A-30C, U+31B, U+326-328, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4BA-4BB, U+4D8-4D9, U+4E8-4E9, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2000-2001, U+2003-2008, U+200A, U+2011-2012, U+2015-2017, U+201B, U+201F-2021, U+2023, U+2025, U+2027, U+202F-2030, U+2034-2035, U+203C, U+2042-2043, U+205F-2060, U+2070-2071, U+2074-208E, U+2090-209C, U+20A0-20AB, U+20AD-20BF, U+2103, U+2109, U+2113, U+2126, U+212A-212B, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21D0-21D4, U+21E5, U+21E7, U+2200, U+2202-2203, U+2205-2209, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2227-222B, U+2248, U+2260-2261, U+2264-2265, U+2282-2283, U+2295, U+2297, U+22C5, U+2303, U+2318, U+2325-2326, U+232B, U+238B, U+23A1-23A6, U+23AF, U+23BF, U+23CE, U+23F3, U+23F5, U+23F8-23FA, U+2500-25A1, U+25AA, U+25B2-25B3, U+25B6-25B8, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CB, U+25CF-25D3, U+25EF, U+25FB-25FC, U+2605-2606, U+2661, U+2665, U+26A0-26A1, U+2713-2715, U+2717-2718, U+2722, U+2726-2727, U+2733, U+2736, U+273B, U+273D, U+276E-276F, U+27A1, U+2800-28FF, U+2B05-2B07",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-latin-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-cyrillic-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-greek-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B, U+200B, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-thai-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+20, U+2D, U+A0, U+308, U+531-556, U+559-58A, U+58F, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-armenian-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "georgian",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+B7, U+589, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-georgian-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+218-21B, U+237, U+259, U+302, U+306-307, U+30A-30C, U+31B, U+326-328, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4BA-4BB, U+4D8-4D9, U+4E8-4E9, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2000-2001, U+2003-2008, U+200A, U+2011-2012, U+2015-2017, U+201B, U+201F-2021, U+2023, U+2025, U+2027, U+202F-2030, U+2034-2035, U+203C, U+2042-2043, U+205F-2060, U+2070-2071, U+2074-208E, U+2090-209C, U+20A0-20AB, U+20AD-20BF, U+2103, U+2109, U+2113, U+2126, U+212A-212B, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21D0-21D4, U+21E5, U+21E7, U+2200, U+2202-2203, U+2205-2209, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2227-222B, U+2248, U+2260-2261, U+2264-2265, U+2282-2283, U+2295, U+2297, U+22C5, U+2303, U+2318, U+2325-2326, U+232B, U+238B, U+23A1-23A6, U+23AF, U+23BF, U+23CE, U+23F3, U+23F5, U+23F8-23FA, U+2500-25A1, U+25AA, U+25B2-25B3, U+25B6-25B8, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CB, U+25CF-25D3, U+25EF, U+25FB-25FC, U+2605-2606, U+2661, U+2665, U+26A0-26A1, U+2713-2715, U+2717-2718, U+2722, U+2726-2727, U+2733, U+2736, U+273B, U+273D, U+276E-276F, U+27A1, U+2800-28FF, U+2B05-2B07",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-extra-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-cyrillic-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-greek-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B, U+200B, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-thai-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20, U+2D, U+A0, U+308, U+531-556, U+559-58A, U+58F, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-armenian-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "georgian",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+B7, U+589, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-georgian-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+218-21B, U+237, U+259, U+302, U+306-307, U+30A-30C, U+31B, U+326-328, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4BA-4BB, U+4D8-4D9, U+4E8-4E9, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2000-2001, U+2003-2008, U+200A, U+2011-2012, U+2015-2017, U+201B, U+201F-2021, U+2023, U+2025, U+2027, U+202F-2030, U+2034-2035, U+203C, U+2042-2043, U+205F-2060, U+2070-2071, U+2074-208E, U+2090-209C, U+20A0-20AB, U+20AD-20BF, U+2103, U+2109, U+2113, U+2126, U+212A-212B, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21D0-21D4, U+21E5, U+21E7, U+2200, U+2202-2203, U+2205-2209, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2227-222B, U+2248, U+2260-2261, U+2264-2265, U+2282-2283, U+2295, U+2297, U+22C5, U+2303, U+2318, U+2325-2326, U+232B, U+238B, U+23A1-23A6, U+23AF, U+23BF, U+23CE, U+23F3, U+23F5, U+23F8-23FA, U+2500-25A1, U+25AA, U+25B2-25B3, U+25B6-25B8, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CB, U+25CF-25D3, U+25EF, U+25FB-25FC, U+2605-2606, U+2661, U+2665, U+26A0-26A1, U+2713-2715, U+2717-2718, U+2722, U+2726-2727, U+2733, U+2736, U+273B, U+273D, U+276E-276F, U+27A1, U+2800-28FF, U+2B05-2B07",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-latin-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-cyrillic-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-greek-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B, U+200B, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-thai-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+20, U+2D, U+A0, U+308, U+531-556, U+559-58A, U+58F, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-armenian-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "georgian",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+B7, U+589, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-georgian-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+218-21B, U+237, U+259, U+302, U+306-307, U+30A-30C, U+31B, U+326-328, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4BA-4BB, U+4D8-4D9, U+4E8-4E9, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2000-2001, U+2003-2008, U+200A, U+2011-2012, U+2015-2017, U+201B, U+201F-2021, U+2023, U+2025, U+2027, U+202F-2030, U+2034-2035, U+203C, U+2042-2043, U+205F-2060, U+2070-2071, U+2074-208E, U+2090-209C, U+20A0-20AB, U+20AD-20BF, U+2103, U+2109, U+2113, U+2126, U+212A-212B, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21D0-21D4, U+21E5, U+21E7, U+2200, U+2202-2203, U+2205-2209, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2227-222B, U+2248, U+2260-2261, U+2264-2265, U+2282-2283, U+2295, U+2297, U+22C5, U+2303, U+2318, U+2325-2326, U+232B, U+238B, U+23A1-23A6, U+23AF, U+23BF, U+23CE, U+23F3, U+23F5, U+23F8-23FA, U+2500-25A1, U+25AA, U+25B2-25B3, U+25B6-25B8, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CB, U+25CF-25D3, U+25EF, U+25FB-25FC, U+2605-2606, U+2661, U+2665, U+26A0-26A1, U+2713-2715, U+2717-2718, U+2722, U+2726-2727, U+2733, U+2736, U+273B, U+273D, U+276E-276F, U+27A1, U+2800-28FF, U+2B05-2B07",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-extra-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-latin-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-cyrillic-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-greek-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B, U+200B, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-thai-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20, U+2D, U+A0, U+308, U+531-556, U+559-58A, U+58F, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-armenian-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "georgian",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+B7, U+589, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-georgian-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+218-21B, U+237, U+259, U+302, U+306-307, U+30A-30C, U+31B, U+326-328, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4BA-4BB, U+4D8-4D9, U+4E8-4E9, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2000-2001, U+2003-2008, U+200A, U+2011-2012, U+2015-2017, U+201B, U+201F-2021, U+2023, U+2025, U+2027, U+202F-2030, U+2034-2035, U+203C, U+2042-2043, U+205F-2060, U+2070-2071, U+2074-208E, U+2090-209C, U+20A0-20AB, U+20AD-20BF, U+2103, U+2109, U+2113, U+2126, U+212A-212B, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21D0-21D4, U+21E5, U+21E7, U+2200, U+2202-2203, U+2205-2209, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2227-222B, U+2248, U+2260-2261, U+2264-2265, U+2282-2283, U+2295, U+2297, U+22C5, U+2303, U+2318, U+2325-2326, U+232B, U+238B, U+23A1-23A6, U+23AF, U+23BF, U+23CE, U+23F3, U+23F5, U+23F8-23FA, U+2500-25A1, U+25AA, U+25B2-25B3, U+25B6-25B8, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CB, U+25CF-25D3, U+25EF, U+25FB-25FC, U+2605-2606, U+2661, U+2665, U+26A0-26A1, U+2713-2715, U+2717-2718, U+2722, U+2726-2727, U+2733, U+2736, U+273B, U+273D, U+276E-276F, U+27A1, U+2800-28FF, U+2B05-2B07",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-extra-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-latin-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-cyrillic-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-greek-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B, U+200B, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-thai-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+20, U+2D, U+A0, U+308, U+531-556, U+559-58A, U+58F, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-armenian-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "georgian",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+B7, U+589, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-georgian-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+218-21B, U+237, U+259, U+302, U+306-307, U+30A-30C, U+31B, U+326-328, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4BA-4BB, U+4D8-4D9, U+4E8-4E9, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2000-2001, U+2003-2008, U+200A, U+2011-2012, U+2015-2017, U+201B, U+201F-2021, U+2023, U+2025, U+2027, U+202F-2030, U+2034-2035, U+203C, U+2042-2043, U+205F-2060, U+2070-2071, U+2074-208E, U+2090-209C, U+20A0-20AB, U+20AD-20BF, U+2103, U+2109, U+2113, U+2126, U+212A-212B, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21D0-21D4, U+21E5, U+21E7, U+2200, U+2202-2203, U+2205-2209, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2227-222B, U+2248, U+2260-2261, U+2264-2265, U+2282-2283, U+2295, U+2297, U+22C5, U+2303, U+2318, U+2325-2326, U+232B, U+238B, U+23A1-23A6, U+23AF, U+23BF, U+23CE, U+23F3, U+23F5, U+23F8-23FA, U+2500-25A1, U+25AA, U+25B2-25B3, U+25B6-25B8, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CB, U+25CF-25D3, U+25EF, U+25FB-25FC, U+2605-2606, U+2661, U+2665, U+26A0-26A1, U+2713-2715, U+2717-2718, U+2722, U+2726-2727, U+2733, U+2736, U+273B, U+273D, U+276E-276F, U+27A1, U+2800-28FF, U+2B05-2B07",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-extra-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-cyrillic-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-greek-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B, U+200B, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-thai-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+2D, U+A0, U+308, U+531-556, U+559-58A, U+58F, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-armenian-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "georgian",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+B7, U+589, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-georgian-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+218-21B, U+237, U+259, U+302, U+306-307, U+30A-30C, U+31B, U+326-328, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4BA-4BB, U+4D8-4D9, U+4E8-4E9, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2000-2001, U+2003-2008, U+200A, U+2011-2012, U+2015-2017, U+201B, U+201F-2021, U+2023, U+2025, U+2027, U+202F-2030, U+2034-2035, U+203C, U+2042-2043, U+205F-2060, U+2070-2071, U+2074-208E, U+2090-209C, U+20A0-20AB, U+20AD-20BF, U+2103, U+2109, U+2113, U+2126, U+212A-212B, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21D0-21D4, U+21E5, U+21E7, U+2200, U+2202-2203, U+2205-2209, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2227-222B, U+2248, U+2260-2261, U+2264-2265, U+2282-2283, U+2295, U+2297, U+22C5, U+2303, U+2318, U+2325-2326, U+232B, U+238B, U+23A1-23A6, U+23AF, U+23BF, U+23CE, U+23F3, U+23F5, U+23F8-23FA, U+2500-25A1, U+25AA, U+25B2-25B3, U+25B6-25B8, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CB, U+25CF-25D3, U+25EF, U+25FB-25FC, U+2605-2606, U+2661, U+2665, U+26A0-26A1, U+2713-2715, U+2717-2718, U+2722, U+2726-2727, U+2733, U+2736, U+273B, U+273D, U+276E-276F, U+27A1, U+2800-28FF, U+2B05-2B07",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-latin-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-cyrillic-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-greek-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B, U+200B, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-thai-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+20, U+2D, U+A0, U+308, U+531-556, U+559-58A, U+58F, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-armenian-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "georgian",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+B7, U+589, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-georgian-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+218-21B, U+237, U+259, U+302, U+306-307, U+30A-30C, U+31B, U+326-328, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4BA-4BB, U+4D8-4D9, U+4E8-4E9, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2000-2001, U+2003-2008, U+200A, U+2011-2012, U+2015-2017, U+201B, U+201F-2021, U+2023, U+2025, U+2027, U+202F-2030, U+2034-2035, U+203C, U+2042-2043, U+205F-2060, U+2070-2071, U+2074-208E, U+2090-209C, U+20A0-20AB, U+20AD-20BF, U+2103, U+2109, U+2113, U+2126, U+212A-212B, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21D0-21D4, U+21E5, U+21E7, U+2200, U+2202-2203, U+2205-2209, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2227-222B, U+2248, U+2260-2261, U+2264-2265, U+2282-2283, U+2295, U+2297, U+22C5, U+2303, U+2318, U+2325-2326, U+232B, U+238B, U+23A1-23A6, U+23AF, U+23BF, U+23CE, U+23F3, U+23F5, U+23F8-23FA, U+2500-25A1, U+25AA, U+25B2-25B3, U+25B6-25B8, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CB, U+25CF-25D3, U+25EF, U+25FB-25FC, U+2605-2606, U+2661, U+2665, U+26A0-26A1, U+2713-2715, U+2717-2718, U+2722, U+2726-2727, U+2733, U+2736, U+273B, U+273D, U+276E-276F, U+27A1, U+2800-28FF, U+2B05-2B07",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-extra-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-latin-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-cyrillic-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-greek-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B, U+200B, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-thai-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+20, U+2D, U+A0, U+308, U+531-556, U+559-58A, U+58F, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-armenian-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "georgian",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+B7, U+589, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-georgian-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+218-21B, U+237, U+259, U+302, U+306-307, U+30A-30C, U+31B, U+326-328, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4BA-4BB, U+4D8-4D9, U+4E8-4E9, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2000-2001, U+2003-2008, U+200A, U+2011-2012, U+2015-2017, U+201B, U+201F-2021, U+2023, U+2025, U+2027, U+202F-2030, U+2034-2035, U+203C, U+2042-2043, U+205F-2060, U+2070-2071, U+2074-208E, U+2090-209C, U+20A0-20AB, U+20AD-20BF, U+2103, U+2109, U+2113, U+2126, U+212A-212B, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21D0-21D4, U+21E5, U+21E7, U+2200, U+2202-2203, U+2205-2209, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2227-222B, U+2248, U+2260-2261, U+2264-2265, U+2282-2283, U+2295, U+2297, U+22C5, U+2303, U+2318, U+2325-2326, U+232B, U+238B, U+23A1-23A6, U+23AF, U+23BF, U+23CE, U+23F3, U+23F5, U+23F8-23FA, U+2500-25A1, U+25AA, U+25B2-25B3, U+25B6-25B8, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CB, U+25CF-25D3, U+25EF, U+25FB-25FC, U+2605-2606, U+2661, U+2665, U+26A0-26A1, U+2713-2715, U+2717-2718, U+2722, U+2726-2727, U+2733, U+2736, U+273B, U+273D, U+276E-276F, U+27A1, U+2800-28FF, U+2B05-2B07",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-extra-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 900,
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-latin-900-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 900,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-cyrillic-900-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 900,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-greek-900-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 900,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B, U+200B, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-thai-900-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 900,
+        "style": "italic",
+        "unicodeRange": "U+20, U+2D, U+A0, U+308, U+531-556, U+559-58A, U+58F, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-armenian-900-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "georgian",
+        "weight": 900,
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+B7, U+589, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-georgian-900-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 900,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+218-21B, U+237, U+259, U+302, U+306-307, U+30A-30C, U+31B, U+326-328, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4BA-4BB, U+4D8-4D9, U+4E8-4E9, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2000-2001, U+2003-2008, U+200A, U+2011-2012, U+2015-2017, U+201B, U+201F-2021, U+2023, U+2025, U+2027, U+202F-2030, U+2034-2035, U+203C, U+2042-2043, U+205F-2060, U+2070-2071, U+2074-208E, U+2090-209C, U+20A0-20AB, U+20AD-20BF, U+2103, U+2109, U+2113, U+2126, U+212A-212B, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21D0-21D4, U+21E5, U+21E7, U+2200, U+2202-2203, U+2205-2209, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2227-222B, U+2248, U+2260-2261, U+2264-2265, U+2282-2283, U+2295, U+2297, U+22C5, U+2303, U+2318, U+2325-2326, U+232B, U+238B, U+23A1-23A6, U+23AF, U+23BF, U+23CE, U+23F3, U+23F5, U+23F8-23FA, U+2500-25A1, U+25AA, U+25B2-25B3, U+25B6-25B8, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CB, U+25CF-25D3, U+25EF, U+25FB-25FC, U+2605-2606, U+2661, U+2665, U+26A0-26A1, U+2713-2715, U+2717-2718, U+2722, U+2726-2727, U+2733, U+2736, U+273B, U+273D, U+276E-276F, U+27A1, U+2800-28FF, U+2B05-2B07",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-extra-900-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2BB-2BC, U+300-301, U+303-304, U+308-309, U+323, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-latin-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-cyrillic-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CE",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-greek-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+2BC, U+303, U+E01-E3A, U+E3F-E5B, U+200B, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-thai-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+20, U+2D, U+A0, U+308, U+531-556, U+559-58A, U+58F, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-armenian-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "georgian",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+B7, U+589, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-georgian-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 900,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F, U+192, U+1A0-1A1, U+1AF-1B0, U+218-21B, U+237, U+259, U+302, U+306-307, U+30A-30C, U+31B, U+326-328, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4BA-4BB, U+4D8-4D9, U+4E8-4E9, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2000-2001, U+2003-2008, U+200A, U+2011-2012, U+2015-2017, U+201B, U+201F-2021, U+2023, U+2025, U+2027, U+202F-2030, U+2034-2035, U+203C, U+2042-2043, U+205F-2060, U+2070-2071, U+2074-208E, U+2090-209C, U+20A0-20AB, U+20AD-20BF, U+2103, U+2109, U+2113, U+2126, U+212A-212B, U+212E, U+2153-2154, U+215B-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21D0-21D4, U+21E5, U+21E7, U+2200, U+2202-2203, U+2205-2209, U+220F, U+2211, U+2213, U+2219-221A, U+221E, U+2227-222B, U+2248, U+2260-2261, U+2264-2265, U+2282-2283, U+2295, U+2297, U+22C5, U+2303, U+2318, U+2325-2326, U+232B, U+238B, U+23A1-23A6, U+23AF, U+23BF, U+23CE, U+23F3, U+23F5, U+23F8-23FA, U+2500-25A1, U+25AA, U+25B2-25B3, U+25B6-25B8, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25CB, U+25CF-25D3, U+25EF, U+25FB-25FC, U+2605-2606, U+2661, U+2665, U+26A0-26A1, U+2713-2715, U+2717-2718, U+2722, U+2726-2727, U+2733, U+2736, U+273B, U+273D, U+276E-276F, U+27A1, U+2800-28FF, U+2B05-2B07",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocart-mono-extra-900-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "100-italic.css": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "latin-italic.css": [
+        0,
+        14,
+        28,
+        42,
+        56,
+        70,
+        84,
+        98,
+        112
+      ],
+      "latin-100-italic.css": [
+        0
+      ],
+      "cyrillic-italic.css": [
+        1,
+        15,
+        29,
+        43,
+        57,
+        71,
+        85,
+        99,
+        113
+      ],
+      "cyrillic-100-italic.css": [
+        1
+      ],
+      "greek-italic.css": [
+        2,
+        16,
+        30,
+        44,
+        58,
+        72,
+        86,
+        100,
+        114
+      ],
+      "greek-100-italic.css": [
+        2
+      ],
+      "thai-italic.css": [
+        3,
+        17,
+        31,
+        45,
+        59,
+        73,
+        87,
+        101,
+        115
+      ],
+      "thai-100-italic.css": [
+        3
+      ],
+      "armenian-italic.css": [
+        4,
+        18,
+        32,
+        46,
+        60,
+        74,
+        88,
+        102,
+        116
+      ],
+      "armenian-100-italic.css": [
+        4
+      ],
+      "georgian-italic.css": [
+        5,
+        19,
+        33,
+        47,
+        61,
+        75,
+        89,
+        103,
+        117
+      ],
+      "georgian-100-italic.css": [
+        5
+      ],
+      "extra-italic.css": [
+        6,
+        20,
+        34,
+        48,
+        62,
+        76,
+        90,
+        104,
+        118
+      ],
+      "extra-100-italic.css": [
+        6
+      ],
+      "100.css": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "latin.css": [
+        7,
+        21,
+        35,
+        49,
+        63,
+        77,
+        91,
+        105,
+        119
+      ],
+      "latin-100.css": [
+        7
+      ],
+      "cyrillic.css": [
+        8,
+        22,
+        36,
+        50,
+        64,
+        78,
+        92,
+        106,
+        120
+      ],
+      "cyrillic-100.css": [
+        8
+      ],
+      "greek.css": [
+        9,
+        23,
+        37,
+        51,
+        65,
+        79,
+        93,
+        107,
+        121
+      ],
+      "greek-100.css": [
+        9
+      ],
+      "thai.css": [
+        10,
+        24,
+        38,
+        52,
+        66,
+        80,
+        94,
+        108,
+        122
+      ],
+      "thai-100.css": [
+        10
+      ],
+      "armenian.css": [
+        11,
+        25,
+        39,
+        53,
+        67,
+        81,
+        95,
+        109,
+        123
+      ],
+      "armenian-100.css": [
+        11
+      ],
+      "georgian.css": [
+        12,
+        26,
+        40,
+        54,
+        68,
+        82,
+        96,
+        110,
+        124
+      ],
+      "georgian-100.css": [
+        12
+      ],
+      "extra.css": [
+        13,
+        27,
+        41,
+        55,
+        69,
+        83,
+        97,
+        111,
+        125
+      ],
+      "extra-100.css": [
+        13
+      ],
+      "200-italic.css": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "latin-200-italic.css": [
+        14
+      ],
+      "cyrillic-200-italic.css": [
+        15
+      ],
+      "greek-200-italic.css": [
+        16
+      ],
+      "thai-200-italic.css": [
+        17
+      ],
+      "armenian-200-italic.css": [
+        18
+      ],
+      "georgian-200-italic.css": [
+        19
+      ],
+      "extra-200-italic.css": [
+        20
+      ],
+      "200.css": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "latin-200.css": [
+        21
+      ],
+      "cyrillic-200.css": [
+        22
+      ],
+      "greek-200.css": [
+        23
+      ],
+      "thai-200.css": [
+        24
+      ],
+      "armenian-200.css": [
+        25
+      ],
+      "georgian-200.css": [
+        26
+      ],
+      "extra-200.css": [
+        27
+      ],
+      "300-italic.css": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "latin-300-italic.css": [
+        28
+      ],
+      "cyrillic-300-italic.css": [
+        29
+      ],
+      "greek-300-italic.css": [
+        30
+      ],
+      "thai-300-italic.css": [
+        31
+      ],
+      "armenian-300-italic.css": [
+        32
+      ],
+      "georgian-300-italic.css": [
+        33
+      ],
+      "extra-300-italic.css": [
+        34
+      ],
+      "300.css": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "latin-300.css": [
+        35
+      ],
+      "cyrillic-300.css": [
+        36
+      ],
+      "greek-300.css": [
+        37
+      ],
+      "thai-300.css": [
+        38
+      ],
+      "armenian-300.css": [
+        39
+      ],
+      "georgian-300.css": [
+        40
+      ],
+      "extra-300.css": [
+        41
+      ],
+      "400-italic.css": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "latin-400-italic.css": [
+        42
+      ],
+      "cyrillic-400-italic.css": [
+        43
+      ],
+      "greek-400-italic.css": [
+        44
+      ],
+      "thai-400-italic.css": [
+        45
+      ],
+      "armenian-400-italic.css": [
+        46
+      ],
+      "georgian-400-italic.css": [
+        47
+      ],
+      "extra-400-italic.css": [
+        48
+      ],
+      "400.css": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ],
+      "latin-400.css": [
+        49
+      ],
+      "cyrillic-400.css": [
+        50
+      ],
+      "greek-400.css": [
+        51
+      ],
+      "thai-400.css": [
+        52
+      ],
+      "armenian-400.css": [
+        53
+      ],
+      "georgian-400.css": [
+        54
+      ],
+      "extra-400.css": [
+        55
+      ],
+      "500-italic.css": [
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62
+      ],
+      "latin-500-italic.css": [
+        56
+      ],
+      "cyrillic-500-italic.css": [
+        57
+      ],
+      "greek-500-italic.css": [
+        58
+      ],
+      "thai-500-italic.css": [
+        59
+      ],
+      "armenian-500-italic.css": [
+        60
+      ],
+      "georgian-500-italic.css": [
+        61
+      ],
+      "extra-500-italic.css": [
+        62
+      ],
+      "500.css": [
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "latin-500.css": [
+        63
+      ],
+      "cyrillic-500.css": [
+        64
+      ],
+      "greek-500.css": [
+        65
+      ],
+      "thai-500.css": [
+        66
+      ],
+      "armenian-500.css": [
+        67
+      ],
+      "georgian-500.css": [
+        68
+      ],
+      "extra-500.css": [
+        69
+      ],
+      "600-italic.css": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76
+      ],
+      "latin-600-italic.css": [
+        70
+      ],
+      "cyrillic-600-italic.css": [
+        71
+      ],
+      "greek-600-italic.css": [
+        72
+      ],
+      "thai-600-italic.css": [
+        73
+      ],
+      "armenian-600-italic.css": [
+        74
+      ],
+      "georgian-600-italic.css": [
+        75
+      ],
+      "extra-600-italic.css": [
+        76
+      ],
+      "600.css": [
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83
+      ],
+      "latin-600.css": [
+        77
+      ],
+      "cyrillic-600.css": [
+        78
+      ],
+      "greek-600.css": [
+        79
+      ],
+      "thai-600.css": [
+        80
+      ],
+      "armenian-600.css": [
+        81
+      ],
+      "georgian-600.css": [
+        82
+      ],
+      "extra-600.css": [
+        83
+      ],
+      "700-italic.css": [
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "latin-700-italic.css": [
+        84
+      ],
+      "cyrillic-700-italic.css": [
+        85
+      ],
+      "greek-700-italic.css": [
+        86
+      ],
+      "thai-700-italic.css": [
+        87
+      ],
+      "armenian-700-italic.css": [
+        88
+      ],
+      "georgian-700-italic.css": [
+        89
+      ],
+      "extra-700-italic.css": [
+        90
+      ],
+      "700.css": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      "latin-700.css": [
+        91
+      ],
+      "cyrillic-700.css": [
+        92
+      ],
+      "greek-700.css": [
+        93
+      ],
+      "thai-700.css": [
+        94
+      ],
+      "armenian-700.css": [
+        95
+      ],
+      "georgian-700.css": [
+        96
+      ],
+      "extra-700.css": [
+        97
+      ],
+      "800-italic.css": [
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104
+      ],
+      "latin-800-italic.css": [
+        98
+      ],
+      "cyrillic-800-italic.css": [
+        99
+      ],
+      "greek-800-italic.css": [
+        100
+      ],
+      "thai-800-italic.css": [
+        101
+      ],
+      "armenian-800-italic.css": [
+        102
+      ],
+      "georgian-800-italic.css": [
+        103
+      ],
+      "extra-800-italic.css": [
+        104
+      ],
+      "800.css": [
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111
+      ],
+      "latin-800.css": [
+        105
+      ],
+      "cyrillic-800.css": [
+        106
+      ],
+      "greek-800.css": [
+        107
+      ],
+      "thai-800.css": [
+        108
+      ],
+      "armenian-800.css": [
+        109
+      ],
+      "georgian-800.css": [
+        110
+      ],
+      "extra-800.css": [
+        111
+      ],
+      "900-italic.css": [
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118
+      ],
+      "latin-900-italic.css": [
+        112
+      ],
+      "cyrillic-900-italic.css": [
+        113
+      ],
+      "greek-900-italic.css": [
+        114
+      ],
+      "thai-900-italic.css": [
+        115
+      ],
+      "armenian-900-italic.css": [
+        116
+      ],
+      "georgian-900-italic.css": [
+        117
+      ],
+      "extra-900-italic.css": [
+        118
+      ],
+      "900.css": [
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125
+      ],
+      "latin-900.css": [
+        119
+      ],
+      "cyrillic-900.css": [
+        120
+      ],
+      "greek-900.css": [
+        121
+      ],
+      "thai-900.css": [
+        122
+      ],
+      "armenian-900.css": [
+        123
+      ],
+      "georgian-900.css": [
+        124
+      ],
+      "extra-900.css": [
+        125
+      ],
+      "index.css": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55
+      ]
+    }
+  },
+  "files": {
+    "files/cocart-mono-armenian-100-italic.woff2": {
+      "sha256": "87072eaed170a14e1335be0c8c853c9e6e73764a35a23361674c3d46e9dec9fb",
+      "size": 7672
+    },
+    "files/cocart-mono-armenian-100-normal.woff2": {
+      "sha256": "4c29bb7f9a179a26450c26b600d6374d083d3be38654b9250b7bdb7ecf0d3cab",
+      "size": 6980
+    },
+    "files/cocart-mono-armenian-200-italic.woff2": {
+      "sha256": "2c696520f77f0a2360bbf5f6fe92f813547a138ab3c2f3e021e63ea24b10f2d6",
+      "size": 7872
+    },
+    "files/cocart-mono-armenian-200-normal.woff2": {
+      "sha256": "4538312444ac8b8776f9d5df69dcae7687baaf84338b9901bbdc68db6d155c0f",
+      "size": 7052
+    },
+    "files/cocart-mono-armenian-300-italic.woff2": {
+      "sha256": "0f8b47e924384347efd1b3ad7632f10c82b94ca0ecb8f552ce02465eca897bc5",
+      "size": 7876
+    },
+    "files/cocart-mono-armenian-300-normal.woff2": {
+      "sha256": "b509bd32c77d4db765b93e3d944afbe681ecdf550251f3eea01c3e597b7888e8",
+      "size": 7176
+    },
+    "files/cocart-mono-armenian-400-italic.woff2": {
+      "sha256": "fca4f94f200fa7157bfce2eea3d3031d37ad3e54e3034e3b8c1c9e5b9a8fd903",
+      "size": 7936
+    },
+    "files/cocart-mono-armenian-400-normal.woff2": {
+      "sha256": "69c6e53bd1aaa43f4a5d95d19ae9dff296bc96d0979cd28aa4719b12a38f4abf",
+      "size": 7256
+    },
+    "files/cocart-mono-armenian-500-italic.woff2": {
+      "sha256": "7571eae0dd2114642596f08768ea7cfdc98348ae0388efbabf7efd0c065efde2",
+      "size": 7996
+    },
+    "files/cocart-mono-armenian-500-normal.woff2": {
+      "sha256": "ff086603b7f3013005f3ce8fb09328df7197abe2fbe6a0a2e791fd6cb899c69b",
+      "size": 7308
+    },
+    "files/cocart-mono-armenian-600-italic.woff2": {
+      "sha256": "55522d85f466fd684031399c1286b3c5f1febc329da8eac0437cd8e9ea36970b",
+      "size": 7980
+    },
+    "files/cocart-mono-armenian-600-normal.woff2": {
+      "sha256": "229cbe408e0ea0062c5ae907c0996d80540f6dca71d137ae4297adc9ac94d17b",
+      "size": 7320
+    },
+    "files/cocart-mono-armenian-700-italic.woff2": {
+      "sha256": "876e7a0c32c5a0dd40a0ee14a25c76938c9243a75e32a8898fe397097827d534",
+      "size": 8120
+    },
+    "files/cocart-mono-armenian-700-normal.woff2": {
+      "sha256": "138c81f1e372f44da9ae78037b89814e0a697bedf00d3989004458f52d93f28d",
+      "size": 7316
+    },
+    "files/cocart-mono-armenian-800-italic.woff2": {
+      "sha256": "04786db6dcb4fb9d10598ab6789842ed3b235ec5a4e529888383a43aef9bf7f7",
+      "size": 8108
+    },
+    "files/cocart-mono-armenian-800-normal.woff2": {
+      "sha256": "43286f1f97d2075f7aa7ec3323a6c782f8e204d2e578b5dfa87fcdfb42120bb0",
+      "size": 7352
+    },
+    "files/cocart-mono-armenian-900-italic.woff2": {
+      "sha256": "d38fbcaa68c853e701f63db236dc8b3fdfe4b3b47b44c06396c8aa3fffd68b6d",
+      "size": 7940
+    },
+    "files/cocart-mono-armenian-900-normal.woff2": {
+      "sha256": "9432180bbfd367af6a1a33e76f5c2d80f1475e346ff76ccc65a4575e46bd619b",
+      "size": 7384
+    },
+    "files/cocart-mono-cyrillic-100-italic.woff2": {
+      "sha256": "3710a676ea53d39ffc5a2ebfbfb5f7461c9fd4f8dc6a8ec91906332739da7155",
+      "size": 8712
+    },
+    "files/cocart-mono-cyrillic-100-normal.woff2": {
+      "sha256": "b05e299ff779a2b0998855a7d6ced9968977d233198143ffd559553fc2573c6b",
+      "size": 7764
+    },
+    "files/cocart-mono-cyrillic-200-italic.woff2": {
+      "sha256": "928f68fdb5cb544fde70afd63235738fd42a617f6a4d5d2d03fbf622fdd79ba8",
+      "size": 8944
+    },
+    "files/cocart-mono-cyrillic-200-normal.woff2": {
+      "sha256": "8111f269058bb30b37b5832ad965627e5c5fecba0fb1361ea35d993f25001288",
+      "size": 7932
+    },
+    "files/cocart-mono-cyrillic-300-italic.woff2": {
+      "sha256": "456a961484a36863265881e3fc379a659467d0e608802927f5b6c73b32a9e2bb",
+      "size": 8984
+    },
+    "files/cocart-mono-cyrillic-300-normal.woff2": {
+      "sha256": "2d242fab34d5a31e13a5ecef5ff0c3f103a28b3619c24a905cf89fe6b3e12fc8",
+      "size": 8120
+    },
+    "files/cocart-mono-cyrillic-400-italic.woff2": {
+      "sha256": "3c1d8bb354b7721156ace26841bae054e4a2fabdc972fa639f0884fcdca002f0",
+      "size": 9184
+    },
+    "files/cocart-mono-cyrillic-400-normal.woff2": {
+      "sha256": "0806bc710546e162d7fa909b7840da87688f1884fc1c0b734c135e941d8d1254",
+      "size": 8340
+    },
+    "files/cocart-mono-cyrillic-500-italic.woff2": {
+      "sha256": "99dd4e7313edac465840b7aa1dae67ff8e60a993907970ce2dae2bfc77c0bdb4",
+      "size": 9364
+    },
+    "files/cocart-mono-cyrillic-500-normal.woff2": {
+      "sha256": "6a5179b6234c065a54c5ebd9abf2965f7b403173724a574443a6b42f6cde1778",
+      "size": 8440
+    },
+    "files/cocart-mono-cyrillic-600-italic.woff2": {
+      "sha256": "7c11fd843bc72b51575257d70ca37c7115a9758e0e24379e345b0bbb15f88b76",
+      "size": 9408
+    },
+    "files/cocart-mono-cyrillic-600-normal.woff2": {
+      "sha256": "e5503187400c0a1141b14ec8c74a47b8882887f4d703936a6c3c0af9cadba743",
+      "size": 8496
+    },
+    "files/cocart-mono-cyrillic-700-italic.woff2": {
+      "sha256": "4c8b481198c418cd0c778682e4dce8d02188c0084aec6b3323c9706f038757eb",
+      "size": 9452
+    },
+    "files/cocart-mono-cyrillic-700-normal.woff2": {
+      "sha256": "58f8f4c64c37e57736fdc1edf401426764bf5b49f6fbd34f9174d0c42025dcea",
+      "size": 8500
+    },
+    "files/cocart-mono-cyrillic-800-italic.woff2": {
+      "sha256": "1039f08c6ce9f3c0d653a0d51d0696501d02b3ca33590dc041039db3e6d01838",
+      "size": 9496
+    },
+    "files/cocart-mono-cyrillic-800-normal.woff2": {
+      "sha256": "6efe1f29bbab640430dc9e0f6eced10836185a0b9abdfb3c8691c4a3df4ca32b",
+      "size": 8476
+    },
+    "files/cocart-mono-cyrillic-900-italic.woff2": {
+      "sha256": "aec440bc15f02d16a386560cdf20e58e88a92c407674d11cb8717795d2d0ed3f",
+      "size": 9468
+    },
+    "files/cocart-mono-cyrillic-900-normal.woff2": {
+      "sha256": "fa62828ecf4981be1044843ec0959f3d95f287d296aa430a333c9953b6ee8f63",
+      "size": 8576
+    },
+    "files/cocart-mono-extra-100-italic.woff2": {
+      "sha256": "942093953306f72e766470d809a70b6da3387d23be6714114b61de08b1d90a45",
+      "size": 29024
+    },
+    "files/cocart-mono-extra-100-normal.woff2": {
+      "sha256": "dce6f208fc0610367dacd10ebf6ca71577346ec7132b3322f3146b66369b3831",
+      "size": 26580
+    },
+    "files/cocart-mono-extra-200-italic.woff2": {
+      "sha256": "886e9a5c5c8b2beb0dcc937f3a14f53dc78a51fe6d564edc92bd63d98cfffae7",
+      "size": 29580
+    },
+    "files/cocart-mono-extra-200-normal.woff2": {
+      "sha256": "41c03c010e947efbec760dbe27a3054e32ca59a558f8f7fbdc9986b537d2f55a",
+      "size": 27012
+    },
+    "files/cocart-mono-extra-300-italic.woff2": {
+      "sha256": "1628ee989876a86eb37b967b0693c1af2d7f31cce20083a499281288fb32ccb3",
+      "size": 29884
+    },
+    "files/cocart-mono-extra-300-normal.woff2": {
+      "sha256": "aed913fc64cc5462c0aaee0fb1ed8eacb68cc6ec0f2ad437a707308f6afd08c1",
+      "size": 27364
+    },
+    "files/cocart-mono-extra-400-italic.woff2": {
+      "sha256": "3af74b42bfc0086edec91967241aff010a3db2be9e69bf3b9ae3f48557ac5d42",
+      "size": 30500
+    },
+    "files/cocart-mono-extra-400-normal.woff2": {
+      "sha256": "3bace322b7a548232430101ab112cbc6ae2ce6082283f470108d5b67058e5508",
+      "size": 27688
+    },
+    "files/cocart-mono-extra-500-italic.woff2": {
+      "sha256": "f6a4f338209f0b3b42f2480d1a1a1aef153a327b29af2169f9ae90daf4634895",
+      "size": 31040
+    },
+    "files/cocart-mono-extra-500-normal.woff2": {
+      "sha256": "8ae97bb6277682b74295d0074287deda73f6f21ed8af5849b2977f1a530c0392",
+      "size": 28316
+    },
+    "files/cocart-mono-extra-600-italic.woff2": {
+      "sha256": "622b6b3f5cf5ffdfc6df581f597e971fedcf08407ec90dfc9a19ed0739750c9a",
+      "size": 31116
+    },
+    "files/cocart-mono-extra-600-normal.woff2": {
+      "sha256": "6e83e9468aaaff05fb4f048d41e14e629aba55fe36d40ca06f34f9ecd128abb4",
+      "size": 28424
+    },
+    "files/cocart-mono-extra-700-italic.woff2": {
+      "sha256": "7e5b688833caf468aca787e991c837bda0fc4f9086c07ff1a21e2f6389a08d50",
+      "size": 31456
+    },
+    "files/cocart-mono-extra-700-normal.woff2": {
+      "sha256": "9bae0876780d568137a8415e35eaba3fe16b2b276013af9dcc06300e42f383dc",
+      "size": 28516
+    },
+    "files/cocart-mono-extra-800-italic.woff2": {
+      "sha256": "6e4a532c51cf33b964f08453fba7641f4c55388c75378c14234d49ea4ba8062c",
+      "size": 31380
+    },
+    "files/cocart-mono-extra-800-normal.woff2": {
+      "sha256": "f588d90260137abe7d3c49836bda6285fbd31fc3519354d4d799f743caef112c",
+      "size": 28656
+    },
+    "files/cocart-mono-extra-900-italic.woff2": {
+      "sha256": "b543ba91f3df3067a65078d2f02d82422b13acaf278bdaa28c6cf998f86ffe9c",
+      "size": 31420
+    },
+    "files/cocart-mono-extra-900-normal.woff2": {
+      "sha256": "a32f90490e5b4a529fe6e48d3191c35b1fa413972023be38714c268e48c75372",
+      "size": 28592
+    },
+    "files/cocart-mono-georgian-100-italic.woff2": {
+      "sha256": "7c5dde487b0fe6fa25adb372100c378b5cc07dcfc9167c04379ac71e087c87f2",
+      "size": 17032
+    },
+    "files/cocart-mono-georgian-100-normal.woff2": {
+      "sha256": "59e25b7eb627cb564ca1dff8f3fc54b56839e4ea17878ce4178b520825864f35",
+      "size": 15636
+    },
+    "files/cocart-mono-georgian-200-italic.woff2": {
+      "sha256": "572fa6f3785151dc87d91622b19a4c47f0e5f825434b5ca94516c213103d5c14",
+      "size": 17576
+    },
+    "files/cocart-mono-georgian-200-normal.woff2": {
+      "sha256": "56d51e094bc5416ecee3722323fcc1feb4048814f4939acb547402a651ab1250",
+      "size": 16148
+    },
+    "files/cocart-mono-georgian-300-italic.woff2": {
+      "sha256": "53685c683280c2e800f2fd776787931c52a72b9bb145a752538d4904d395b93b",
+      "size": 17704
+    },
+    "files/cocart-mono-georgian-300-normal.woff2": {
+      "sha256": "0c748e24e17277ddc24ef26ae248dca77d2fdbc10277545c3cc79fd52144343e",
+      "size": 16476
+    },
+    "files/cocart-mono-georgian-400-italic.woff2": {
+      "sha256": "7e9cfad9a5acfd30c4354a611a2165dae10fb3a63975456f9e5968008c8b3f4e",
+      "size": 18060
+    },
+    "files/cocart-mono-georgian-400-normal.woff2": {
+      "sha256": "27cf7aa3bec484f5737a3bed4fc005549fb3394270d82109a27012d68b2fe2fd",
+      "size": 16932
+    },
+    "files/cocart-mono-georgian-500-italic.woff2": {
+      "sha256": "a229f25583d356e9b1d8a325bba007ca66c616bad15cbc4f1d8cfe1c80c80715",
+      "size": 18444
+    },
+    "files/cocart-mono-georgian-500-normal.woff2": {
+      "sha256": "581f9e8203472fba0f5a7c65ce56fa2104cd85c2b721448c24282ed7326b037c",
+      "size": 17328
+    },
+    "files/cocart-mono-georgian-600-italic.woff2": {
+      "sha256": "aa92cbb689c782969cc399182cf8ca79e73d3739908a632294e25436df7e67e6",
+      "size": 18456
+    },
+    "files/cocart-mono-georgian-600-normal.woff2": {
+      "sha256": "63d3c338e17a9d54ae1e1c3e37411a9e520316aed069b3c889a071460340c9eb",
+      "size": 17584
+    },
+    "files/cocart-mono-georgian-700-italic.woff2": {
+      "sha256": "83f2c9a4e8a929da1dccc5ab581083443bc9cc76e6e5c872b0832044cd517577",
+      "size": 18560
+    },
+    "files/cocart-mono-georgian-700-normal.woff2": {
+      "sha256": "53d6d6b8c78bacc4fa033b0f1b229f9e8c6f5cb83b8dcb9ffdd45fbf6bb85cf6",
+      "size": 17272
+    },
+    "files/cocart-mono-georgian-800-italic.woff2": {
+      "sha256": "2c113dad10eb47ff3dc83c233185c33bb0e39e70855a19f717493fcaeb45b8a6",
+      "size": 18824
+    },
+    "files/cocart-mono-georgian-800-normal.woff2": {
+      "sha256": "434e7bdf240be616f061c34941176fabba5e16ddc2b18eaceb9ac240928c04d4",
+      "size": 17600
+    },
+    "files/cocart-mono-georgian-900-italic.woff2": {
+      "sha256": "cbed4486878d510b12665be9cea45712fc367229108cb429299000c639a9d460",
+      "size": 18880
+    },
+    "files/cocart-mono-georgian-900-normal.woff2": {
+      "sha256": "45081d4b14f2736f8ccea952d41478b39874ffe700fd5fdd928ee04997e3d5c9",
+      "size": 17688
+    },
+    "files/cocart-mono-greek-100-italic.woff2": {
+      "sha256": "f6dfe97ca99e7fc715a1fa9157f1cf8d0be1888b913abba22657e70ae0cc76f2",
+      "size": 5760
+    },
+    "files/cocart-mono-greek-100-normal.woff2": {
+      "sha256": "7e4e454584899c0f9be8630ee0b59594941d3baf4928af10e80b0d87131c727c",
+      "size": 5412
+    },
+    "files/cocart-mono-greek-200-italic.woff2": {
+      "sha256": "b042b9d183e31bdd6ea76752b9a2b4b902ed41e3792b2a7643cf3caf81c1b313",
+      "size": 5868
+    },
+    "files/cocart-mono-greek-200-normal.woff2": {
+      "sha256": "027703874c0a126bfce6bb82d739e1a87cfcf3348c2b5499e745f38f95c3b270",
+      "size": 5556
+    },
+    "files/cocart-mono-greek-300-italic.woff2": {
+      "sha256": "34ae1dcd81546282cd250fd0817570b493af7210741ea787aa8ee1afd10c9c81",
+      "size": 6088
+    },
+    "files/cocart-mono-greek-300-normal.woff2": {
+      "sha256": "79b6e04fad21f6b3ec45a9b1d8829a41c6c13311781d6967c2bdf462783cbb75",
+      "size": 5652
+    },
+    "files/cocart-mono-greek-400-italic.woff2": {
+      "sha256": "dded3623159d6a411d201ab61428a99f8998bd9d8f9d6dfe359c9cc451c76e63",
+      "size": 6112
+    },
+    "files/cocart-mono-greek-400-normal.woff2": {
+      "sha256": "d0d7d0bc353c42016914b4953367c4f220602018c06801261bc3609059243cc2",
+      "size": 5712
+    },
+    "files/cocart-mono-greek-500-italic.woff2": {
+      "sha256": "650e47e429d183c4ac58d35be181049f9c2a77c22c3e7aa0d2b8e5b5eed71cac",
+      "size": 6260
+    },
+    "files/cocart-mono-greek-500-normal.woff2": {
+      "sha256": "08830258f5a1abcf7589ac59a3dbda4c2c86c62fe2e76aa813a3d91bb686f780",
+      "size": 5864
+    },
+    "files/cocart-mono-greek-600-italic.woff2": {
+      "sha256": "ef2eedcb56f3cf45f69927a3f2bc83b287e4fa585dc9f06b2bae36710859f505",
+      "size": 6284
+    },
+    "files/cocart-mono-greek-600-normal.woff2": {
+      "sha256": "365368b4b20715a41adee3c5db931213ead59fe1b508e62b5a05eeeeff187fc1",
+      "size": 5892
+    },
+    "files/cocart-mono-greek-700-italic.woff2": {
+      "sha256": "6c438a0abb44099afefe7b22ace4993edcd8399086152a1052704675e556f63d",
+      "size": 6188
+    },
+    "files/cocart-mono-greek-700-normal.woff2": {
+      "sha256": "373b2f9d5a6a2434cd2c1b48fecd37f188cda065f27658dcd5d36fe378c0bc84",
+      "size": 5880
+    },
+    "files/cocart-mono-greek-800-italic.woff2": {
+      "sha256": "5266a99722c26f9041487fadc65132cf7ef9aa9ac7ef91ad0ba881339ac579ba",
+      "size": 6240
+    },
+    "files/cocart-mono-greek-800-normal.woff2": {
+      "sha256": "f2ed2c8a506415cd5a5ace0d3d64ddb1c34ba12e388e301a8fb9a352df2092ff",
+      "size": 5892
+    },
+    "files/cocart-mono-greek-900-italic.woff2": {
+      "sha256": "168d2fecc6f3746f27ee1c7ac1b97da5d8d89673cf8b20257161e24966f2592e",
+      "size": 6252
+    },
+    "files/cocart-mono-greek-900-normal.woff2": {
+      "sha256": "501a9cc469673d61368e151f68e05cfd1210ccf377150c959350d052f203d0ef",
+      "size": 5944
+    },
+    "files/cocart-mono-latin-100-italic.woff2": {
+      "sha256": "0eaf26b94a577f32e8f6d6964973ce48eff661c99659eb480b6fbe5801271530",
+      "size": 17444
+    },
+    "files/cocart-mono-latin-100-normal.woff2": {
+      "sha256": "731e804fce287555f39552238834cd7cea91cec9a2ef454c4efce2ba24d6ec2a",
+      "size": 16188
+    },
+    "files/cocart-mono-latin-200-italic.woff2": {
+      "sha256": "f8fd841d283bb01201ede3bafb32ac9395752c062290f3c67b25afe13a017602",
+      "size": 17936
+    },
+    "files/cocart-mono-latin-200-normal.woff2": {
+      "sha256": "38bb1d8edab01b08245070b31d63a6474870a6eee354df2d11de99e97dd9c204",
+      "size": 16556
+    },
+    "files/cocart-mono-latin-300-italic.woff2": {
+      "sha256": "4ddb7a733d1e859d8ce6eae9e27cd89ae26b27690f43fd3ee68b7df3a7720c5f",
+      "size": 18076
+    },
+    "files/cocart-mono-latin-300-normal.woff2": {
+      "sha256": "d19573f79c250e6199a818f275b60e2c790e0c36b17d892ff01919ab4f7350cb",
+      "size": 16924
+    },
+    "files/cocart-mono-latin-400-italic.woff2": {
+      "sha256": "25cd933ba233bc98ca30f28780df87b36ce24007bf18074087f751f8e56c5e2b",
+      "size": 18444
+    },
+    "files/cocart-mono-latin-400-normal.woff2": {
+      "sha256": "8d8019512aa845b0e3f64a70f35c6a16429e6d26c7500a90c3ed8b4e04b42cd3",
+      "size": 17200
+    },
+    "files/cocart-mono-latin-500-italic.woff2": {
+      "sha256": "a62e9f7931510f7d9f410bf0a23fa913511dd9864391c3280164e1f1d3016c29",
+      "size": 18996
+    },
+    "files/cocart-mono-latin-500-normal.woff2": {
+      "sha256": "ea6308a3971761382696284ecefb68133100a002c8831595bbed84e61a9e0c1c",
+      "size": 17704
+    },
+    "files/cocart-mono-latin-600-italic.woff2": {
+      "sha256": "cace8992cb1966b37cea7c48996717577505d3bc488698a9ee9c6b17f336d5c8",
+      "size": 19080
+    },
+    "files/cocart-mono-latin-600-normal.woff2": {
+      "sha256": "523356f33d8a6329f0811bd12f6441bf69944f98b1043be74cc37746480c73cc",
+      "size": 17652
+    },
+    "files/cocart-mono-latin-700-italic.woff2": {
+      "sha256": "80c68699d7c958f5a24a107515076efc1d87baf3cd8590fb8abc8e1203e515c2",
+      "size": 19176
+    },
+    "files/cocart-mono-latin-700-normal.woff2": {
+      "sha256": "c6a0a037e9caa9d4f762ff729e7d7b9c7d845cae50e10034964198330783cb23",
+      "size": 17704
+    },
+    "files/cocart-mono-latin-800-italic.woff2": {
+      "sha256": "7ec30af46d12006a25fc3519c35df8afaefaced8328590cbd3a297dde2cc443d",
+      "size": 19164
+    },
+    "files/cocart-mono-latin-800-normal.woff2": {
+      "sha256": "dea4da18a7fe37273ed9cd034a9d807a6cdcdb75d52de449ff25630d4b5fdb5a",
+      "size": 17724
+    },
+    "files/cocart-mono-latin-900-italic.woff2": {
+      "sha256": "521bc584d04aaffb8e146ca4abb4699898686645f527bcbbf3300bd0dc66f1d1",
+      "size": 19120
+    },
+    "files/cocart-mono-latin-900-normal.woff2": {
+      "sha256": "d972c619c71d887c79cb96ea1c726b5c94aa2eaf5b824033f34c6058eac0c742",
+      "size": 17824
+    },
+    "files/cocart-mono-thai-100-italic.woff2": {
+      "sha256": "74226dd1f142252cbc99e211f252aad8b5091ea0b453be2a1eca2c06e1f1e5a8",
+      "size": 16640
+    },
+    "files/cocart-mono-thai-100-normal.woff2": {
+      "sha256": "08fe121b8e440df09e4e18fffd335b5cc97010459d5957ca43f42d9aec9877b6",
+      "size": 14404
+    },
+    "files/cocart-mono-thai-200-italic.woff2": {
+      "sha256": "beedbeea9f66c4b54f3b828466fd891df62de1de5aa4629c4c85236122c0540c",
+      "size": 16952
+    },
+    "files/cocart-mono-thai-200-normal.woff2": {
+      "sha256": "33365a94e92d23df9cd8c95ad0f4ccf53faae49735a4c4ae481b8795f9c38484",
+      "size": 14644
+    },
+    "files/cocart-mono-thai-300-italic.woff2": {
+      "sha256": "8998d9f45fd1ae4d49c6cf5c6b40f821a37116d045603170f00495dec3552b35",
+      "size": 16940
+    },
+    "files/cocart-mono-thai-300-normal.woff2": {
+      "sha256": "8b93a3471d6101d93b1e0c963bca6395a8a67fffcd1b5e666037864a9e51e918",
+      "size": 14872
+    },
+    "files/cocart-mono-thai-400-italic.woff2": {
+      "sha256": "31977ef9da8fb8171a133e708a6860526de8d0940ee4d070d8e08ce501850386",
+      "size": 17316
+    },
+    "files/cocart-mono-thai-400-normal.woff2": {
+      "sha256": "bc2db7f21ae16c7de19f15f32be6fbce13ff54c6da94cc13b02d44e6106725da",
+      "size": 15340
+    },
+    "files/cocart-mono-thai-500-italic.woff2": {
+      "sha256": "fbf4b6224b0d24c657078c3873eda6ff16c23253ad8b8fd13727cd3977397303",
+      "size": 17944
+    },
+    "files/cocart-mono-thai-500-normal.woff2": {
+      "sha256": "c22f62efa6877639eb298a3fea659792da811fa36c625cfcdd34c395039dba51",
+      "size": 15836
+    },
+    "files/cocart-mono-thai-600-italic.woff2": {
+      "sha256": "71edcff3b7067231a4a400f33a4e65225bd770f2d0e8eb7e62d0e5ea44d39ebc",
+      "size": 17792
+    },
+    "files/cocart-mono-thai-600-normal.woff2": {
+      "sha256": "41e4b664e448fac756ff72910861267f5a5a69317bae175191acb2ac0fe7ecff",
+      "size": 15964
+    },
+    "files/cocart-mono-thai-700-italic.woff2": {
+      "sha256": "de0f0c131c86956dce9fe365ccc8beb444e7c856a7823cf51f2004665859b062",
+      "size": 17972
+    },
+    "files/cocart-mono-thai-700-normal.woff2": {
+      "sha256": "1e7a0613c0cf30c8c43ffa4da4c65b0396ae111c7516b1ffe7f93f402970fb7c",
+      "size": 15924
+    },
+    "files/cocart-mono-thai-800-italic.woff2": {
+      "sha256": "6e1bac201d0946eb593b7879c3330141788d27ea8d94030e73db39e47498907e",
+      "size": 18104
+    },
+    "files/cocart-mono-thai-800-normal.woff2": {
+      "sha256": "efa974d4c7ba4a8774d0f855925d52fdaefb6fe82e7d9ef5592570a15128cb67",
+      "size": 16004
+    },
+    "files/cocart-mono-thai-900-italic.woff2": {
+      "sha256": "1295e7eff397712d8b507e142482e30c004f35e7b03390cbf0ecfd7568fb7f26",
+      "size": 18144
+    },
+    "files/cocart-mono-thai-900-normal.woff2": {
+      "sha256": "fdad240902dfabff199048dbcba691e1b8137da77dfb42367ad4707ce40dfa77",
+      "size": 16200
+    }
+  }
+}

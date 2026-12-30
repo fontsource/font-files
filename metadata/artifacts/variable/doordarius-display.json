@@ -1,0 +1,98 @@
+{
+  "artifact": "aaa181872a133240a8e0a8d9c8d9bc2a988492c0e739e08765f8cbc8750180b3",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "doordarius-display",
+    "family": "DoorDarius Display",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 DoorDarius (https://www.doordarius.nl), modifications. Copyright 2011 The Roboto Project Authors (https://github.com/googlefonts/roboto-classic)",
+    "category": "sans-serif",
+    "variable": true,
+    "weights": [
+      "400 900"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "DoorDarius Display",
+    "sourceModified": "2026-12-28",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "400 900",
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2212, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "doordarius-display-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400 900",
+        "style": "normal",
+        "unicodeRange": "U+2, U+100-130, U+132-151, U+154-17F, U+2000-2001, U+2003-2008, U+200A, U+2010-2011, U+2015, U+2017, U+201B, U+2020-2021, U+2025, U+2027, U+2030, U+203C",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "doordarius-display-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/doordarius-display-extra-wght-normal.woff2": {
+      "sha256": "cdd809fceda524e599c201cc5a02721b0df1d941d4f17c74835a81e73cc51a30",
+      "size": 11504
+    },
+    "files/doordarius-display-latin-wght-normal.woff2": {
+      "sha256": "b0170d7c060daf11994aa5f72bf63877b55b569afcb4188390d302fdaf52b370",
+      "size": 23920
+    }
+  }
+}

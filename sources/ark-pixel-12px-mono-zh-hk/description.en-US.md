@@ -1,1 +1,1 @@
-The Hong Kong edition of Ark Pixel 12px Mono selects regional forms of traditional Chinese characters such as 之. Each character occupies a twelve-pixel square, twice the width of a Latin letter or a digit.
+Ark Pixel 12px Mono zh-HK follows the Hong Kong government’s reference shapes for Chinese computer fonts. Regional differences show up even in a few strokes, as in 之, drawn here on a twelve-pixel square.

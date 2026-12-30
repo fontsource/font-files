@@ -1,1 +1,1 @@
-Fusion Pixel 10px Proportional SC is a pan-CJK pixel sans serif assembled from multiple open-source pixel fonts. This Simplified Chinese-specific build uses natural glyph widths and spacing and is optimized for a 10-pixel grid.
+Fusion Pixel 10px Proportional SC varies letter spacing around simplified Chinese forms on Ark Pixel’s grid. A narrow Latin word can take up less room beside Chinese text than it would in the fixed-width cut.

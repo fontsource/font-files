@@ -1,1 +1,1 @@
-Open Runde is a rounded variant of Rasmus Andersson’s Inter, created by Laurids Kern as an open alternative to SF Pro Rounded. Its softened corners are generated with Glyphs Mini and supplied in four upright weights from Regular through Bold.
+Laurids Kern rounded the corners of Inter to make Open Runde, an alternative to SF Pro Rounded for his app Superchat. He first called his adaptation of Rasmus Andersson’s typeface Inter Soft.

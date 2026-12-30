@@ -1,0 +1,1 @@
+Lei Yutian drew Admiralty Mono for the code, logs and identifiers that appear alongside conversation in a personal assistant app. Letters and box-drawing characters share a fixed width, so a terminal diagram lines up with the text around it.

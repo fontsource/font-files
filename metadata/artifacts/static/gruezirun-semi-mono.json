@@ -1,0 +1,841 @@
+{
+  "artifact": "bccf4c9dd574f11e00a2e38a58c0419c457a1bdb94372f418ba354793c218be1",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "gruezirun-semi-mono",
+    "family": "GrüeziRun semi-mono",
+    "provider": "fontsource",
+    "attribution": "Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono) Copyright 2026 Fritz Menzer",
+    "category": "monospace",
+    "variable": false,
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "extra",
+      "greek",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "GrüeziRun semi-mono",
+    "sourceModified": "2026-12-28",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-latin-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-cyrillic-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-greek-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2010, U+2016, U+201B, U+201F-2021, U+2024, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CC, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-extra-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-latin-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-cyrillic-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-greek-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2010, U+2016, U+201B, U+201F-2021, U+2024, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CC, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-extra-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-latin-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-cyrillic-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-greek-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2010, U+2016, U+201B, U+201F-2021, U+2024, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CC, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-extra-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-greek-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2010, U+2016, U+201B, U+201F-2021, U+2024, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CC, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-cyrillic-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-greek-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2010, U+2016, U+201B, U+201F-2021, U+2024, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CC, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-latin-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-cyrillic-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-greek-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2010, U+2016, U+201B, U+201F-2021, U+2024, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CC, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-extra-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-cyrillic-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-greek-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2010, U+2016, U+201B, U+201F-2021, U+2024, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CC, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-latin-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-cyrillic-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-greek-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2010, U+2016, U+201B, U+201F-2021, U+2024, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CC, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gruezirun-semi-mono-extra-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "100.css": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "latin.css": [
+        0,
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        28
+      ],
+      "latin-100.css": [
+        0
+      ],
+      "cyrillic.css": [
+        1,
+        5,
+        9,
+        13,
+        17,
+        21,
+        25,
+        29
+      ],
+      "cyrillic-100.css": [
+        1
+      ],
+      "greek.css": [
+        2,
+        6,
+        10,
+        14,
+        18,
+        22,
+        26,
+        30
+      ],
+      "greek-100.css": [
+        2
+      ],
+      "extra.css": [
+        3,
+        7,
+        11,
+        15,
+        19,
+        23,
+        27,
+        31
+      ],
+      "extra-100.css": [
+        3
+      ],
+      "200.css": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "latin-200.css": [
+        4
+      ],
+      "cyrillic-200.css": [
+        5
+      ],
+      "greek-200.css": [
+        6
+      ],
+      "extra-200.css": [
+        7
+      ],
+      "300.css": [
+        8,
+        9,
+        10,
+        11
+      ],
+      "latin-300.css": [
+        8
+      ],
+      "cyrillic-300.css": [
+        9
+      ],
+      "greek-300.css": [
+        10
+      ],
+      "extra-300.css": [
+        11
+      ],
+      "400.css": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "latin-400.css": [
+        12
+      ],
+      "cyrillic-400.css": [
+        13
+      ],
+      "greek-400.css": [
+        14
+      ],
+      "extra-400.css": [
+        15
+      ],
+      "500.css": [
+        16,
+        17,
+        18,
+        19
+      ],
+      "latin-500.css": [
+        16
+      ],
+      "cyrillic-500.css": [
+        17
+      ],
+      "greek-500.css": [
+        18
+      ],
+      "extra-500.css": [
+        19
+      ],
+      "600.css": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "latin-600.css": [
+        20
+      ],
+      "cyrillic-600.css": [
+        21
+      ],
+      "greek-600.css": [
+        22
+      ],
+      "extra-600.css": [
+        23
+      ],
+      "700.css": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "latin-700.css": [
+        24
+      ],
+      "cyrillic-700.css": [
+        25
+      ],
+      "greek-700.css": [
+        26
+      ],
+      "extra-700.css": [
+        27
+      ],
+      "800.css": [
+        28,
+        29,
+        30,
+        31
+      ],
+      "latin-800.css": [
+        28
+      ],
+      "cyrillic-800.css": [
+        29
+      ],
+      "greek-800.css": [
+        30
+      ],
+      "extra-800.css": [
+        31
+      ],
+      "index.css": [
+        12,
+        13,
+        14,
+        15
+      ]
+    }
+  },
+  "files": {
+    "files/gruezirun-semi-mono-cyrillic-100-normal.woff2": {
+      "sha256": "080a4bc0e9e70434765eac3ad5a5cc17ae5e3365d2fda1df115e93dc12aaa403",
+      "size": 5656
+    },
+    "files/gruezirun-semi-mono-cyrillic-200-normal.woff2": {
+      "sha256": "b8ffac0f769da6356db8d42ec5ddf98d8af3fb97efc65b5b455481bbac8856fd",
+      "size": 5908
+    },
+    "files/gruezirun-semi-mono-cyrillic-300-normal.woff2": {
+      "sha256": "039db099b1fb8a07a0d64a2ac760ca07bea267eb9b7b67101fd66e70ed55e2e3",
+      "size": 5840
+    },
+    "files/gruezirun-semi-mono-cyrillic-400-normal.woff2": {
+      "sha256": "fbf889854d05ed84cdc20dbaef99becbb5a64e135db9115e0e7256f756b15141",
+      "size": 5780
+    },
+    "files/gruezirun-semi-mono-cyrillic-500-normal.woff2": {
+      "sha256": "b2c6231d359079472b98b1d7a6bbae14b0f0bb436935058132333fe3bad2558a",
+      "size": 5944
+    },
+    "files/gruezirun-semi-mono-cyrillic-600-normal.woff2": {
+      "sha256": "c83e971e325d40e207eebd45eeb559a9a20b2816196383b7bc1017d4b6c93a4b",
+      "size": 5876
+    },
+    "files/gruezirun-semi-mono-cyrillic-700-normal.woff2": {
+      "sha256": "605e746447fb45c74e6b1ac2f3b410ee2735f3acf8f421cd960395a5c80523b3",
+      "size": 5884
+    },
+    "files/gruezirun-semi-mono-cyrillic-800-normal.woff2": {
+      "sha256": "a56c50acfaf4227ea7c3a0c1bb04cae1c5fa40a4e1e8d12e3a2173964c84321b",
+      "size": 5772
+    },
+    "files/gruezirun-semi-mono-extra-100-normal.woff2": {
+      "sha256": "c3c789ba3f3c47a7476cd49327489a73f71b6aa7b7c1c233c19eb508eae1de36",
+      "size": 32748
+    },
+    "files/gruezirun-semi-mono-extra-200-normal.woff2": {
+      "sha256": "1c104fab4f43a5178aae130972a6424828eeca4beb8db73139ab2983fd995161",
+      "size": 33828
+    },
+    "files/gruezirun-semi-mono-extra-300-normal.woff2": {
+      "sha256": "2afc9111e8eb7499a0b656721895ec2d7efbcfb0cf53c3c4fa640a000613969d",
+      "size": 33608
+    },
+    "files/gruezirun-semi-mono-extra-400-normal.woff2": {
+      "sha256": "a5ff49e499cd1191756f0b6ef5b317c6a48f88cf6065c7109dc5bd93b249fee8",
+      "size": 33100
+    },
+    "files/gruezirun-semi-mono-extra-500-normal.woff2": {
+      "sha256": "9c2240187849222a7de609dad5bf7274ed871ca9c8e2ad8253ca8daca837a6c8",
+      "size": 33884
+    },
+    "files/gruezirun-semi-mono-extra-600-normal.woff2": {
+      "sha256": "de96f2e649c79a2587cf0110939043b0454964cd4e5ea2a603a9da122efb256c",
+      "size": 33976
+    },
+    "files/gruezirun-semi-mono-extra-700-normal.woff2": {
+      "sha256": "c27597521984066feecc351fd4f6a40d51123d16226947a03c7958a5e420c22b",
+      "size": 33916
+    },
+    "files/gruezirun-semi-mono-extra-800-normal.woff2": {
+      "sha256": "4e04d83206ec1fc192bae3ec292198e57758d351c077d8cc00e3b842a8d45d29",
+      "size": 32968
+    },
+    "files/gruezirun-semi-mono-greek-100-normal.woff2": {
+      "sha256": "ca8f4cc5accfe1dccca4948f6d45ec971bbc662cdd54a17f98732a7126d16d6c",
+      "size": 4356
+    },
+    "files/gruezirun-semi-mono-greek-200-normal.woff2": {
+      "sha256": "474589f5c2825b2dd64f25c8929072539bdc44f7e667b941741bcf90b277754b",
+      "size": 4492
+    },
+    "files/gruezirun-semi-mono-greek-300-normal.woff2": {
+      "sha256": "d15817673218d9ff6ae562e81ab3e9b1bbb4a3eefe458c13d4b33954a77ec6c2",
+      "size": 4532
+    },
+    "files/gruezirun-semi-mono-greek-400-normal.woff2": {
+      "sha256": "9345234b59ad595e32b64b543e69c315873b875081551a96cc88352fefe182e5",
+      "size": 4420
+    },
+    "files/gruezirun-semi-mono-greek-500-normal.woff2": {
+      "sha256": "6dd9161c1fabfdddfbeaf720245ed16df778a8de4fe843d5ce56a821a96c594d",
+      "size": 4484
+    },
+    "files/gruezirun-semi-mono-greek-600-normal.woff2": {
+      "sha256": "c98adea028709cdf55fcee5d8fbd77d9bf63bd0b56db2f8d6b31b202e68a21a6",
+      "size": 4468
+    },
+    "files/gruezirun-semi-mono-greek-700-normal.woff2": {
+      "sha256": "577b591470b3b366f0098d06701c982cabfe23d4c0154d91da672c486a2acfa7",
+      "size": 4428
+    },
+    "files/gruezirun-semi-mono-greek-800-normal.woff2": {
+      "sha256": "ba1aab93e7a6cbc3c8442f5ff94c2b2434ce85990a95acde157b7aca634d7e31",
+      "size": 4412
+    },
+    "files/gruezirun-semi-mono-latin-100-normal.woff2": {
+      "sha256": "1bf219f8235facc4be893b9335a9829dd6dbac4a0691ce5a676672b2d38bf3e6",
+      "size": 13796
+    },
+    "files/gruezirun-semi-mono-latin-200-normal.woff2": {
+      "sha256": "fd5fa402dbcbe9a56e1ba52b4502e33a1caa40432c22db8831393078001a2376",
+      "size": 14704
+    },
+    "files/gruezirun-semi-mono-latin-300-normal.woff2": {
+      "sha256": "5014139ba299866c581b8545a77e715b96eb3780177ab7d7c239ab3aa2e1ece6",
+      "size": 14668
+    },
+    "files/gruezirun-semi-mono-latin-400-normal.woff2": {
+      "sha256": "ed217071147e7b46c128507130a0a1e3c7ce7a58323f44404c7f7268caabd914",
+      "size": 13732
+    },
+    "files/gruezirun-semi-mono-latin-500-normal.woff2": {
+      "sha256": "d024bb7d685141068220ab68bd25c06c679530bf1307a3236ca8c9f1b32b002a",
+      "size": 14932
+    },
+    "files/gruezirun-semi-mono-latin-600-normal.woff2": {
+      "sha256": "6017d1f0aed9cbd2f19ef3ee7430162c2fbd21bd2edabb662e00c49806d34e85",
+      "size": 14816
+    },
+    "files/gruezirun-semi-mono-latin-700-normal.woff2": {
+      "sha256": "77c7aa880e5c3af8a21708cdd9fd734aef126b93694eff5337fefe63fe4c73d2",
+      "size": 14772
+    },
+    "files/gruezirun-semi-mono-latin-800-normal.woff2": {
+      "sha256": "56845a2ad2ab63631d05951372fe65be2daaf0d9d85e1ba7461b7a1096598fd2",
+      "size": 13776
+    }
+  }
+}

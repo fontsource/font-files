@@ -1,1 +1,1 @@
-A single J on an AMIGA Jazz record sleeve for Nat King Cole suggested Ostsatz Solist. Its heavy slab serif and curling foot set the pattern for a full alphabet.
+A single J with a heavy slab serif and a curling foot set the pattern for Ostsatz Solist. The designers spotted it on the sleeve Christoph Ehbets designed for a 1978 Nat King Cole record.

@@ -1,1 +1,1 @@
-Asanova extends the rounded strokes of NASA’s 1975 wordmark to a full Latin alphabet, hiragana and katakana. Lowercase Latin input produces capitals, making both weights useful for short labels and horizontal titles.
+Asanova borrows its rounded, continuous strokes from “the worm,” NASA’s 1975 logotype. A companion to Microma JP, it carries that idea beyond the four letters of the original mark to a full set of Latin capitals, hiragana and katakana for spacecraft lettering and planetary names.

@@ -1,5 +1,5 @@
 {
-  "artifact": "68607d571d9998b30364fdf052509c156f5928e65c4bf0d824dd9d8d24a8e9ce",
+  "artifact": "1b63ae4a76b4910d3ca49a0d3593db83d54f96028018c6eacf89af5439e08507",
   "metadata": {
     "schemaVersion": 1,
     "id": "42dot-sans",
@@ -26,30 +26,6 @@
     "family": "42dot Sans",
     "sourceModified": "2026-03-03",
     "faces": [
-      {
-        "subset": "korean",
-        "weight": "300 800",
-        "style": "normal",
-        "unicodeRange": "U+20, U+A0, U+3131-318E, U+3200-321C, U+3260-327B, U+AC00-D7A3",
-        "sliceIndex": 0,
-        "isVariable": true,
-        "axisKey": "wght",
-        "axes": [
-          {
-            "tag": "wght",
-            "min": 300,
-            "max": 800,
-            "default": 300
-          }
-        ],
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "42dot-sans-korean-wght-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
       {
         "subset": "latin",
         "weight": "300 800",
@@ -2283,6 +2259,30 @@
         ]
       },
       {
+        "subset": "korean",
+        "weight": "300 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+3131-318E, U+3200-321C, U+3260-327B, U+AC00-D7A3",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 800,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "42dot-sans-korean-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
         "subset": "extra",
         "weight": "300 800",
         "style": "normal",
@@ -2309,6 +2309,7 @@
     ],
     "entrypoints": {
       "wght.css": [
+        0,
         1,
         2,
         3,
@@ -2401,10 +2402,10 @@
         90,
         91,
         92,
-        93,
         94
       ],
       "index.css": [
+        0,
         1,
         2,
         3,
@@ -2497,7 +2498,6 @@
         90,
         91,
         92,
-        93,
         94
       ]
     }

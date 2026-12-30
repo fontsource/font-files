@@ -1,1 +1,1 @@
-Peace Sans is a bold, friendly display sans-serif created by Sergey Ryadovoy and Jovanny Lemonad during the learning process at TypeType School. Its single style was designed to make typography feel more peaceful and kind.
+Broad curves soften the heavy strokes of Peace Sans, leaving small pockets of white inside the lowercase letters. At TypeType School, Sergey Ryadovoy and Jovanny Lemonad set out to give a bold display face a gentle expression.

@@ -1,5 +1,5 @@
 {
-  "artifact": "31cc349cf269c9c9a472e7893cff973af316d0aa44b30672c4001b09b63a398d",
+  "artifact": "1e4fe142eeaef83c3520e41409b97f11d6462cdc431ec00b5a2a993a6d3dff68",
   "metadata": {
     "schemaVersion": 1,
     "id": "blaka-ink",
@@ -38,6 +38,11 @@
         "sources": [
           {
             "filename": "blaka-ink-arabic-400-normal.woff2",
+            "format": "woff2",
+            "tech": "color-COLRv1"
+          },
+          {
+            "filename": "blaka-ink-arabic-400-normal-svg.woff2",
             "format": "woff2"
           }
         ]
@@ -53,6 +58,11 @@
         "sources": [
           {
             "filename": "blaka-ink-latin-ext-400-normal.woff2",
+            "format": "woff2",
+            "tech": "color-COLRv1"
+          },
+          {
+            "filename": "blaka-ink-latin-ext-400-normal-svg.woff2",
             "format": "woff2"
           }
         ]
@@ -68,6 +78,11 @@
         "sources": [
           {
             "filename": "blaka-ink-latin-400-normal.woff2",
+            "format": "woff2",
+            "tech": "color-COLRv1"
+          },
+          {
+            "filename": "blaka-ink-latin-400-normal-svg.woff2",
             "format": "woff2"
           }
         ]
@@ -83,6 +98,11 @@
         "sources": [
           {
             "filename": "blaka-ink-extra-400-normal.woff2",
+            "format": "woff2",
+            "tech": "color-COLRv1"
+          },
+          {
+            "filename": "blaka-ink-extra-400-normal-svg.woff2",
             "format": "woff2"
           }
         ]
@@ -128,17 +148,33 @@
     }
   },
   "files": {
+    "files/blaka-ink-arabic-400-normal-svg.woff2": {
+      "sha256": "2b2ce42f583d9017ed46f7760e3419c394d382552ec93afae82aadd0b2d0770b",
+      "size": 34104
+    },
     "files/blaka-ink-arabic-400-normal.woff2": {
       "sha256": "fa4de76956c1b74ccd1ace1451da26427ddafede2291b04ce262e51a5590e87f",
       "size": 18268
+    },
+    "files/blaka-ink-extra-400-normal-svg.woff2": {
+      "sha256": "33215907ec40ce06c3eddb92afc2363f63e9e3b17534344f2360e53bb89a6ade",
+      "size": 26228
     },
     "files/blaka-ink-extra-400-normal.woff2": {
       "sha256": "28bf07b5c258c2710b480f391d06480417e620def3fb1493c251ef1d6cb3a4b7",
       "size": 5500
     },
+    "files/blaka-ink-latin-400-normal-svg.woff2": {
+      "sha256": "41e9edd1bc949db02672991f7109c7dd9969e6f4523d7710834b1bb20afc9bfa",
+      "size": 37976
+    },
     "files/blaka-ink-latin-400-normal.woff2": {
       "sha256": "cb1d24e7d6dd972f08812bf59279ea30fc96c7bb0964189226881ea661bebc3a",
       "size": 23192
+    },
+    "files/blaka-ink-latin-ext-400-normal-svg.woff2": {
+      "sha256": "a898ba8b0a6bae69b218987f06f990f23ca9ff7e05f93e3634065be9d52a5dca",
+      "size": 29456
     },
     "files/blaka-ink-latin-ext-400-normal.woff2": {
       "sha256": "9999c0f5218a5960db022099536b605605d2efe66eceb6bb0263faed87a2da69",

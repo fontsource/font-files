@@ -1,5 +1,5 @@
 {
-  "artifact": "0dadf50c369ef56588559d0d4d71494883f8735603c8b70b466f76e5974adb43",
+  "artifact": "ab605251263f51cc7f484f2bf41d143f759cb04726176732c45d00cd4e12a2f8",
   "metadata": {
     "schemaVersion": 1,
     "id": "honk",
@@ -40,6 +40,11 @@
         "sources": [
           {
             "filename": "honk-latin-ext-400-normal.woff2",
+            "format": "woff2",
+            "tech": "color-COLRv1"
+          },
+          {
+            "filename": "honk-latin-ext-400-normal-mono.woff2",
             "format": "woff2"
           }
         ]
@@ -55,6 +60,11 @@
         "sources": [
           {
             "filename": "honk-math-400-normal.woff2",
+            "format": "woff2",
+            "tech": "color-COLRv1"
+          },
+          {
+            "filename": "honk-math-400-normal-mono.woff2",
             "format": "woff2"
           }
         ]
@@ -70,6 +80,11 @@
         "sources": [
           {
             "filename": "honk-symbols-400-normal.woff2",
+            "format": "woff2",
+            "tech": "color-COLRv1"
+          },
+          {
+            "filename": "honk-symbols-400-normal-mono.woff2",
             "format": "woff2"
           }
         ]
@@ -85,6 +100,11 @@
         "sources": [
           {
             "filename": "honk-vietnamese-400-normal.woff2",
+            "format": "woff2",
+            "tech": "color-COLRv1"
+          },
+          {
+            "filename": "honk-vietnamese-400-normal-mono.woff2",
             "format": "woff2"
           }
         ]
@@ -100,6 +120,11 @@
         "sources": [
           {
             "filename": "honk-latin-400-normal.woff2",
+            "format": "woff2",
+            "tech": "color-COLRv1"
+          },
+          {
+            "filename": "honk-latin-400-normal-mono.woff2",
             "format": "woff2"
           }
         ]
@@ -115,6 +140,11 @@
         "sources": [
           {
             "filename": "honk-extra-400-normal.woff2",
+            "format": "woff2",
+            "tech": "color-COLRv1"
+          },
+          {
+            "filename": "honk-extra-400-normal-mono.woff2",
             "format": "woff2"
           }
         ]
@@ -176,29 +206,53 @@
     }
   },
   "files": {
+    "files/honk-extra-400-normal-mono.woff2": {
+      "sha256": "7bb4713b061299ee0f73676791270434ba5b7b66d5f1f482a4022cccd2d8c50f",
+      "size": 5344
+    },
     "files/honk-extra-400-normal.woff2": {
-      "sha256": "0b57156e3cd3db5d6d85fa41c80ff7b9618188dd06c95b82e22f241eb11f8f00",
-      "size": 7912
+      "sha256": "df138c0c005aba8257b9eef0e5bc6b2b150be9dc7bedb67cca4369e94c43c1b4",
+      "size": 7896
+    },
+    "files/honk-latin-400-normal-mono.woff2": {
+      "sha256": "e31de8d1a244a2c76c440a5d79462e54570642eda7a8bc30d22805fcfd03e5fe",
+      "size": 17412
     },
     "files/honk-latin-400-normal.woff2": {
-      "sha256": "c4151490626cada4cd6e18c493cee818a68b26d9c4516ff2fcdb9f49c599d457",
-      "size": 28888
+      "sha256": "5bafd1575fd5c01f98a01f33c2b4238dc3a9bd593e4a0e0bd8c3e2bf6529d76b",
+      "size": 28392
+    },
+    "files/honk-latin-ext-400-normal-mono.woff2": {
+      "sha256": "a8f197f68d3ca38601aa7b3b7c36e6252781c48774b92a1270804d2cba57cb3a",
+      "size": 14640
     },
     "files/honk-latin-ext-400-normal.woff2": {
-      "sha256": "213f769f26e8a77c6bfc1998391b6385f632355c4bcd1af2e19878132d00ef58",
-      "size": 24928
+      "sha256": "5b83de9c6d6692576abb12d513a3bfad81b1de3f3cd891f331ad44db87da058b",
+      "size": 25232
+    },
+    "files/honk-math-400-normal-mono.woff2": {
+      "sha256": "7c461375f08da5e127e394718ff094aa9af2b5a161310f5a1b6dd059fd4ccfac",
+      "size": 13988
     },
     "files/honk-math-400-normal.woff2": {
-      "sha256": "3e166b3d1b33f66cc3d149b9429deeffb7244030d14c11c4aafd267a11e44246",
-      "size": 20556
+      "sha256": "f8c770d70c8928db378ee675e2906083d90e093c60e400dda78935805e438082",
+      "size": 20716
+    },
+    "files/honk-symbols-400-normal-mono.woff2": {
+      "sha256": "01f975040db877b2a53ae15ae3a3a21d9ecfb83034b4f6bc862454c4a6e1acad",
+      "size": 12616
     },
     "files/honk-symbols-400-normal.woff2": {
-      "sha256": "236fef73a6069df1b1186a746e01936d5c55d2921c389a8be6c4b80e051f960c",
-      "size": 17980
+      "sha256": "ca0e0cf7a933c17ef8e952bbb2b32bf920fb16422014e6c3486493d622c76886",
+      "size": 18208
+    },
+    "files/honk-vietnamese-400-normal-mono.woff2": {
+      "sha256": "5661f7971d82cae63289ed0fa331ee1c09c1e31781ca75cd38950813b794d81a",
+      "size": 5308
     },
     "files/honk-vietnamese-400-normal.woff2": {
-      "sha256": "4e82ed62bf85c65e4eee50d50f842106194a8adc28601672ac26f041147cef47",
-      "size": 9612
+      "sha256": "367897205b4c1e4a465b5e6942ff72548a4f94abeb492437ff5ebc4730d6041b",
+      "size": 9644
     }
   }
 }

@@ -1,0 +1,1 @@
+Cal Sans Flex lets the ascenders rise and the corners sharpen independently. Peer Richelsen commissioned the original Cal Sans for Cal.com. What began as a single style grew into a family that changes its spacing and proportions from small interface labels to large headlines. The Flex edition also lets designers raise the ascenders or sharpen the corners independently.

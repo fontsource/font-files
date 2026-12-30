@@ -1,0 +1,1 @@
+JetFlex Mono preserves the fixed spacing of JetBrains Mono for code and terminal output. A code sample can sit inside a paragraph of JetFlex Sans and share its letter shapes while keeping every column in line.
