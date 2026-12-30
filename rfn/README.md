@@ -2,13 +2,13 @@
 
 This is a public record of approved RFNs for the fonts we distribute in this project.
 
-Keep written permission in the shared inbox at `permission@fontsource.org`.
+Keep written permission in the shared inbox at `hello@fontsource.org`.
 Publish only the approved details, not the correspondence or contact addresses.
 
 ## Email template
 
-Send from **Ayu at Fontsource** with `hello@fontsource.org` as both From and
-Reply-To. Check the shared inbox, Sent and Drafts before preparing a request.
+Send as **Ayu at Fontsource** using the shared inbox for both From and Reply-To.
+Check the inbox, Sent and Drafts before preparing a request.
 Assign one unused `RFN-####` to each new request, not each family. Replace
 `RFN-0000` below. Keep that reference on its own line and reuse it when
 following up on the same request.
