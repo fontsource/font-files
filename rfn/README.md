@@ -69,8 +69,16 @@ Reference: RFN-0000
 ## Backfill or review a family
 
 After confirming written approval, copy [the example](_example.toml) to
-`rfn/<holder>.toml`. Use the request reference as the ID and include only
-the approved families, reserved names and matching audit fingerprints.
+`rfn/RFN-####.toml` using the request reference. Record the public holder
+name, reply date, exact reserved names and only the approved provider/family
+IDs. Use one record per agreement, not per family or holder.
+
+Only record permissions that cover the standard request above. If a reply
+limits permission to a particular release or omits requested rights, confirm
+the terms with the holder before adding a record.
+
+Commit the record before auditing. Review any `recheck` or `unlisted` result
+against the written permission. An audit is not a substitute for that review.
 
 From an installed [Fontsource](https://github.com/fontsource/fontsource)
 checkout, run:

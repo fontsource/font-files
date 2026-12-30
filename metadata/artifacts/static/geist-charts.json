@@ -1,0 +1,92 @@
+{
+  "artifact": "2c8beda9c9c79090ec16716d52a9f36ff5c19b2e0fd3584f15487865b4a6927b",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "geist-charts",
+    "family": "Geist Charts",
+    "provider": "fontsource",
+    "attribution": "Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font); Copyright 2026 Blake Cyze (https://github.com/blakecyze/smart-fonts)",
+    "category": "monospace",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Geist Charts",
+    "sourceModified": "2026-12-30",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+152-153, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "geist-charts-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2190, U+2192, U+21E7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "geist-charts-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/geist-charts-extra-400-normal.woff2": {
+      "sha256": "b05183c2683e10fd8399ffcfb68a810603d86b1aa0bc971450420cc2ece43933",
+      "size": 644
+    },
+    "files/geist-charts-latin-400-normal.woff2": {
+      "sha256": "c768dad99b4c9982ec66df5143dbfdddec962bb411ab459ea2d6aed6e596fb83",
+      "size": 10180
+    }
+  }
+}

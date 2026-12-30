@@ -46,6 +46,11 @@ body:
       description: |
         If yes, please share a public email address for the copyright holder so we can request and keep a record of written permission to use the name.
         This issue is public. Send private contact details to hello@fontsource.org instead and include the font name.
+  - type: input
+    id: donations
+    attributes:
+      label: Official donation information (optional)
+      description: If the designer or foundry accepts donations, link to the public page or README where they invite support for this font. Please don't post private payment details.
   - type: textarea
     id: additional
     attributes:

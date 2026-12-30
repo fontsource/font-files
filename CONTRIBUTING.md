@@ -28,6 +28,8 @@ automatically to npm `latest`. Finish licensing, coverage and size review before
 
 In the catalog entry, list only the weights and styles the designer released. In the description, tell readers what distinguishes the font: a detail from the designer’s notes or specimen is more useful than a list of weights.
 
+Check the designer’s site, README and Sponsor links for an invitation to support this font. Share the creator’s donation page or the support section of the project README rather than picking a payment method. If verified, set `project.donation` in `metadata.json` with the recipient’s `name` and HTTPS `url`. Include the official evidence in the PR. A donation link is never required.
+
 Prefer an official GitHub release ZIP if it contains the intended originals
 and matching OFL notice. [Add a recipe](#track-an-existing-github-release)
 when the release passes the checks below. A recipe isn’t required to submit

@@ -1,0 +1,120 @@
+{
+  "artifact": "fa0d9ac97e205d3b7529555624f8b96d70915143c43e199bb782826c22aed930",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "lagoon",
+    "family": "Lagoon",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2010-2012 Patrick Wagesreiter (mail@patrickwagesreiter.at); Copyright 2022 The Noto Project Authors (https://github.com/notofonts/thaana); Copyright 2022 The Noto Project Authors (https://github.com/notofonts/latin-greek-cyrillic); Copyright 2026 The Open Metric Fonts Authors",
+    "category": "handwriting",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "thaana"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Lagoon",
+    "sourceModified": "2026-12-30",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lagoon-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thaana",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-21, U+28-29, U+2C, U+2E, U+3A-3B, U+A0, U+60C, U+61B, U+61F, U+780-7B1, U+2018-2019, U+201C-201D, U+25CC, U+FDF2",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lagoon-thaana-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+160-161, U+178, U+17D-17E, U+192, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+3BC, U+2020-2021, U+2030, U+2074",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lagoon-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        1,
+        0,
+        2
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "thaana.css": [
+        1
+      ],
+      "thaana-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        1,
+        0,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/lagoon-extra-400-normal.woff2": {
+      "sha256": "8e3ff11b827f55f2d8e71768589939d503b3b809e589bb23d19764241fc2b3dc",
+      "size": 5324
+    },
+    "files/lagoon-latin-400-normal.woff2": {
+      "sha256": "5f71a1ef57d66872d67ccc5e9f3c2197259ceda2d5f002edf415deee2fad7fc4",
+      "size": 30644
+    },
+    "files/lagoon-thaana-400-normal.woff2": {
+      "sha256": "21965ebf7519c8dadebc5e0fe5954d657f9a80b9248a8f6d001159665889b1fd",
+      "size": 10776
+    }
+  }
+}
