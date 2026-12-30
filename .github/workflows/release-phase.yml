@@ -1,0 +1,225 @@
+name: Font Release Phase
+
+on:
+  workflow_call:
+    inputs:
+      builder:
+        required: true
+        type: string
+      tools:
+        required: true
+        type: string
+      phase:
+        required: true
+        type: string
+    secrets:
+      NPM_TOKEN:
+        required: true
+      RELEASE_APP_CLIENT_ID:
+        required: false
+      RELEASE_APP_PRIVATE_KEY:
+        required: false
+
+permissions:
+  contents: read
+
+env:
+  REVISION: ${{ github.event.client_payload.revision }}
+  CATALOG_FILES: ${{ github.event.client_payload.files }}
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  prepare:
+    name: Prepare ${{ inputs.phase }}
+    if: >-
+      ${{ github.event_name == 'repository_dispatch' && github.event.action == 'catalog-ready' &&
+      github.repository == 'fontsource/font-files' && github.ref == 'refs/heads/main' &&
+      github.event.sender.id == 306564713 }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    outputs:
+      selection: ${{ steps.pack.outputs.selection }}
+      release: ${{ steps.pack.outputs.release }}
+      artifact: ${{ steps.upload.outputs.artifact-id }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /.github/actions/setup-tooling/
+            /font-publish.json
+            /metadata/published.json
+            /metadata/artifacts/
+            /fonts/*/*/package.json
+            /fonts/*/*/*/package.json
+
+      - run: test -n "$BUILDER"
+        env:
+          BUILDER: ${{ inputs.builder }}
+      - uses: ./.github/actions/setup-tooling
+        with:
+          ref: ${{ inputs.builder }}
+
+      - name: Prepare ${{ inputs.phase }} from the promoted registry
+        id: pack
+        env:
+          RELEASE_PHASE: ${{ inputs.phase }}
+        run: node .fontsource/tooling/packages/publish/src/release.ts
+
+      - name: Keep the verified archives for recovery
+        if: ${{ steps.pack.outputs.changed > 0 }}
+        id: upload
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-${{ inputs.phase }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/release
+          compression-level: 0
+          if-no-files-found: error
+
+  publish:
+    name: Publish verified ${{ inputs.phase }}
+    needs: prepare
+    if: ${{ needs.prepare.outputs.artifact != '' && inputs.tools != '' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    environment: npm
+    permissions:
+      contents: read
+      id-token: write # Sign npm provenance for published font packages.
+    outputs:
+      receipt: ${{ steps.receipt.outputs.artifact-id }}
+    env: &seals
+      SELECTION: ${{ needs.prepare.outputs.selection }}
+      RELEASE: ${{ needs.prepare.outputs.release }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /font-publish.json
+            /metadata/published.json
+            /fonts/*/*/package.json
+            /fonts/*/*/*/package.json
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26.15.0
+          package-manager-cache: false
+          registry-url: https://registry.npmjs.org/
+      - &tools
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          artifact-ids: ${{ inputs.tools }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/tools
+      - &release
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          artifact-ids: ${{ needs.prepare.outputs.artifact }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/release
+
+      - name: Check the sealed baseline, live registry and release inputs
+        id: check
+        run: node "$RUNNER_TEMP/tools/check-release.mjs"
+
+      - name: Verify and publish to npm latest
+        if: ${{ steps.check.outputs.current == 'true' }}
+        id: npm
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+        run: node "$RUNNER_TEMP/tools/publish.mjs"
+
+      - name: Preserve the receipt even on partial failure
+        id: receipt
+        if: ${{ always() && steps.npm.outcome != 'skipped' }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: publication-${{ inputs.phase }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/release/publication.json
+          if-no-files-found: error
+
+  confirm:
+    name: Confirm ${{ inputs.phase }}
+    needs: [prepare, publish]
+    # A failed npm step can still have published some packages.
+    if: >-
+      ${{ !cancelled() && needs.publish.outputs.receipt != '' &&
+      inputs.tools != '' && needs.prepare.outputs.artifact != '' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 360
+    environment: release
+    env: *seals
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /font-publish.json
+            /metadata/published.json
+            /fonts/*/*/package.json
+            /fonts/*/*/*/package.json
+            /FONTLIST.json
+            /metadata/fontsource.json
+            /metadata/artifacts/
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 26.15.0
+          package-manager-cache: false
+      - *tools
+      - *release
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          artifact-ids: ${{ needs.publish.outputs.receipt }}
+          merge-multiple: true
+          path: ${{ runner.temp }}/receipt
+
+      # A newer catalog can be promoted during upload. Confirm the sealed versions.
+      - name: Confirm npm and API results and commit only verified replacements
+        id: confirm
+        run: |
+          mv "$RUNNER_TEMP/receipt/publication.json" "$RUNNER_TEMP/release/"
+          node "$RUNNER_TEMP/tools/confirm.mjs"
+          # A warning-only release has no package files to commit.
+          if git diff --cached --quiet; then exit 0; fi
+          echo 'commit=true' >> "$GITHUB_OUTPUT"
+          git -c user.name='fontsource-release[bot]' -c user.email='306564713+fontsource-release[bot]@users.noreply.github.com' \
+            commit -q -m 'chore(fonts): record confirmed packages' -m "Release: $RELEASE"
+
+      - name: Create a token for the confirmed commit
+        if: ${{ steps.confirm.outputs.commit == 'true' }}
+        id: bot
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ secrets.RELEASE_APP_CLIENT_ID }}
+          private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
+          permission-contents: write
+
+      - name: Push without overwriting concurrent edits
+        if: ${{ steps.confirm.outputs.commit == 'true' }}
+        env:
+          GH_TOKEN: ${{ steps.bot.outputs.token }}
+          GIT_COMMITTER_NAME: fontsource-release[bot]
+          GIT_COMMITTER_EMAIL: 306564713+fontsource-release[bot]@users.noreply.github.com
+        run: |
+          # After upload, new submissions can coexist with the confirmed packages.
+          for attempt in 1 2 3; do
+            git fetch --depth=1 --filter=blob:none origin refs/heads/main
+            git diff-tree -r --quiet --no-renames HEAD^ FETCH_HEAD -- \
+              fonts/ metadata/artifacts/ metadata/published.json metadata/fontsource.json FONTLIST.json font-publish.json
+            git rebase --onto FETCH_HEAD HEAD^
+            if git -c credential.helper='!gh auth git-credential' push origin HEAD:main; then exit 0; fi
+            echo "Confirmation push failed (attempt $attempt of 3)."
+          done
+          exit 1
+
+      - name: Report incomplete publication
+        if: ${{ needs.publish.result != 'success' || steps.confirm.outputs.partial == 'true' }}
+        run: |
+          echo '::error::Some packages remain unconfirmed. Check the receipt and the next catalog run.'
+          exit 1
