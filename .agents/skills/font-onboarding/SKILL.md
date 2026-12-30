@@ -1,6 +1,6 @@
 ---
 name: font-onboarding
-description: Review font requests, package custom fonts for Fontsource, write or review catalog descriptions, and check onboarding PRs.
+description: Review font requests, draft Reserved Font Name (RFN) requests, package custom fonts for Fontsource, write or review catalog descriptions, and check onboarding PRs.
 ---
 
 # Font onboarding
@@ -15,6 +15,19 @@ Use only the steps the request needs. For a font request audit, stop after step 
 - [ ] Check the designer’s release notes and any correspondence for successors and distribution preferences. Respect requests to skip older families. If the current variable font covers the requested styles, prefer its axes over separate width or weight families. Add an unrequested companion only if you can explain what distinct need it meets.
 - [ ] Prefer an official GitHub release ZIP when it contains the intended originals. Check whether its tag resolves to the source commit and whether a [release recipe](../../../CONTRIBUTING.md#track-an-existing-github-release) already covers the family or ZIP. A missing recipe does not block a submission.
 - [ ] Recommend an action: already fulfilled, update, add, coordinate with Google Fonts, or hold. For a batch, give one row per family with the catalog results, relevant tickets, release, license and next step. Report popularity only if asked; repository stars are not a condition for inclusion.
+
+### Reserved Font Name requests
+
+- [ ] Check the license, [RFN records](../../../rfn/README.md) and original
+  issue or PR for written permission covering the names and changes we need.
+  The request form’s answer and contact address are leads, not permission.
+- [ ] When asked for outreach, prepare private drafts only. Use the
+  [email template](../../../rfn/README.md#email-template) and adapt the
+  greeting and family list. If authority is unclear, ask for a referral.
+- [ ] Check Sent and Drafts for the standalone `Reference: RFN-####` line,
+  including references merged into a group. Skip matches. For a related
+  request, review the thread for uncovered families before following up.
+  Flag any mailbox checks you couldn’t perform.
 
 ## 2. Package the family
 
