@@ -1,0 +1,92 @@
+{
+  "artifact": "019ff76954718edd872526b3cb315bb76b8ca5b901ef179f283973af9522d8e2",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "geist-proof",
+    "family": "Geist Proof",
+    "provider": "fontsource",
+    "attribution": "Copyright 2024 The Geist Project Authors (https://github.com/vercel/geist-font); Copyright 2026 Blake Cyze (https://github.com/blakecyze/smart-fonts)",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Geist Proof",
+    "sourceModified": "2026-12-30",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+152-153, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "geist-proof-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2190, U+2192, U+21E7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "geist-proof-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/geist-proof-extra-400-normal.woff2": {
+      "sha256": "b188ebe04e015b5ea3ecd0d9bd9f040057bce970bfbad097199f2d4c5fbe9463",
+      "size": 656
+    },
+    "files/geist-proof-latin-400-normal.woff2": {
+      "sha256": "0e7ff5a227b548cf660b28e5f7e6cbf9fcf312396361a15aba1e472914f5f10b",
+      "size": 13816
+    }
+  }
+}

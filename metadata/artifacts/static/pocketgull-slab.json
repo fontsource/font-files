@@ -1,5 +1,5 @@
 {
-  "artifact": "6a7ac97bcd841b1a83259342d210f213b84b4032591727d40e3091bf07a1102f",
+  "artifact": "a1ba260474e18b3f63d40be8f81ad6fef80959108338a21c1e325640603a382d",
   "metadata": {
     "schemaVersion": 1,
     "id": "pocketgull-slab",
@@ -16,6 +16,7 @@
       "normal"
     ],
     "subsets": [
+      "adlam",
       "arabic",
       "bengali",
       "cyrillic",
@@ -47,7 +48,7 @@
         "subset": "latin",
         "weight": 400,
         "style": "normal",
-        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+FEFF, U+FFFD",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+202F, U+2032-2033, U+2039-203A, U+2044, U+2066-2069, U+20AC, U+2122, U+2191, U+2193, U+2212, U+FEFF, U+FFFD",
         "sliceIndex": 0,
         "isVariable": false,
         "stretch": null,
@@ -314,10 +315,25 @@
         ]
       },
       {
+        "subset": "adlam",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-2F, U+3A-40, U+5B-5F, U+7B-7D, U+A0, U+AB, U+BB, U+61F, U+640, U+2013-2015, U+2018-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+2044, U+204F, U+25CC, U+2E28-2E29, U+2E41, U+1E900-1E94B, U+1E950-1E959, U+1E95E-1E95F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "pocketgull-slab-adlam-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
         "subset": "extra",
         "weight": 400,
         "style": "normal",
-        "unicodeRange": "U+100-130, U+132-151, U+154-2BA, U+2BD-2C5, U+2C8-2D6, U+2D8-2D9, U+2DB, U+2DD-2FF, U+305, U+30A-322, U+324-328, U+32A-330, U+332-36F, U+460-48F, U+492-4AF, U+4B2-52F, U+700-70D, U+70F-74A, U+74D-74F, U+8E2, U+B01-B03, U+B05-B0C, U+B0F-B10, U+B13-B28, U+B2A-B30, U+B32-B33, U+B35-B39, U+B3C-B44, U+B47-B48, U+B4B-B4D, U+B55-B57, U+B5C-B5D, U+B5F-B63, U+B66-B77, U+E81-E82, U+E84, U+E86-E8A, U+E8C-EA3, U+EA5, U+EA7-EBD, U+EC0-EC4, U+EC6, U+EC8-ECE, U+ED0-ED9, U+EDC-EDF, U+F00-F47, U+F49-F6C, U+F71-F97, U+F99-FBC, U+FBE-FCC, U+FCE-FD4, U+FD9-FDA, U+1000-109F, U+10FB, U+115F-1160, U+1200-1248, U+124A-124D, U+1250-1256, U+1258, U+125A-125D, U+1260-1288, U+128A-128D, U+1290-12B0, U+12B2-12B5, U+12B8-12BE, U+12C0, U+12C2-12C5, U+12C8-12D6, U+12D8-1310, U+1312-1315, U+1318-135A, U+135D-137C, U+13A0-13F5, U+13F8-13FD, U+1400-167F, U+180E, U+1AB0-1AC0, U+1AC5, U+1AC7-1ACE, U+1C80-1C88, U+1CFA, U+1D00-1DF9, U+1DFB-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE, U+2000-2001, U+2003-2008, U+200A, U+2012, U+2015-2017, U+201B, U+201F-2021, U+2023-2025, U+2027-202D, U+202F-2031, U+2034-2038, U+203B-2043, U+2045-204E, U+2050-2064, U+2066-2071, U+2074-208E, U+2090-209C, U+20A0-20A7, U+20A9, U+20AB, U+20AD-20B8, U+20BA-20C0, U+2100-2115, U+2117-2121, U+2123-215F, U+2183-2184, U+2189, U+2190, U+2192, U+21B6-21B7, U+21BA-21BB, U+221E, U+2248, U+2260, U+2264-2265, U+2298, U+2300, U+2387, U+2397, U+23F1, U+2460-2464, U+24B6, U+24D0, U+2500-259F, U+25B2, U+25B6-25B7, U+25BC, U+25C0-25C1, U+25D6-25D7, U+2600-2601, U+2605, U+2611, U+2627, U+262A, U+2638, U+263C-263D, U+2665, U+2670, U+2695, U+2699, U+26A0-26A1, U+26BF, U+2702, U+2704-2705, U+270D, U+2713-2716, U+271D, U+2721, U+2728, U+2744, U+274C, U+2753, U+2757, U+2764, U+27A1, U+2800-28FF, U+2B05, U+2B50, U+2C60-2C7F, U+2DE0-2E40, U+2E42-2E5D, U+3164, U+A500-A62B, U+A640-A69F, U+A700-A7CB, U+A7D0-A7D9, U+A7DC, U+A7F2-A7FF, U+A92E, U+A9E0-A9FE, U+AA60-AA7F, U+AB30-AB6B, U+AB70-ABBF, U+E0A0-E0A3, U+E0B0-E0B7, U+E702, U+E725, U+F07B, U+F115, U+F126, U+F418, U+FB00-FB06, U+FE00-FE0F, U+FE20-FE2F, U+FFA0, U+FFFC, U+10780-10785, U+10787-107B0, U+107B2-107BA, U+12000-12399, U+12400-1246E, U+12470-12474, U+12480-12543, U+1BC00-1BC6A, U+1BC70-1BC7C, U+1BC80-1BC88, U+1BC90-1BC99, U+1BC9C-1BC9F, U+1DF00-1DF1E, U+1E900-1E94B, U+1E950-1E959, U+1E95E-1E95F, U+1F30A, U+1F31F, U+1F331, U+1F33F, U+1F34E, U+1F375, U+1F381, U+1F3AF, U+1F3E0, U+1F3E5, U+1F3F7, U+1F408, U+1F415, U+1F441, U+1F44D, U+1F464-1F465, U+1F489-1F48A, U+1F48C, U+1F4A1, U+1F4A5, U+1F4AC, U+1F4B0, U+1F4BB, U+1F4C1, U+1F4C4, U+1F4C8-1F4CC, U+1F4DE, U+1F4E6-1F4E7, U+1F4F1, U+1F504, U+1F50D, U+1F511-1F513, U+1F525, U+1F52C, U+1F534-1F535, U+1F54A, U+1F54E, U+1F550, U+1F552, U+1F5A8, U+1F680, U+1F691, U+1F6A8, U+1F6B6, U+1F6D1, U+1F6E1, U+1F7E0-1F7E2, U+1F91D, U+1F944, U+1F9B4, U+1F9B7, U+1F9D1, U+1F9E0, U+1F9E9-1F9EC, U+1FA78, U+1FA7A, U+1FAB5-1FAB6, U+1FAC0-1FAC1",
+        "unicodeRange": "U+100-130, U+132-151, U+154-2BA, U+2BD-2C5, U+2C8-2D6, U+2D8-2D9, U+2DB, U+2DD-2FF, U+305, U+30A-322, U+324-328, U+32A-330, U+332-36F, U+460-48F, U+492-4AF, U+4B2-52F, U+700-70D, U+70F-74A, U+74D-74F, U+8E2, U+B01-B03, U+B05-B0C, U+B0F-B10, U+B13-B28, U+B2A-B30, U+B32-B33, U+B35-B39, U+B3C-B44, U+B47-B48, U+B4B-B4D, U+B55-B57, U+B5C-B5D, U+B5F-B63, U+B66-B77, U+E81-E82, U+E84, U+E86-E8A, U+E8C-EA3, U+EA5, U+EA7-EBD, U+EC0-EC4, U+EC6, U+EC8-ECE, U+ED0-ED9, U+EDC-EDF, U+F00-F47, U+F49-F6C, U+F71-F97, U+F99-FBC, U+FBE-FCC, U+FCE-FD4, U+FD9-FDA, U+1000-109F, U+10FB, U+115F-1160, U+1200-1248, U+124A-124D, U+1250-1256, U+1258, U+125A-125D, U+1260-1288, U+128A-128D, U+1290-12B0, U+12B2-12B5, U+12B8-12BE, U+12C0, U+12C2-12C5, U+12C8-12D6, U+12D8-1310, U+1312-1315, U+1318-135A, U+135D-137C, U+13A0-13F5, U+13F8-13FD, U+1400-167F, U+180E, U+1AB0-1AC0, U+1AC5, U+1AC7-1ACE, U+1C80-1C88, U+1CFA, U+1D00-1DF9, U+1DFB-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE, U+2000-2001, U+2003-2008, U+200A, U+2012, U+2016-2017, U+201F, U+2023-2025, U+2027-202D, U+2031, U+2034-2038, U+203B-2043, U+2045-204E, U+2050-2064, U+206A-2071, U+2074-208E, U+2090-209C, U+20A0-20A7, U+20A9, U+20AB, U+20AD-20B8, U+20BA-20C0, U+2100-2115, U+2117-2121, U+2123-215F, U+2183-2184, U+2189, U+2190, U+2192, U+21B6-21B7, U+21BA-21BB, U+221E, U+2248, U+2260, U+2264-2265, U+2298, U+2300, U+2387, U+2397, U+23F1, U+2460-2464, U+24B6, U+24D0, U+2500-259F, U+25B2, U+25B6-25B7, U+25BC, U+25C0-25C1, U+25D6-25D7, U+2600-2601, U+2605, U+2611, U+2627, U+262A, U+2638, U+263C-263D, U+2665, U+2670, U+2695, U+2699, U+26A0-26A1, U+26BF, U+2702, U+2704-2705, U+270D, U+2713-2716, U+271D, U+2721, U+2728, U+2744, U+274C, U+2753, U+2757, U+2764, U+27A1, U+2800-28FF, U+2B05, U+2B50, U+2C60-2C7F, U+2DE0-2E27, U+2E2A-2E40, U+2E42-2E5D, U+3164, U+A500-A62B, U+A640-A69F, U+A700-A7CB, U+A7D0-A7D9, U+A7DC, U+A7F2-A7FF, U+A92E, U+A9E0-A9FE, U+AA60-AA7F, U+AB30-AB6B, U+AB70-ABBF, U+E0A0-E0A3, U+E0B0-E0B7, U+E702, U+E725, U+F07B, U+F115, U+F126, U+F418, U+FB00-FB06, U+FE00-FE0F, U+FE20-FE2F, U+FFA0, U+FFFC, U+10780-10785, U+10787-107B0, U+107B2-107BA, U+12000-12399, U+12400-1246E, U+12470-12474, U+12480-12543, U+1BC00-1BC6A, U+1BC70-1BC7C, U+1BC80-1BC88, U+1BC90-1BC99, U+1BC9C-1BC9F, U+1DF00-1DF1E, U+1F30A, U+1F31F, U+1F331, U+1F33F, U+1F34E, U+1F375, U+1F381, U+1F3AF, U+1F3E0, U+1F3E5, U+1F3F7, U+1F408, U+1F415, U+1F441, U+1F44D, U+1F464-1F465, U+1F489-1F48A, U+1F48C, U+1F4A1, U+1F4A5, U+1F4AC, U+1F4B0, U+1F4BB, U+1F4C1, U+1F4C4, U+1F4C8-1F4CC, U+1F4DE, U+1F4E6-1F4E7, U+1F4F1, U+1F504, U+1F50D, U+1F511-1F513, U+1F525, U+1F52C, U+1F534-1F535, U+1F54A, U+1F54E, U+1F550, U+1F552, U+1F5A8, U+1F680, U+1F691, U+1F6A8, U+1F6B6, U+1F6D1, U+1F6E1, U+1F7E0-1F7E2, U+1F91D, U+1F944, U+1F9B4, U+1F9B7, U+1F9D1, U+1F9E0, U+1F9E9-1F9EC, U+1FA78, U+1FA7A, U+1FAB5-1FAB6, U+1FAC0-1FAC1",
         "sliceIndex": 0,
         "isVariable": false,
         "stretch": null,
@@ -332,7 +348,7 @@
         "subset": "latin",
         "weight": 700,
         "style": "normal",
-        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+FEFF, U+FFFD",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+202F, U+2032-2033, U+2039-203A, U+2044, U+2066-2069, U+20AC, U+2122, U+2191, U+2193, U+2212, U+FEFF, U+FFFD",
         "sliceIndex": 0,
         "isVariable": false,
         "stretch": null,
@@ -599,10 +615,25 @@
         ]
       },
       {
+        "subset": "adlam",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-2F, U+3A-40, U+5B-5F, U+7B-7D, U+A0, U+AB, U+BB, U+61F, U+640, U+2013-2015, U+2018-201E, U+2020-2022, U+2026, U+2030, U+2039-203A, U+2044, U+204F, U+25CC, U+2E28-2E29, U+2E41, U+1E900-1E94B, U+1E950-1E959, U+1E95E-1E95F",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "pocketgull-slab-adlam-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
         "subset": "extra",
         "weight": 700,
         "style": "normal",
-        "unicodeRange": "U+100-130, U+132-151, U+154-2BA, U+2BD-2C5, U+2C8-2D6, U+2D8-2D9, U+2DB, U+2DD-2FF, U+305, U+30A-322, U+324-328, U+32A-330, U+332-36F, U+460-48F, U+492-4AF, U+4B2-52F, U+700-70D, U+70F-74A, U+74D-74F, U+8E2, U+B01-B03, U+B05-B0C, U+B0F-B10, U+B13-B28, U+B2A-B30, U+B32-B33, U+B35-B39, U+B3C-B44, U+B47-B48, U+B4B-B4D, U+B55-B57, U+B5C-B5D, U+B5F-B63, U+B66-B77, U+E81-E82, U+E84, U+E86-E8A, U+E8C-EA3, U+EA5, U+EA7-EBD, U+EC0-EC4, U+EC6, U+EC8-ECE, U+ED0-ED9, U+EDC-EDF, U+F00-F47, U+F49-F6C, U+F71-F97, U+F99-FBC, U+FBE-FCC, U+FCE-FD4, U+FD9-FDA, U+1000-109F, U+10FB, U+115F-1160, U+1200-1248, U+124A-124D, U+1250-1256, U+1258, U+125A-125D, U+1260-1288, U+128A-128D, U+1290-12B0, U+12B2-12B5, U+12B8-12BE, U+12C0, U+12C2-12C5, U+12C8-12D6, U+12D8-1310, U+1312-1315, U+1318-135A, U+135D-137C, U+13A0-13F5, U+13F8-13FD, U+1400-167F, U+180E, U+1AB0-1AC0, U+1AC5, U+1AC7-1ACE, U+1C80-1C88, U+1CFA, U+1D00-1DF9, U+1DFB-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE, U+2000-2001, U+2003-2008, U+200A, U+2012, U+2015-2017, U+201B, U+201F-2021, U+2023-2025, U+2027-202D, U+202F-2031, U+2034-2038, U+203B-2043, U+2045-204E, U+2050-2064, U+2066-2071, U+2074-208E, U+2090-209C, U+20A0-20A7, U+20A9, U+20AB, U+20AD-20B8, U+20BA-20C0, U+2100-2115, U+2117-2121, U+2123-215F, U+2183-2184, U+2189, U+2190, U+2192, U+21B6-21B7, U+21BA-21BB, U+221E, U+2248, U+2260, U+2264-2265, U+2298, U+2300, U+2387, U+2397, U+23F1, U+2460-2464, U+24B6, U+24D0, U+2500-259F, U+25B2, U+25B6-25B7, U+25BC, U+25C0-25C1, U+25D6-25D7, U+2600-2601, U+2605, U+2611, U+2627, U+262A, U+2638, U+263C-263D, U+2665, U+2670, U+2695, U+2699, U+26A0-26A1, U+26BF, U+2702, U+2704-2705, U+270D, U+2713-2716, U+271D, U+2721, U+2728, U+2744, U+274C, U+2753, U+2757, U+2764, U+27A1, U+2800-28FF, U+2B05, U+2B50, U+2C60-2C7F, U+2DE0-2E40, U+2E42-2E5D, U+3164, U+A500-A62B, U+A640-A69F, U+A700-A7CB, U+A7D0-A7D9, U+A7DC, U+A7F2-A7FF, U+A92E, U+A9E0-A9FE, U+AA60-AA7F, U+AB30-AB6B, U+AB70-ABBF, U+E0A0-E0A3, U+E0B0-E0B7, U+E702, U+E725, U+F07B, U+F115, U+F126, U+F418, U+FB00-FB06, U+FE00-FE0F, U+FE20-FE2F, U+FFA0, U+FFFC, U+10780-10785, U+10787-107B0, U+107B2-107BA, U+12000-12399, U+12400-1246E, U+12470-12474, U+12480-12543, U+1BC00-1BC6A, U+1BC70-1BC7C, U+1BC80-1BC88, U+1BC90-1BC99, U+1BC9C-1BC9F, U+1DF00-1DF1E, U+1E900-1E94B, U+1E950-1E959, U+1E95E-1E95F, U+1F30A, U+1F31F, U+1F331, U+1F33F, U+1F34E, U+1F375, U+1F381, U+1F3AF, U+1F3E0, U+1F3E5, U+1F3F7, U+1F408, U+1F415, U+1F441, U+1F44D, U+1F464-1F465, U+1F489-1F48A, U+1F48C, U+1F4A1, U+1F4A5, U+1F4AC, U+1F4B0, U+1F4BB, U+1F4C1, U+1F4C4, U+1F4C8-1F4CC, U+1F4DE, U+1F4E6-1F4E7, U+1F4F1, U+1F504, U+1F50D, U+1F511-1F513, U+1F525, U+1F52C, U+1F534-1F535, U+1F54A, U+1F54E, U+1F550, U+1F552, U+1F5A8, U+1F680, U+1F691, U+1F6A8, U+1F6B6, U+1F6D1, U+1F6E1, U+1F7E0-1F7E2, U+1F91D, U+1F944, U+1F9B4, U+1F9B7, U+1F9D1, U+1F9E0, U+1F9E9-1F9EC, U+1FA78, U+1FA7A, U+1FAB5-1FAB6, U+1FAC0-1FAC1",
+        "unicodeRange": "U+100-130, U+132-151, U+154-2BA, U+2BD-2C5, U+2C8-2D6, U+2D8-2D9, U+2DB, U+2DD-2FF, U+305, U+30A-322, U+324-328, U+32A-330, U+332-36F, U+460-48F, U+492-4AF, U+4B2-52F, U+700-70D, U+70F-74A, U+74D-74F, U+8E2, U+B01-B03, U+B05-B0C, U+B0F-B10, U+B13-B28, U+B2A-B30, U+B32-B33, U+B35-B39, U+B3C-B44, U+B47-B48, U+B4B-B4D, U+B55-B57, U+B5C-B5D, U+B5F-B63, U+B66-B77, U+E81-E82, U+E84, U+E86-E8A, U+E8C-EA3, U+EA5, U+EA7-EBD, U+EC0-EC4, U+EC6, U+EC8-ECE, U+ED0-ED9, U+EDC-EDF, U+F00-F47, U+F49-F6C, U+F71-F97, U+F99-FBC, U+FBE-FCC, U+FCE-FD4, U+FD9-FDA, U+1000-109F, U+10FB, U+115F-1160, U+1200-1248, U+124A-124D, U+1250-1256, U+1258, U+125A-125D, U+1260-1288, U+128A-128D, U+1290-12B0, U+12B2-12B5, U+12B8-12BE, U+12C0, U+12C2-12C5, U+12C8-12D6, U+12D8-1310, U+1312-1315, U+1318-135A, U+135D-137C, U+13A0-13F5, U+13F8-13FD, U+1400-167F, U+180E, U+1AB0-1AC0, U+1AC5, U+1AC7-1ACE, U+1C80-1C88, U+1CFA, U+1D00-1DF9, U+1DFB-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE, U+2000-2001, U+2003-2008, U+200A, U+2012, U+2016-2017, U+201F, U+2023-2025, U+2027-202D, U+2031, U+2034-2038, U+203B-2043, U+2045-204E, U+2050-2064, U+206A-2071, U+2074-208E, U+2090-209C, U+20A0-20A7, U+20A9, U+20AB, U+20AD-20B8, U+20BA-20C0, U+2100-2115, U+2117-2121, U+2123-215F, U+2183-2184, U+2189, U+2190, U+2192, U+21B6-21B7, U+21BA-21BB, U+221E, U+2248, U+2260, U+2264-2265, U+2298, U+2300, U+2387, U+2397, U+23F1, U+2460-2464, U+24B6, U+24D0, U+2500-259F, U+25B2, U+25B6-25B7, U+25BC, U+25C0-25C1, U+25D6-25D7, U+2600-2601, U+2605, U+2611, U+2627, U+262A, U+2638, U+263C-263D, U+2665, U+2670, U+2695, U+2699, U+26A0-26A1, U+26BF, U+2702, U+2704-2705, U+270D, U+2713-2716, U+271D, U+2721, U+2728, U+2744, U+274C, U+2753, U+2757, U+2764, U+27A1, U+2800-28FF, U+2B05, U+2B50, U+2C60-2C7F, U+2DE0-2E27, U+2E2A-2E40, U+2E42-2E5D, U+3164, U+A500-A62B, U+A640-A69F, U+A700-A7CB, U+A7D0-A7D9, U+A7DC, U+A7F2-A7FF, U+A92E, U+A9E0-A9FE, U+AA60-AA7F, U+AB30-AB6B, U+AB70-ABBF, U+E0A0-E0A3, U+E0B0-E0B7, U+E702, U+E725, U+F07B, U+F115, U+F126, U+F418, U+FB00-FB06, U+FE00-FE0F, U+FE20-FE2F, U+FFA0, U+FFFC, U+10780-10785, U+10787-107B0, U+107B2-107BA, U+12000-12399, U+12400-1246E, U+12470-12474, U+12480-12543, U+1BC00-1BC6A, U+1BC70-1BC7C, U+1BC80-1BC88, U+1BC90-1BC99, U+1BC9C-1BC9F, U+1DF00-1DF1E, U+1F30A, U+1F31F, U+1F331, U+1F33F, U+1F34E, U+1F375, U+1F381, U+1F3AF, U+1F3E0, U+1F3E5, U+1F3F7, U+1F408, U+1F415, U+1F441, U+1F44D, U+1F464-1F465, U+1F489-1F48A, U+1F48C, U+1F4A1, U+1F4A5, U+1F4AC, U+1F4B0, U+1F4BB, U+1F4C1, U+1F4C4, U+1F4C8-1F4CC, U+1F4DE, U+1F4E6-1F4E7, U+1F4F1, U+1F504, U+1F50D, U+1F511-1F513, U+1F525, U+1F52C, U+1F534-1F535, U+1F54A, U+1F54E, U+1F550, U+1F552, U+1F5A8, U+1F680, U+1F691, U+1F6A8, U+1F6B6, U+1F6D1, U+1F6E1, U+1F7E0-1F7E2, U+1F91D, U+1F944, U+1F9B4, U+1F9B7, U+1F9D1, U+1F9E0, U+1F9E9-1F9EC, U+1FA78, U+1FA7A, U+1FAB5-1FAB6, U+1FAC0-1FAC1",
         "sliceIndex": 0,
         "isVariable": false,
         "stretch": null,
@@ -616,7 +647,6 @@
     ],
     "entrypoints": {
       "400.css": [
-        0,
         1,
         2,
         3,
@@ -634,144 +664,151 @@
         15,
         16,
         17,
-        18
+        18,
+        0,
+        19
       ],
       "latin.css": [
         0,
-        19
+        20
       ],
       "latin-400.css": [
         0
       ],
       "cyrillic.css": [
         1,
-        20
+        21
       ],
       "cyrillic-400.css": [
         1
       ],
       "greek.css": [
         2,
-        21
+        22
       ],
       "greek-400.css": [
         2
       ],
       "arabic.css": [
         3,
-        22
+        23
       ],
       "arabic-400.css": [
         3
       ],
       "hebrew.css": [
         4,
-        23
+        24
       ],
       "hebrew-400.css": [
         4
       ],
       "devanagari.css": [
         5,
-        24
+        25
       ],
       "devanagari-400.css": [
         5
       ],
       "thai.css": [
         6,
-        25
+        26
       ],
       "thai-400.css": [
         6
       ],
       "tamil.css": [
         7,
-        26
+        27
       ],
       "tamil-400.css": [
         7
       ],
       "sinhala.css": [
         8,
-        27
+        28
       ],
       "sinhala-400.css": [
         8
       ],
       "malayalam.css": [
         9,
-        28
+        29
       ],
       "malayalam-400.css": [
         9
       ],
       "khmer.css": [
         10,
-        29
+        30
       ],
       "khmer-400.css": [
         10
       ],
       "bengali.css": [
         11,
-        30
+        31
       ],
       "bengali-400.css": [
         11
       ],
       "gurmukhi.css": [
         12,
-        31
+        32
       ],
       "gurmukhi-400.css": [
         12
       ],
       "kannada.css": [
         13,
-        32
+        33
       ],
       "kannada-400.css": [
         13
       ],
       "gujarati.css": [
         14,
-        33
+        34
       ],
       "gujarati-400.css": [
         14
       ],
       "telugu.css": [
         15,
-        34
+        35
       ],
       "telugu-400.css": [
         15
       ],
       "thaana.css": [
         16,
-        35
+        36
       ],
       "thaana-400.css": [
         16
       ],
       "tifinagh.css": [
         17,
-        36
+        37
       ],
       "tifinagh-400.css": [
         17
       ],
-      "extra.css": [
+      "adlam.css": [
         18,
-        37
+        38
       ],
-      "extra-400.css": [
+      "adlam-400.css": [
         18
       ],
-      "700.css": [
+      "extra.css": [
         19,
-        20,
+        39
+      ],
+      "extra-400.css": [
+        19
+      ],
+      "700.css": [
         21,
         22,
         23,
@@ -788,67 +825,72 @@
         34,
         35,
         36,
-        37
+        37,
+        38,
+        20,
+        39
       ],
       "latin-700.css": [
-        19
-      ],
-      "cyrillic-700.css": [
         20
       ],
-      "greek-700.css": [
+      "cyrillic-700.css": [
         21
       ],
-      "arabic-700.css": [
+      "greek-700.css": [
         22
       ],
-      "hebrew-700.css": [
+      "arabic-700.css": [
         23
       ],
-      "devanagari-700.css": [
+      "hebrew-700.css": [
         24
       ],
-      "thai-700.css": [
+      "devanagari-700.css": [
         25
       ],
-      "tamil-700.css": [
+      "thai-700.css": [
         26
       ],
-      "sinhala-700.css": [
+      "tamil-700.css": [
         27
       ],
-      "malayalam-700.css": [
+      "sinhala-700.css": [
         28
       ],
-      "khmer-700.css": [
+      "malayalam-700.css": [
         29
       ],
-      "bengali-700.css": [
+      "khmer-700.css": [
         30
       ],
-      "gurmukhi-700.css": [
+      "bengali-700.css": [
         31
       ],
-      "kannada-700.css": [
+      "gurmukhi-700.css": [
         32
       ],
-      "gujarati-700.css": [
+      "kannada-700.css": [
         33
       ],
-      "telugu-700.css": [
+      "gujarati-700.css": [
         34
       ],
-      "thaana-700.css": [
+      "telugu-700.css": [
         35
       ],
-      "tifinagh-700.css": [
+      "thaana-700.css": [
         36
       ],
-      "extra-700.css": [
+      "tifinagh-700.css": [
         37
       ],
+      "adlam-700.css": [
+        38
+      ],
+      "extra-700.css": [
+        39
+      ],
       "index.css": [
-        0,
         1,
         2,
         3,
@@ -866,11 +908,21 @@
         15,
         16,
         17,
-        18
+        18,
+        0,
+        19
       ]
     }
   },
   "files": {
+    "files/pocketgull-slab-adlam-400-normal.woff2": {
+      "sha256": "352d13c45b743970bb2902f4c3c0011788dd1a8929154c6713f4558fea63d905",
+      "size": 11092
+    },
+    "files/pocketgull-slab-adlam-700-normal.woff2": {
+      "sha256": "569ecdc83f2093532e05a388fef50d83355fb739ca512aa9563b3b9882dfe3bd",
+      "size": 10916
+    },
     "files/pocketgull-slab-arabic-400-normal.woff2": {
       "sha256": "5cbe9369c39dcb5ede70fa05dc903d70b058307d2ce1a0512b574b84253b0088",
       "size": 46988
@@ -904,12 +956,12 @@
       "size": 12080
     },
     "files/pocketgull-slab-extra-400-normal.woff2": {
-      "sha256": "38feb7b6e43f15d443e821ff72cc8d682a6920180d510bbe14e6bf75fb8ee242",
-      "size": 633208
+      "sha256": "52fab720a70837f9f12a1fe34834bdcdb537fea637b0e338b465d59a3d38fb2d",
+      "size": 625468
     },
     "files/pocketgull-slab-extra-700-normal.woff2": {
-      "sha256": "8df03ccb8e4f8ce0be1db045c1edb1c0833e6d5578e22399ccca1449b2fbadc6",
-      "size": 637900
+      "sha256": "08be0210f07e92c0a351dca34cc938a4ae9edf7daa9069256c3b01c893575d5c",
+      "size": 630344
     },
     "files/pocketgull-slab-greek-400-normal.woff2": {
       "sha256": "25ee8abf33b522bc97f8c6dbf965f71ed5d6d25be1f74e767785cf3e72d47177",
@@ -960,12 +1012,12 @@
       "size": 16756
     },
     "files/pocketgull-slab-latin-400-normal.woff2": {
-      "sha256": "aacc4bf3ed14b53b070755ae2ed8d54be7d4795f0833da65afb27c84cde7a7c3",
-      "size": 11196
+      "sha256": "0233ba1c6ee60d200172ad4bed80bf2d24e80dd44faa49743c4e6d325685d9bb",
+      "size": 11264
     },
     "files/pocketgull-slab-latin-700-normal.woff2": {
-      "sha256": "67986734d1bc3a20842aa7c86a052681c64b77fa082e300d7687047048767827",
-      "size": 11260
+      "sha256": "8e81cc7b502b411c2423e986c20f6644b2939a93c5684a6a562afdba1901d010",
+      "size": 11348
     },
     "files/pocketgull-slab-malayalam-400-normal.woff2": {
       "sha256": "50f7483cebd59aa8ca205cd920fdd5bd0d99dc709b18c20e840016040430473f",

@@ -1,0 +1,24 @@
+$metadata: (
+  'id': 'lagoon',
+  'family': 'Lagoon',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('latin', 'thaana', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122', 'sources': (('filename': 'lagoon-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'thaana', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-21, U+28-29, U+2C, U+2E, U+3A-3B, U+A0, U+60C, U+61B, U+61F, U+780-7B1, U+2018-2019, U+201C-201D, U+25CC, U+FDF2', 'sources': (('filename': 'lagoon-thaana-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+160-161, U+178, U+17D-17E, U+192, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+3BC, U+2020-2021, U+2030, U+2074', 'sources': (('filename': 'lagoon-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (1, 0, 2,),
+    'latin.css': (0,),
+    'latin-400.css': (0,),
+    'thaana.css': (1,),
+    'thaana-400.css': (1,),
+    'extra.css': (2,),
+    'extra-400.css': (2,),
+    'index.css': (1, 0, 2,),
+  ),
+) !default;

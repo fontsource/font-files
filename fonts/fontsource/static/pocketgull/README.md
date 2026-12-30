@@ -34,7 +34,7 @@ body {
 
 - Weights: 100, 200, 300, 400, 500, 600, 700, 800, 900
 - Styles: normal
-- Subsets: arabic, bengali, cyrillic, devanagari, extra, greek, gujarati, gurmukhi, kannada, khmer, latin, malayalam, sinhala, tamil, telugu, thaana, thai, tifinagh
+- Subsets: adlam, arabic, bengali, cyrillic, devanagari, extra, greek, gujarati, gurmukhi, kannada, khmer, latin, malayalam, sinhala, tamil, telugu, thaana, thai, tifinagh
 
 See [all available variants](https://fontsource.org/fonts/pocketgull) or read the [installation guide](https://fontsource.org/docs/getting-started/install).
 

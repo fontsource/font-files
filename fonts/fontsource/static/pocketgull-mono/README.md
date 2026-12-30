@@ -35,7 +35,7 @@ body {
 
 - Weights: 400, 700
 - Styles: italic, normal
-- Subsets: bengali, cyrillic, devanagari, extra, greek, gujarati, gurmukhi, hebrew, kannada, latin, malayalam, sinhala, tamil, telugu, tifinagh
+- Subsets: adlam, bengali, cyrillic, devanagari, extra, greek, gujarati, gurmukhi, hebrew, kannada, latin, malayalam, sinhala, tamil, telugu, tifinagh
 
 See [all available variants](https://fontsource.org/fonts/pocketgull-mono) or read the [installation guide](https://fontsource.org/docs/getting-started/install).
 

@@ -34,7 +34,7 @@ body {
 
 - Weights: 100–900
 - Styles: normal, oblique 0deg 10.5deg
-- Subsets: arabic, bengali, cyrillic, devanagari, extra, greek, gujarati, gurmukhi, kannada, khmer, latin, malayalam, sinhala, tamil, telugu, thaana, thai, tifinagh
+- Subsets: adlam, arabic, bengali, cyrillic, devanagari, extra, greek, gujarati, gurmukhi, kannada, khmer, latin, malayalam, sinhala, tamil, telugu, thaana, thai, tifinagh
 - Axes: APTR, wght, BION, BOUM, BRLS, CHIS, GRAV, HLNG, INUK, NUQT, SMRN, SOFT, THRM, opsz, slnt, wdth
 
 See [all available variants](https://fontsource.org/fonts/pocketgull) or read the [installation guide](https://fontsource.org/docs/getting-started/install).
