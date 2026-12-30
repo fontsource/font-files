@@ -66,33 +66,6 @@ Ayu
 Reference: RFN-0000
 ```
 
-### Adapting the request
-
-Use `Hi [foundry] team,` when writing to a shared address. Group families
-only when the same recipient can speak for them. If two families each reserve
-their own name, you can name both in the subject and permission paragraph.
-
-For a longer list, use “[foundry] fonts” in the subject. If the list is long
-or the mapping isn’t obvious, ask for “the text below” instead of “the two
-paragraphs below”. Replace the first permission paragraph with this format
-and keep the distribution paragraph after it:
-
-```text
-On behalf of [copyright holder], I authorize Fontsource and its maintainers
-to retain the Reserved Font Names listed below for current and future
-releases of the corresponding families, including all styles and weights,
-when converting to webfonts, subsetting, optimizing and generating static
-instances or variable axis ranges.
-
-• [First family]: “[reserved name]”
-• [Second family]: “[reserved name]” and “[another reserved name]”
-```
-
-The suggested reply is a starting point. If the holder uses different words,
-check what they actually approved. Don’t assume permission for other families,
-future versions or uses they excluded. If the terms don’t fit the record,
-keep the reply for review rather than recording a broader grant.
-
 ## Backfill or review a family
 
 After confirming written approval, copy [the example](_example.toml) to
