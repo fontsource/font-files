@@ -196,10 +196,14 @@ jobs:
         run: |
           mv "$RUNNER_TEMP/receipt/publication.json" "$RUNNER_TEMP/release/"
           node "$RUNNER_TEMP/tools/confirm.mjs"
+          # A warning-only release has no package files to commit.
+          if git diff --cached --quiet; then exit 0; fi
+          echo 'commit=true' >> "$GITHUB_OUTPUT"
           git -c user.name='fontsource-release[bot]' -c user.email='306564713+fontsource-release[bot]@users.noreply.github.com' \
             commit -q -m 'chore(fonts): record confirmed packages' -m "Release: $RELEASE"
 
       - name: Create a token for the confirmed commit
+        if: ${{ steps.confirm.outputs.commit == 'true' }}
         id: bot
         uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
         with:
@@ -208,6 +212,7 @@ jobs:
           permission-contents: write
 
       - name: Push without overwriting concurrent edits
+        if: ${{ steps.confirm.outputs.commit == 'true' }}
         env:
           GH_TOKEN: ${{ steps.bot.outputs.token }}
           GIT_COMMITTER_NAME: fontsource-release[bot]
