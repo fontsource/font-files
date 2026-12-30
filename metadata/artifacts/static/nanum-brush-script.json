@@ -1,5 +1,5 @@
 {
-  "artifact": "078f9d02c0deebb79179f091a1412feea04544ea29975cf1696acb94c0f80105",
+  "artifact": "d7aa9b96ed134ef81179a9b112ed210f770b7a32bb90b8de3bc2f3b25a5e36d8",
   "metadata": {
     "schemaVersion": 1,
     "id": "nanum-brush-script",
@@ -25,36 +25,6 @@
     "family": "Nanum Brush Script",
     "sourceModified": "2026-11-04",
     "faces": [
-      {
-        "subset": "korean",
-        "weight": 400,
-        "style": "normal",
-        "unicodeRange": "U+20, U+3131-3163, U+3165-318E, U+3200-321C, U+3260-327B, U+AC00-D7A3",
-        "sliceIndex": 0,
-        "isVariable": false,
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "nanum-brush-script-korean-400-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
-      {
-        "subset": "latin",
-        "weight": 400,
-        "style": "normal",
-        "unicodeRange": "U+20-7E, U+A2-A3, U+A5, U+A7, U+A9, U+B0-B3, U+B6, U+B9, U+BC-BE, U+D7, U+F7, U+2018-2019, U+201C-201D, U+2122",
-        "sliceIndex": 0,
-        "isVariable": false,
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "nanum-brush-script-latin-400-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
       {
         "subset": "korean",
         "weight": 400,
@@ -1434,16 +1404,41 @@
             "format": "woff2"
           }
         ]
+      },
+      {
+        "subset": "korean",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+3131-3163, U+3165-318E, U+3200-321C, U+3260-327B, U+AC00-D7A3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nanum-brush-script-korean-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A2-A3, U+A5, U+A7, U+A9, U+B0-B3, U+B6, U+B9, U+BC-BE, U+D7, U+F7, U+2018-2019, U+201C-201D, U+2122",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "nanum-brush-script-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
       }
     ],
     "entrypoints": {
-      "korean.css": [
-        0
-      ],
-      "korean-400.css": [
-        0
-      ],
       "400.css": [
+        0,
         1,
         2,
         3,
@@ -1535,16 +1530,22 @@
         89,
         90,
         91,
-        92,
         93
       ],
+      "korean.css": [
+        92
+      ],
+      "korean-400.css": [
+        92
+      ],
       "latin.css": [
-        1
+        93
       ],
       "latin-400.css": [
-        1
+        93
       ],
       "index.css": [
+        0,
         1,
         2,
         3,
@@ -1636,7 +1637,6 @@
         89,
         90,
         91,
-        92,
         93
       ]
     }

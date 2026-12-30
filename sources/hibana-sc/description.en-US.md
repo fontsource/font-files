@@ -1,1 +1,1 @@
-Hibana SC sets lowercase text in small capitals by default. Shichao Yang drew the smaller forms for Latin, Greek and Cyrillic, keeping a visible difference in height between a capital initial and the rest of a word.
+Hibana SC sets lowercase letters in small capitals even in applications without a small caps setting. Shichao Yang drew the smaller forms for Latin, Greek and Cyrillic, keeping Hibana’s broad proportions and a clear difference in height beneath a capital initial.

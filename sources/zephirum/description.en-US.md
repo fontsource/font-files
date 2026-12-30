@@ -1,1 +1,1 @@
-Zephirum takes its name from a Latin ancestor of the word zero. Its letters, numbers and currency signs occupy a common fixed width, so a column of amounts can sit neatly beside a column of text.
+Zephirum gives numerals and currency signs the same fixed width as letters, so amounts line up alongside text. When Fibonacci rendered the Arabic ṣifr (صفر) in Latin, he wrote “zephirum,” an ancestor of the word “zero.”

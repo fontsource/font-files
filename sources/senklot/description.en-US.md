@@ -1,1 +1,1 @@
-A swinging plumb bob inspired Senklot. Two axes shift the visual weight of the letters up and down or from side to side, independently of the weight axis.
+In Senklot, the weight of a letter can shift toward the top, the baseline or one side without changing its overall weight setting. Watching a plumb bob swing and come to rest on a building site made the designer wonder whether a letter’s center of gravity could move too.

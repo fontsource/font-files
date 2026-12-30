@@ -1,0 +1,60 @@
+{
+  "name": "@fontsource-variable/roshnai",
+  "version": "6.0.0",
+  "description": "Self-host the Roshnai font.",
+  "license": "OFL-1.1",
+  "keywords": [
+    "fontsource",
+    "font",
+    "font family",
+    "roshnai",
+    "Roshnai",
+    "css",
+    "sass",
+    "front-end",
+    "web",
+    "typeface",
+    "variable"
+  ],
+  "homepage": "https://fontsource.org/fonts/roshnai",
+  "bugs": {
+    "url": "https://github.com/fontsource/font-files/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fontsource/font-files.git",
+    "directory": "fonts/fontsource/variable/roshnai"
+  },
+  "funding": "https://github.com/sponsors/ayuhito",
+  "fontsource": "9370c22faf993e3f08dfb5183f00520223c1ff2b29bed788df91c5acc5b7ffbb",
+  "publishHash": "c305e0dcd4c17f895395ba9439f69e1807ee2429ad854d7277520b1c176bf5af",
+  "main": "index.css",
+  "types": "index.d.css.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index.css": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./index": {
+      "types": "./index.d.css.ts",
+      "default": "./index.css"
+    },
+    "./wght.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./wght": {
+      "types": "./index.d.css.ts",
+      "default": "./wght.css"
+    },
+    "./files/*": "./files/*",
+    "./LICENSE": "./LICENSE",
+    "./package.json": "./package.json",
+    "./scss": "./scss/metadata.scss",
+    "./scss/*": "./scss/*"
+  }
+}

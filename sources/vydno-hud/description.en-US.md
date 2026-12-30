@@ -1,0 +1,1 @@
+The digits in Vydno HUD all take the same space, so a game timer stays put as it counts down from 01:00 to 00:59. The same goes for changing scores. The designers considered two readers separately: a player glancing at the screen and software reading a screenshot.

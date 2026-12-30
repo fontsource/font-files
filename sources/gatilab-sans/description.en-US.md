@@ -1,0 +1,1 @@
+Gatilab Sans changes its spacing as the letters get heavier. The lighter weights leave a little extra space for reading at text sizes. From Bold onward the letters grow wider and sit closer together, giving the strokes room to thicken without closing up the a and e.

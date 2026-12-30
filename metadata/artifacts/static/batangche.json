@@ -1,5 +1,5 @@
 {
-  "artifact": "ac7d0eb60ec76b29af7099d41da62524e2e81389395c85a2c5bc6bbc1118035c",
+  "artifact": "c20de3ef9e1d9a05e3502adef021737655e1966c12730003e4d4b51df7a47b39",
   "metadata": {
     "schemaVersion": 1,
     "id": "batangche",
@@ -55,21 +55,6 @@
         "sources": [
           {
             "filename": "batangche-greek-400-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
-      {
-        "subset": "korean",
-        "weight": 400,
-        "style": "normal",
-        "unicodeRange": "U+0, U+D, U+20, U+A0, U+3131-318E, U+3200-321C, U+3260-327B, U+AC00-D7A3",
-        "sliceIndex": 0,
-        "isVariable": false,
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "batangche-korean-400-normal.woff2",
             "format": "woff2"
           }
         ]
@@ -1905,6 +1890,21 @@
         ]
       },
       {
+        "subset": "korean",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+A0, U+3131-318E, U+3200-321C, U+3260-327B, U+AC00-D7A3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "batangche-korean-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
         "subset": "extra",
         "weight": 400,
         "style": "normal",
@@ -1924,6 +1924,7 @@
       "400.css": [
         0,
         1,
+        2,
         3,
         4,
         5,
@@ -2045,7 +2046,6 @@
         121,
         122,
         123,
-        124,
         125
       ],
       "cyrillic.css": [
@@ -2060,23 +2060,23 @@
       "greek-400.css": [
         1
       ],
-      "korean.css": [
-        2
-      ],
-      "korean-400.css": [
-        2
-      ],
       "latin.css": [
-        3
+        2
       ],
       "latin-400.css": [
-        3
+        2
       ],
       "latin-ext.css": [
-        4
+        3
       ],
       "latin-ext-400.css": [
-        4
+        3
+      ],
+      "korean.css": [
+        124
+      ],
+      "korean-400.css": [
+        124
       ],
       "extra.css": [
         125
@@ -2087,6 +2087,7 @@
       "index.css": [
         0,
         1,
+        2,
         3,
         4,
         5,
@@ -2208,7 +2209,6 @@
         121,
         122,
         123,
-        124,
         125
       ]
     }

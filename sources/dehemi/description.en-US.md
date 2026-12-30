@@ -1,1 +1,1 @@
-Pasan Anushanga adapted Maname into a Sinhala display family with a matching Latin alphabet. Dehemi pairs an upright cut with a sloping italic for emphasis in the same line.
+Dehemi pairs a sloping Sinhala display face with an upright companion. Pasan Anushanga drew the italic first, adapting it from Maname.

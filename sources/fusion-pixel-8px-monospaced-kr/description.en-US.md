@@ -1,1 +1,1 @@
-Fusion Pixel 8px Monospaced KR is a pan-CJK pixel sans serif assembled from multiple open-source pixel fonts. This Korean-specific build uses fixed half- and full-width metrics and is optimized for a 8-pixel grid.
+Galmuri supplies the Korean forms for Fusion Pixel 8px Monospaced KR. Hangul syllables occupy eight-pixel cells and half-width characters take four pixels, keeping both aligned even at this scale.

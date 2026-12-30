@@ -1,5 +1,5 @@
 {
-  "artifact": "7a7ac04ab119d555b66f04d316cc48cd889cda5dfe90f1c97a68d3ced809bada",
+  "artifact": "0c095321d79ecdae6cf56acb3c0c7bb6b42718042a858d4033935387c5d3fa04",
   "metadata": {
     "schemaVersion": 1,
     "id": "slackside-one",
@@ -27,51 +27,6 @@
     "family": "Slackside One",
     "sourceModified": "2026-12-02",
     "faces": [
-      {
-        "subset": "japanese",
-        "weight": 400,
-        "style": "normal",
-        "unicodeRange": "U+D, U+20, U+A0, U+3000-3002, U+3007-3015, U+301C, U+3041-3094, U+309B-309C, U+30A1-30FC",
-        "sliceIndex": 0,
-        "isVariable": false,
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "slackside-one-japanese-400-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
-      {
-        "subset": "latin",
-        "weight": 400,
-        "style": "normal",
-        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303, U+308, U+2002, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
-        "sliceIndex": 0,
-        "isVariable": false,
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "slackside-one-latin-400-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
-      {
-        "subset": "latin-ext",
-        "weight": 400,
-        "style": "normal",
-        "unicodeRange": "U+D, U+20, U+A0, U+141-142, U+160-161, U+178, U+17D-17E, U+1C0, U+300-301, U+303, U+308, U+2020",
-        "sliceIndex": 0,
-        "isVariable": false,
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "slackside-one-latin-ext-400-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
       {
         "subset": "japanese",
         "weight": 400,
@@ -853,6 +808,51 @@
         ]
       },
       {
+        "subset": "japanese",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+3000-3002, U+3007-3015, U+301C, U+3041-3094, U+309B-309C, U+30A1-30FC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "slackside-one-japanese-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin-ext",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+141-142, U+160-161, U+178, U+17D-17E, U+1C0, U+300-301, U+303, U+308, U+2020",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "slackside-one-latin-ext-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303, U+308, U+2002, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "slackside-one-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
         "subset": "extra",
         "weight": 400,
         "style": "normal",
@@ -869,13 +869,8 @@
       }
     ],
     "entrypoints": {
-      "japanese.css": [
-        0
-      ],
-      "japanese-400.css": [
-        0
-      ],
       "400.css": [
+        0,
         1,
         2,
         3,
@@ -927,22 +922,27 @@
         49,
         50,
         51,
-        52,
         53,
         54,
         55
       ],
-      "latin.css": [
-        1
+      "japanese.css": [
+        52
       ],
-      "latin-400.css": [
-        1
+      "japanese-400.css": [
+        52
       ],
       "latin-ext.css": [
-        2
+        53
       ],
       "latin-ext-400.css": [
-        2
+        53
+      ],
+      "latin.css": [
+        54
+      ],
+      "latin-400.css": [
+        54
       ],
       "extra.css": [
         55
@@ -951,6 +951,7 @@
         55
       ],
       "index.css": [
+        0,
         1,
         2,
         3,
@@ -1002,7 +1003,6 @@
         49,
         50,
         51,
-        52,
         53,
         54,
         55

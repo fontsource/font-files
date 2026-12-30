@@ -1,0 +1,129 @@
+{
+  "artifact": "aee47f5629995cd7dbae096d9024c4b002a5b72d19c42043257a49a8f16080ce",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "26f-galaxy-hebrew",
+    "family": "26F Galaxy Hebrew",
+    "provider": "fontsource",
+    "attribution": "(C) Copyright 2019–2022 26F Studio.",
+    "category": "sans-serif",
+    "variable": true,
+    "weights": [
+      "50 300"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "hebrew",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "26F Galaxy Hebrew",
+    "sourceModified": "2026-12-28",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "50 300",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5-FF, U+131, U+300-301, U+303-304, U+308, U+2018-201A, U+201C-201E, U+2022, U+2039-203A",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 50,
+            "max": 300,
+            "default": 120
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "26f-galaxy-hebrew-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": "50 300",
+        "style": "normal",
+        "unicodeRange": "U+20, U+2D, U+A0, U+307-308, U+5B0-5BC, U+5BE-5C2, U+5C7, U+5D0-5EA, U+5F0-5F4, U+20AA, U+FB1F-FB20, U+FB29-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4F",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 50,
+            "max": 300,
+            "default": 120
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "26f-galaxy-hebrew-hebrew-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "50 300",
+        "style": "normal",
+        "unicodeRange": "U+178, U+237, U+302, U+306, U+30A-30C, U+3BC, U+1E9E, U+FFFFF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 50,
+            "max": 300,
+            "default": 120
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "26f-galaxy-hebrew-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1,
+        2
+      ],
+      "index.css": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/26f-galaxy-hebrew-extra-wght-normal.woff2": {
+      "sha256": "0585bd2ae5b4fd6c94425f366e1fb99b865475c14fd3edfcee827a595232a1dd",
+      "size": 3888
+    },
+    "files/26f-galaxy-hebrew-hebrew-wght-normal.woff2": {
+      "sha256": "9bd949beed2cde4b49048a5830b85af6fe57160cc53c48b8f459708aa7c3e4f2",
+      "size": 10300
+    },
+    "files/26f-galaxy-hebrew-latin-wght-normal.woff2": {
+      "sha256": "e05a326ec7ec60bb7fe9c39dfee6d60b9d09c04b4d37874d0b1177d2b940a1c1",
+      "size": 21852
+    }
+  }
+}

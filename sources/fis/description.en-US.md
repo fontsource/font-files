@@ -1,1 +1,1 @@
-Fis recreates the narrow white gaps between rows on a thermal receipt. Serkan Kösemek doubled the resolution of the Modul grid to smooth the steps on curves and diagonals. Most letters occupy a 16-dot cell, with extra room for wide ligatures and symbols.
+Fiş imitates the thin horizontal strips of ink on a thermal receipt. Its name means “receipt” in Turkish. Serkan Kösemek left slivers of white between the strips to suggest the rows of dots laid down by the printer. Doubling the resolution of Modul, the starting design, gave the curves and diagonals finer steps.

@@ -1,3 +1,1 @@
-iA Writer Mono is the single-width member of the iA Writer type family, built on IBM Plex and bundled with the iA Writer apps. Every letter, numeral, punctuation mark, and space occupies the same width.
-
-iA uses this regular rhythm and generous word spacing to give unfinished text a draft-like appearance, make words and letters easier to distinguish, and encourage a measured writing pace.
+In iA Writer Mono, a period, a space and a capital M take up the same room. For iA, a page that already looks finished can be an intimidating place to start writing. The designers adapted IBM Plex to look like a draft, leaving generous gaps between words to slow the eye to the pace of writing.

@@ -1,0 +1,1 @@
+BreadCrumb Studio drew Breadot for LED boards and small readouts. Each letter occupies a grid of five by seven round dots, with two extra rows for descending strokes. The dots grow larger as the weight increases, but their centers stay put, so a line of text never changes length.

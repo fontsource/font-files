@@ -29,6 +29,23 @@ body:
       description: Accepted licenses are SIL OFL, Apache 2, MIT and Ubuntu Font License 1.0.
     validations:
       required: true
+  - type: dropdown
+    id: rfn
+    attributes:
+      label: Does the license declare a Reserved Font Name (RFN)?
+      description: Check the copyright notice at the top of the license for any reserved names.
+      options:
+        - "Yes"
+        - "No"
+    validations:
+      required: true
+  - type: input
+    id: rfn-contact
+    attributes:
+      label: Public email for RFN permission requests
+      description: |
+        If yes, please share a public email address for the copyright holder so we can request and keep a record of written permission to use the name.
+        This issue is public. Send private contact details to hello@fontsource.org instead and include the font name.
   - type: textarea
     id: additional
     attributes:

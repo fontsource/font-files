@@ -1,0 +1,1847 @@
+{
+  "artifact": "5569631fd5d49111611c002b5b7593d571adcf746bfcab5383f49db1e7125837",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "batumi-sans-rounded",
+    "family": "Batumi Sans Rounded",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 The Batumi Sans Project Authors (https://github.com/Borbalo/batumi-sans), Borbalo (KJ Group) and Koba Jgenti. Derived from FiraGO (Copyright 2012-2018 bBox Type GmbH and HERE Europe B.V.), Fira Sans (Copyright 2012-2018 The Mozilla Foundation, Telefonica S.A., Carrois Corporate GbR and bBox Type GmbH), and Noto Sans Georgian (Copyright 2019 Google LLC)",
+    "category": "sans-serif",
+    "variable": true,
+    "weights": [
+      "100 900"
+    ],
+    "styles": [
+      "italic",
+      "normal"
+    ],
+    "subsets": [
+      "arabic",
+      "cyrillic",
+      "devanagari",
+      "extra",
+      "georgian",
+      "greek",
+      "hebrew",
+      "latin",
+      "thai"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Batumi Sans Rounded",
+    "sourceModified": "2026-12-28",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-latin-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-cyrillic-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3E1, U+3F0-3FF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-greek-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+600, U+609-60D, U+615, U+61B, U+61E-63C, U+640-656, U+658, U+65A-65B, U+65D, U+65F-6D5, U+6EE, U+6F0-6FF, U+75C, U+200C-200E, U+2010-2011, U+FB51, U+FB53-FB55, U+FB57-FB59, U+FB5B-FB5D, U+FB5F-FB61, U+FB63-FB65, U+FB67-FB69, U+FB6B-FB6D, U+FB6F-FB71, U+FB73-FB75, U+FB77-FB79, U+FB7B-FB7D, U+FB7F-FB81, U+FB83, U+FB85, U+FB87, U+FB89, U+FB8B, U+FB8D, U+FB8F-FB91, U+FB93-FB95, U+FB97-FB99, U+FB9B-FB9D, U+FB9F, U+FBA1-FBA3, U+FBA5, U+FBA7-FBA9, U+FBAB-FBAD, U+FBAF, U+FBB1-FBBB, U+FBBD-FBBF, U+FBC1, U+FBD4-FBD6, U+FBD8, U+FBDA, U+FBDC, U+FBDF, U+FBE1, U+FBE3, U+FBE5-FBE9, U+FBFD-FBFF, U+FC5B-FC5C, U+FC61, U+FC63, U+FD3C-FD3F, U+FDF2, U+FE70, U+FE72, U+FE74, U+FE76, U+FE78, U+FE7C, U+FE7E, U+FE82, U+FE84, U+FE86, U+FE88, U+FE8A-FE8C, U+FE8E, U+FE90-FE92, U+FE94, U+FE96-FE98, U+FE9A-FE9C, U+FE9E-FEA0, U+FEA2-FEA4, U+FEA6-FEA8, U+FEAA, U+FEAC, U+FEAE, U+FEB0, U+FEB2-FEB4, U+FEB6-FEB8, U+FEBA-FEBC, U+FEBE-FEC0, U+FEC2-FEC4, U+FEC6-FEC8, U+FECA-FECC, U+FECE-FED0, U+FED2-FED4, U+FED6-FED8, U+FEDA-FEDC, U+FEDE-FEE0, U+FEE2-FEE4, U+FEE6-FEE8, U+FEEA-FEEC, U+FEEE, U+FEF0, U+FEF2-FEFC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-arabic-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+307-308, U+591-5C7, U+5D0-5EA, U+5F0-5F4, U+200B-2010, U+20AA, U+25CC, U+FB1D-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4F",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-hebrew-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "devanagari",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+2BC, U+900-952, U+955-970, U+972-977, U+979-97F, U+200B-200D, U+2044, U+20B9, U+25CC, U+A8FB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-devanagari-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+2BC, U+2D7, U+303, U+331, U+E01-E3A, U+E3F-E5B, U+200B-200D, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-thai-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "georgian",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+B7, U+10A0-10C5, U+10C7, U+10CD, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF, U+205A, U+2D00-2D25, U+2D27, U+2D2D, U+2E31",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-georgian-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-2B2, U+2B4, U+2B7-2BA, U+2BF-2C1, U+2C7-2C8, U+2CA-2CC, U+2CE-2D1, U+2D4, U+2D6, U+2D8-2D9, U+2DB, U+2DD-2DE, U+2E0-2E9, U+2EE, U+302, U+305-306, U+30A-30D, U+30F, U+311-313, U+316-321, U+324-328, U+32A-330, U+332, U+334-336, U+339-33D, U+342, U+345, U+35C, U+35F-361, U+460-481, U+483, U+48A-48F, U+492-4AF, U+4B2-52F, U+58F, U+1C89-1C8A, U+1D43, U+1D49-1D4B, U+1D52-1D53, U+1D58, U+1D6C-1D76, U+1D7B, U+1D7D, U+1D91, U+1DA4, U+1DB6, U+1DBF, U+1DC4-1DC9, U+1E00-1E99, U+1E9B, U+1E9E, U+1EA0-1EF9, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE, U+2007-2008, U+2012, U+2015-2016, U+2020-2021, U+2028-2029, U+2030, U+2034-2037, U+203F, U+204A, U+2070-2071, U+2074-208E, U+20A1, U+20A6, U+20A9, U+20AB, U+20AF, U+20B4, U+20B8, U+20BA, U+20BC-20BF, U+210A, U+2113, U+2126, U+212E, U+2153-215F, U+2190, U+2192, U+2194-2199, U+21E4-21EA, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+22C5, U+2303, U+2318, U+2325-2328, U+232B, U+238B, U+23CE, U+23FB-23FE, U+25AF, U+25B2, U+25B4, U+25B6, U+25B8, U+25BA, U+25BC, U+25BE, U+25C0, U+25C2, U+25C4, U+25CA, U+25CF, U+2605-2606, U+2713, U+2715, U+27A1, U+2981, U+2B05-2B07, U+2B58, U+2C63-2C66, U+2C6D, U+2C71-2C73, U+A640-A643, U+A64A-A64D, U+A656-A657, U+A789-A78D, U+A7AA, U+A7AD-A7AE, U+A7B2-A7B7, U+A7C7-A7C8, U+A7CB, U+A7DC, U+AB53, U+E0A0-E0A1, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-extra-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-latin-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-cyrillic-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3E1, U+3F0-3FF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-greek-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+600, U+609-60D, U+615, U+61B, U+61E-63C, U+640-656, U+658, U+65A-65B, U+65D, U+65F-6D5, U+6EE, U+6F0-6FF, U+75C, U+200C-200E, U+2010-2011, U+FB51, U+FB53-FB55, U+FB57-FB59, U+FB5B-FB5D, U+FB5F-FB61, U+FB63-FB65, U+FB67-FB69, U+FB6B-FB6D, U+FB6F-FB71, U+FB73-FB75, U+FB77-FB79, U+FB7B-FB7D, U+FB7F-FB81, U+FB83, U+FB85, U+FB87, U+FB89, U+FB8B, U+FB8D, U+FB8F-FB91, U+FB93-FB95, U+FB97-FB99, U+FB9B-FB9D, U+FB9F, U+FBA1-FBA3, U+FBA5, U+FBA7-FBA9, U+FBAB-FBAD, U+FBAF, U+FBB1-FBBB, U+FBBD-FBBF, U+FBC1, U+FBD4-FBD6, U+FBD8, U+FBDA, U+FBDC, U+FBDF, U+FBE1, U+FBE3, U+FBE5-FBE9, U+FBFD-FBFF, U+FC5B-FC5C, U+FC61, U+FC63, U+FD3C-FD3F, U+FDF2, U+FE70, U+FE72, U+FE74, U+FE76, U+FE78, U+FE7C, U+FE7E, U+FE82, U+FE84, U+FE86, U+FE88, U+FE8A-FE8C, U+FE8E, U+FE90-FE92, U+FE94, U+FE96-FE98, U+FE9A-FE9C, U+FE9E-FEA0, U+FEA2-FEA4, U+FEA6-FEA8, U+FEAA, U+FEAC, U+FEAE, U+FEB0, U+FEB2-FEB4, U+FEB6-FEB8, U+FEBA-FEBC, U+FEBE-FEC0, U+FEC2-FEC4, U+FEC6-FEC8, U+FECA-FECC, U+FECE-FED0, U+FED2-FED4, U+FED6-FED8, U+FEDA-FEDC, U+FEDE-FEE0, U+FEE2-FEE4, U+FEE6-FEE8, U+FEEA-FEEC, U+FEEE, U+FEF0, U+FEF2-FEFC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-arabic-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+307-308, U+591-5C7, U+5D0-5EA, U+5F0-5F4, U+200B-2010, U+20AA, U+25CC, U+FB1D-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4F",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-hebrew-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "devanagari",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+2BC, U+900-952, U+955-970, U+972-977, U+979-97F, U+200B-200D, U+2044, U+20B9, U+25CC, U+A8FB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-devanagari-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+2BC, U+2D7, U+303, U+331, U+E01-E3A, U+E3F-E5B, U+200B-200D, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-thai-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "georgian",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+B7, U+10A0-10C5, U+10C7, U+10CD, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF, U+205A, U+2D00-2D25, U+2D27, U+2D2D, U+2E31",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-georgian-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-2B2, U+2B4, U+2B7-2BA, U+2BF-2C1, U+2C7-2C8, U+2CA-2CC, U+2CE-2D1, U+2D4, U+2D6, U+2D8-2D9, U+2DB, U+2DD-2DE, U+2E0-2E9, U+2EE, U+302, U+305-306, U+30A-30D, U+30F, U+311-313, U+316-321, U+324-328, U+32A-330, U+332, U+334-336, U+339-33D, U+342, U+345, U+35C, U+35F-361, U+460-481, U+483, U+48A-48F, U+492-4AF, U+4B2-52F, U+58F, U+1C89-1C8A, U+1D43, U+1D49-1D4B, U+1D52-1D53, U+1D58, U+1D6C-1D76, U+1D7B, U+1D7D, U+1D91, U+1DA4, U+1DB6, U+1DBF, U+1DC4-1DC9, U+1E00-1E99, U+1E9B, U+1E9E, U+1EA0-1EF9, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE, U+2007-2008, U+2012, U+2015-2016, U+2020-2021, U+2028-2029, U+2030, U+2034-2037, U+203F, U+204A, U+2070-2071, U+2074-208E, U+20A1, U+20A6, U+20A9, U+20AB, U+20AF, U+20B4, U+20B8, U+20BA, U+20BC-20BF, U+210A, U+2113, U+2126, U+212E, U+2153-215F, U+2190, U+2192, U+2194-2199, U+21E4-21EA, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+22C5, U+2303, U+2318, U+2325-2328, U+232B, U+238B, U+23CE, U+23FB-23FE, U+25AF, U+25B2, U+25B4, U+25B6, U+25B8, U+25BA, U+25BC, U+25BE, U+25C0, U+25C2, U+25C4, U+25CA, U+25CF, U+2605-2606, U+2713, U+2715, U+27A1, U+2981, U+2B05-2B07, U+2B58, U+2C63-2C66, U+2C6D, U+2C71-2C73, U+A640-A643, U+A64A-A64D, U+A656-A657, U+A789-A78D, U+A7AA, U+A7AD-A7AE, U+A7B2-A7B7, U+A7C7-A7C8, U+A7CB, U+A7DC, U+AB53, U+E0A0-E0A1, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-extra-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-latin-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-cyrillic-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3E1, U+3F0-3FF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-greek-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+600, U+609-60D, U+615, U+61B, U+61E-63C, U+640-656, U+658, U+65A-65B, U+65D, U+65F-6D5, U+6EE, U+6F0-6FF, U+75C, U+200C-200E, U+2010-2011, U+FB51, U+FB53-FB55, U+FB57-FB59, U+FB5B-FB5D, U+FB5F-FB61, U+FB63-FB65, U+FB67-FB69, U+FB6B-FB6D, U+FB6F-FB71, U+FB73-FB75, U+FB77-FB79, U+FB7B-FB7D, U+FB7F-FB81, U+FB83, U+FB85, U+FB87, U+FB89, U+FB8B, U+FB8D, U+FB8F-FB91, U+FB93-FB95, U+FB97-FB99, U+FB9B-FB9D, U+FB9F, U+FBA1-FBA3, U+FBA5, U+FBA7-FBA9, U+FBAB-FBAD, U+FBAF, U+FBB1-FBBB, U+FBBD-FBBF, U+FBC1, U+FBD4-FBD6, U+FBD8, U+FBDA, U+FBDC, U+FBDF, U+FBE1, U+FBE3, U+FBE5-FBE9, U+FBFD-FBFF, U+FC5B-FC5C, U+FC61, U+FC63, U+FD3C-FD3F, U+FDF2, U+FE70, U+FE72, U+FE74, U+FE76, U+FE78, U+FE7C, U+FE7E, U+FE82, U+FE84, U+FE86, U+FE88, U+FE8A-FE8C, U+FE8E, U+FE90-FE92, U+FE94, U+FE96-FE98, U+FE9A-FE9C, U+FE9E-FEA0, U+FEA2-FEA4, U+FEA6-FEA8, U+FEAA, U+FEAC, U+FEAE, U+FEB0, U+FEB2-FEB4, U+FEB6-FEB8, U+FEBA-FEBC, U+FEBE-FEC0, U+FEC2-FEC4, U+FEC6-FEC8, U+FECA-FECC, U+FECE-FED0, U+FED2-FED4, U+FED6-FED8, U+FEDA-FEDC, U+FEDE-FEE0, U+FEE2-FEE4, U+FEE6-FEE8, U+FEEA-FEEC, U+FEEE, U+FEF0, U+FEF2-FEFC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-arabic-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+307-308, U+591-5C7, U+5D0-5EA, U+5F0-5F4, U+200B-2010, U+20AA, U+25CC, U+FB1D-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4F",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-hebrew-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "devanagari",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+2BC, U+900-952, U+955-970, U+972-977, U+979-97F, U+200B-200D, U+2044, U+20B9, U+25CC, U+A8FB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-devanagari-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+2BC, U+2D7, U+303, U+331, U+E01-E3A, U+E3F-E5B, U+200B-200D, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-thai-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "georgian",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+B7, U+10A0-10C5, U+10C7, U+10CD, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF, U+205A, U+2D00-2D25, U+2D27, U+2D2D, U+2E31",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-georgian-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-2B2, U+2B4, U+2B7-2BA, U+2BF-2C1, U+2C7-2C8, U+2CA-2CC, U+2CE-2D1, U+2D4, U+2D6, U+2D8-2D9, U+2DB, U+2DD-2DE, U+2E0-2E9, U+2EE, U+302, U+305-306, U+30A-30D, U+30F, U+311-313, U+316-321, U+324-328, U+32A-330, U+332, U+334-336, U+339-33D, U+342, U+345, U+35C, U+35F-361, U+460-481, U+483, U+48A-48F, U+492-4AF, U+4B2-52F, U+58F, U+1C89-1C8A, U+1D43, U+1D49-1D4B, U+1D52-1D53, U+1D58, U+1D6C-1D76, U+1D7B, U+1D7D, U+1D91, U+1DA4, U+1DB6, U+1DBF, U+1DC4-1DC9, U+1E00-1E99, U+1E9B, U+1E9E, U+1EA0-1EF9, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE, U+2007-2008, U+2012, U+2015-2016, U+2020-2021, U+2028-2029, U+2030, U+2034-2037, U+203F, U+204A, U+2070-2071, U+2074-208E, U+20A1, U+20A6, U+20A9, U+20AB, U+20AF, U+20B4, U+20B8, U+20BA, U+20BC-20BF, U+210A, U+2113, U+2126, U+212E, U+2153-215F, U+2190, U+2192, U+2194-2199, U+21E4-21EA, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+22C5, U+2303, U+2318, U+2325-2328, U+232B, U+238B, U+23CE, U+23FB-23FE, U+25AF, U+25B2, U+25B4, U+25B6, U+25B8, U+25BA, U+25BC, U+25BE, U+25C0, U+25C2, U+25C4, U+25CA, U+25CF, U+2605-2606, U+2713, U+2715, U+27A1, U+2981, U+2B05-2B07, U+2B58, U+2C63-2C66, U+2C6D, U+2C71-2C73, U+A640-A643, U+A64A-A64D, U+A656-A657, U+A789-A78D, U+A7AA, U+A7AD-A7AE, U+A7B2-A7B7, U+A7C7-A7C8, U+A7CB, U+A7DC, U+AB53, U+E0A0-E0A1, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-extra-wdth-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-latin-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-cyrillic-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3E1, U+3F0-3FF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-greek-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+600, U+609-60D, U+615, U+61B, U+61E-63C, U+640-656, U+658, U+65A-65B, U+65D, U+65F-6D5, U+6EE, U+6F0-6FF, U+75C, U+200C-200E, U+2010-2011, U+FB51, U+FB53-FB55, U+FB57-FB59, U+FB5B-FB5D, U+FB5F-FB61, U+FB63-FB65, U+FB67-FB69, U+FB6B-FB6D, U+FB6F-FB71, U+FB73-FB75, U+FB77-FB79, U+FB7B-FB7D, U+FB7F-FB81, U+FB83, U+FB85, U+FB87, U+FB89, U+FB8B, U+FB8D, U+FB8F-FB91, U+FB93-FB95, U+FB97-FB99, U+FB9B-FB9D, U+FB9F, U+FBA1-FBA3, U+FBA5, U+FBA7-FBA9, U+FBAB-FBAD, U+FBAF, U+FBB1-FBBB, U+FBBD-FBBF, U+FBC1, U+FBD4-FBD6, U+FBD8, U+FBDA, U+FBDC, U+FBDF, U+FBE1, U+FBE3, U+FBE5-FBE9, U+FBFD-FBFF, U+FC5B-FC5C, U+FC61, U+FC63, U+FD3C-FD3F, U+FDF2, U+FE70, U+FE72, U+FE74, U+FE76, U+FE78, U+FE7C, U+FE7E, U+FE82, U+FE84, U+FE86, U+FE88, U+FE8A-FE8C, U+FE8E, U+FE90-FE92, U+FE94, U+FE96-FE98, U+FE9A-FE9C, U+FE9E-FEA0, U+FEA2-FEA4, U+FEA6-FEA8, U+FEAA, U+FEAC, U+FEAE, U+FEB0, U+FEB2-FEB4, U+FEB6-FEB8, U+FEBA-FEBC, U+FEBE-FEC0, U+FEC2-FEC4, U+FEC6-FEC8, U+FECA-FECC, U+FECE-FED0, U+FED2-FED4, U+FED6-FED8, U+FEDA-FEDC, U+FEDE-FEE0, U+FEE2-FEE4, U+FEE6-FEE8, U+FEEA-FEEC, U+FEEE, U+FEF0, U+FEF2-FEFC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-arabic-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+307-308, U+591-5C7, U+5D0-5EA, U+5F0-5F4, U+200B-2010, U+20AA, U+25CC, U+FB1D-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4F",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-hebrew-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "devanagari",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+2BC, U+900-952, U+955-970, U+972-977, U+979-97F, U+200B-200D, U+2044, U+20B9, U+25CC, U+A8FB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-devanagari-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+2BC, U+2D7, U+303, U+331, U+E01-E3A, U+E3F-E5B, U+200B-200D, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-thai-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "georgian",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+B7, U+10A0-10C5, U+10C7, U+10CD, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF, U+205A, U+2D00-2D25, U+2D27, U+2D2D, U+2E31",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-georgian-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-2B2, U+2B4, U+2B7-2BA, U+2BF-2C1, U+2C7-2C8, U+2CA-2CC, U+2CE-2D1, U+2D4, U+2D6, U+2D8-2D9, U+2DB, U+2DD-2DE, U+2E0-2E9, U+2EE, U+302, U+305-306, U+30A-30D, U+30F, U+311-313, U+316-321, U+324-328, U+32A-330, U+332, U+334-336, U+339-33D, U+342, U+345, U+35C, U+35F-361, U+460-481, U+483, U+48A-48F, U+492-4AF, U+4B2-52F, U+58F, U+1C89-1C8A, U+1D43, U+1D49-1D4B, U+1D52-1D53, U+1D58, U+1D6C-1D76, U+1D7B, U+1D7D, U+1D91, U+1DA4, U+1DB6, U+1DBF, U+1DC4-1DC9, U+1E00-1E99, U+1E9B, U+1E9E, U+1EA0-1EF9, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE, U+2007-2008, U+2012, U+2015-2016, U+2020-2021, U+2028-2029, U+2030, U+2034-2037, U+203F, U+204A, U+2070-2071, U+2074-208E, U+20A1, U+20A6, U+20A9, U+20AB, U+20AF, U+20B4, U+20B8, U+20BA, U+20BC-20BF, U+210A, U+2113, U+2126, U+212E, U+2153-215F, U+2190, U+2192, U+2194-2199, U+21E4-21EA, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+22C5, U+2303, U+2318, U+2325-2328, U+232B, U+238B, U+23CE, U+23FB-23FE, U+25AF, U+25B2, U+25B4, U+25B6, U+25B8, U+25BA, U+25BC, U+25BE, U+25C0, U+25C2, U+25C4, U+25CA, U+25CF, U+2605-2606, U+2713, U+2715, U+27A1, U+2981, U+2B05-2B07, U+2B58, U+2C63-2C66, U+2C6D, U+2C71-2C73, U+A640-A643, U+A64A-A64D, U+A656-A657, U+A789-A78D, U+A7AA, U+A7AD-A7AE, U+A7B2-A7B7, U+A7C7-A7C8, U+A7CB, U+A7DC, U+AB53, U+E0A0-E0A1, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wdth",
+        "axes": [
+          {
+            "tag": "wdth",
+            "min": 75,
+            "max": 115,
+            "default": 100
+          },
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": "75% 115%",
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-extra-wdth-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-latin-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-cyrillic-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3E1, U+3F0-3FF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-greek-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+600, U+609-60D, U+615, U+61B, U+61E-63C, U+640-656, U+658, U+65A-65B, U+65D, U+65F-6D5, U+6EE, U+6F0-6FF, U+75C, U+200C-200E, U+2010-2011, U+FB51, U+FB53-FB55, U+FB57-FB59, U+FB5B-FB5D, U+FB5F-FB61, U+FB63-FB65, U+FB67-FB69, U+FB6B-FB6D, U+FB6F-FB71, U+FB73-FB75, U+FB77-FB79, U+FB7B-FB7D, U+FB7F-FB81, U+FB83, U+FB85, U+FB87, U+FB89, U+FB8B, U+FB8D, U+FB8F-FB91, U+FB93-FB95, U+FB97-FB99, U+FB9B-FB9D, U+FB9F, U+FBA1-FBA3, U+FBA5, U+FBA7-FBA9, U+FBAB-FBAD, U+FBAF, U+FBB1-FBBB, U+FBBD-FBBF, U+FBC1, U+FBD4-FBD6, U+FBD8, U+FBDA, U+FBDC, U+FBDF, U+FBE1, U+FBE3, U+FBE5-FBE9, U+FBFD-FBFF, U+FC5B-FC5C, U+FC61, U+FC63, U+FD3C-FD3F, U+FDF2, U+FE70, U+FE72, U+FE74, U+FE76, U+FE78, U+FE7C, U+FE7E, U+FE82, U+FE84, U+FE86, U+FE88, U+FE8A-FE8C, U+FE8E, U+FE90-FE92, U+FE94, U+FE96-FE98, U+FE9A-FE9C, U+FE9E-FEA0, U+FEA2-FEA4, U+FEA6-FEA8, U+FEAA, U+FEAC, U+FEAE, U+FEB0, U+FEB2-FEB4, U+FEB6-FEB8, U+FEBA-FEBC, U+FEBE-FEC0, U+FEC2-FEC4, U+FEC6-FEC8, U+FECA-FECC, U+FECE-FED0, U+FED2-FED4, U+FED6-FED8, U+FEDA-FEDC, U+FEDE-FEE0, U+FEE2-FEE4, U+FEE6-FEE8, U+FEEA-FEEC, U+FEEE, U+FEF0, U+FEF2-FEFC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-arabic-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+307-308, U+591-5C7, U+5D0-5EA, U+5F0-5F4, U+200B-2010, U+20AA, U+25CC, U+FB1D-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4F",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-hebrew-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "devanagari",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+2BC, U+900-952, U+955-970, U+972-977, U+979-97F, U+200B-200D, U+2044, U+20B9, U+25CC, U+A8FB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-devanagari-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+2BC, U+2D7, U+303, U+331, U+E01-E3A, U+E3F-E5B, U+200B-200D, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-thai-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "georgian",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+B7, U+10A0-10C5, U+10C7, U+10CD, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF, U+205A, U+2D00-2D25, U+2D27, U+2D2D, U+2E31",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-georgian-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-2B2, U+2B4, U+2B7-2BA, U+2BF-2C1, U+2C7-2C8, U+2CA-2CC, U+2CE-2D1, U+2D4, U+2D6, U+2D8-2D9, U+2DB, U+2DD-2DE, U+2E0-2E9, U+2EE, U+302, U+305-306, U+30A-30D, U+30F, U+311-313, U+316-321, U+324-328, U+32A-330, U+332, U+334-336, U+339-33D, U+342, U+345, U+35C, U+35F-361, U+460-481, U+483, U+48A-48F, U+492-4AF, U+4B2-52F, U+58F, U+1C89-1C8A, U+1D43, U+1D49-1D4B, U+1D52-1D53, U+1D58, U+1D6C-1D76, U+1D7B, U+1D7D, U+1D91, U+1DA4, U+1DB6, U+1DBF, U+1DC4-1DC9, U+1E00-1E99, U+1E9B, U+1E9E, U+1EA0-1EF9, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE, U+2007-2008, U+2012, U+2015-2016, U+2020-2021, U+2028-2029, U+2030, U+2034-2037, U+203F, U+204A, U+2070-2071, U+2074-208E, U+20A1, U+20A6, U+20A9, U+20AB, U+20AF, U+20B4, U+20B8, U+20BA, U+20BC-20BF, U+210A, U+2113, U+2126, U+212E, U+2153-215F, U+2190, U+2192, U+2194-2199, U+21E4-21EA, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+22C5, U+2303, U+2318, U+2325-2328, U+232B, U+238B, U+23CE, U+23FB-23FE, U+25AF, U+25B2, U+25B4, U+25B6, U+25B8, U+25BA, U+25BC, U+25BE, U+25C0, U+25C2, U+25C4, U+25CA, U+25CF, U+2605-2606, U+2713, U+2715, U+27A1, U+2981, U+2B05-2B07, U+2B58, U+2C63-2C66, U+2C6D, U+2C71-2C73, U+A640-A643, U+A64A-A64D, U+A656-A657, U+A789-A78D, U+A7AA, U+A7AD-A7AE, U+A7B2-A7B7, U+A7C7-A7C8, U+A7CB, U+A7DC, U+AB53, U+E0A0-E0A1, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-extra-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+329, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-cyrillic-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+370-377, U+37A-37F, U+384-38A, U+38C, U+38E-3A1, U+3A3-3E1, U+3F0-3FF",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-greek-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "arabic",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+600, U+609-60D, U+615, U+61B, U+61E-63C, U+640-656, U+658, U+65A-65B, U+65D, U+65F-6D5, U+6EE, U+6F0-6FF, U+75C, U+200C-200E, U+2010-2011, U+FB51, U+FB53-FB55, U+FB57-FB59, U+FB5B-FB5D, U+FB5F-FB61, U+FB63-FB65, U+FB67-FB69, U+FB6B-FB6D, U+FB6F-FB71, U+FB73-FB75, U+FB77-FB79, U+FB7B-FB7D, U+FB7F-FB81, U+FB83, U+FB85, U+FB87, U+FB89, U+FB8B, U+FB8D, U+FB8F-FB91, U+FB93-FB95, U+FB97-FB99, U+FB9B-FB9D, U+FB9F, U+FBA1-FBA3, U+FBA5, U+FBA7-FBA9, U+FBAB-FBAD, U+FBAF, U+FBB1-FBBB, U+FBBD-FBBF, U+FBC1, U+FBD4-FBD6, U+FBD8, U+FBDA, U+FBDC, U+FBDF, U+FBE1, U+FBE3, U+FBE5-FBE9, U+FBFD-FBFF, U+FC5B-FC5C, U+FC61, U+FC63, U+FD3C-FD3F, U+FDF2, U+FE70, U+FE72, U+FE74, U+FE76, U+FE78, U+FE7C, U+FE7E, U+FE82, U+FE84, U+FE86, U+FE88, U+FE8A-FE8C, U+FE8E, U+FE90-FE92, U+FE94, U+FE96-FE98, U+FE9A-FE9C, U+FE9E-FEA0, U+FEA2-FEA4, U+FEA6-FEA8, U+FEAA, U+FEAC, U+FEAE, U+FEB0, U+FEB2-FEB4, U+FEB6-FEB8, U+FEBA-FEBC, U+FEBE-FEC0, U+FEC2-FEC4, U+FEC6-FEC8, U+FECA-FECC, U+FECE-FED0, U+FED2-FED4, U+FED6-FED8, U+FEDA-FEDC, U+FEDE-FEE0, U+FEE2-FEE4, U+FEE6-FEE8, U+FEEA-FEEC, U+FEEE, U+FEF0, U+FEF2-FEFC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-arabic-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+307-308, U+591-5C7, U+5D0-5EA, U+5F0-5F4, U+200B-2010, U+20AA, U+25CC, U+FB1D-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4F",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-hebrew-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "devanagari",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+2BC, U+900-952, U+955-970, U+972-977, U+979-97F, U+200B-200D, U+2044, U+20B9, U+25CC, U+A8FB",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-devanagari-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "thai",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+2BC, U+2D7, U+303, U+331, U+E01-E3A, U+E3F-E5B, U+200B-200D, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-thai-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "georgian",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+B7, U+10A0-10C5, U+10C7, U+10CD, U+10D0-10FF, U+1C90-1CBA, U+1CBD-1CBF, U+205A, U+2D00-2D25, U+2D27, U+2D2D, U+2E31",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-georgian-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-2B2, U+2B4, U+2B7-2BA, U+2BF-2C1, U+2C7-2C8, U+2CA-2CC, U+2CE-2D1, U+2D4, U+2D6, U+2D8-2D9, U+2DB, U+2DD-2DE, U+2E0-2E9, U+2EE, U+302, U+305-306, U+30A-30D, U+30F, U+311-313, U+316-321, U+324-328, U+32A-330, U+332, U+334-336, U+339-33D, U+342, U+345, U+35C, U+35F-361, U+460-481, U+483, U+48A-48F, U+492-4AF, U+4B2-52F, U+58F, U+1C89-1C8A, U+1D43, U+1D49-1D4B, U+1D52-1D53, U+1D58, U+1D6C-1D76, U+1D7B, U+1D7D, U+1D91, U+1DA4, U+1DB6, U+1DBF, U+1DC4-1DC9, U+1E00-1E99, U+1E9B, U+1E9E, U+1EA0-1EF9, U+1F00-1F15, U+1F18-1F1D, U+1F20-1F45, U+1F48-1F4D, U+1F50-1F57, U+1F59, U+1F5B, U+1F5D, U+1F5F-1F7D, U+1F80-1FB4, U+1FB6-1FC4, U+1FC6-1FD3, U+1FD6-1FDB, U+1FDD-1FEF, U+1FF2-1FF4, U+1FF6-1FFE, U+2007-2008, U+2012, U+2015-2016, U+2020-2021, U+2028-2029, U+2030, U+2034-2037, U+203F, U+204A, U+2070-2071, U+2074-208E, U+20A1, U+20A6, U+20A9, U+20AB, U+20AF, U+20B4, U+20B8, U+20BA, U+20BC-20BF, U+210A, U+2113, U+2126, U+212E, U+2153-215F, U+2190, U+2192, U+2194-2199, U+21E4-21EA, U+2202, U+2205-2206, U+220F, U+2211, U+2219-221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+22C5, U+2303, U+2318, U+2325-2328, U+232B, U+238B, U+23CE, U+23FB-23FE, U+25AF, U+25B2, U+25B4, U+25B6, U+25B8, U+25BA, U+25BC, U+25BE, U+25C0, U+25C2, U+25C4, U+25CA, U+25CF, U+2605-2606, U+2713, U+2715, U+27A1, U+2981, U+2B05-2B07, U+2B58, U+2C63-2C66, U+2C6D, U+2C71-2C73, U+A640-A643, U+A64A-A64D, U+A656-A657, U+A789-A78D, U+A7AA, U+A7AD-A7AE, U+A7B2-A7B7, U+A7C7-A7C8, U+A7CB, U+A7DC, U+AB53, U+E0A0-E0A1, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "batumi-sans-rounded-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "standard-italic.css": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "standard.css": [
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "wdth-italic.css": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26
+      ],
+      "wdth.css": [
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "wght-italic.css": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "wght.css": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ],
+      "index.css": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53
+      ]
+    }
+  },
+  "files": {
+    "files/batumi-sans-rounded-arabic-standard-italic.woff2": {
+      "sha256": "06366b384dd724bd139258e9f5582075179e5821030fa23de94a6881db0e7db5",
+      "size": 99940
+    },
+    "files/batumi-sans-rounded-arabic-standard-normal.woff2": {
+      "sha256": "2db7054e038d1f6c084bc7f1d5194fcba4b8b1d9e805d423e6b19fcfd454bda0",
+      "size": 101868
+    },
+    "files/batumi-sans-rounded-arabic-wdth-italic.woff2": {
+      "sha256": "06366b384dd724bd139258e9f5582075179e5821030fa23de94a6881db0e7db5",
+      "size": 99940
+    },
+    "files/batumi-sans-rounded-arabic-wdth-normal.woff2": {
+      "sha256": "2db7054e038d1f6c084bc7f1d5194fcba4b8b1d9e805d423e6b19fcfd454bda0",
+      "size": 101868
+    },
+    "files/batumi-sans-rounded-arabic-wght-italic.woff2": {
+      "sha256": "8a7c6ad3b9a6504968063270c4d555230b971e50f1b69f6e635c87d605e6ede1",
+      "size": 92604
+    },
+    "files/batumi-sans-rounded-arabic-wght-normal.woff2": {
+      "sha256": "221f02373124c2cd4dfd6d7bcf5df83245b1a0c8f1faa358030059c705831f60",
+      "size": 92604
+    },
+    "files/batumi-sans-rounded-cyrillic-standard-italic.woff2": {
+      "sha256": "2b42aaff13c7c7b3e1448ff6a24c73043bc7e7a18c220994e904e3f2dd5571f3",
+      "size": 116444
+    },
+    "files/batumi-sans-rounded-cyrillic-standard-normal.woff2": {
+      "sha256": "0b605763ff46ad2a864ef49c176e4f09abe53893fd656bb1111cf330a393d58b",
+      "size": 115896
+    },
+    "files/batumi-sans-rounded-cyrillic-wdth-italic.woff2": {
+      "sha256": "2b42aaff13c7c7b3e1448ff6a24c73043bc7e7a18c220994e904e3f2dd5571f3",
+      "size": 116444
+    },
+    "files/batumi-sans-rounded-cyrillic-wdth-normal.woff2": {
+      "sha256": "0b605763ff46ad2a864ef49c176e4f09abe53893fd656bb1111cf330a393d58b",
+      "size": 115896
+    },
+    "files/batumi-sans-rounded-cyrillic-wght-italic.woff2": {
+      "sha256": "09891ec5c823bbd58eeb2cf41ac28fbeb3330b3fd3735ea27a849ddc5fe3a67d",
+      "size": 38684
+    },
+    "files/batumi-sans-rounded-cyrillic-wght-normal.woff2": {
+      "sha256": "38852523aafe316464fd208eab0fef76c8cbc2f3299f919fdad0465295c9becb",
+      "size": 37856
+    },
+    "files/batumi-sans-rounded-devanagari-standard-italic.woff2": {
+      "sha256": "18b4f881afce27adbf76a0723ec2bfa35d5d3b32850d50c6ce3fd7cfe8ce7b66",
+      "size": 166932
+    },
+    "files/batumi-sans-rounded-devanagari-standard-normal.woff2": {
+      "sha256": "03e9bfb649326553582f9df77a5ddb5ebacb54f291d57653381716c7bd4c1eb4",
+      "size": 172840
+    },
+    "files/batumi-sans-rounded-devanagari-wdth-italic.woff2": {
+      "sha256": "18b4f881afce27adbf76a0723ec2bfa35d5d3b32850d50c6ce3fd7cfe8ce7b66",
+      "size": 166932
+    },
+    "files/batumi-sans-rounded-devanagari-wdth-normal.woff2": {
+      "sha256": "03e9bfb649326553582f9df77a5ddb5ebacb54f291d57653381716c7bd4c1eb4",
+      "size": 172840
+    },
+    "files/batumi-sans-rounded-devanagari-wght-italic.woff2": {
+      "sha256": "fc6af120ec7f6a5eca5075dd7d57d2de960e0fab1726cbd4f7598661953b53c3",
+      "size": 162660
+    },
+    "files/batumi-sans-rounded-devanagari-wght-normal.woff2": {
+      "sha256": "c9d33bf928be8f00ed73531c7557cc127f9184a8afa9cb92a821b376331bb9b6",
+      "size": 168440
+    },
+    "files/batumi-sans-rounded-extra-standard-italic.woff2": {
+      "sha256": "f3f3d28d922b831bedd70bf8277a292489112ff9db59c4394e2b760815fffa76",
+      "size": 1143424
+    },
+    "files/batumi-sans-rounded-extra-standard-normal.woff2": {
+      "sha256": "4f04b16ef9e0adbe4139263f108c5bc747fe19cf079cc08b5af9f33e846bf0ef",
+      "size": 1104888
+    },
+    "files/batumi-sans-rounded-extra-wdth-italic.woff2": {
+      "sha256": "f3f3d28d922b831bedd70bf8277a292489112ff9db59c4394e2b760815fffa76",
+      "size": 1143424
+    },
+    "files/batumi-sans-rounded-extra-wdth-normal.woff2": {
+      "sha256": "4f04b16ef9e0adbe4139263f108c5bc747fe19cf079cc08b5af9f33e846bf0ef",
+      "size": 1104888
+    },
+    "files/batumi-sans-rounded-extra-wght-italic.woff2": {
+      "sha256": "63eb8533c290da88e15d22c5d9d028e325418c1d0ba8950ced52fc0ad5971da1",
+      "size": 358676
+    },
+    "files/batumi-sans-rounded-extra-wght-normal.woff2": {
+      "sha256": "7ba37bc8b48441a63378428486ae80f27c721d1ebf3a681ee2f57818bf97b0da",
+      "size": 337868
+    },
+    "files/batumi-sans-rounded-georgian-standard-italic.woff2": {
+      "sha256": "011798b01b49b0469224813547f3229637f4d5ca32a5f391ca508ad87a9f66ac",
+      "size": 285048
+    },
+    "files/batumi-sans-rounded-georgian-standard-normal.woff2": {
+      "sha256": "f441365dbef406a67e29d1080d19acc1c896038f8a6afae5f54a16a720583632",
+      "size": 282488
+    },
+    "files/batumi-sans-rounded-georgian-wdth-italic.woff2": {
+      "sha256": "011798b01b49b0469224813547f3229637f4d5ca32a5f391ca508ad87a9f66ac",
+      "size": 285048
+    },
+    "files/batumi-sans-rounded-georgian-wdth-normal.woff2": {
+      "sha256": "f441365dbef406a67e29d1080d19acc1c896038f8a6afae5f54a16a720583632",
+      "size": 282488
+    },
+    "files/batumi-sans-rounded-georgian-wght-italic.woff2": {
+      "sha256": "78089073dae4214f64740aeecf583f9474e531bffcb7ea3f09d3d0f58b725b7c",
+      "size": 93928
+    },
+    "files/batumi-sans-rounded-georgian-wght-normal.woff2": {
+      "sha256": "189a3733e17f7e19b36878938a144d1d767a6d03f7a9290c96647ff11decca28",
+      "size": 92108
+    },
+    "files/batumi-sans-rounded-greek-standard-italic.woff2": {
+      "sha256": "04d159d700dff71e72ae419684b892b5896dee5c5bfdffe36f15107a79e7aaaf",
+      "size": 118512
+    },
+    "files/batumi-sans-rounded-greek-standard-normal.woff2": {
+      "sha256": "c510c81492716438e109f547efb485b8d9e09884b2127bef80eed356b9c034ee",
+      "size": 116220
+    },
+    "files/batumi-sans-rounded-greek-wdth-italic.woff2": {
+      "sha256": "04d159d700dff71e72ae419684b892b5896dee5c5bfdffe36f15107a79e7aaaf",
+      "size": 118512
+    },
+    "files/batumi-sans-rounded-greek-wdth-normal.woff2": {
+      "sha256": "c510c81492716438e109f547efb485b8d9e09884b2127bef80eed356b9c034ee",
+      "size": 116220
+    },
+    "files/batumi-sans-rounded-greek-wght-italic.woff2": {
+      "sha256": "909161fae9cfd0c6d9ddeedcf98737665c1d40e50a26737ddc9b997b4d3d6b7c",
+      "size": 39836
+    },
+    "files/batumi-sans-rounded-greek-wght-normal.woff2": {
+      "sha256": "93d867b0a09078579d8647d66a0765e3ab86c0f995e0d313666c676c89c3f84f",
+      "size": 38460
+    },
+    "files/batumi-sans-rounded-hebrew-standard-italic.woff2": {
+      "sha256": "7e62586c7db7fed58f22705460334048b21df884abb21da7fbebccc916aa6a84",
+      "size": 27552
+    },
+    "files/batumi-sans-rounded-hebrew-standard-normal.woff2": {
+      "sha256": "4f46ed47cc32970689be5851eb84db90e628b21363050f9c81f2509d5e0fec6c",
+      "size": 26936
+    },
+    "files/batumi-sans-rounded-hebrew-wdth-italic.woff2": {
+      "sha256": "7e62586c7db7fed58f22705460334048b21df884abb21da7fbebccc916aa6a84",
+      "size": 27552
+    },
+    "files/batumi-sans-rounded-hebrew-wdth-normal.woff2": {
+      "sha256": "4f46ed47cc32970689be5851eb84db90e628b21363050f9c81f2509d5e0fec6c",
+      "size": 26936
+    },
+    "files/batumi-sans-rounded-hebrew-wght-italic.woff2": {
+      "sha256": "85ec24febd97baebdea09dd1099f18762f7f988eb6f204630a7b5cf7a0850c9a",
+      "size": 22448
+    },
+    "files/batumi-sans-rounded-hebrew-wght-normal.woff2": {
+      "sha256": "4b8e933eb149e8fa82c6b8221fa74fb682b15a744360c9a692bd1a8f64ac2341",
+      "size": 21620
+    },
+    "files/batumi-sans-rounded-latin-standard-italic.woff2": {
+      "sha256": "39163a8eacc134119351fac156bfd9971c71a95793786b4463372a19f9f294d0",
+      "size": 299396
+    },
+    "files/batumi-sans-rounded-latin-standard-normal.woff2": {
+      "sha256": "0b9e5aff4fb6385b0d4ef48431f5e0e7d38d8e8a6c59851de76700177251f8b0",
+      "size": 283364
+    },
+    "files/batumi-sans-rounded-latin-wdth-italic.woff2": {
+      "sha256": "39163a8eacc134119351fac156bfd9971c71a95793786b4463372a19f9f294d0",
+      "size": 299396
+    },
+    "files/batumi-sans-rounded-latin-wdth-normal.woff2": {
+      "sha256": "0b9e5aff4fb6385b0d4ef48431f5e0e7d38d8e8a6c59851de76700177251f8b0",
+      "size": 283364
+    },
+    "files/batumi-sans-rounded-latin-wght-italic.woff2": {
+      "sha256": "d598104f02856993f5b5a75a5d3cb2ed9732ec6bbb3ee7481278a1dddedd5c7b",
+      "size": 102156
+    },
+    "files/batumi-sans-rounded-latin-wght-normal.woff2": {
+      "sha256": "633b640a6a0f1bb88f021e8d37077bb0ed25090efeaa6f8708fed78a35f13c09",
+      "size": 95888
+    },
+    "files/batumi-sans-rounded-thai-standard-italic.woff2": {
+      "sha256": "8ff70f617d81e60d43ca08479a87dc34af7ef2c7c20f9a24a3d30377d4cf0577",
+      "size": 44968
+    },
+    "files/batumi-sans-rounded-thai-standard-normal.woff2": {
+      "sha256": "7be249feaec1cd8f4bbe385d25d98620cf75ba8ab02299c9529bbdea5eff3172",
+      "size": 40448
+    },
+    "files/batumi-sans-rounded-thai-wdth-italic.woff2": {
+      "sha256": "8ff70f617d81e60d43ca08479a87dc34af7ef2c7c20f9a24a3d30377d4cf0577",
+      "size": 44968
+    },
+    "files/batumi-sans-rounded-thai-wdth-normal.woff2": {
+      "sha256": "7be249feaec1cd8f4bbe385d25d98620cf75ba8ab02299c9529bbdea5eff3172",
+      "size": 40448
+    },
+    "files/batumi-sans-rounded-thai-wght-italic.woff2": {
+      "sha256": "f05c94f080f9e14cf280d2a35e11ff535cf490c9b3602ea0f6f92214805bd926",
+      "size": 39100
+    },
+    "files/batumi-sans-rounded-thai-wght-normal.woff2": {
+      "sha256": "6360085c26c453bc71928d0c54c17f6fdf3cc7476b9c6ba1e20942b73c03dd2b",
+      "size": 34576
+    }
+  }
+}

@@ -1,1 +1,1 @@
-Fusion Pixel 12px Monospaced SC is a pan-CJK pixel sans serif assembled from multiple open-source pixel fonts. This Simplified Chinese-specific build uses fixed half- and full-width metrics and is optimized for a 12-pixel grid.
+Ark Pixel supplies the basic shapes for the simplified Chinese characters of Fusion Pixel 12px Monospaced SC. The fixed grid keeps columns aligned, at the cost of a slightly high baseline for Latin letters beside Han characters.

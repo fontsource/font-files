@@ -1,0 +1,1 @@
+In CoCart Mono, a price can turn bold without moving the decimal point. The family began with two places where columns matter: a shopping cart and a command line. The designers drew each character as a centerline and added weight around it.

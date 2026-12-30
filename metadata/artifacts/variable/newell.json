@@ -1,0 +1,98 @@
+{
+  "artifact": "06a8e6013e323f5dfcd81f53e5cc2bfa9bcf49d74bc7a39c0e72576d5644bb8a",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "newell",
+    "family": "Newell",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 Jordan Newell (jordan@jordannewell.com)",
+    "category": "display",
+    "variable": true,
+    "weights": [
+      "300 900"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Newell",
+    "sourceModified": "2026-12-28",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+20-21, U+23-26, U+28-29, U+2B-5B, U+5D-5E, U+61-7B, U+7D-7E, U+A3, U+A5, U+B7, U+D7, U+F7, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+20AC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newell-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+2190, U+2192, U+2248, U+2260, U+2605-2606, U+26A1, U+2717",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "newell-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/newell-extra-wght-normal.woff2": {
+      "sha256": "f21d4779819fc0fc63cfda07a0d708ae3fd509c13cdbb9b571245606a3753bb3",
+      "size": 1200
+    },
+    "files/newell-latin-wght-normal.woff2": {
+      "sha256": "0e78c4f839a8ded319108fcdf4b20591d2d698b485677d5b94f90c58d656e0b7",
+      "size": 4400
+    }
+  }
+}

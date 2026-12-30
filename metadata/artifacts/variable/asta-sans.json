@@ -1,5 +1,5 @@
 {
-  "artifact": "017b2be694092d58f547a73ded141ec563261eb90d2dfd519a3829c4e6ab9203",
+  "artifact": "6a0f897f6bf0c973d9e7561b8ae0b43f7396f1158684e92628e9280a156674f8",
   "metadata": {
     "schemaVersion": 1,
     "id": "asta-sans",
@@ -26,54 +26,6 @@
     "family": "Asta Sans",
     "sourceModified": "2026-12-02",
     "faces": [
-      {
-        "subset": "korean",
-        "weight": "300 800",
-        "style": "normal",
-        "unicodeRange": "U+20, U+A0, U+3131-318E, U+3200-321C, U+3260-327B, U+AC00-D7A3",
-        "sliceIndex": 0,
-        "isVariable": true,
-        "axisKey": "wght",
-        "axes": [
-          {
-            "tag": "wght",
-            "min": 300,
-            "max": 800,
-            "default": 300
-          }
-        ],
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "asta-sans-korean-wght-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
-      {
-        "subset": "latin",
-        "weight": "300 800",
-        "style": "normal",
-        "unicodeRange": "U+20-7E, U+A0, U+A2-A5, U+A9, U+AB-AC, U+AE, U+B0-B3, U+B6-B7, U+B9, U+BB-BE, U+C5, U+D7, U+E5, U+F7, U+131, U+2DA, U+2DC, U+300, U+303, U+2002, U+2009, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+2032-2033, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
-        "sliceIndex": 0,
-        "isVariable": true,
-        "axisKey": "wght",
-        "axes": [
-          {
-            "tag": "wght",
-            "min": 300,
-            "max": 800,
-            "default": 300
-          }
-        ],
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "asta-sans-latin-wght-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
       {
         "subset": "korean",
         "weight": "300 800",
@@ -2283,6 +2235,54 @@
         ]
       },
       {
+        "subset": "korean",
+        "weight": "300 800",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+3131-318E, U+3200-321C, U+3260-327B, U+AC00-D7A3",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 800,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "asta-sans-korean-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "300 800",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+A2-A5, U+A9, U+AB-AC, U+AE, U+B0-B3, U+B6-B7, U+B9, U+BB-BE, U+C5, U+D7, U+E5, U+F7, U+131, U+2DA, U+2DC, U+300, U+303, U+2002, U+2009, U+2013-2014, U+2018-2019, U+201C-201D, U+2022, U+2026, U+2032-2033, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 800,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "asta-sans-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
         "subset": "extra",
         "weight": "300 800",
         "style": "normal",
@@ -2309,6 +2309,7 @@
     ],
     "entrypoints": {
       "wght.css": [
+        0,
         1,
         2,
         3,
@@ -2400,11 +2401,11 @@
         89,
         90,
         91,
-        92,
         93,
         94
       ],
       "index.css": [
+        0,
         1,
         2,
         3,
@@ -2496,7 +2497,6 @@
         89,
         90,
         91,
-        92,
         93,
         94
       ]

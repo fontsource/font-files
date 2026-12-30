@@ -1,5 +1,5 @@
 {
-  "artifact": "e4536402637e260a86d0e1e40cbb47c9bc355382474bdc8462a9c659c7790831",
+  "artifact": "e2449bbc97d02fbe60b381c2308543cbb77ec004613a6dd43d7368d5de2f7096",
   "metadata": {
     "schemaVersion": 1,
     "id": "hi-melody",
@@ -25,36 +25,6 @@
     "family": "Hi Melody",
     "sourceModified": "2026-11-04",
     "faces": [
-      {
-        "subset": "korean",
-        "weight": 400,
-        "style": "normal",
-        "unicodeRange": "U+20, U+3131-3163, U+3165-318E, U+3200-321C, U+3260-327B, U+AC00-D7A3",
-        "sliceIndex": 0,
-        "isVariable": false,
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "hi-melody-korean-400-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
-      {
-        "subset": "latin",
-        "weight": 400,
-        "style": "normal",
-        "unicodeRange": "U+20-7E, U+A1-A5, U+A7, U+A9-AC, U+AF-B3, U+B6-B7, U+B9-BF, U+D7, U+F7, U+2018-2019, U+201C-201D, U+2026, U+2032-2033, U+2122, U+2191, U+2193",
-        "sliceIndex": 0,
-        "isVariable": false,
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "hi-melody-latin-400-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
       {
         "subset": "korean",
         "weight": 400,
@@ -1434,16 +1404,41 @@
             "format": "woff2"
           }
         ]
+      },
+      {
+        "subset": "korean",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+3131-3163, U+3165-318E, U+3200-321C, U+3260-327B, U+AC00-D7A3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "hi-melody-korean-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A1-A5, U+A7, U+A9-AC, U+AF-B3, U+B6-B7, U+B9-BF, U+D7, U+F7, U+2018-2019, U+201C-201D, U+2026, U+2032-2033, U+2122, U+2191, U+2193",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "hi-melody-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
       }
     ],
     "entrypoints": {
-      "korean.css": [
-        0
-      ],
-      "korean-400.css": [
-        0
-      ],
       "400.css": [
+        0,
         1,
         2,
         3,
@@ -1535,16 +1530,22 @@
         89,
         90,
         91,
-        92,
         93
       ],
+      "korean.css": [
+        92
+      ],
+      "korean-400.css": [
+        92
+      ],
       "latin.css": [
-        1
+        93
       ],
       "latin-400.css": [
-        1
+        93
       ],
       "index.css": [
+        0,
         1,
         2,
         3,
@@ -1636,7 +1637,6 @@
         89,
         90,
         91,
-        92,
         93
       ]
     }

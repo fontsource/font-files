@@ -1,1 +1,1 @@
-Cortado Sans breaks up the regular rhythm of a geometric sans with extended strokes and asymmetric curves. The weight axis carries those details from light lettering into bold titles.
+In Cortado Sans, strokes reach past their neighbors and curves turn more sharply on one side than the other. Kevin Feyder learned the basics of type design from online tutorials, then used these departures from strict geometry in his first typeface.

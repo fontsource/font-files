@@ -1,0 +1,1 @@
+Batumi Sans Rounded brings soft stroke endings to Georgian text at both paragraph and headline sizes. Its designers had struggled to find that combination. They softened the ends of the strokes throughout the family, from the narrowest italic to the widest upright.

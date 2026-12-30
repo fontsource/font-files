@@ -1,1 +1,1 @@
-Cozunurluk changes its pixel grid with optical size. Three levels of resolution let the lettering pick up more detail as it grows instead of simply enlarging the same blocks.
+Çözünürlük switches pixel grids as the letters grow instead of simply magnifying each pixel. Its name means “resolution” in Turkish. Five pixels are enough for the simplest letters at small sizes. At text sizes the letters use Modul’s ten-pixel grid, and at display sizes twenty pixels allow for finer detail.

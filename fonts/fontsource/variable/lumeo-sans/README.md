@@ -36,7 +36,7 @@ body {
 - Weights: 100–900
 - Styles: italic, normal
 - Subsets: cyrillic, extra, greek, latin
-- Axes: wght
+- Axes: opsz, wght
 
 See [all available variants](https://fontsource.org/fonts/lumeo-sans) or read the [installation guide](https://fontsource.org/docs/getting-started/install).
 

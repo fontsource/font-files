@@ -1,1 +1,1 @@
-Redaction 100 is the most degraded grade in the Redaction family, reducing its serif forms to near-illegible bitmap shapes. It is the clearest expression of the project’s reference to documents transformed and marginalized by repeated reproduction.
+At the far end of the series, Redaction 100 shows how little of a letter can survive repeated copying. In the regular cut the capital I has lost both serifs and become a single upright bar. Whole words begin to resemble the blocks of ink that hide text in a court filing.

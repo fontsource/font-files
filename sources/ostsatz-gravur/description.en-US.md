@@ -1,1 +1,1 @@
-Ostsatz Gravur takes its round stroke endings from machine engraving. The standard width shown here follows the proportions of the middle cut in a study of three engraving widths.
+Ostsatz Gravur follows the middle of the three widths that East Germany’s TGL 0-1451 standard specified for machine engraving. Its rounded stroke endings recall the path of an engraving tool.

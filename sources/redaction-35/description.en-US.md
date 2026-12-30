@@ -1,1 +1,1 @@
-Redaction 35 is a moderately degraded grade of the Redaction family, balancing recognizable serif forms with increasingly coarse bitmap erosion. It references the distortion accumulated as legal documents are repeatedly reproduced.
+The two sides of a letter can wear away differently in Redaction 35. On the regular capital I, the serifs meet the stem at right angles on the left but keep a small step on the right. The uneven edges recall the photocopied legal papers behind the series.

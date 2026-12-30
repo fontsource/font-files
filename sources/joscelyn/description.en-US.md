@@ -1,1 +1,1 @@
-Joscelyn recreates the English secretary hand of the scribe who copied John Joscelyn’s Historiola in Cambridge manuscript 488. Contextual alternates and ligatures vary the strokes and joins as the letters meet.
+Joscelyn reproduces the English secretary hand of the scribe who copied John Joscelyn’s history of Corpus Christi College. The manuscript is now numbered 488 at the Cambridge college. To capture the many ways letters meet in Renaissance English secretary hand, the typeface varies their forms and joins according to the letters around them.

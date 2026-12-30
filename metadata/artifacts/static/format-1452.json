@@ -1,0 +1,92 @@
+{
+  "artifact": "2f6912e98b0615a1f631cdf42555f148169d793d744534b1f65ed1873d492588",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "format-1452",
+    "family": "Format 1452",
+    "provider": "fontsource",
+    "attribution": "Copyright (c), Frank Adebiaye.",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      500
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Format 1452",
+    "sourceModified": "2026-12-29",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-FF, U+131, U+152-153, U+2019",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "format-1452-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+7F-9F, U+100-130, U+132-151, U+154-2AD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "format-1452-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "500.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-500.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-500.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/format-1452-extra-500-normal.woff2": {
+      "sha256": "6f58c78f11b54a4e265baa8ec097c522a75c49798b189dd3c2fb4623460b9c73",
+      "size": 2872
+    },
+    "files/format-1452-latin-500-normal.woff2": {
+      "sha256": "9b6970420cf509f792d52dd33d56acc71acb96adeb3f56f26d0636a84c412ab1",
+      "size": 9968
+    }
+  }
+}

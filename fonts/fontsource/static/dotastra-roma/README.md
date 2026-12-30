@@ -34,7 +34,7 @@ body {
 
 - Weights: 100, 200, 300, 400, 500, 600, 700, 800, 900
 - Styles: normal
-- Subsets: latin
+- Subsets: extra, latin
 
 See [all available variants](https://fontsource.org/fonts/dotastra-roma) or read the [installation guide](https://fontsource.org/docs/getting-started/install).
 

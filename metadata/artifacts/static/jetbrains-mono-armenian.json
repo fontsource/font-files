@@ -1,0 +1,2024 @@
+{
+  "artifact": "4a78be3b19eb5e51f3adbe1e816227028d7e947afa9bfde1d92deed0e85deeb9",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "jetbrains-mono-armenian",
+    "family": "JetBrains Mono Armenian",
+    "provider": "fontsource",
+    "attribution": "Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono) Copyright 2026 Daniil Hayrapetyan (https://github.com/oldnaari/JetBrains-Mono-Armenian)",
+    "category": "monospace",
+    "variable": false,
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800
+    ],
+    "styles": [
+      "italic",
+      "normal"
+    ],
+    "subsets": [
+      "armenian",
+      "cyrillic",
+      "extra",
+      "greek",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "JetBrains Mono Armenian",
+    "sourceModified": "2026-12-28",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-latin-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-cyrillic-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-greek-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+308, U+531-556, U+55A-55E, U+561-587, U+589, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-armenian-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2016, U+201B, U+201F-2021, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CB, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-extra-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-latin-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-cyrillic-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-greek-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+308, U+531-556, U+55A-55E, U+561-587, U+589, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-armenian-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2016, U+201B, U+201F-2021, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CB, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-extra-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-latin-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-cyrillic-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-greek-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+308, U+531-556, U+55A-55E, U+561-587, U+589, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-armenian-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2016, U+201B, U+201F-2021, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CB, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-extra-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-latin-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-cyrillic-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-greek-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+308, U+531-556, U+55A-55E, U+561-587, U+589, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-armenian-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2016, U+201B, U+201F-2021, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CB, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-extra-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-latin-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-cyrillic-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-greek-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+308, U+531-556, U+55A-55E, U+561-587, U+589, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-armenian-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2016, U+201B, U+201F-2021, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CB, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-extra-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-latin-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-cyrillic-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-greek-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+308, U+531-556, U+55A-55E, U+561-587, U+589, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-armenian-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2016, U+201B, U+201F-2021, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CB, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-extra-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-latin-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-cyrillic-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-greek-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+308, U+531-556, U+55A-55E, U+561-587, U+589, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-armenian-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2016, U+201B, U+201F-2021, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CB, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-extra-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-greek-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+308, U+531-556, U+55A-55E, U+561-587, U+589, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-armenian-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2016, U+201B, U+201F-2021, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CB, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-latin-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-cyrillic-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-greek-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+308, U+531-556, U+55A-55E, U+561-587, U+589, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-armenian-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2016, U+201B, U+201F-2021, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CB, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-extra-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-cyrillic-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-greek-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+308, U+531-556, U+55A-55E, U+561-587, U+589, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-armenian-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2016, U+201B, U+201F-2021, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CB, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-latin-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-cyrillic-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-greek-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+308, U+531-556, U+55A-55E, U+561-587, U+589, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-armenian-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2016, U+201B, U+201F-2021, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CB, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-extra-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-latin-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-cyrillic-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-greek-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+308, U+531-556, U+55A-55E, U+561-587, U+589, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-armenian-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2016, U+201B, U+201F-2021, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CB, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-extra-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-latin-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-cyrillic-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-greek-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+308, U+531-556, U+55A-55E, U+561-587, U+589, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-armenian-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2016, U+201B, U+201F-2021, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CB, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-extra-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-cyrillic-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-greek-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+308, U+531-556, U+55A-55E, U+561-587, U+589, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-armenian-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2016, U+201B, U+201F-2021, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CB, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-latin-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-cyrillic-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-greek-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+308, U+531-556, U+55A-55E, U+561-587, U+589, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-armenian-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2016, U+201B, U+201F-2021, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CB, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-extra-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-latin-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-cyrillic-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-greek-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "armenian",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+308, U+531-556, U+55A-55E, U+561-587, U+589, U+2010, U+2024, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-armenian-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2016, U+201B, U+201F-2021, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CB, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "jetbrains-mono-armenian-extra-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "100-italic.css": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "latin-italic.css": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70
+      ],
+      "latin-100-italic.css": [
+        0
+      ],
+      "cyrillic-italic.css": [
+        1,
+        11,
+        21,
+        31,
+        41,
+        51,
+        61,
+        71
+      ],
+      "cyrillic-100-italic.css": [
+        1
+      ],
+      "greek-italic.css": [
+        2,
+        12,
+        22,
+        32,
+        42,
+        52,
+        62,
+        72
+      ],
+      "greek-100-italic.css": [
+        2
+      ],
+      "armenian-italic.css": [
+        3,
+        13,
+        23,
+        33,
+        43,
+        53,
+        63,
+        73
+      ],
+      "armenian-100-italic.css": [
+        3
+      ],
+      "extra-italic.css": [
+        4,
+        14,
+        24,
+        34,
+        44,
+        54,
+        64,
+        74
+      ],
+      "extra-100-italic.css": [
+        4
+      ],
+      "100.css": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "latin.css": [
+        5,
+        15,
+        25,
+        35,
+        45,
+        55,
+        65,
+        75
+      ],
+      "latin-100.css": [
+        5
+      ],
+      "cyrillic.css": [
+        6,
+        16,
+        26,
+        36,
+        46,
+        56,
+        66,
+        76
+      ],
+      "cyrillic-100.css": [
+        6
+      ],
+      "greek.css": [
+        7,
+        17,
+        27,
+        37,
+        47,
+        57,
+        67,
+        77
+      ],
+      "greek-100.css": [
+        7
+      ],
+      "armenian.css": [
+        8,
+        18,
+        28,
+        38,
+        48,
+        58,
+        68,
+        78
+      ],
+      "armenian-100.css": [
+        8
+      ],
+      "extra.css": [
+        9,
+        19,
+        29,
+        39,
+        49,
+        59,
+        69,
+        79
+      ],
+      "extra-100.css": [
+        9
+      ],
+      "200-italic.css": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "latin-200-italic.css": [
+        10
+      ],
+      "cyrillic-200-italic.css": [
+        11
+      ],
+      "greek-200-italic.css": [
+        12
+      ],
+      "armenian-200-italic.css": [
+        13
+      ],
+      "extra-200-italic.css": [
+        14
+      ],
+      "200.css": [
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "latin-200.css": [
+        15
+      ],
+      "cyrillic-200.css": [
+        16
+      ],
+      "greek-200.css": [
+        17
+      ],
+      "armenian-200.css": [
+        18
+      ],
+      "extra-200.css": [
+        19
+      ],
+      "300-italic.css": [
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "latin-300-italic.css": [
+        20
+      ],
+      "cyrillic-300-italic.css": [
+        21
+      ],
+      "greek-300-italic.css": [
+        22
+      ],
+      "armenian-300-italic.css": [
+        23
+      ],
+      "extra-300-italic.css": [
+        24
+      ],
+      "300.css": [
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "latin-300.css": [
+        25
+      ],
+      "cyrillic-300.css": [
+        26
+      ],
+      "greek-300.css": [
+        27
+      ],
+      "armenian-300.css": [
+        28
+      ],
+      "extra-300.css": [
+        29
+      ],
+      "400-italic.css": [
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "latin-400-italic.css": [
+        30
+      ],
+      "cyrillic-400-italic.css": [
+        31
+      ],
+      "greek-400-italic.css": [
+        32
+      ],
+      "armenian-400-italic.css": [
+        33
+      ],
+      "extra-400-italic.css": [
+        34
+      ],
+      "400.css": [
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "latin-400.css": [
+        35
+      ],
+      "cyrillic-400.css": [
+        36
+      ],
+      "greek-400.css": [
+        37
+      ],
+      "armenian-400.css": [
+        38
+      ],
+      "extra-400.css": [
+        39
+      ],
+      "500-italic.css": [
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "latin-500-italic.css": [
+        40
+      ],
+      "cyrillic-500-italic.css": [
+        41
+      ],
+      "greek-500-italic.css": [
+        42
+      ],
+      "armenian-500-italic.css": [
+        43
+      ],
+      "extra-500-italic.css": [
+        44
+      ],
+      "500.css": [
+        45,
+        46,
+        47,
+        48,
+        49
+      ],
+      "latin-500.css": [
+        45
+      ],
+      "cyrillic-500.css": [
+        46
+      ],
+      "greek-500.css": [
+        47
+      ],
+      "armenian-500.css": [
+        48
+      ],
+      "extra-500.css": [
+        49
+      ],
+      "600-italic.css": [
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "latin-600-italic.css": [
+        50
+      ],
+      "cyrillic-600-italic.css": [
+        51
+      ],
+      "greek-600-italic.css": [
+        52
+      ],
+      "armenian-600-italic.css": [
+        53
+      ],
+      "extra-600-italic.css": [
+        54
+      ],
+      "600.css": [
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "latin-600.css": [
+        55
+      ],
+      "cyrillic-600.css": [
+        56
+      ],
+      "greek-600.css": [
+        57
+      ],
+      "armenian-600.css": [
+        58
+      ],
+      "extra-600.css": [
+        59
+      ],
+      "700-italic.css": [
+        60,
+        61,
+        62,
+        63,
+        64
+      ],
+      "latin-700-italic.css": [
+        60
+      ],
+      "cyrillic-700-italic.css": [
+        61
+      ],
+      "greek-700-italic.css": [
+        62
+      ],
+      "armenian-700-italic.css": [
+        63
+      ],
+      "extra-700-italic.css": [
+        64
+      ],
+      "700.css": [
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "latin-700.css": [
+        65
+      ],
+      "cyrillic-700.css": [
+        66
+      ],
+      "greek-700.css": [
+        67
+      ],
+      "armenian-700.css": [
+        68
+      ],
+      "extra-700.css": [
+        69
+      ],
+      "800-italic.css": [
+        70,
+        71,
+        72,
+        73,
+        74
+      ],
+      "latin-800-italic.css": [
+        70
+      ],
+      "cyrillic-800-italic.css": [
+        71
+      ],
+      "greek-800-italic.css": [
+        72
+      ],
+      "armenian-800-italic.css": [
+        73
+      ],
+      "extra-800-italic.css": [
+        74
+      ],
+      "800.css": [
+        75,
+        76,
+        77,
+        78,
+        79
+      ],
+      "latin-800.css": [
+        75
+      ],
+      "cyrillic-800.css": [
+        76
+      ],
+      "greek-800.css": [
+        77
+      ],
+      "armenian-800.css": [
+        78
+      ],
+      "extra-800.css": [
+        79
+      ],
+      "index.css": [
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    }
+  },
+  "files": {
+    "files/jetbrains-mono-armenian-armenian-100-italic.woff2": {
+      "sha256": "c472cf064b60439528ecee975fab13e9e3db24815f46e4ee5a093e2cc1198a67",
+      "size": 6208
+    },
+    "files/jetbrains-mono-armenian-armenian-100-normal.woff2": {
+      "sha256": "9175a5dc2d796878c8ef32ff909179bfd74b977e373f1b47afcb890e8911980f",
+      "size": 5628
+    },
+    "files/jetbrains-mono-armenian-armenian-200-italic.woff2": {
+      "sha256": "12af5e0675b75dea391e89e823258f2b0c253ed203c85ae19279f12fc374c02c",
+      "size": 6468
+    },
+    "files/jetbrains-mono-armenian-armenian-200-normal.woff2": {
+      "sha256": "5728ae514579843419d0c19014efe2d3bc6f8488d03814ea9c42476a52d9623e",
+      "size": 5820
+    },
+    "files/jetbrains-mono-armenian-armenian-300-italic.woff2": {
+      "sha256": "d97b32da29e250269cec3b61a552902175819db82d4b22e4fd0364c55217d1da",
+      "size": 6432
+    },
+    "files/jetbrains-mono-armenian-armenian-300-normal.woff2": {
+      "sha256": "2557dbfeda73ec7bb08bdbd900526249e011f3660aed0e8c3c323a7a568f0b17",
+      "size": 5748
+    },
+    "files/jetbrains-mono-armenian-armenian-400-italic.woff2": {
+      "sha256": "ba44ca9441a5890d5511f65b7523c266a6091abccd750183a3055d92c0992d16",
+      "size": 6252
+    },
+    "files/jetbrains-mono-armenian-armenian-400-normal.woff2": {
+      "sha256": "0df9020829e206e93c995eb186c8a88a7883e2b5b510028b91c57afc8bb53cfd",
+      "size": 5640
+    },
+    "files/jetbrains-mono-armenian-armenian-500-italic.woff2": {
+      "sha256": "24f15aaa9f28914c41b3fc318f499a8dac4627988369df99a70f4a816725b7f8",
+      "size": 6484
+    },
+    "files/jetbrains-mono-armenian-armenian-500-normal.woff2": {
+      "sha256": "00c916bf02175b3c3ff5f4e26180efd39def657a241f1ce10514e0b74a33c915",
+      "size": 5820
+    },
+    "files/jetbrains-mono-armenian-armenian-600-italic.woff2": {
+      "sha256": "ad2048b6846846ee495d9c52a1248524bc9ba7a32f8ba851a6bf7fd241b0ab2a",
+      "size": 6460
+    },
+    "files/jetbrains-mono-armenian-armenian-600-normal.woff2": {
+      "sha256": "fb92c60760842f5c16c1591f9db3b2da5ee6bc9723fcc081471cace3dfdc8d36",
+      "size": 5872
+    },
+    "files/jetbrains-mono-armenian-armenian-700-italic.woff2": {
+      "sha256": "2f509279f3005fc9aa50a64206d07e47ff46bd4fb8e502b0a15e88d630f0f4ef",
+      "size": 6380
+    },
+    "files/jetbrains-mono-armenian-armenian-700-normal.woff2": {
+      "sha256": "d564c34b5332d8d2f4cb46aef7e8577c887072667fc509cc0fd2102c625d0097",
+      "size": 5876
+    },
+    "files/jetbrains-mono-armenian-armenian-800-italic.woff2": {
+      "sha256": "516eb5d953711eae506c754a0718311d6f8dad760dbee30a8d490da05af1a349",
+      "size": 6252
+    },
+    "files/jetbrains-mono-armenian-armenian-800-normal.woff2": {
+      "sha256": "d73282749229813fd861cfc83f18b38de295813198bf0257a0e4e9a41f74a8da",
+      "size": 5720
+    },
+    "files/jetbrains-mono-armenian-cyrillic-100-italic.woff2": {
+      "sha256": "1b98fee23c3495fdc02c19e60c11767555762ddd77f500da03bf84b50b2108a7",
+      "size": 5836
+    },
+    "files/jetbrains-mono-armenian-cyrillic-100-normal.woff2": {
+      "sha256": "0e9c48532f00b1211dc2fee045223e0000bb4d0ff6bb37bd0451c94eac700f5f",
+      "size": 5100
+    },
+    "files/jetbrains-mono-armenian-cyrillic-200-italic.woff2": {
+      "sha256": "35c133ec2f44dcf0c9e0c29e45fa11e51848652773d3de9b14a37ae95474849a",
+      "size": 5924
+    },
+    "files/jetbrains-mono-armenian-cyrillic-200-normal.woff2": {
+      "sha256": "870e438ab36e9ca53d79b9bee5ce5ddc6a9a747e5be9ab0ee61a9e7e4744c25c",
+      "size": 5276
+    },
+    "files/jetbrains-mono-armenian-cyrillic-300-italic.woff2": {
+      "sha256": "145b224d54c27c6f35a70a9cc59c2596a1a08586c3fd12648279efd413798fc4",
+      "size": 5860
+    },
+    "files/jetbrains-mono-armenian-cyrillic-300-normal.woff2": {
+      "sha256": "dc4064509d1483c520963f9e0fcbb28f6cc0fff800cca221d169414893c1d814",
+      "size": 5236
+    },
+    "files/jetbrains-mono-armenian-cyrillic-400-italic.woff2": {
+      "sha256": "7d07377b17c7556c9688d3a23d6cb71f9a27f6e865da7d75d1354545c8a47f4a",
+      "size": 5812
+    },
+    "files/jetbrains-mono-armenian-cyrillic-400-normal.woff2": {
+      "sha256": "dfab812bc9dadb3ba4b42dea5781722fff77d8c33e8b937ec59e47bf24222d92",
+      "size": 5148
+    },
+    "files/jetbrains-mono-armenian-cyrillic-500-italic.woff2": {
+      "sha256": "238190d2779c59122201a1f1d006942fa87a8ba3d5b4a011083461fcebf60949",
+      "size": 5828
+    },
+    "files/jetbrains-mono-armenian-cyrillic-500-normal.woff2": {
+      "sha256": "aba275973a7999765cd59b365ffbeec27d02deeb46abc4ca0661525c11415e57",
+      "size": 5164
+    },
+    "files/jetbrains-mono-armenian-cyrillic-600-italic.woff2": {
+      "sha256": "abeed914a77c1b9bc99ef118751d34b3ef37415c312ad025cb3c61bc03271887",
+      "size": 5888
+    },
+    "files/jetbrains-mono-armenian-cyrillic-600-normal.woff2": {
+      "sha256": "1385c2da5af3442d06d8f8785adb085dc0061c9aec728123439be33f62c918c5",
+      "size": 5192
+    },
+    "files/jetbrains-mono-armenian-cyrillic-700-italic.woff2": {
+      "sha256": "ef5fad71d4fb524ac3ab266d3375964914899cf6ea07de5f969b1e3dc647b6dc",
+      "size": 5840
+    },
+    "files/jetbrains-mono-armenian-cyrillic-700-normal.woff2": {
+      "sha256": "3c854efe64dc0297b1f7b9d14875f77cc1c6e82ccfc755b9c10c7047c19a9043",
+      "size": 5156
+    },
+    "files/jetbrains-mono-armenian-cyrillic-800-italic.woff2": {
+      "sha256": "def18e69dfb660f42d16ee0b01a5654aa9fc381a7065d91a37fe54bad7acccff",
+      "size": 5772
+    },
+    "files/jetbrains-mono-armenian-cyrillic-800-normal.woff2": {
+      "sha256": "750cdc0a23cbe66c4f1f14f48a99a835fdfcd5c7d05e9c9b56e3caa496fd1235",
+      "size": 5200
+    },
+    "files/jetbrains-mono-armenian-extra-100-italic.woff2": {
+      "sha256": "626554c32f1c191c5a19e282eb231051a10d47a3cf377c532eb132e3ce1a65f5",
+      "size": 33512
+    },
+    "files/jetbrains-mono-armenian-extra-100-normal.woff2": {
+      "sha256": "90ba3ad3bafc39e3133fc4bbe2b09e2f44f0080fca68d8bad8ef838d45897bbb",
+      "size": 30932
+    },
+    "files/jetbrains-mono-armenian-extra-200-italic.woff2": {
+      "sha256": "deb1eb6e12ff4ebf73a3a5842b7cc26bc0ef533858264a0e8667ca0bc401422e",
+      "size": 34336
+    },
+    "files/jetbrains-mono-armenian-extra-200-normal.woff2": {
+      "sha256": "e941de341744622eaf98536fb9c8a1f529e4283fca8cd0f3c1ba83042e930bf1",
+      "size": 31912
+    },
+    "files/jetbrains-mono-armenian-extra-300-italic.woff2": {
+      "sha256": "2ca15337990d693558f5986c0612f2a9c6889334cded7b0de2f83457518d1253",
+      "size": 34384
+    },
+    "files/jetbrains-mono-armenian-extra-300-normal.woff2": {
+      "sha256": "005628cb5b2ef28f41148379349521f0192e0cac5aa1b3c325cabfa9706dac4f",
+      "size": 31788
+    },
+    "files/jetbrains-mono-armenian-extra-400-italic.woff2": {
+      "sha256": "16d4a0d0eec29ad3947af4ef45c3e83ebb6ff5285c51c0830f52dfac1f8c0764",
+      "size": 33752
+    },
+    "files/jetbrains-mono-armenian-extra-400-normal.woff2": {
+      "sha256": "6287ede293c1cf1e739bad41f88b7261981e00622b8fc0c702a6a504dd6cb4ac",
+      "size": 31460
+    },
+    "files/jetbrains-mono-armenian-extra-500-italic.woff2": {
+      "sha256": "c255502f1400b359af81384d44d46daaed987af8c5d8346cafe6d21c231e83a6",
+      "size": 34668
+    },
+    "files/jetbrains-mono-armenian-extra-500-normal.woff2": {
+      "sha256": "5da45316559ef0321eddaa28b2efa49cf34356062fafe0cb2b56a96c5485b9c4",
+      "size": 32064
+    },
+    "files/jetbrains-mono-armenian-extra-600-italic.woff2": {
+      "sha256": "0d73cee2f66e095fbc01b8285e6149e9f5a093e4cddbe1c6cd1342345033b66b",
+      "size": 34532
+    },
+    "files/jetbrains-mono-armenian-extra-600-normal.woff2": {
+      "sha256": "d26ed195c9a01700e07863cd006dfea4787ea5fd35a4a09d74c25d80e96441e0",
+      "size": 32108
+    },
+    "files/jetbrains-mono-armenian-extra-700-italic.woff2": {
+      "sha256": "6b094667a31511da1a32e591975247352bc0fa814f1579681e69ce296f9bd2e1",
+      "size": 34476
+    },
+    "files/jetbrains-mono-armenian-extra-700-normal.woff2": {
+      "sha256": "539490e2245868d9e1fb46db4cb87c064b7cc0e57a8cfc38a8c1346220a88a08",
+      "size": 32100
+    },
+    "files/jetbrains-mono-armenian-extra-800-italic.woff2": {
+      "sha256": "a390482be5eec660da936a9021eb97a382b6b0ab9a14e70f1ac4b6f51c9738f1",
+      "size": 33588
+    },
+    "files/jetbrains-mono-armenian-extra-800-normal.woff2": {
+      "sha256": "ced81de54575b9835032cc064d2cd084d2b1229963072c7502c16c362fa6adb6",
+      "size": 31380
+    },
+    "files/jetbrains-mono-armenian-greek-100-italic.woff2": {
+      "sha256": "643492392403f3610b9b0ee6af4d8e846015887e6c9536c852709fdfbf304207",
+      "size": 4284
+    },
+    "files/jetbrains-mono-armenian-greek-100-normal.woff2": {
+      "sha256": "d229fc0456f4a22cd7b0090f92ab42e74482e3c7d8635e96388b508a2f6cad19",
+      "size": 3888
+    },
+    "files/jetbrains-mono-armenian-greek-200-italic.woff2": {
+      "sha256": "544d4cf171712f95e078e8c791392eec67a3471e312fa738b984c47e2d26aa10",
+      "size": 4352
+    },
+    "files/jetbrains-mono-armenian-greek-200-normal.woff2": {
+      "sha256": "cc5a079271a81962956a91a16b7a795bd6677e5e2e49fe2131160156d4a9762b",
+      "size": 3984
+    },
+    "files/jetbrains-mono-armenian-greek-300-italic.woff2": {
+      "sha256": "90421d18cd865ed4673b15e805332c76d142c1b20120577ed13bd40d8ca5f8f7",
+      "size": 4376
+    },
+    "files/jetbrains-mono-armenian-greek-300-normal.woff2": {
+      "sha256": "bdf16524653cf85ef69238c4fa9264d5a46eeae97af616ef1ba369df3d5e7d79",
+      "size": 4000
+    },
+    "files/jetbrains-mono-armenian-greek-400-italic.woff2": {
+      "sha256": "439d0434ee97e9408d5683c6917212050423ad29dc922f373e812e20eeb9f10a",
+      "size": 4344
+    },
+    "files/jetbrains-mono-armenian-greek-400-normal.woff2": {
+      "sha256": "2170949826245cb8073a721552f1a17513cde6451250028145e64ca6321c3027",
+      "size": 3960
+    },
+    "files/jetbrains-mono-armenian-greek-500-italic.woff2": {
+      "sha256": "e6f5c185373cc7233e1afc90e54df7d954f331a5e4707aee60b369f579a28b28",
+      "size": 4400
+    },
+    "files/jetbrains-mono-armenian-greek-500-normal.woff2": {
+      "sha256": "7f844352cbc1594090bd1ecbae580417298ff1dc372e64195d8c11c91065c834",
+      "size": 4016
+    },
+    "files/jetbrains-mono-armenian-greek-600-italic.woff2": {
+      "sha256": "c4e6305ae6bc3cb60921503cd9464e2c90af81347189ee2946fd565033603174",
+      "size": 4404
+    },
+    "files/jetbrains-mono-armenian-greek-600-normal.woff2": {
+      "sha256": "c3e721dfaf020305782d922d09b1c3b71059483375d74d4f4a6264cbb71565b4",
+      "size": 3960
+    },
+    "files/jetbrains-mono-armenian-greek-700-italic.woff2": {
+      "sha256": "e24ac9a3fbf61e9ed1c9ede8a26d747122c6faebe6233c292c25a0f6588985dc",
+      "size": 4344
+    },
+    "files/jetbrains-mono-armenian-greek-700-normal.woff2": {
+      "sha256": "78fa9482216606e22b57521abc44e4e3e8b3f521e7274375c895a6307e710bc9",
+      "size": 3952
+    },
+    "files/jetbrains-mono-armenian-greek-800-italic.woff2": {
+      "sha256": "498d532aeb697b6c2e1559f84a63b7d80ff3fd0fc244c8d532e235ec208b7476",
+      "size": 4296
+    },
+    "files/jetbrains-mono-armenian-greek-800-normal.woff2": {
+      "sha256": "d613ccdb9a094a537295594b2376a3e620be719bfb1f06f14b34a564f0c2d71c",
+      "size": 3992
+    },
+    "files/jetbrains-mono-armenian-latin-100-italic.woff2": {
+      "sha256": "7091880b53feb78ff5388294ce11a87ac9e04754d3d80e6993a633a8297003a3",
+      "size": 20588
+    },
+    "files/jetbrains-mono-armenian-latin-100-normal.woff2": {
+      "sha256": "62d880acff237d2c915b2ab49040dd87c3b9ac1c9461fb0ad604740e3862d726",
+      "size": 19652
+    },
+    "files/jetbrains-mono-armenian-latin-200-italic.woff2": {
+      "sha256": "b3579dad4e3515ec8198a7f9ef4067ba4f3a8868e3ef9065ab2c4ffbd0dc6792",
+      "size": 21304
+    },
+    "files/jetbrains-mono-armenian-latin-200-normal.woff2": {
+      "sha256": "badcd9fe90937742509260831a7b965d8e5b8b71b3afc9357916f088b9155d3c",
+      "size": 20360
+    },
+    "files/jetbrains-mono-armenian-latin-300-italic.woff2": {
+      "sha256": "64962fb60ff00f5fa0f166f95baa58bffef5288917560c1da3c405652c577b19",
+      "size": 21120
+    },
+    "files/jetbrains-mono-armenian-latin-300-normal.woff2": {
+      "sha256": "6dc702bb3c3535462da806084b4fdbd9b77578d3c1066d52ba348c81a2dc3a1d",
+      "size": 20000
+    },
+    "files/jetbrains-mono-armenian-latin-400-italic.woff2": {
+      "sha256": "bcfcb6e577c644acb9b8f9beb9391529c7727e3f4df4d7c14ac5e39032b2c404",
+      "size": 20304
+    },
+    "files/jetbrains-mono-armenian-latin-400-normal.woff2": {
+      "sha256": "f82b01c3f7bae08634c19a7ddcbd246b56691c04ae94533ec17ed7943f773378",
+      "size": 19464
+    },
+    "files/jetbrains-mono-armenian-latin-500-italic.woff2": {
+      "sha256": "c7ac8a420b0a87d5039fb1a2e10730ec95e2b5b69d0e41ee6a377461d5794d92",
+      "size": 21304
+    },
+    "files/jetbrains-mono-armenian-latin-500-normal.woff2": {
+      "sha256": "221802ae1b4457efd61906fc544391df901228a4c32f6c6fcf94d8355a1047f4",
+      "size": 20220
+    },
+    "files/jetbrains-mono-armenian-latin-600-italic.woff2": {
+      "sha256": "b8940b7df94ebd93aac06868f04bc43a35f0df1098e3a47937c14f7ccecd01f6",
+      "size": 21316
+    },
+    "files/jetbrains-mono-armenian-latin-600-normal.woff2": {
+      "sha256": "b7c06795da2e1a306689f85addf735cfd83d3c7111eea705ecfddb270b8cbf3b",
+      "size": 20328
+    },
+    "files/jetbrains-mono-armenian-latin-700-italic.woff2": {
+      "sha256": "6f03ba430b47306c1863a3150990a89915aff376056860586312d7e2e8300965",
+      "size": 21252
+    },
+    "files/jetbrains-mono-armenian-latin-700-normal.woff2": {
+      "sha256": "db0a8600e65ebc0860c39978d697afc3ac6cab961df51b4071ea25fb3c88b8ce",
+      "size": 20312
+    },
+    "files/jetbrains-mono-armenian-latin-800-italic.woff2": {
+      "sha256": "4965ccfc854786203902efcbc08befe5810411813c08335c4e29b4c2d668adde",
+      "size": 20492
+    },
+    "files/jetbrains-mono-armenian-latin-800-normal.woff2": {
+      "sha256": "19d622382e30f541d49897e93f74516747a70cbf95d29f7d95c5849c828ad907",
+      "size": 19552
+    }
+  }
+}

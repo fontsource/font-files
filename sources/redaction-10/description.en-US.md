@@ -1,1 +1,1 @@
-Redaction 10 is the lightest degraded grade in the Redaction family, introducing subtle bitmap wear while preserving most of the original letterforms. The series reflects how legal documents lose detail as they pass through repeated faxing, photocopying, and scanning.
+At first glance Redaction 10 looks much like the original serif drawn for *The Redaction* at MoMA PS1. Up close, tiny steps appear where the serifs curve into the stems. This is the first trace of the wear that photocopying leaves on a legal document.

@@ -1,1 +1,1 @@
-Ostsatz Gegenstrom takes its narrow letters and uneven breaks from East German punk posters of the late 1980s. Even the numerals sit at an angle.
+Uneven breaks cut through the narrow letters of Ostsatz Gegenstrom, and even the numerals sit at an angle. Two East German punk posters inspired the design, one for a 1987 concert on the Spree and the other for a spring festival in Berlin-Lichtenberg two years later.

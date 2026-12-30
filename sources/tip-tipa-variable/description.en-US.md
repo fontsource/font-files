@@ -1,0 +1,1 @@
+Ink drips from the Hebrew and Latin letters of Tip Tipa Variable, with a separate control for droplets that splash clear of the strokes. The Hebrew expression טיפ טיפה means “a tiny bit.” Tom Bigelajzen took the last word, “drop,” literally.

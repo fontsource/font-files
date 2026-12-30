@@ -1,1 +1,1 @@
-Because We Build pairs narrow, hand-drawn capitals with small serifs. In a pair of identical uppercase letters, the second can take a smaller form. The design comes from the lettering for Red Hat’s Because We Had To series.
+Because We Build pairs narrow, lightly serifed capitals with smaller alternates for repeated letters. For Red Hat’s *Because We Had To* series, three designers collected handwriting from friends and colleagues to give each article its own lettering.

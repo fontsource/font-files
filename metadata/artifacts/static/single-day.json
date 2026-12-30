@@ -1,5 +1,5 @@
 {
-  "artifact": "98e5389ef3c5d9f3f6d65cf4048907c3544a880b99936bfbe0dc637c7897c473",
+  "artifact": "15789a49ffde45c1ed0fd6c104fe023939af95596059da7fc2737e9d5f4b562c",
   "metadata": {
     "schemaVersion": 1,
     "id": "single-day",
@@ -25,21 +25,6 @@
     "family": "Single Day",
     "sourceModified": "2026-03-12",
     "faces": [
-      {
-        "subset": "korean",
-        "weight": 400,
-        "style": "normal",
-        "unicodeRange": "U+0, U+D, U+20, U+3131-3163, U+3165-318E, U+AC00-D7A3",
-        "sliceIndex": 0,
-        "isVariable": false,
-        "stretch": null,
-        "sources": [
-          {
-            "filename": "single-day-korean-400-normal.woff2",
-            "format": "woff2"
-          }
-        ]
-      },
       {
         "subset": "korean",
         "weight": 400,
@@ -1361,6 +1346,21 @@
         ]
       },
       {
+        "subset": "korean",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+3131-3163, U+3165-318E, U+AC00-D7A3",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "single-day-korean-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
         "subset": "extra",
         "weight": 400,
         "style": "normal",
@@ -1377,13 +1377,8 @@
       }
     ],
     "entrypoints": {
-      "korean.css": [
-        0
-      ],
-      "korean-400.css": [
-        0
-      ],
       "400.css": [
+        0,
         1,
         2,
         3,
@@ -1471,8 +1466,13 @@
         85,
         86,
         87,
-        88,
         89
+      ],
+      "korean.css": [
+        88
+      ],
+      "korean-400.css": [
+        88
       ],
       "extra.css": [
         89
@@ -1481,6 +1481,7 @@
         89
       ],
       "index.css": [
+        0,
         1,
         2,
         3,
@@ -1568,10 +1569,10 @@
         85,
         86,
         87,
-        88,
         89
       ],
       "latin-400.css": [
+        0,
         1,
         2,
         3,
@@ -1659,10 +1660,10 @@
         85,
         86,
         87,
-        88,
         89
       ],
       "latin.css": [
+        0,
         1,
         2,
         3,
@@ -1750,7 +1751,6 @@
         85,
         86,
         87,
-        88,
         89
       ]
     }

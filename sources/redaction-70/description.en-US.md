@@ -1,1 +1,1 @@
-Redaction 70 is a strongly degraded grade of the Redaction family, pushing its serif forms toward coarse bitmap shapes while retaining enough structure to read. It reflects the damage accumulated through repeated document reproduction.
+The coarse grid of Redaction 70 gives small details unexpected weight. In the regular cut, the square dot on the lowercase i is twice as wide as the stem below it. The design is one step away from the near disappearance of the original letters in Redaction 100.

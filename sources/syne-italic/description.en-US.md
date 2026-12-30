@@ -1,3 +1,1 @@
-Syne Italic is the flourished italic companion from the original Syne family designed for the French art center Synesthésie. It shares the regular face’s x-height and optical weight, drawing its structure from Renaissance italics and its distinctive gesture from trackpad calligraphy.
-
-The modern Syne family no longer publishes this standalone italic, so this source preserves the official archived design.
+Syne Italic matches the upright’s lowercase height and weight but takes its flourishes from Robert Granjon’s Renaissance italics. For the French art center Synesthésie, Bonjour Monde wanted a family whose members could be as different as the artists who met there. To find the gesture of the strokes, Lucas Descroix tried writing calligraphy on a trackpad.

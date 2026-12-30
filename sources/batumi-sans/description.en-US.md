@@ -1,0 +1,1 @@
+Batumi Sans picks up where the widths of Fira Sans leave off. The expanded cut is about fifteen percent wider than the original, while the narrower cuts pair the condensed Latin letters with Georgian drawn to match. The family builds on the multilingual designs of FiraGO and Fira Sans.

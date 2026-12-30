@@ -1,0 +1,1 @@
+Admiralty Serif Fullrange expands the low-contrast serif that Lei Yutian drew for replies in a chat interface. Its proportions range from narrow to wide, and the corners can be rounded independently of the weight.

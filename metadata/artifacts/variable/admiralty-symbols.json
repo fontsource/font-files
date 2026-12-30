@@ -1,0 +1,98 @@
+{
+  "artifact": "105c9687d5834771b06b78c4a06e70efdb7066a0159383316b2f7775826fbbc5",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "admiralty-symbols",
+    "family": "Admiralty Symbols",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 The Admiralty Project Authors (https://github.com/cosmoluei/admiralty-fonts)",
+    "category": "display",
+    "variable": true,
+    "weights": [
+      "400 700"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Admiralty Symbols",
+    "sourceModified": "2026-12-28",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+20",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "admiralty-symbols-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": "U+E000-E136",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 400,
+            "max": 700,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "admiralty-symbols-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        0,
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/admiralty-symbols-extra-wght-normal.woff2": {
+      "sha256": "5b9ecd5698869b082429a72992cee525b4f376b2bf4133cd92490fedd4f2f020",
+      "size": 122840
+    },
+    "files/admiralty-symbols-latin-wght-normal.woff2": {
+      "sha256": "1f1d45a1b3efa432f43ff38f167f86ed92a6185fbc9c8278f1b1ec8c327ee817",
+      "size": 716
+    }
+  }
+}
