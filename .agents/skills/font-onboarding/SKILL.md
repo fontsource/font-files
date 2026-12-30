@@ -24,6 +24,11 @@ Use only the steps the request needs. For a font request audit, stop after step 
 - [ ] For eligible families, follow the [recipe instructions](../../../CONTRIBUTING.md#track-an-existing-github-release). Verify the originals and OFL notices, include the recipe and generated lock together, and run `mise run update-fonts --check <name>`. Report failures or sanitizer warnings for review rather than changing sources to make a recipe pass.
 - [ ] Record only the faces present in the originals. Report unexpected differences from the designer’s webfonts in the PR. Don’t flag optional features such as stylistic sets removed by webfont subsetting unless requested for the web. The ZIP keeps the originals in `desktop/`.
 
+### Check the family name
+
+- [ ] Verify spelling and capitalization in the designer’s specimen or README. A Reserved Font Name may refer to a parent family. Flag conflicting evidence rather than guessing.
+- [ ] If the styling differs from `family`, set `displayName` in `sources/<id>/metadata.json` (for example, `"family": "Undefined Medium", "displayName": "undefined medium"`). Use it in descriptions, even at the start of a sentence. Keep existing IDs, package names and CSS family names unchanged.
+
 ### Record the family website
 
 - [ ] Look for the designer’s official typeface page or interactive specimen in the upstream README, repository website and designer’s release notes. Open the link and verify that it still describes the family and edition being added. For a shared site, check each family separately.
