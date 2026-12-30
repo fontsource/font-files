@@ -1,11 +1,4 @@
-# Copy to <holder>.toml and replace the examples after written approval.
-# Use the mailbox reference and the holder's public name, never contact details.
-id = "RFN-0042"
 holder = "Example Foundry"
 granted = "2026-06-01"
 reservedNames = ["Example"]
-
-# Include only covered families. Copy each fingerprint from mise run audit-rfn.
-[families]
-"google/example-sans" = "<fingerprint from audit>"
-"fontsource/example-mono" = "<fingerprint from audit>"
+families = ["google/example-sans", "fontsource/example-mono"]
