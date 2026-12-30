@@ -41,7 +41,8 @@ Use only the steps the request needs. For a font request audit, stop after step 
 - [ ] Verify that the designer, foundry or maintainer invites voluntary support for this project. Skip membership-only pages. Don't infer a recipient from a shared credit, a fork or a generic profile.
 - [ ] Prefer the creator’s donation page or a direct link to the support section of the official project page or README. If there’s no usable support page, use a verified link the creator supplied, such as their GitHub Sponsors page. Don’t preselect a provider, amount, currency, tier or payment frequency.
 - [ ] Open the HTTPS link and check that it lands on a clear invitation to donate. Verify the recipient and payment destination against first-party evidence without sending money. Avoid generic homepages and links that bury the donation options.
-- [ ] Include the recipient, destination and first-party evidence in the review notes. Match both the family ID and `project.repository` against the [family donation list](https://github.com/fontsource/fontsource/blob/main/website/app/utils/family-donations.ts) and propose additions, corrections or removals in fontsource/fontsource. Don't put payment links in source metadata or descriptions. If nothing is verified, skip the link, not the font.
+- [ ] For each verified family, set `project.donation` in `sources/<id>/metadata.json` beside `project.homepage`: `{ "name": "Recipient", "url": "https://example.org/support" }`. Include first-party evidence in the PR. Keep payment links out of descriptions.
+- [ ] Remove stale links. If `project.repository` changes, remove the previous donation and review the new source before restoring it. If nothing is verified, skip the link, not the font.
 
 ## 3. Describe the design
 
