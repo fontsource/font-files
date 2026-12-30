@@ -21,7 +21,8 @@ jobs:
 
   build:
     name: Verify font packages
-    timeout-minutes: 60
+    # PRs also build each changed family, including large CJK batches.
+    timeout-minutes: ${{ github.event_name == 'pull_request' && 180 || 60 }}
     env:
       FONTSOURCE_TOOLING: ${{ github.workspace }}/.fontsource/tooling
     runs-on: ubuntu-24.04

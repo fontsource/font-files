@@ -48,6 +48,15 @@ Use only the steps the request needs. For a font request audit, stop after step 
 - [ ] Set `project.homepage` in `sources/<id>/metadata.json` to the verified HTTPS page, keeping `project.repository` and `project.revision` for the source. For example, Hibana and Hibana SC share [one specimen](https://pygmalion.xyz/typefaces/hibana).
 - [ ] Omit the field if there is no distinct, verified site. Don’t use a generic profile, catalog listing, download or repository URL. Recheck the destination on updates.
 
+### Check for a donation link
+
+- [ ] On additions and updates, check the official family page, upstream README and repository Sponsor links, even if the request doesn't mention donations. Treat submitted links as leads, not proof.
+- [ ] Verify that the designer, foundry or maintainer invites voluntary support for this project. Skip membership-only pages. Don't infer a recipient from a shared credit, a fork or a generic profile.
+- [ ] Prefer the creator’s donation page or a direct link to the support section of the official project page or README. If there’s no usable support page, use a verified link the creator supplied, such as their GitHub Sponsors page. Don’t preselect a provider, amount, currency, tier or payment frequency.
+- [ ] Open the HTTPS link and check that it lands on a clear invitation to donate. Verify the recipient and payment destination against first-party evidence without sending money. Avoid generic homepages and links that bury the donation options.
+- [ ] For each verified family, set `project.donation` in `sources/<id>/metadata.json` beside `project.homepage`: `{ "name": "Recipient", "url": "https://example.org/support" }`. Include first-party evidence in the PR. Keep payment links out of descriptions.
+- [ ] Remove stale links. If `project.repository` changes, remove the previous donation and review the new source before restoring it. If nothing is verified, skip the link, not the font.
+
 ## 3. Describe the design
 
 Start with the designer’s account of **this family and edition**. Look for an official description on the designer’s site, in the upstream README or in a specimen. Check the Google Fonts description for the same family if available. Compare the text with the release we package, especially when several editions share a page.
