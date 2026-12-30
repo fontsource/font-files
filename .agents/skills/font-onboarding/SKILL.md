@@ -21,7 +21,7 @@ Use only the steps the request needs. For a font request audit, stop after step 
 - [ ] Follow the [build steps](../../../CONTRIBUTING.md#check-and-submit). Run `mise run check-ots` before inspecting the originals and again before verifying or previewing the generated webfonts. If OTS fails or can’t run, stop and report the error. Don’t rewrite the originals. Note any warnings in the PR.
 - [ ] Keep the family under `sources/<id>/`. Build its static and variable packages outside the checkout with the CLI in the contribution guide. Keep the original license and notices intact.
 - [ ] For eligible families, follow the [recipe instructions](../../../CONTRIBUTING.md#track-an-existing-github-release). Verify the originals and OFL notices, include the recipe and generated lock together, and run `mise run update-fonts --check <name>`. Report failures or sanitizer warnings for review rather than changing sources to make a recipe pass.
-- [ ] Record only the faces present in the originals. Report any differences from the designer’s webfonts in the PR.
+- [ ] Record only the faces present in the originals. Report unexpected differences from the designer’s webfonts in the PR. Don’t flag optional features such as stylistic sets removed by webfont subsetting unless requested for the web. The ZIP keeps the originals in `desktop/`.
 
 ### Record the family website
 
