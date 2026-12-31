@@ -1,0 +1,27 @@
+$metadata: (
+  'id': 'illusion-book',
+  'family': 'Illusion Book',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('latin', 'cyrillic', 'greek', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+A1-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+20AC, U+2122', 'sources': (('filename': 'illusion-book-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'cyrillic', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20, U+401-45F, U+2116', 'sources': (('filename': 'illusion-book-cyrillic-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'greek', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20, U+37A, U+384-386, U+388-38A, U+38C, U+38E-3A1, U+3A3-3CE', 'sources': (('filename': 'illusion-book-greek-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+100-130, U+132-151, U+154-17F, U+192, U+218-21B, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+1E02-1E03, U+1E0A-1E0B, U+1E1E-1E1F, U+1E40-1E41, U+1E56-1E57, U+1E60-1E61, U+1E6A-1E6B, U+1E80-1E85, U+1EF2-1EF3, U+2015, U+2020-2021, U+2030, U+20AF, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+E000-E0EA, U+FB00-FB06', 'sources': (('filename': 'illusion-book-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (1, 2, 0, 3,),
+    'latin.css': (0,),
+    'latin-400.css': (0,),
+    'cyrillic.css': (1,),
+    'cyrillic-400.css': (1,),
+    'greek.css': (2,),
+    'greek-400.css': (2,),
+    'extra.css': (3,),
+    'extra-400.css': (3,),
+    'index.css': (1, 2, 0, 3,),
+  ),
+) !default;

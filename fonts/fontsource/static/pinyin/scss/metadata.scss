@@ -1,0 +1,21 @@
+$metadata: (
+  'id': 'pinyin',
+  'family': 'pinyin',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('latin', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-22, U+26-29, U+2C-2E, U+30-3B, U+3F-5B, U+5D, U+5F, U+61-7B, U+7D, U+E0-E1, U+E8-E9, U+EC-ED, U+F2-F3, U+F9-FA, U+FC', 'sources': (('filename': 'pinyin-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+101, U+113, U+11B, U+12B, U+14D, U+16B, U+1CE, U+1D0, U+1D2, U+1D4, U+1D6, U+1D8, U+1DA, U+1DC', 'sources': (('filename': 'pinyin-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1,),
+    'latin.css': (0,),
+    'latin-400.css': (0,),
+    'extra.css': (1,),
+    'extra-400.css': (1,),
+    'index.css': (0, 1,),
+  ),
+) !default;
