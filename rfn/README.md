@@ -6,9 +6,9 @@ permission in the shared inbox at `hello@fontsource.org`, not in Git.
 
 ## Track a request
 
-Check this directory and the shared mailbox before taking the next unused
-number. Never reuse a reference, even if a draft was discarded. Use one ID
-for all families in a request. Start with the proposed provider/family IDs:
+Check this directory, the inbox, Sent and Drafts before assigning the next
+unused ID. Use one ID for all families in a request. Never reuse it, even
+if a draft was discarded. Start with the proposed provider/family IDs:
 
 ```toml
 status = "draft"
@@ -44,10 +44,8 @@ replies before following up. The report reads Git, not Gmail.
 ## Email template
 
 Send as **Ayu at Fontsource** using the shared inbox for both From and Reply-To.
-Check the inbox, Sent and Drafts before preparing a request.
-Assign one unused `RFN-####` to each new request, not each family. Replace
-`RFN-0000` below. Keep that reference on its own line and reuse it when
-following up on the same request.
+Replace `RFN-0000` with the request ID. Keep the reference on its own line
+and use the same ID for follow-ups.
 
 Address the person or team by name. Use the family name in the subject and
 copy the reserved name exactly from the license. They can differ. If the
@@ -116,8 +114,7 @@ the terms with the holder before marking the request approved.
 Commit the record before auditing. Review any `recheck` or `unlisted` result
 against the written permission. An audit is not a substitute for that review.
 
-From an installed [Fontsource](https://github.com/fontsource/fontsource)
-checkout, run:
+From the same Fontsource checkout, run:
 
 ```sh
 mise run audit-rfn /absolute/path/to/font-files
