@@ -1,9 +1,45 @@
-# Reserved Font Name agreements
+# Reserved Font Name requests and agreements
 
-This is a public record of approved RFNs for the fonts we distribute in this project.
+Track each request in one `rfn/RFN-####.toml` file. **Only an approved
+agreement grants permission.** Keep contact details, messages and written
+permission in the shared inbox at `hello@fontsource.org`, not in Git.
 
-Keep written permission in the shared inbox at `hello@fontsource.org`.
-Publish only the approved details, not the correspondence or contact addresses.
+## Track a request
+
+Check this directory and the shared mailbox before taking the next unused
+number. Never reuse a reference, even if a draft was discarded. Use one ID
+for all families in a request. Start with the proposed provider/family IDs:
+
+```toml
+status = "draft"
+families = ["fontsource/example-sans", "fontsource/example-mono"]
+```
+
+Update the same file when the request changes:
+
+| Status | When to use it |
+| --- | --- |
+| `review` | An earlier ID needs reconciliation. Check the mailbox and scope before taking action. |
+| `draft` | Request prepared. This does not confirm a Gmail draft exists or that mail was sent. |
+| `pending` | Confirmed in Sent. Add the original send date, e.g. `sent = "2026-06-01"`. |
+| `approved` | Written permission covers the requested use. Complete [the approval fields](_example.toml). |
+| `declined` or `closed` | Permission was refused or follow-up has ended. Keep the ID reserved. |
+| `merged` | Another request covers this ID. Replace the family list with `into = "RFN-0042"` pointing to that request. |
+
+Keep `sent` if known when moving from pending to approved, declined or
+closed. Only approvals have `holder`, `granted` and `reservedNames`.
+A proposed family ID is not a commitment to distribute the font.
+
+From an installed [Fontsource](https://github.com/fontsource/fontsource)
+checkout, list committed requests, including families not yet in the catalog:
+
+```sh
+mise run audit-rfn /absolute/path/to/font-files --requests
+```
+
+To review outstanding requests oldest first, pipe the output through
+`awk -F '\t' '$2 == "pending"' | sort -k3,3`. Check the shared inbox for
+replies before following up. The report reads Git, not Gmail.
 
 ## Email template
 
@@ -68,14 +104,14 @@ Reference: RFN-0000
 
 ## Backfill or review a family
 
-After confirming written approval, copy [the example](_example.toml) to
-`rfn/RFN-####.toml` using the request reference. Record the public holder
-name, reply date, exact reserved names and only the approved provider/family
-IDs. Use one record per agreement, not per family or holder.
+After confirming written approval, update the request to match
+[the example](_example.toml). Record the public holder name, reply date,
+exact reserved names and only the approved provider/family IDs. For a
+backfill, use the reference from the original request.
 
 Only record permissions that cover the standard request above. If a reply
 limits permission to a particular release or omits requested rights, confirm
-the terms with the holder before adding a record.
+the terms with the holder before marking the request approved.
 
 Commit the record before auditing. Review any `recheck` or `unlisted` result
 against the written permission. An audit is not a substitute for that review.

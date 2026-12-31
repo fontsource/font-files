@@ -20,14 +20,17 @@ Use only the steps the request needs. For a font request audit, stop after step 
 
 - [ ] Check the license, [RFN records](../../../rfn/README.md) and original
   issue or PR for written permission covering the names and changes we need.
-  The request form’s answer and contact address are leads, not permission.
+  Only `approved` records count. A request, email address or draft is not
+  permission.
 - [ ] When asked for outreach, prepare private drafts only. Use the
   [email template](../../../rfn/README.md#email-template) and adapt the
   greeting and family list. If authority is unclear, ask for a referral.
 - [ ] Check Sent and Drafts for the standalone `Reference: RFN-####` line,
   including references merged into a group. Skip matches. For a related
   request, review the thread for uncovered families before following up.
-  Flag any mailbox checks you couldn’t perform.
+  Check the same ID in `rfn/` and update its status rather than assigning
+  another ID. Only mark it pending after confirming the send date. Flag
+  any mailbox checks you couldn’t perform.
 
 ## 2. Package the family
 
