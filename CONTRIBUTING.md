@@ -132,8 +132,12 @@ in GraphQL batches of up to 25 repositories. Changed or incomplete results
 still require a full replay. Matching metadata does not verify the actual
 bytes or local files; those checks wait for the next audit.
 
-The Release App uses separate tokens for read-only discovery and for the
-branch and PR. It opens one ready-for-review PR titled `chore(fonts): update recipes`
+Recipe health groups whole recipes by font size and family count. Each
+parallel batch gets its own read-only token. If a batch times out or has
+no report, the PR stays untouched. Rerun **all jobs** so the reports come
+from the same attempt.
+
+The Release App uses a separate token for the branch and PR. It opens one ready-for-review PR titled `chore(fonts): update recipes`
 on `automation/font-recipes` with verified updates, links to the releases
 and a summary of selected and upstream file changes. Families that fail verification keep their previous pins. A failed check still fails the workflow. If
 nothing verified, check the run summary: an existing PR keeps its old diff

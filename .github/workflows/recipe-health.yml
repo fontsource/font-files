@@ -16,14 +16,14 @@ defaults:
     shell: bash
 
 jobs:
-  check:
+  plan:
+    name: Balance recipe checks across runners
     if: ${{ github.repository == 'fontsource/font-files' && github.ref == 'refs/heads/main' }}
-    name: Replay recipes and check upstream releases
     runs-on: ubuntu-24.04
-    environment: release
-    timeout-minutes: 90
+    timeout-minutes: 20
     outputs:
-      review: ${{ steps.upload.outputs.artifact-id }}
+      batches: ${{ steps.plan.outputs.batches }}
+      discover: ${{ steps.plan.outputs.discover }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -31,8 +31,39 @@ jobs:
           sparse-checkout: |
             .github
             recipes
-            scripts/legacy
-            sources
+      - id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Read blob sizes at the checkout revision without downloading the fonts.
+          batches=$(gh api "repos/$GITHUB_REPOSITORY/git/trees/$GITHUB_SHA:sources?recursive=1" |
+            python3 .github/recipe-batches.py)
+          echo "batches=$batches" >> "$GITHUB_OUTPUT"
+          # Manual runs and the first Wednesday replay every lock.
+          if [[ "$GITHUB_EVENT_NAME" == schedule && $(date -u +%-d) -gt 7 ]]; then
+            echo 'discover=true' >> "$GITHUB_OUTPUT"
+          fi
+
+  check:
+    name: Replay recipe batch ${{ matrix.batch.id }}
+    needs: plan
+    strategy:
+      fail-fast: false
+      matrix:
+        batch: ${{ fromJSON(needs.plan.outputs.batches) }}
+    runs-on: ubuntu-24.04
+    environment: release
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/*/
+            /scripts/legacy/
+            ${{ matrix.batch.paths }}
 
       - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
         with:
@@ -55,13 +86,13 @@ jobs:
         timeout-minutes: 57 # Installation tokens expire after one hour.
         env:
           FONTSOURCE_GITHUB_TOKEN: ${{ steps.reader.outputs.token }}
+          DISCOVER: ${{ needs.plan.outputs.discover }}
         run: |
           result="$RUNNER_TEMP/recipe-result"
           review="$RUNNER_TEMP/recipe-review"
           mkdir "$review"
-          # First Wednesday of the month and manual dispatches run a full audit.
           options=()
-          if [[ "$GITHUB_EVENT_NAME" == schedule && $(date -u +%-d) -gt 7 ]]; then
+          if [[ "$DISCOVER" == true ]]; then
             options+=(--discover)
           fi
           if ! pnpm exec fontsource recipes update --all --out "$result" "${options[@]}"; then
@@ -69,7 +100,6 @@ jobs:
             test -f "$result/report.md" || exit 1
             touch "$review/failed"
           fi
-          cat "$result/report.md" >> "$GITHUB_STEP_SUMMARY"
           cp "$result/report.md" "$review/"
           if [[ -d "$result/updates" ]]; then
             # Each staged files/ is a complete replacement, not an overlay.
@@ -83,6 +113,50 @@ jobs:
             git diff --cached --no-renames --binary -- recipes sources > "$review/updates.patch"
             test -s "$review/updates.patch"
           fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: recipe-batch-${{ github.run_attempt }}-${{ matrix.batch.id }}
+          path: ${{ runner.temp }}/recipe-review
+          if-no-files-found: error
+          retention-days: 1
+
+  combine:
+    name: Combine completed recipe checks
+    needs: [plan, check]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    outputs:
+      review: ${{ steps.upload.outputs.artifact-id }}
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: recipe-batch-${{ github.run_attempt }}-*
+          path: ${{ runner.temp }}/batches
+      - name: Require a complete report for every batch
+        env:
+          BATCHES: ${{ needs.plan.outputs.batches }}
+        run: |
+          review="$RUNNER_TEMP/recipe-review"
+          mkdir "$review"
+          ids=$(jq -er '.[].id' <<< "$BATCHES")
+          while read -r i; do
+            batch="$RUNNER_TEMP/batches/recipe-batch-$GITHUB_RUN_ATTEMPT-$i"
+            test -s "$batch/report.md"
+            {
+              echo "## Batch $i"
+              echo
+              cat "$batch/report.md"
+              echo
+            } >> "$review/report.md"
+            if [[ -f "$batch/updates.patch" ]]; then
+              test -s "$batch/updates.patch"
+              cat "$batch/updates.patch" >> "$review/updates.patch"
+            fi
+            if [[ -f "$batch/failed" ]]; then
+              touch "$review/failed"
+            fi
+          done <<< "$ids"
+          cat "$review/report.md" >> "$GITHUB_STEP_SUMMARY"
       - id: upload
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
@@ -93,7 +167,7 @@ jobs:
 
   review:
     name: Refresh the recipe PR
-    needs: check
+    needs: combine
     environment: release
     runs-on: ubuntu-24.04
     timeout-minutes: 10
@@ -104,7 +178,7 @@ jobs:
           sparse-checkout: .github
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
         with:
-          artifact-ids: ${{ needs.check.outputs.review }}
+          artifact-ids: ${{ needs.combine.outputs.review }}
           merge-multiple: true
           path: ${{ runner.temp }}/recipe-review
       - name: Create a separate token for the automation branch and PR
