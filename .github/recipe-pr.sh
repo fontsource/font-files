@@ -56,13 +56,13 @@ body="$RUNNER_TEMP/recipe-body.md"
   echo '## Overview'
   echo
   echo '<!-- recipe-health -->'
-  echo "[Recipe health]($run) checked upstream releases against the accepted fonts."
-  echo
   if [[ ! -s "$dir/updates.patch" ]]; then
     echo '**Do not merge. No updates verified this run. The previous diff is retained for investigation.**'
     echo
   fi
   cat "$report"
+  echo
+  echo "[View the full report]($run)"
 } > "$body"
 
 if [[ -s "$dir/updates.patch" ]]; then
