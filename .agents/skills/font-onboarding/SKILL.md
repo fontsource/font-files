@@ -18,13 +18,24 @@ Use only the steps the request needs. For a font request audit, stop after step 
 
 ### Reserved Font Name requests
 
+- [ ] Separate declarations from use. Compare each reserved name with the
+  names users see in the distributed family, CSS and embedded family names
+  across the intended faces and locales. Count a distinct component such as
+  “Russo” in Russo One, not a coincidental substring. Keep inherited notices
+  intact but don’t request “Prata” for Suranna or “Artifika” for Tienne
+  merely because the license mentions them. Hold uncertain matches.
+- [ ] Verify who controls each name in the relevant release using its notice,
+  upstream rights information and private evidence. A repository owner,
+  designer credit, public address or prior grant for other families is only
+  a lead. Hold unclear cases; group families only with a verified common
+  holder. The registry audit screens metadata, not embedded names or authority.
 - [ ] Check the license, [RFN records](../../../rfn/README.md) and original
   issue or PR for written permission covering the names and changes we need.
   Only `approved` records count. A request, email address or draft is not
   permission.
 - [ ] When asked for outreach, prepare private drafts only. Use the
   [email template](../../../rfn/README.md#email-template) and adapt the
-  greeting and family list. If authority is unclear, ask for a referral.
+  greeting and family list. Include only the reserved names actually used.
 - [ ] Check Sent and Drafts for the standalone `Reference: RFN-####` line,
   including references merged into a group. Skip matches. For a related
   request, review the thread for uncovered families before following up.
