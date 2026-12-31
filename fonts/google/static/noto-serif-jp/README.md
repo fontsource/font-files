@@ -1,8 +1,8 @@
-# Fontsource Noto Serif JP
+# Fontsource Noto Serif Japanese
 
 [![npm version](https://img.shields.io/npm/v/@fontsource/noto-serif-jp)](https://www.npmjs.com/package/@fontsource/noto-serif-jp) [![Fontsource](https://img.shields.io/badge/fontsource-passing-brightgreen)](https://github.com/fontsource/fontsource) [![Monthly downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fnoto-serif-jp&query=%24.static.npmDownloadMonthly&label=downloads&suffix=%2Fmonth&color=brightgreen)](https://api.fontsource.org/v1/stats/noto-serif-jp) [![Total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fnoto-serif-jp&query=%24.static.npmDownloadTotal&label=total%20downloads&color=brightgreen)](https://api.fontsource.org/v1/stats/noto-serif-jp)
 
-Self-host [Noto Serif JP](https://fontsource.org/fonts/noto-serif-jp) with the CSS and WOFF2 files in this package.
+Self-host [Noto Serif Japanese](https://fontsource.org/fonts/noto-serif-jp) with the CSS and WOFF2 files in this package.
 
 ## Quick Installation
 

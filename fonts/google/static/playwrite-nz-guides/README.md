@@ -1,8 +1,8 @@
-# Fontsource Playwrite NZ Guides
+# Fontsource Playwrite New Zealand Guides
 
 [![npm version](https://img.shields.io/npm/v/@fontsource/playwrite-nz-guides)](https://www.npmjs.com/package/@fontsource/playwrite-nz-guides) [![Fontsource](https://img.shields.io/badge/fontsource-passing-brightgreen)](https://github.com/fontsource/fontsource) [![Monthly downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fplaywrite-nz-guides&query=%24.static.npmDownloadMonthly&label=downloads&suffix=%2Fmonth&color=brightgreen)](https://api.fontsource.org/v1/stats/playwrite-nz-guides) [![Total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fplaywrite-nz-guides&query=%24.static.npmDownloadTotal&label=total%20downloads&color=brightgreen)](https://api.fontsource.org/v1/stats/playwrite-nz-guides)
 
-Self-host [Playwrite NZ Guides](https://fontsource.org/fonts/playwrite-nz-guides) with the CSS and WOFF2 files in this package.
+Self-host [Playwrite New Zealand Guides](https://fontsource.org/fonts/playwrite-nz-guides) with the CSS and WOFF2 files in this package.
 
 ## Quick Installation
 

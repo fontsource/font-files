@@ -1,8 +1,8 @@
-# Fontsource Playwrite SK
+# Fontsource Playwrite Slovensko
 
 [![npm version](https://img.shields.io/npm/v/@fontsource/playwrite-sk)](https://www.npmjs.com/package/@fontsource/playwrite-sk) [![Fontsource](https://img.shields.io/badge/fontsource-passing-brightgreen)](https://github.com/fontsource/fontsource) [![Monthly downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fplaywrite-sk&query=%24.static.npmDownloadMonthly&label=downloads&suffix=%2Fmonth&color=brightgreen)](https://api.fontsource.org/v1/stats/playwrite-sk) [![Total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fplaywrite-sk&query=%24.static.npmDownloadTotal&label=total%20downloads&color=brightgreen)](https://api.fontsource.org/v1/stats/playwrite-sk)
 
-Self-host [Playwrite SK](https://fontsource.org/fonts/playwrite-sk) with the CSS and WOFF2 files in this package.
+Self-host [Playwrite Slovensko](https://fontsource.org/fonts/playwrite-sk) with the CSS and WOFF2 files in this package.
 
 ## Quick Installation
 
