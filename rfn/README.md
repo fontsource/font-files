@@ -6,29 +6,26 @@ permission in the shared inbox at `hello@fontsource.org`, not in Git.
 
 ## Track a request
 
-Check this directory, the inbox, Sent and Drafts before assigning the next
-unused ID. Use one ID for all families in a request. Never reuse it, even
-if a draft was discarded. Start with the proposed provider/family IDs:
+Check filenames, aliases and the shared mailbox before assigning the next
+unused ID. Use one ID for all families in a request. Keep unsent messages
+private. Once sent, record the request as pending:
 
 ```toml
-status = "draft"
+status = "pending"
+sent = "2026-06-01"
 families = ["fontsource/example-sans", "fontsource/example-mono"]
 ```
 
-Update the same file when the request changes:
+Only two statuses are valid. Keep the request `pending` until written
+permission covers the requested use. Then update the same file to
+`approved` and add `holder`, `granted` and `reservedNames` as shown in
+[the example](_example.toml). Keep the original `sent` date if known.
 
-| Status | When to use it |
-| --- | --- |
-| `review` | An earlier ID needs reconciliation. Check the mailbox and scope before taking action. |
-| `draft` | Request prepared. This does not confirm a Gmail draft exists or that mail was sent. |
-| `pending` | Confirmed in Sent. Add the original send date, e.g. `sent = "2026-06-01"`. |
-| `approved` | Written permission covers the requested use. Complete [the approval fields](_example.toml). |
-| `declined` or `closed` | Permission was refused or follow-up has ended. Keep the ID reserved. |
-| `merged` | Another request covers this ID. Replace the family list with `into = "RFN-0042"` pointing to that request. |
-
-Keep `sent` if known when moving from pending to approved, declined or
-closed. Only approvals have `holder`, `granted` and `reservedNames`.
-A proposed family ID is not a commitment to distribute the font.
+If several IDs refer to one request, list the other IDs on that record,
+for example `aliases = ["RFN-0042"]`. Never reuse an ID or give an alias
+its own file. An alias reserves a reference, not additional rights.
+Check the shared mailbox before following up; a pending record alone
+does not mean another email is appropriate.
 
 From an installed [Fontsource](https://github.com/fontsource/fontsource)
 checkout, list committed requests, including families not yet in the catalog:
@@ -37,9 +34,8 @@ checkout, list committed requests, including families not yet in the catalog:
 mise run audit-rfn /absolute/path/to/font-files --requests
 ```
 
-To review outstanding requests oldest first, pipe the output through
-`awk -F '\t' '$2 == "pending"' | sort -k3,3`. Check the shared inbox for
-replies before following up. The report reads Git, not Gmail.
+To list pending requests, pipe the output through
+`awk -F '\t' '$2 == "pending"'`. The report reads Git, not Gmail.
 
 ## Email template
 
