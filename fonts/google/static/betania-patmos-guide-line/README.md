@@ -1,8 +1,8 @@
-# Fontsource Betania Patmos Guide Line
+# Fontsource Betania Patmos Guides
 
 [![npm version](https://img.shields.io/npm/v/@fontsource/betania-patmos-guide-line)](https://www.npmjs.com/package/@fontsource/betania-patmos-guide-line) [![Fontsource](https://img.shields.io/badge/fontsource-passing-brightgreen)](https://github.com/fontsource/fontsource) [![Monthly downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fbetania-patmos-guide-line&query=%24.static.npmDownloadMonthly&label=downloads&suffix=%2Fmonth&color=brightgreen)](https://api.fontsource.org/v1/stats/betania-patmos-guide-line) [![Total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fbetania-patmos-guide-line&query=%24.static.npmDownloadTotal&label=total%20downloads&color=brightgreen)](https://api.fontsource.org/v1/stats/betania-patmos-guide-line)
 
-Self-host [Betania Patmos Guide Line](https://fontsource.org/fonts/betania-patmos-guide-line) with the CSS and WOFF2 files in this package.
+Self-host [Betania Patmos Guides](https://fontsource.org/fonts/betania-patmos-guide-line) with the CSS and WOFF2 files in this package.
 
 ## Quick Installation
 

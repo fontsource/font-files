@@ -1,8 +1,8 @@
-# Fontsource Playwrite CA Guides
+# Fontsource Playwrite Canada Guides
 
 [![npm version](https://img.shields.io/npm/v/@fontsource/playwrite-ca-guides)](https://www.npmjs.com/package/@fontsource/playwrite-ca-guides) [![Fontsource](https://img.shields.io/badge/fontsource-passing-brightgreen)](https://github.com/fontsource/fontsource) [![Monthly downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fplaywrite-ca-guides&query=%24.static.npmDownloadMonthly&label=downloads&suffix=%2Fmonth&color=brightgreen)](https://api.fontsource.org/v1/stats/playwrite-ca-guides) [![Total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fplaywrite-ca-guides&query=%24.static.npmDownloadTotal&label=total%20downloads&color=brightgreen)](https://api.fontsource.org/v1/stats/playwrite-ca-guides)
 
-Self-host [Playwrite CA Guides](https://fontsource.org/fonts/playwrite-ca-guides) with the CSS and WOFF2 files in this package.
+Self-host [Playwrite Canada Guides](https://fontsource.org/fonts/playwrite-ca-guides) with the CSS and WOFF2 files in this package.
 
 ## Quick Installation
 

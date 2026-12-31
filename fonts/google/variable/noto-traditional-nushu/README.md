@@ -1,8 +1,8 @@
-# Fontsource Noto Traditional Nushu
+# Fontsource Noto Traditional Nüshu
 
 [![npm version](https://img.shields.io/npm/v/@fontsource-variable/noto-traditional-nushu)](https://www.npmjs.com/package/@fontsource-variable/noto-traditional-nushu) [![Fontsource](https://img.shields.io/badge/fontsource-passing-brightgreen)](https://github.com/fontsource/fontsource) [![Monthly downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fnoto-traditional-nushu&query=%24.variable.npmDownloadMonthly&label=downloads&suffix=%2Fmonth&color=brightgreen)](https://api.fontsource.org/v1/stats/noto-traditional-nushu) [![Total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fnoto-traditional-nushu&query=%24.variable.npmDownloadTotal&label=total%20downloads&color=brightgreen)](https://api.fontsource.org/v1/stats/noto-traditional-nushu)
 
-Self-host [Noto Traditional Nushu](https://fontsource.org/fonts/noto-traditional-nushu) with the CSS and WOFF2 files in this package.
+Self-host [Noto Traditional Nüshu](https://fontsource.org/fonts/noto-traditional-nushu) with the CSS and WOFF2 files in this package.
 
 ## Quick Installation
 

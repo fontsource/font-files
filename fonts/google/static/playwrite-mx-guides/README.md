@@ -1,8 +1,8 @@
-# Fontsource Playwrite MX Guides
+# Fontsource Playwrite México Guides
 
 [![npm version](https://img.shields.io/npm/v/@fontsource/playwrite-mx-guides)](https://www.npmjs.com/package/@fontsource/playwrite-mx-guides) [![Fontsource](https://img.shields.io/badge/fontsource-passing-brightgreen)](https://github.com/fontsource/fontsource) [![Monthly downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fplaywrite-mx-guides&query=%24.static.npmDownloadMonthly&label=downloads&suffix=%2Fmonth&color=brightgreen)](https://api.fontsource.org/v1/stats/playwrite-mx-guides) [![Total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fplaywrite-mx-guides&query=%24.static.npmDownloadTotal&label=total%20downloads&color=brightgreen)](https://api.fontsource.org/v1/stats/playwrite-mx-guides)
 
-Self-host [Playwrite MX Guides](https://fontsource.org/fonts/playwrite-mx-guides) with the CSS and WOFF2 files in this package.
+Self-host [Playwrite México Guides](https://fontsource.org/fonts/playwrite-mx-guides) with the CSS and WOFF2 files in this package.
 
 ## Quick Installation
 

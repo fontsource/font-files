@@ -1,8 +1,8 @@
-# Fontsource Edu AU VIC WA NT Arrows
+# Fontsource Edu Australia VIC WA NT Hand Arrows
 
 [![npm version](https://img.shields.io/npm/v/@fontsource/edu-au-vic-wa-nt-arrows)](https://www.npmjs.com/package/@fontsource/edu-au-vic-wa-nt-arrows) [![Fontsource](https://img.shields.io/badge/fontsource-passing-brightgreen)](https://github.com/fontsource/fontsource) [![Monthly downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fedu-au-vic-wa-nt-arrows&query=%24.static.npmDownloadMonthly&label=downloads&suffix=%2Fmonth&color=brightgreen)](https://api.fontsource.org/v1/stats/edu-au-vic-wa-nt-arrows) [![Total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fedu-au-vic-wa-nt-arrows&query=%24.static.npmDownloadTotal&label=total%20downloads&color=brightgreen)](https://api.fontsource.org/v1/stats/edu-au-vic-wa-nt-arrows)
 
-Self-host [Edu AU VIC WA NT Arrows](https://fontsource.org/fonts/edu-au-vic-wa-nt-arrows) with the CSS and WOFF2 files in this package.
+Self-host [Edu Australia VIC WA NT Hand Arrows](https://fontsource.org/fonts/edu-au-vic-wa-nt-arrows) with the CSS and WOFF2 files in this package.
 
 ## Quick Installation
 

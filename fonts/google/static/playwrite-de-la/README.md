@@ -1,8 +1,8 @@
-# Fontsource Playwrite DE LA
+# Fontsource Playwrite Deutschland Lateinische Ausgangsschrift
 
 [![npm version](https://img.shields.io/npm/v/@fontsource/playwrite-de-la)](https://www.npmjs.com/package/@fontsource/playwrite-de-la) [![Fontsource](https://img.shields.io/badge/fontsource-passing-brightgreen)](https://github.com/fontsource/fontsource) [![Monthly downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fplaywrite-de-la&query=%24.static.npmDownloadMonthly&label=downloads&suffix=%2Fmonth&color=brightgreen)](https://api.fontsource.org/v1/stats/playwrite-de-la) [![Total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fplaywrite-de-la&query=%24.static.npmDownloadTotal&label=total%20downloads&color=brightgreen)](https://api.fontsource.org/v1/stats/playwrite-de-la)
 
-Self-host [Playwrite DE LA](https://fontsource.org/fonts/playwrite-de-la) with the CSS and WOFF2 files in this package.
+Self-host [Playwrite Deutschland Lateinische Ausgangsschrift](https://fontsource.org/fonts/playwrite-de-la) with the CSS and WOFF2 files in this package.
 
 ## Quick Installation
 

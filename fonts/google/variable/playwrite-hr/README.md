@@ -1,8 +1,8 @@
-# Fontsource Playwrite HR
+# Fontsource Playwrite Hrvatska
 
 [![npm version](https://img.shields.io/npm/v/@fontsource-variable/playwrite-hr)](https://www.npmjs.com/package/@fontsource-variable/playwrite-hr) [![Fontsource](https://img.shields.io/badge/fontsource-passing-brightgreen)](https://github.com/fontsource/fontsource) [![Monthly downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fplaywrite-hr&query=%24.variable.npmDownloadMonthly&label=downloads&suffix=%2Fmonth&color=brightgreen)](https://api.fontsource.org/v1/stats/playwrite-hr) [![Total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fplaywrite-hr&query=%24.variable.npmDownloadTotal&label=total%20downloads&color=brightgreen)](https://api.fontsource.org/v1/stats/playwrite-hr)
 
-Self-host [Playwrite HR](https://fontsource.org/fonts/playwrite-hr) with the CSS and WOFF2 files in this package.
+Self-host [Playwrite Hrvatska](https://fontsource.org/fonts/playwrite-hr) with the CSS and WOFF2 files in this package.
 
 ## Quick Installation
 

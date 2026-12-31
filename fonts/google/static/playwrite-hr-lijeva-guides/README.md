@@ -1,8 +1,8 @@
-# Fontsource Playwrite HR Lijeva Guides
+# Fontsource Playwrite Hrvatska Lijeva Guides
 
 [![npm version](https://img.shields.io/npm/v/@fontsource/playwrite-hr-lijeva-guides)](https://www.npmjs.com/package/@fontsource/playwrite-hr-lijeva-guides) [![Fontsource](https://img.shields.io/badge/fontsource-passing-brightgreen)](https://github.com/fontsource/fontsource) [![Monthly downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fplaywrite-hr-lijeva-guides&query=%24.static.npmDownloadMonthly&label=downloads&suffix=%2Fmonth&color=brightgreen)](https://api.fontsource.org/v1/stats/playwrite-hr-lijeva-guides) [![Total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fplaywrite-hr-lijeva-guides&query=%24.static.npmDownloadTotal&label=total%20downloads&color=brightgreen)](https://api.fontsource.org/v1/stats/playwrite-hr-lijeva-guides)
 
-Self-host [Playwrite HR Lijeva Guides](https://fontsource.org/fonts/playwrite-hr-lijeva-guides) with the CSS and WOFF2 files in this package.
+Self-host [Playwrite Hrvatska Lijeva Guides](https://fontsource.org/fonts/playwrite-hr-lijeva-guides) with the CSS and WOFF2 files in this package.
 
 ## Quick Installation
 

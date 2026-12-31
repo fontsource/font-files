@@ -1,8 +1,8 @@
-# Fontsource Playwrite CL
+# Fontsource Playwrite Chile
 
 [![npm version](https://img.shields.io/npm/v/@fontsource/playwrite-cl)](https://www.npmjs.com/package/@fontsource/playwrite-cl) [![Fontsource](https://img.shields.io/badge/fontsource-passing-brightgreen)](https://github.com/fontsource/fontsource) [![Monthly downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fplaywrite-cl&query=%24.static.npmDownloadMonthly&label=downloads&suffix=%2Fmonth&color=brightgreen)](https://api.fontsource.org/v1/stats/playwrite-cl) [![Total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fplaywrite-cl&query=%24.static.npmDownloadTotal&label=total%20downloads&color=brightgreen)](https://api.fontsource.org/v1/stats/playwrite-cl)
 
-Self-host [Playwrite CL](https://fontsource.org/fonts/playwrite-cl) with the CSS and WOFF2 files in this package.
+Self-host [Playwrite Chile](https://fontsource.org/fonts/playwrite-cl) with the CSS and WOFF2 files in this package.
 
 ## Quick Installation
 

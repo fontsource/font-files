@@ -1,8 +1,8 @@
-# Fontsource Undefined Medium
+# Fontsource undefined medium
 
 [![npm version](https://img.shields.io/npm/v/@fontsource/undefined-medium)](https://www.npmjs.com/package/@fontsource/undefined-medium) [![Fontsource](https://img.shields.io/badge/fontsource-passing-brightgreen)](https://github.com/fontsource/fontsource) [![Monthly downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fundefined-medium&query=%24.static.npmDownloadMonthly&label=downloads&suffix=%2Fmonth&color=brightgreen)](https://api.fontsource.org/v1/stats/undefined-medium) [![Total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fundefined-medium&query=%24.static.npmDownloadTotal&label=total%20downloads&color=brightgreen)](https://api.fontsource.org/v1/stats/undefined-medium)
 
-Self-host [Undefined Medium](https://fontsource.org/fonts/undefined-medium) with the CSS and WOFF2 files in this package.
+Self-host [undefined medium](https://fontsource.org/fonts/undefined-medium) with the CSS and WOFF2 files in this package.
 
 ## Quick Installation
 

@@ -1,8 +1,8 @@
-# Fontsource Betania Patmos GDL
+# Fontsource Betania Patmos Guideline
 
 [![npm version](https://img.shields.io/npm/v/@fontsource/betania-patmos-gdl)](https://www.npmjs.com/package/@fontsource/betania-patmos-gdl) [![Fontsource](https://img.shields.io/badge/fontsource-passing-brightgreen)](https://github.com/fontsource/fontsource) [![Monthly downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fbetania-patmos-gdl&query=%24.static.npmDownloadMonthly&label=downloads&suffix=%2Fmonth&color=brightgreen)](https://api.fontsource.org/v1/stats/betania-patmos-gdl) [![Total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fbetania-patmos-gdl&query=%24.static.npmDownloadTotal&label=total%20downloads&color=brightgreen)](https://api.fontsource.org/v1/stats/betania-patmos-gdl)
 
-Self-host [Betania Patmos GDL](https://fontsource.org/fonts/betania-patmos-gdl) with the CSS and WOFF2 files in this package.
+Self-host [Betania Patmos Guideline](https://fontsource.org/fonts/betania-patmos-gdl) with the CSS and WOFF2 files in this package.
 
 ## Quick Installation
 

@@ -1,8 +1,8 @@
-# Fontsource Noto Sans KR
+# Fontsource Noto Sans Korean
 
 [![npm version](https://img.shields.io/npm/v/@fontsource-variable/noto-sans-kr)](https://www.npmjs.com/package/@fontsource-variable/noto-sans-kr) [![Fontsource](https://img.shields.io/badge/fontsource-passing-brightgreen)](https://github.com/fontsource/fontsource) [![Monthly downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fnoto-sans-kr&query=%24.variable.npmDownloadMonthly&label=downloads&suffix=%2Fmonth&color=brightgreen)](https://api.fontsource.org/v1/stats/noto-sans-kr) [![Total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fnoto-sans-kr&query=%24.variable.npmDownloadTotal&label=total%20downloads&color=brightgreen)](https://api.fontsource.org/v1/stats/noto-sans-kr)
 
-Self-host [Noto Sans KR](https://fontsource.org/fonts/noto-sans-kr) with the CSS and WOFF2 files in this package.
+Self-host [Noto Sans Korean](https://fontsource.org/fonts/noto-sans-kr) with the CSS and WOFF2 files in this package.
 
 ## Quick Installation
 

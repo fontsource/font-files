@@ -1,8 +1,8 @@
-# Fontsource Edu NSW ACT Cursive
+# Fontsource Edu NSW ACT Hand Cursive
 
 [![npm version](https://img.shields.io/npm/v/@fontsource/edu-nsw-act-cursive)](https://www.npmjs.com/package/@fontsource/edu-nsw-act-cursive) [![Fontsource](https://img.shields.io/badge/fontsource-passing-brightgreen)](https://github.com/fontsource/fontsource) [![Monthly downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fedu-nsw-act-cursive&query=%24.static.npmDownloadMonthly&label=downloads&suffix=%2Fmonth&color=brightgreen)](https://api.fontsource.org/v1/stats/edu-nsw-act-cursive) [![Total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fedu-nsw-act-cursive&query=%24.static.npmDownloadTotal&label=total%20downloads&color=brightgreen)](https://api.fontsource.org/v1/stats/edu-nsw-act-cursive)
 
-Self-host [Edu NSW ACT Cursive](https://fontsource.org/fonts/edu-nsw-act-cursive) with the CSS and WOFF2 files in this package.
+Self-host [Edu NSW ACT Hand Cursive](https://fontsource.org/fonts/edu-nsw-act-cursive) with the CSS and WOFF2 files in this package.
 
 ## Quick Installation
 

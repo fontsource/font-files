@@ -1,8 +1,8 @@
-# Fontsource Edu AU VIC WA NT Hand
+# Fontsource Edu Australia VIC WA NT Hand
 
 [![npm version](https://img.shields.io/npm/v/@fontsource/edu-au-vic-wa-nt-hand)](https://www.npmjs.com/package/@fontsource/edu-au-vic-wa-nt-hand) [![Fontsource](https://img.shields.io/badge/fontsource-passing-brightgreen)](https://github.com/fontsource/fontsource) [![Monthly downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fedu-au-vic-wa-nt-hand&query=%24.static.npmDownloadMonthly&label=downloads&suffix=%2Fmonth&color=brightgreen)](https://api.fontsource.org/v1/stats/edu-au-vic-wa-nt-hand) [![Total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fedu-au-vic-wa-nt-hand&query=%24.static.npmDownloadTotal&label=total%20downloads&color=brightgreen)](https://api.fontsource.org/v1/stats/edu-au-vic-wa-nt-hand)
 
-Self-host [Edu AU VIC WA NT Hand](https://fontsource.org/fonts/edu-au-vic-wa-nt-hand) with the CSS and WOFF2 files in this package.
+Self-host [Edu Australia VIC WA NT Hand](https://fontsource.org/fonts/edu-au-vic-wa-nt-hand) with the CSS and WOFF2 files in this package.
 
 ## Quick Installation
 

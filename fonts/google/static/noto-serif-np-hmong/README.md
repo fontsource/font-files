@@ -1,8 +1,8 @@
-# Fontsource Noto Serif NP Hmong
+# Fontsource Noto Serif Nyiakeng Puachue Hmong
 
 [![npm version](https://img.shields.io/npm/v/@fontsource/noto-serif-np-hmong)](https://www.npmjs.com/package/@fontsource/noto-serif-np-hmong) [![Fontsource](https://img.shields.io/badge/fontsource-passing-brightgreen)](https://github.com/fontsource/fontsource) [![Monthly downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fnoto-serif-np-hmong&query=%24.static.npmDownloadMonthly&label=downloads&suffix=%2Fmonth&color=brightgreen)](https://api.fontsource.org/v1/stats/noto-serif-np-hmong) [![Total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fnoto-serif-np-hmong&query=%24.static.npmDownloadTotal&label=total%20downloads&color=brightgreen)](https://api.fontsource.org/v1/stats/noto-serif-np-hmong)
 
-Self-host [Noto Serif NP Hmong](https://fontsource.org/fonts/noto-serif-np-hmong) with the CSS and WOFF2 files in this package.
+Self-host [Noto Serif Nyiakeng Puachue Hmong](https://fontsource.org/fonts/noto-serif-np-hmong) with the CSS and WOFF2 files in this package.
 
 ## Quick Installation
 

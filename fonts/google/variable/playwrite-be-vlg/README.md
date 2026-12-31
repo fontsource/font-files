@@ -1,8 +1,8 @@
-# Fontsource Playwrite BE VLG
+# Fontsource Playwrite België Vlaanderen
 
 [![npm version](https://img.shields.io/npm/v/@fontsource-variable/playwrite-be-vlg)](https://www.npmjs.com/package/@fontsource-variable/playwrite-be-vlg) [![Fontsource](https://img.shields.io/badge/fontsource-passing-brightgreen)](https://github.com/fontsource/fontsource) [![Monthly downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fplaywrite-be-vlg&query=%24.variable.npmDownloadMonthly&label=downloads&suffix=%2Fmonth&color=brightgreen)](https://api.fontsource.org/v1/stats/playwrite-be-vlg) [![Total downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.fontsource.org%2Fv1%2Fstats%2Fplaywrite-be-vlg&query=%24.variable.npmDownloadTotal&label=total%20downloads&color=brightgreen)](https://api.fontsource.org/v1/stats/playwrite-be-vlg)
 
-Self-host [Playwrite BE VLG](https://fontsource.org/fonts/playwrite-be-vlg) with the CSS and WOFF2 files in this package.
+Self-host [Playwrite België Vlaanderen](https://fontsource.org/fonts/playwrite-be-vlg) with the CSS and WOFF2 files in this package.
 
 ## Quick Installation
 
