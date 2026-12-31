@@ -25,6 +25,29 @@ def family_names(rows):
     return f"{names[0]} and {len(names)-1} others"
 
 
+SEE_REPORT = "See the full report for details."
+
+
+def failure_reasons(report, failed):
+    # The CLI lists failed keys in JSON but only describes them in the report.
+    # Never copy arbitrary upstream text or runner diagnostics into a PR.
+    reasons = {key: set() for key in failed}
+    for line in report.splitlines():
+        match = re.fullmatch(r"- `([a-z0-9-]+)(?:/[a-z0-9-]+)?`: `([^`]+)`", line)
+        if not match or match[1] not in reasons:
+            continue
+        key, message = match.groups()
+        if message.startswith("Locked release ") and " changed" in message:
+            reasons[key].add("The release no longer matches the lock. Check the upstream tag and files.")
+        elif message == "fetch failed":
+            reasons[key].add("Could not fetch the upstream release.")
+        elif "license or attribution changed" in message:
+            reasons[key].add("The license or credits changed and need review.")
+        else:
+            reasons[key].add(SEE_REPORT)
+    return reasons
+
+
 def overview(updates, failed):
     lines = []
     if updates:
@@ -44,7 +67,10 @@ def overview(updates, failed):
             ) if n)
             lines.append(f"| {family_names(rows)} | {before} | {after} | {changes or 'Unchanged'} |")
     if failed:
-        lines.extend(["", f"Checks failed for {count(len(failed), 'recipe')}. Only verified changes are included."])
+        lines.extend(["", "### Checks that need attention", ""])
+        for key, reasons in sorted(failed.items()):
+            reason = " ".join(sorted(reasons)) or SEE_REPORT
+            lines.append(f"- `{key}`: {reason}")
     return "\n".join(lines).strip() + "\n"
 
 
@@ -53,18 +79,20 @@ def combine(plan, temp, attempt):
     review.mkdir()
     inputs = plan["inputs"]
     updates = []
-    failed = set()
+    failed = {}
     checked = 0
     for batch in plan["batches"]:
         directory = temp / "batches" / f"recipe-batch-{attempt}-{batch['id']}"
         report = (directory / "report.md").read_text()
         result = json.loads((directory / "review.json").read_text())
         patch = directory / "updates.patch"
-        if not report or sorted(result["keys"]) != sorted(batch["recipes"]) or bool(result["updates"]) != patch.exists():
+        if (not report or sorted(result["keys"]) != sorted(batch["recipes"])
+                or not set(result["failed"]).issubset(batch["recipes"])
+                or bool(result["updates"]) != patch.exists()):
             raise ValueError("Incomplete recipe review")
         checked += len(result["keys"])
         updates.extend(result["updates"])
-        failed.update(result["failed"])
+        failed.update(failure_reasons(report, result["failed"]))
         print(report)
         if patch.exists():
             if not patch.stat().st_size:
