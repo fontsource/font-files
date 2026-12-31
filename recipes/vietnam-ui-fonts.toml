@@ -1,0 +1,16 @@
+repository = "homielab/vietnam-ui-fonts"
+
+[fonts.vietnam-ui-sans]
+asset = "VietnamUISans-*.zip"
+license = "OFL.txt"
+files = ["variable/VietnamUISans*.ttf"]
+
+[fonts.vietnam-ui-mono]
+asset = "VietnamUIMono-*.zip"
+license = { release = "OFL.txt", repository = "packages/mono/OFL.txt" }
+files = ["variable/VietnamUIMono*.ttf"]
+
+[fonts.vietnam-ui-serif]
+asset = "VietnamUISerif-*.zip"
+license = { release = "OFL.txt", repository = "packages/serif/OFL.txt" }
+files = ["variable/VietnamUISerif*.ttf"]
