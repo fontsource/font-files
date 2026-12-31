@@ -67,15 +67,18 @@ body="$RUNNER_TEMP/recipe-body.md"
 
 if [[ -s "$dir/updates.patch" ]]; then
   git apply --cached "$dir/updates.patch"
-  # Accept modifications to existing recipe inputs only. No scripts, additions or mode changes.
-  git diff --cached --quiet --diff-filter=ACDRTUXB
-  [[ -z $(git diff --cached --summary) ]]
-  while IFS= read -r -d '' file; do
-    [[ "$file" =~ ^recipes/[a-z0-9-]+\.lock$ || "$file" =~ ^sources/[a-z0-9-]+/(metadata\.json|files/[^/]+\.(ttf|otf))$ ]] || {
+  # Source fonts can be added or removed. Locks and metadata stay regular files.
+  git diff --cached --no-renames --raw -z > "$dir/paths"
+  while IFS= read -r -d '' change && IFS= read -r -d '' file; do
+    if [[ "$file" =~ ^sources/[a-z0-9-]+/files/[^/]+\.[oOtT][tT][fF]$ ]]; then
+      [[ "$change" =~ ^:(100644\ 100644|000000\ 100644|100644\ 000000)\  ]] || exit 1
+    elif [[ "$file" =~ ^recipes/[a-z0-9-]+\.lock$ || "$file" =~ ^sources/[a-z0-9-]+/metadata\.json$ ]]; then
+      [[ "$change" == ":100644 100644 "* ]] || exit 1
+    else
       echo '::error::Unexpected path in recipe update'
       exit 1
-    }
-  done < <(git diff --cached --name-only -z)
+    fi
+  done < "$dir/paths"
 
   if [[ $(git write-tree) != "$previous_tree" ]]; then
     git -c user.name='fontsource-release[bot]' -c user.email='306564713+fontsource-release[bot]@users.noreply.github.com' commit -qm "$subject"

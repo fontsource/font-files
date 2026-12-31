@@ -23,8 +23,6 @@ jobs:
     name: Verify font packages
     # PRs also build each changed family, including large CJK batches.
     timeout-minutes: ${{ github.event_name == 'pull_request' && 180 || 60 }}
-    env:
-      FONTSOURCE_TOOLING: ${{ github.workspace }}/.fontsource/tooling
     runs-on: ubuntu-24.04
     steps:
       - name: Check out font-files
@@ -50,8 +48,11 @@ jobs:
       - name: Install
         run: pnpm install --frozen-lockfile --ignore-scripts
 
+      - name: Check that the installed CLI supports recipe reviews
+        run: pnpm exec fontsource recipes update --help | grep -F -- '--discover'
+
       - uses: ./.github/actions/setup-tooling
-        if: ${{ github.event_name == 'pull_request' || hashFiles('metadata/artifacts/**/*.json') != '' }}
+        if: ${{ hashFiles('metadata/artifacts/**/*.json') != '' }}
 
       - name: Verify packages and publication checks
         run: mise run check-packages

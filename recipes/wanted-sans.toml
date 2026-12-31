@@ -1,3 +1,11 @@
 repository = "wanteddev/wanted-sans"
-families = ["wanted-sans"]
+
+[fonts.wanted-sans-std]
+asset = "WantedSansStd-*.zip"
+license = "OFL.txt"
+files = ["variable/WantedSansStd*Variable.ttf"]
+
+[fonts.wanted-sans]
 asset = "WantedSans-*.zip"
+license = "OFL.txt"
+files = ["variable/WantedSansVariable*.ttf"]

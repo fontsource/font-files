@@ -1,2 +1,9 @@
 repository = "naver/d2-coding-font"
-families = ["d2coding", "d2coding-ligature"]
+
+[fonts.d2coding]
+license = "OFL.txt"
+files = ["D2Coding/D2Coding*-Ver*.ttf"]
+
+[fonts.d2coding-ligature]
+license = "OFL.txt"
+files = ["D2CodingLigature/D2Coding*-Ver*-ligature.ttf"]

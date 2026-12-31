@@ -1,10 +1,13 @@
 repository = "kirklin/kirk-mono"
+
+[fonts.kirk-mono]
 tag = "v1.000"
 published = "2026-12-22T16:31:25Z"
 revision = "6a2635366254daf0e8ad1f6829d6cc4b921b6bc3"
 asset = "KirkMono-1.000.zip"
 sha256 = "d7e00f41149a92747908346225fcb0f211727145e6d254919f066f99c6dc2fbc"
+selectors = [ "fonts/variable/KirkMono*.ttf" ]
 
-[originals.kirk-mono]
+[fonts.kirk-mono.originals]
 "files/KirkMono-Italic[wght].ttf" = "5f0d3c134cabd9085729b62f56e322589e71068941b2cb9b42c036fbb62c80f6"
 "files/KirkMono[wght].ttf" = "fa54f17e8b4a1810286d487423198ba824cb17c94c3936232afbfb3040aa97db"

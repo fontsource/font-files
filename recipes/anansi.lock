@@ -1,11 +1,14 @@
 repository = "faisalnt9/anansi-font"
+
+[fonts.anansi]
 tag = "v1.402"
 published = "2026-12-28T12:39:26Z"
 revision = "a7bb84b881b327d0f9e9f7bf9d99f9d401eff9a8"
 asset = "Anansi-1.402.zip"
 sha256 = "63255971c1cee56f19604bbaab31c388ee56590b60960bda64a3e8fc0bbb8a12"
+selectors = [ "fonts/ttf/Anansi-*.ttf" ]
 
-[originals.anansi]
+[fonts.anansi.originals]
 "files/Anansi-Light.ttf" = "9adc4d1ac3b92aaaab73ea6f475996ea3e6e4fc699a48523feaeaeeaad02d40e"
 "files/Anansi-Medium.ttf" = "7e813679df0585452d434556a3b95f7e7899ed8c68bc6862c9a95621775a60d0"
 "files/Anansi-Regular.ttf" = "9462733cb716aa974eab5c94cd75f820dd7f01137b0d02a05c0d899312b700d1"

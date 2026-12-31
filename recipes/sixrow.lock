@@ -1,11 +1,14 @@
 repository = "excellent-so/sixrow"
+
+[fonts.sixrow]
 tag = "v1.000"
 published = "2026-11-06T20:37:19Z"
 revision = "a81534c59508b0b0ec571ad06e2b68724e0da7d8"
 asset = "Sixrow-1.000.zip"
 sha256 = "5f2876daa223cdd5a7cb60dfea35c161092bc1cfec07a78f183909502fcc8674"
+selectors = [ "static/Sixrow/Sixrow-*.ttf" ]
 
-[originals.sixrow]
+[fonts.sixrow.originals]
 "files/Sixrow-Bold.ttf" = "8b8703add17d4417afba4d2bd99792596e186e0b888667e572d806b4fa8ce591"
 "files/Sixrow-BoldItalic.ttf" = "cdbea8e475a0968805d44cc1b7e06f1315ff5b615a369b734d2afa560633147a"
 "files/Sixrow-ExtraBold.ttf" = "047a64cee65369b3348e0c21e9e5df5d427172fab5bde6ba6949526e15e8919e"
@@ -23,7 +26,15 @@ sha256 = "5f2876daa223cdd5a7cb60dfea35c161092bc1cfec07a78f183909502fcc8674"
 "files/Sixrow-Thin.ttf" = "65da82d0d0a2d112e7c02abaacf5d6140ebceb9def23dc4cf694e1cd87a92e42"
 "files/Sixrow-ThinItalic.ttf" = "132536bce9b78cc6437c3ed1a789f1e636241fbf56e99d96807556f68beacd13"
 
-[originals.sixrow-mono]
+[fonts.sixrow-mono]
+tag = "v1.000"
+published = "2026-11-06T20:37:19Z"
+revision = "a81534c59508b0b0ec571ad06e2b68724e0da7d8"
+asset = "Sixrow-1.000.zip"
+sha256 = "5f2876daa223cdd5a7cb60dfea35c161092bc1cfec07a78f183909502fcc8674"
+selectors = [ "static/SixrowMono/SixrowMono-*.ttf" ]
+
+[fonts.sixrow-mono.originals]
 "files/SixrowMono-Bold.ttf" = "d1dfa3d747dbe5b311e6abf294ee24b54b37b4f113c077b2cd6355d296d68113"
 "files/SixrowMono-BoldItalic.ttf" = "1a3c3da28ade030c42d66d6951c846df8a5e96814688d76c8fc19ed382f1bcae"
 "files/SixrowMono-ExtraBold.ttf" = "c9e5924c8ddd12c31f8dbaf7cabfa930bcb1ce4e10fd07c51da4a19957449f0f"

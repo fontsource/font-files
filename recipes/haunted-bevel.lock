@@ -1,11 +1,14 @@
 repository = "HauntedCrusader/haunted-bevel-font"
+
+[fonts.haunted-bevel]
 tag = "v1.0.0"
 published = "2026-12-21T12:28:47Z"
 revision = "66113f7920e44f689414c21b3ef882eb9466ac97"
 asset = "HauntedBevel-1.0.0.zip"
 sha256 = "ba809229ec2dd5dbd12b2d3a4af14f14aa88a55f159c75596746476940102f5c"
+selectors = [ "ttf/HauntedBevel-*.ttf" ]
 
-[originals.haunted-bevel]
+[fonts.haunted-bevel.originals]
 "files/HauntedBevel-Bold.ttf" = "edef0fee4d128140dd12548ea4191a5de628f3531bb2d7c706e2f6f5ca2c8c09"
 "files/HauntedBevel-BoldItalic.ttf" = "f8a516bbd6e4ce8429ec3df2ef5d937dd57e3b9daccc342f6eed95828a0c8f36"
 "files/HauntedBevel-Italic.ttf" = "f13714c5a7b567a9deef3af79751992ab7f587a1e48295649e5ceef39a945950"
@@ -15,7 +18,15 @@ sha256 = "ba809229ec2dd5dbd12b2d3a4af14f14aa88a55f159c75596746476940102f5c"
 "files/HauntedBevel-SemiBold.ttf" = "5b633d246f4774121ba008c16e8891ca83a402234844f0d3864fb126ec969086"
 "files/HauntedBevel-SemiBoldItalic.ttf" = "74bdc0f844f1893612a6bbf155bdc8f40b04f90a0a0a259e61e8b2cce185a88b"
 
-[originals.haunted-bevel-mono]
+[fonts.haunted-bevel-mono]
+tag = "v1.0.0"
+published = "2026-12-21T12:28:47Z"
+revision = "66113f7920e44f689414c21b3ef882eb9466ac97"
+asset = "HauntedBevel-1.0.0.zip"
+sha256 = "ba809229ec2dd5dbd12b2d3a4af14f14aa88a55f159c75596746476940102f5c"
+selectors = [ "ttf/HauntedBevelMono-*.ttf" ]
+
+[fonts.haunted-bevel-mono.originals]
 "files/HauntedBevelMono-Bold.ttf" = "f95d346ce9e307a1fb86042f7b778184027186bda6195f6416ea1c6691654d3d"
 "files/HauntedBevelMono-BoldItalic.ttf" = "35f89ea1a6fc63b226b7078b80be466e19b43c3af5d4ce42c16413979aea3cde"
 "files/HauntedBevelMono-Italic.ttf" = "ac190de672e4729723c99d004095990007f4524a45dcc13c273e92902ed01199"

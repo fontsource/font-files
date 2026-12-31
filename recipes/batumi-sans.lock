@@ -1,14 +1,25 @@
 repository = "Borbalo/batumi-sans"
+
+[fonts.batumi-sans]
 tag = "v1.100"
 published = "2026-11-22T10:04:21Z"
 revision = "49f6050b9449e73a1d645052e47f3e091a75a385"
 asset = "BatumiSans-Variable.zip"
 sha256 = "b486434f26e3026341d4f438609440616c8458b3717969f9c3ef477ad7d238ed"
+selectors = [ "google-fonts-2axis/BatumiSans[wdth,wght].ttf", "google-fonts-2axis/BatumiSans-*.ttf" ]
 
-[originals.batumi-sans]
+[fonts.batumi-sans.originals]
 "files/BatumiSans-Italic[wdth,wght].ttf" = "713a1876b1c25d691efb4dcdd1cec5fe8e5d50847f6ae57966ae96f2f5f59c58"
 "files/BatumiSans[wdth,wght].ttf" = "8d86b10a4184774604ce51c9f992032558ac794d12acce7d0ef26a3e5b049566"
 
-[originals.batumi-sans-rounded]
+[fonts.batumi-sans-rounded]
+tag = "v1.100"
+published = "2026-11-22T10:04:21Z"
+revision = "49f6050b9449e73a1d645052e47f3e091a75a385"
+asset = "BatumiSans-Variable.zip"
+sha256 = "b486434f26e3026341d4f438609440616c8458b3717969f9c3ef477ad7d238ed"
+selectors = [ "google-fonts-2axis/BatumiSansRounded*.ttf" ]
+
+[fonts.batumi-sans-rounded.originals]
 "files/BatumiSansRounded-Italic[wdth,wght].ttf" = "7ded2423eb66f2ed6cbea6f6901b609099149034f687b69313d06b9a175afdfe"
 "files/BatumiSansRounded[wdth,wght].ttf" = "1901bc6dcb47a8ca7dd66bb36271774dc191f287f2a2549cf7b7d23f4aa19f29"

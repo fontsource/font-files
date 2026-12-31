@@ -1,2 +1,9 @@
 repository = "thijsvos/till-fonts"
-families = ["till-mono", "till-text"]
+
+[fonts.till-mono]
+license = "OFL.txt"
+files = ["fonts/till-mono/ttf/TillMono-*.ttf"]
+
+[fonts.till-text]
+license = "OFL.txt"
+files = ["fonts/till-text/ttf/TillText-*.ttf"]

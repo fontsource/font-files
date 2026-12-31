@@ -1,9 +1,12 @@
 repository = "DoorDarius/doordarius-display"
+
+[fonts.doordarius-display]
 tag = "v1.000"
 published = "2026-12-12T10:56:49Z"
 revision = "7476e9e07b3404d5b5c9008309bc125ea9d26e8d"
 asset = "DoorDariusDisplay-1.000.zip"
 sha256 = "86fbe18c8b720abc56dce4739113f9f915d3ad4cac7f28b9855ba597a4c8c507"
+selectors = [ "fonts/variable/DoorDariusDisplay*.ttf" ]
 
-[originals.doordarius-display]
+[fonts.doordarius-display.originals]
 "files/DoorDariusDisplay[wght].ttf" = "aed0f7c387574d724c4fad242b2ce695464f1b5a691746c8e69061431dcb1ba0"

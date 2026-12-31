@@ -1,11 +1,14 @@
 repository = "keatonelvins/kozo"
+
+[fonts.kozo]
 tag = "v1.0.0"
 published = "2026-12-13T21:14:52Z"
 revision = "ee824201228b06ba71891b2e6c0f331dc458cae7"
 asset = "Kozo-1.0.0.zip"
 sha256 = "ac0a52efc009c71a5a3cc5fe2599ade9792c1e09c4e60b35e5460976bf693462"
+selectors = [ "ttf/Kozo-*.ttf" ]
 
-[originals.kozo]
+[fonts.kozo.originals]
 "files/Kozo-Bold.ttf" = "7e245b9dd57b32b54fd6293819123fc67293fd4a52dc7022dd7630935130a6e2"
 "files/Kozo-BoldItalic.ttf" = "677153423013a1944dfd0d557b4a320abf4dab7c6af0b118f1a534846bc6c467"
 "files/Kozo-Italic.ttf" = "edc2fb5e6d79a1b56275c72913ce39e90cafa2b81d8ea4468d520a551724a6b5"

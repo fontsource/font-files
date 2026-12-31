@@ -1,3 +1,10 @@
 repository = "tomlmbl/alias-glyphic"
-families = ["alias-glyphic", "alias-glyphic-condensed"]
 asset = "AliasGlyphic-*[0-9].zip"
+
+[fonts.alias-glyphic]
+license = "OFL.txt"
+files = ["ttf/AliasGlyphic-*.ttf"]
+
+[fonts.alias-glyphic-condensed]
+license = "OFL.txt"
+files = ["ttf/AliasGlyphicCondensed-*.ttf"]

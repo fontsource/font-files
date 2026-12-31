@@ -1,3 +1,13 @@
 repository = "Borbalo/batumi-sans"
-families = ["batumi-sans", "batumi-sans-rounded"]
 asset = "BatumiSans-Variable.zip"
+
+[fonts.batumi-sans]
+license = "OFL.txt"
+files = [
+  "google-fonts-2axis/BatumiSans[wdth,wght].ttf",
+  "google-fonts-2axis/BatumiSans-*.ttf",
+]
+
+[fonts.batumi-sans-rounded]
+license = "OFL.txt"
+files = ["google-fonts-2axis/BatumiSansRounded*.ttf"]

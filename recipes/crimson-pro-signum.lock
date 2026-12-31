@@ -1,10 +1,13 @@
 repository = "ghmkl/crimsonprosignum"
+
+[fonts.crimson-pro-signum]
 tag = "v1.000"
 published = "2026-11-26T10:33:14Z"
 revision = "2db03bd5eb2b82d2222bba30267b2a49cb70be68"
 asset = "CrimsonProSignum-v1.000.zip"
 sha256 = "2305bdf630de051adc809db119ca293545695992ad338c41f097ef02661f2ef6"
+selectors = [ "variable/ttf/CrimsonProSignum*.ttf" ]
 
-[originals.crimson-pro-signum]
+[fonts.crimson-pro-signum.originals]
 "files/CrimsonProSignum-Italic[wght].ttf" = "180d45810f5517c8d23a05fb818629bea0d99e7d3d0d2010230e2357f94fbd98"
 "files/CrimsonProSignum[wght].ttf" = "d4ead5c57c60a7e227297dfa78877058a103490e44fbe08ac75fbb72e46a4ae9"

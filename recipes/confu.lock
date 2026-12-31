@@ -1,11 +1,14 @@
 repository = "IrgenSlj/Confufont"
+
+[fonts.confu]
 tag = "v1.001"
 published = "2026-12-13T19:09:25Z"
 revision = "b611e7a0f2ba1bd3ff5098549156c06b07777b96"
 asset = "Confu-1.001.zip"
 sha256 = "88a5f74b4a51ac930e905c4b2a8a9cfa749752a5fa647e0ac183a220b174ddd3"
+selectors = [ "otf/Confu-*.otf" ]
 
-[originals.confu]
+[fonts.confu.originals]
 "files/Confu-Bold.otf" = "cb5033b5f3e4f56a20f30fb8bfd09141d5e7411258baa5a5d85780253e01ae4c"
 "files/Confu-BoldItalic.otf" = "fc32614499badef0533d6b519cc2e3c04d33e41264de65f2d5695e9dd784e6ac"
 "files/Confu-Italic.otf" = "b648012e559e7960cf952a30291c2c7579f2975c69bca3064df4e571e8611aa8"

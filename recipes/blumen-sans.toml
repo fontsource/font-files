@@ -1,2 +1,17 @@
 repository = "lean-cmd/blumen-sans"
-families = ["blumen-sans", "blumen-sans-display", "blumen-sans-display-narrow", "blumen-sans-narrow"]
+
+[fonts.blumen-sans]
+license = "OFL.txt"
+files = ["ttf/BLUMENSans-*.ttf"]
+
+[fonts.blumen-sans-display]
+license = "OFL.txt"
+files = ["ttf/BLUMENSansDisplay-*.ttf"]
+
+[fonts.blumen-sans-display-narrow]
+license = "OFL.txt"
+files = ["ttf/BLUMENSansDisplayNarrow-*.ttf"]
+
+[fonts.blumen-sans-narrow]
+license = "OFL.txt"
+files = ["ttf/BLUMENSansNarrow-*.ttf"]

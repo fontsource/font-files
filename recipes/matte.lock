@@ -1,11 +1,14 @@
 repository = "beamseree/matte"
+
+[fonts.matte]
 tag = "v0.101"
 published = "2026-11-08T10:00:05Z"
 revision = "c0085daf13bdf431403e8a3881543080e9c34e21"
 asset = "Matte-0.101.zip"
 sha256 = "5c4892e33d9cbb1d86d0205a3dbae40d56b9a6cfcc1913ca358f3987d26e39f0"
+selectors = [ "static/ttf/Matte-*.ttf", "MatteVariable*.ttf" ]
 
-[originals.matte]
+[fonts.matte.originals]
 "files/Matte-Black.ttf" = "e9a5fd3e50cdf8df01f1fa642ad262082093d3643ba84f5f4c4909d201e89c07"
 "files/Matte-Bold.ttf" = "26a8b87f11cfd5f0ba732ec6446d48285a9dee8ce87c9e7386cebe1c02eaf2b1"
 "files/Matte-ExtraBold.ttf" = "88cdab81e281495b238b6d7b4bf6cc3f45f562f508271b13991502122fc4021b"

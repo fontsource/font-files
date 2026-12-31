@@ -1,2 +1,17 @@
 repository = "DNFDEVS/medeo-font"
-families = ["medeo-mono", "medeo-pixel", "medeo-sans", "medeo-serif"]
+
+[fonts.medeo-mono]
+license = "OFL.txt"
+files = ["fonts/MedeoMono/variable/MedeoMono*.ttf"]
+
+[fonts.medeo-pixel]
+license = "OFL.txt"
+files = ["fonts/MedeoPixel/variable/MedeoPixel*.ttf"]
+
+[fonts.medeo-sans]
+license = "OFL.txt"
+files = ["fonts/MedeoSans/variable/MedeoSans*.ttf"]
+
+[fonts.medeo-serif]
+license = "OFL.txt"
+files = ["fonts/MedeoSerif/ttf/MedeoSerif-*.ttf"]

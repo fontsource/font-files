@@ -1,11 +1,14 @@
 repository = "niniglyphs/nini-mono"
+
+[fonts.nini-mono]
 tag = "v1.101"
 published = "2026-11-28T15:39:36Z"
 revision = "603dc0e485a31ef7af1fddc3e199e8874b9d7ab6"
 asset = "NiniMono-1.101.zip"
 sha256 = "bacd793099f54447b592a7688f7d6a7c9ab393a7232d5a7db02baf4fa4322249"
+selectors = [ "ttf/NiniMono-*.ttf" ]
 
-[originals.nini-mono]
+[fonts.nini-mono.originals]
 "files/NiniMono-Bold.ttf" = "7840e8637ab7236d05b4704e3e31e3fca32d83bc9429c22b96d4e9fbbeba9988"
 "files/NiniMono-BoldItalic.ttf" = "43b6989111ebc01f2d3c7e6d661d24133215453e100c918ebab140ebe24597ad"
 "files/NiniMono-Italic.ttf" = "786c6ed6aa8816100c96aaa9ed65b2461b0ae15910278d82281dbf31787fc067"

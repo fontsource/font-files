@@ -1,9 +1,12 @@
 repository = "foldedpress/oraksil"
+
+[fonts.oraksil]
 tag = "v1.001"
 published = "2026-12-26T01:45:12Z"
 revision = "0e0b42cbea414a3a0c83df9908fa477f1a0897b2"
 asset = "Oraksil.zip"
 sha256 = "f06dfbfca4a93eed60c2bfce1e35af5fa65d5bbb939210f0051ebaea75405cc5"
+selectors = [ "Oraksil-*.ttf" ]
 
-[originals.oraksil]
+[fonts.oraksil.originals]
 "files/Oraksil-Regular.ttf" = "106ef4c658433014fd458ebba94c28ef25f91a7373def6f4a5b87ce3090f2cc2"

@@ -1,11 +1,14 @@
 repository = "aiaf/kawkab-mono"
+
+[fonts.kawkab-mono]
 tag = "v0.501"
 published = "2016-01-15T17:28:00Z"
 revision = "45630ed78bfdbc5c7cf1dc8aab15f6385a396aed"
 asset = "kawkab-mono-0.501.zip"
 sha256 = "11c06f57dddefaf0166d74caaa072865ab6ff8d34076e7ec5d2c20edda145666"
+selectors = [ "KawkabMono-*.ttf" ]
 
-[originals.kawkab-mono]
+[fonts.kawkab-mono.originals]
 "files/KawkabMono-Bold.ttf" = "4f5169cc73e8ec6a32066c0f62a312d24f78f43fcfb157928cf899dfd8d29f0f"
 "files/KawkabMono-Light.ttf" = "62a7a1abf64603a06df1e79435af4d226245a0ab324c54ef75bb9457f5c4c827"
 "files/KawkabMono-Regular.ttf" = "e16e63326d6827e5d3cf23b9dbf021c24568bf27be2ba8c642af124b030e982a"

@@ -1,2 +1,17 @@
 repository = "dragansah/kandilo-fonts"
-families = ["kandilo", "kandilo-mk", "kandilo-sans", "kandilo-sans-mk"]
+
+[fonts.kandilo]
+license = "OFL.txt"
+files = ["ttf/Kandilo[opsz,wght].ttf", "ttf/Kandilo-*.ttf"]
+
+[fonts.kandilo-mk]
+license = "OFL.txt"
+files = ["ttf/KandiloMK*.ttf"]
+
+[fonts.kandilo-sans]
+license = "OFL.txt"
+files = ["ttf/KandiloSans[wght].ttf", "ttf/KandiloSans-*.ttf"]
+
+[fonts.kandilo-sans-mk]
+license = "OFL.txt"
+files = ["ttf/KandiloSansMK*.ttf"]

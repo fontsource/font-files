@@ -1,3 +1,10 @@
 repository = "jenskutilek/sudo-font"
-families = ["sudo", "sudo-ui"]
 asset = "sudo-font-v*.zip"
+
+[fonts.sudo]
+license = "OFL.txt"
+files = ["fonts/variable/Sudo[YTDE,wght].ttf", "fonts/variable/Sudo-*.ttf"]
+
+[fonts.sudo-ui]
+license = "OFL.txt"
+files = ["fonts/variable/SudoUI*.ttf"]

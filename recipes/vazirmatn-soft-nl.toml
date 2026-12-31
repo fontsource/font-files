@@ -1,3 +1,18 @@
 repository = "truthofmatthew/vazirmatn-soft"
 asset = "VazirmatnSoft-v*.zip"
-families = ["vazirmatn-soft-fd-nl", "vazirmatn-soft-nl", "vazirmatn-soft-ui-fd-nl", "vazirmatn-soft-ui-nl"]
+
+[fonts.vazirmatn-soft-fd-nl]
+license = "OFL.txt"
+files = ["misc/Farsi-Digits-Non-Latin/fonts/ttf/VazirmatnSoft-FD-NL-*.ttf"]
+
+[fonts.vazirmatn-soft-nl]
+license = "OFL.txt"
+files = ["misc/Non-Latin/fonts/ttf/VazirmatnSoft-NL-*.ttf"]
+
+[fonts.vazirmatn-soft-ui-fd-nl]
+license = "OFL.txt"
+files = ["misc/UI-Farsi-Digits-Non-Latin/fonts/ttf/VazirmatnSoft-UI-FD-NL-*.ttf"]
+
+[fonts.vazirmatn-soft-ui-nl]
+license = "OFL.txt"
+files = ["misc/UI-Non-Latin/fonts/ttf/VazirmatnSoft-UI-NL-*.ttf"]

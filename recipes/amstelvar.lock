@@ -1,10 +1,13 @@
 repository = "googlefonts/amstelvar-beta"
+
+[fonts.amstelvar]
 tag = "v1.000"
 published = "2026-04-21T22:07:29Z"
 revision = "7f24e73bfb8bc48e6ec858b266375f235ad0d2d5"
 asset = "amstelvar-v1.zip"
 sha256 = "92c1d8164cbfe2ec648274dd7da2d4dcebc2af46c61ac56ca409137906d98804"
+selectors = [ "Amstelvar-*.ttf" ]
 
-[originals.amstelvar]
+[fonts.amstelvar.originals]
 "files/Amstelvar-Italic[GRAD,YOPQ,YTAS,YTDE,YTFI,YTLC,YTUC,wdth,wght,opsz].ttf" = "8aed4958c1053482fd5a954edd6ddd672c969d99165a6fb1b0d7bc9411404aba"
 "files/Amstelvar-Roman[GRAD,XOPQ,XTRA,YOPQ,YTAS,YTDE,YTFI,YTLC,YTUC,wdth,wght,opsz].ttf" = "38d94c411043326a2d392771847f2a592578740f3710e43121efd3a65541c790"

@@ -35,9 +35,9 @@ Use only the steps the request needs. For a font request audit, stop after step 
 ## 2. Package the family
 
 - [ ] Verify the designer’s release independently and download the originals from there, not from issue attachments. Companion families from one release can share a PR but need distinct IDs.
-- [ ] Follow the [build steps](../../../CONTRIBUTING.md#check-and-submit). Run `mise run check-ots` before inspecting the originals and again before verifying or previewing the generated webfonts. If OTS fails or can’t run, stop and report the error. Don’t rewrite the originals. Note any warnings in the PR.
-- [ ] Keep the family under `sources/<id>/`. Build its static and variable packages outside the checkout with the CLI in the contribution guide. Keep the original license and notices intact.
-- [ ] For eligible families, follow the [recipe instructions](../../../CONTRIBUTING.md#track-an-existing-github-release). Verify the originals and OFL notices, include the recipe and generated lock together, and run `mise run update-fonts --check <name>`. Report failures or sanitizer warnings for review rather than changing sources to make a recipe pass.
+- [ ] Keep the family under `sources/<id>/` with the original license and notices intact.
+- [ ] Follow the [build steps](../../../CONTRIBUTING.md#check-and-submit) to check the originals and generated webfonts with OTS and keep the preview outside the checkout. If OTS fails or can’t run, stop and report the error. Don’t rewrite the originals. Note any warnings in the PR.
+- [ ] For eligible families, follow the [recipe instructions](../../../CONTRIBUTING.md#track-an-existing-github-release). Verify the originals and OFL notices, include the recipe and generated lock together, and run `pnpm exec fontsource recipes check <name>`. Report failures or sanitizer warnings for review rather than changing sources to make a recipe pass.
 - [ ] Record only the faces present in the originals. Report unexpected differences from the designer’s webfonts in the PR. Don’t flag optional features such as stylistic sets removed by webfont subsetting unless requested for the web. The ZIP keeps the originals in `desktop/`.
 
 ### Check the family name

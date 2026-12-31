@@ -1,3 +1,14 @@
 repository = "github/mona-sans"
-families = ["mona-sans-mono", "mona-sans-mono-condensed", "mona-sans-mono-expanded"]
 asset = "mona-sans-static-v*.zip"
+
+[fonts.mona-sans-mono]
+license = "OFL.txt"
+files = ["fonts/static/ttf/MonaSansMono-*.ttf"]
+
+[fonts.mona-sans-mono-condensed]
+license = "OFL.txt"
+files = ["fonts/static/ttf/MonaSansMonoCondensed-*.ttf"]
+
+[fonts.mona-sans-mono-expanded]
+license = "OFL.txt"
+files = ["fonts/static/ttf/MonaSansMonoExpanded-*.ttf"]

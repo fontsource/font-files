@@ -1,11 +1,14 @@
 repository = "ButTaiwan/genryu-font"
+
+[fonts.genryumin2-jp]
 tag = "v2.100"
 published = "2024-08-22T13:24:51Z"
 revision = "b973b7bd3210a8651131046d9e0cfb9e1aa51b36"
 asset = "GenRyuMin2JP-otf.zip"
 sha256 = "204071df3aa9547813e3deb3b5fc65a459dbe6a6ca3f8cdb523c19099ed6b1b4"
+selectors = [ "GenRyuMin2JP-*.otf" ]
 
-[originals.genryumin2-jp]
+[fonts.genryumin2-jp.originals]
 "files/GenRyuMin2JP-B.otf" = "3d08087317afc3abe3030bcd9928a356cd984cdedf8141ea8ce9df35589a2a2c"
 "files/GenRyuMin2JP-EL.otf" = "04701c2f5a7dae601cda9dd1be44de5c40cc32cc541ba7e61039d794a3518351"
 "files/GenRyuMin2JP-H.otf" = "47fcc77e7889bfb17b2b6f06fadd92c2e085d0553bd7c9980641ea414a0fd9ab"

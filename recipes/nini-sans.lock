@@ -1,11 +1,14 @@
 repository = "niniglyphs/nini-sans"
+
+[fonts.nini-sans]
 tag = "v1.101"
 published = "2026-11-28T15:39:13Z"
 revision = "cc268a48c27ba99f02b93939a63e710495739c1f"
 asset = "NiniSans-1.101.zip"
 sha256 = "de35a17795b281c1323258e6e1174d6db9c074172459f4fbdf1acbe2932ad892"
+selectors = [ "ttf/NiniSans-*.ttf" ]
 
-[originals.nini-sans]
+[fonts.nini-sans.originals]
 "files/NiniSans-Bold.ttf" = "f4e8830d0eabd2a847b70ec52a5f592a70be8deed8fd9916edfdbad6fe027692"
 "files/NiniSans-BoldItalic.ttf" = "e86f303403ffb6c99ac9480d73aac4bf38dcec3952ce23ef41e1df015e9b5b3d"
 "files/NiniSans-Italic.ttf" = "d61b5e955bfe1f4a763dc7c1017e659d9853123c35369f13bfe1ba82e8b80637"

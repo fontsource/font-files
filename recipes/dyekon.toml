@@ -1,2 +1,24 @@
 repository = "yepjules/dyekon-fonts"
-families = ["dyekon", "dyekon-mono", "dyekon-text"]
+
+[fonts.dyekon]
+license = "OFL.txt"
+files = [
+  "Dyekon-Black.ttf",
+  "Dyekon-BlackItalic.ttf",
+  "Dyekon-Bold.ttf",
+  "Dyekon-BoldItalic.ttf",
+  "Dyekon-Italic.ttf",
+  "Dyekon-Light.ttf",
+  "Dyekon-LightItalic.ttf",
+  "Dyekon-Regular.ttf",
+  "Dyekon-Semibold.ttf",
+  "Dyekon-SemiboldItalic.ttf",
+]
+
+[fonts.dyekon-mono]
+license = "OFL.txt"
+files = ["ttf/DyekonMono-*.ttf"]
+
+[fonts.dyekon-text]
+license = "OFL.txt"
+files = ["ttf/DyekonText-*.ttf"]

@@ -1,10 +1,13 @@
 repository = "gatilab/gatilab-sans"
+
+[fonts.gatilab-sans]
 tag = "v0.314"
 published = "2026-12-11T05:25:40Z"
 revision = "93a20530d15ccd53ab162401ffa0af432ac007ea"
 asset = "Gatilab-Sans-0.314.zip"
 sha256 = "3aeb77aa0bad0dedb2a9941474d648eedaadb1d188929d92d9c7f669843cd63e"
+selectors = [ "desktop/GatilabSans-*Variable.ttf" ]
 
-[originals.gatilab-sans]
+[fonts.gatilab-sans.originals]
 "files/GatilabSans-Italic-Variable.ttf" = "0beca0e238ea089fab00e95ab9ec78f148444a8283805f4548e6b91140e6c412"
 "files/GatilabSans-Variable.ttf" = "b62587b1b908eb8e29121eeb183e741e24b0ef87d91ef5ffb33b4d9cead5dd95"

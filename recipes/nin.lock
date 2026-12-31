@@ -1,11 +1,14 @@
 repository = "b4rb13/nin"
+
+[fonts.nin]
 tag = "v0.4.0"
 published = "2026-12-15T19:14:35Z"
 revision = "f7946941c1518b88f72af946858607ad13db189a"
 asset = "Nin-0.4.0.zip"
 sha256 = "def0a1d7e4fac955693bfd0cd71861056fd5850c6768dcec1759eab8a0063645"
+selectors = [ "fonts/Nin-*.ttf" ]
 
-[originals.nin]
+[fonts.nin.originals]
 "files/Nin-Black.ttf" = "6cd850abc79c684a302fcaa6d9874c2554d487f98bdc76adb8f29d07cb71ddf8"
 "files/Nin-BlackItalic.ttf" = "bcf153dc34444fc4708526d84c1f8f81981621c5ca35e559c0a78c126b1deceb"
 "files/Nin-Bold.ttf" = "999fdb4b200270cc7aba0da894a1d9998d3aaf57ff1d9a356336d67b6129bf17"

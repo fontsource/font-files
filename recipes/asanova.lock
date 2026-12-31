@@ -1,10 +1,13 @@
 repository = "johnmorrisdotca/asanova"
+
+[fonts.asanova]
 tag = "v1.3.0"
 published = "2026-12-28T03:54:34Z"
 revision = "231ddfdd5df53183e44349b607c4848d59eacf95"
 asset = "Asanova-1.3.0.zip"
 sha256 = "a646539b55574da8b833607fd4a86fbf2b6537f79c2f9363828abc28118fc640"
+selectors = [ "fonts/Asanova-*.ttf" ]
 
-[originals.asanova]
+[fonts.asanova.originals]
 "files/Asanova-Bold.ttf" = "120b342aee494737bf5d9fdd2c58cc0fb763f9e8b149f7a85fc63271dce34ec2"
 "files/Asanova-Regular.ttf" = "340749032149510af3548b48bbf0a33939352c88acdac5abe3b497c781dc27d2"
