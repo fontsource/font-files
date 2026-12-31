@@ -1,8 +1,6 @@
 status = "approved"
 holder = "Omnibus-Type"
 granted = "2026-12-31"
-reservedNames = ["Sansita One"]
-families = ["google/sansita-one"]
-
-# Related: google/saira replaces the retired condensed families whose licenses
-# reserved "Saira". The current Saira license does not reserve it.
+# Permission covers regular Saira even though its current license does not reserve the name.
+reservedNames = ["Saira", "Sansita One"]
+families = ["google/saira", "google/sansita-one"]
