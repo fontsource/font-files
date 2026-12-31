@@ -1,5 +1,5 @@
 {
-  "artifact": "5d812136981ecd99d885b334e0e8a37c4b5e394ef7f9fa50e560fb2f81446ee9",
+  "artifact": "46f2bf7ec1000ce7d9ba88ddc7aa68e54a67097f872a80b37d77117585053646",
   "metadata": {
     "schemaVersion": 1,
     "id": "draft-grotesk",
@@ -12,9 +12,11 @@
       "300 900"
     ],
     "styles": [
+      "italic",
       "normal"
     ],
     "subsets": [
+      "cyrillic",
       "extra",
       "latin"
     ],
@@ -23,13 +25,103 @@
   "manifest": {
     "schemaVersion": 1,
     "family": "Draft Grotesk",
-    "sourceModified": "2026-12-28",
+    "sourceModified": "2026-12-31",
     "faces": [
       {
         "subset": "latin",
         "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 14,
+            "max": 32,
+            "default": 14
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "draft-grotesk-latin-opsz-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 14,
+            "max": 32,
+            "default": 14
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "draft-grotesk-cyrillic-opsz-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-137, U+139-148, U+14A-151, U+154-17E, U+1A0-1A1, U+1AF-1B0, U+1E6-1E7, U+218-21B, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+394, U+3A9, U+3C0, U+492-493, U+496-49B, U+4A0-4A3, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2010-2011, U+2020-2021, U+2023, U+2030, U+2070, U+2074-207E, U+2080-208E, U+20A9, U+20AB, U+20B1, U+20B9-20BA, U+20BF, U+20DD, U+2103, U+2109, U+2117, U+2120, U+2126, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B1, U+21B3-21B7, U+21BA-21BB, U+21C4-21C6, U+21D0-21D4, U+21E4-21E5, U+21E7, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+22EE-22EF, U+2300, U+2302-2303, U+2315, U+2318, U+2325, U+232B, U+238B, U+23CE-23CF, U+23ED-23EE, U+23F4-23FA, U+2423, U+2460-2469, U+24D8, U+24EA, U+24FF, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25C9-25CB, U+25CF, U+25E6, U+2600-2601, U+2605-2606, U+260E, U+2610-2612, U+2630, U+263D-263E, U+2660-2661, U+2663, U+2665-2666, U+266A-266B, U+2691, U+2699, U+26A0-26A1, U+2709, U+270E, U+2713-2718, U+271A, U+2726, U+2731, U+2776-277F, U+2912-2913, U+2921-2922",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 14,
+            "max": 32,
+            "default": 14
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "draft-grotesk-extra-opsz-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "300 900",
         "style": "normal",
-        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
         "sliceIndex": 0,
         "isVariable": true,
         "axisKey": "opsz",
@@ -56,10 +148,40 @@
         ]
       },
       {
+        "subset": "cyrillic",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "opsz",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 14,
+            "max": 32,
+            "default": 14
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "draft-grotesk-cyrillic-opsz-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
         "subset": "extra",
         "weight": "300 900",
         "style": "normal",
-        "unicodeRange": "U+100-130, U+132-137, U+139-148, U+14A-151, U+154-17E, U+1E6-1E7, U+218-21B, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2010-2011, U+2020-2021, U+2030, U+2070, U+2074-207E, U+2080-208E, U+20A9, U+20B1, U+20B9-20BA, U+20BF, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21E7, U+2248, U+2260, U+2264-2265, U+2303, U+2318, U+2325, U+2713, U+2715",
+        "unicodeRange": "U+100-130, U+132-137, U+139-148, U+14A-151, U+154-17E, U+1A0-1A1, U+1AF-1B0, U+1E6-1E7, U+218-21B, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+394, U+3A9, U+3C0, U+492-493, U+496-49B, U+4A0-4A3, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2010-2011, U+2020-2021, U+2023, U+2030, U+2070, U+2074-207E, U+2080-208E, U+20A9, U+20AB, U+20B1, U+20B9-20BA, U+20BF, U+20DD, U+2103, U+2109, U+2117, U+2120, U+2126, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B1, U+21B3-21B7, U+21BA-21BB, U+21C4-21C6, U+21D0-21D4, U+21E4-21E5, U+21E7, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+22EE-22EF, U+2300, U+2302-2303, U+2315, U+2318, U+2325, U+232B, U+238B, U+23CE-23CF, U+23ED-23EE, U+23F4-23FA, U+2423, U+2460-2469, U+24D8, U+24EA, U+24FF, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25C9-25CB, U+25CF, U+25E6, U+2600-2601, U+2605-2606, U+260E, U+2610-2612, U+2630, U+263D-263E, U+2660-2661, U+2663, U+2665-2666, U+266A-266B, U+2691, U+2699, U+26A0-26A1, U+2709, U+270E, U+2713-2718, U+271A, U+2726, U+2731, U+2776-277F, U+2912-2913, U+2921-2922",
         "sliceIndex": 0,
         "isVariable": true,
         "axisKey": "opsz",
@@ -88,8 +210,98 @@
       {
         "subset": "latin",
         "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 14,
+            "max": 32,
+            "default": 14
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "draft-grotesk-latin-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 14,
+            "max": 32,
+            "default": 14
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "draft-grotesk-cyrillic-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-137, U+139-148, U+14A-151, U+154-17E, U+1A0-1A1, U+1AF-1B0, U+1E6-1E7, U+218-21B, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+394, U+3A9, U+3C0, U+492-493, U+496-49B, U+4A0-4A3, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2010-2011, U+2020-2021, U+2023, U+2030, U+2070, U+2074-207E, U+2080-208E, U+20A9, U+20AB, U+20B1, U+20B9-20BA, U+20BF, U+20DD, U+2103, U+2109, U+2117, U+2120, U+2126, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B1, U+21B3-21B7, U+21BA-21BB, U+21C4-21C6, U+21D0-21D4, U+21E4-21E5, U+21E7, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+22EE-22EF, U+2300, U+2302-2303, U+2315, U+2318, U+2325, U+232B, U+238B, U+23CE-23CF, U+23ED-23EE, U+23F4-23FA, U+2423, U+2460-2469, U+24D8, U+24EA, U+24FF, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25C9-25CB, U+25CF, U+25E6, U+2600-2601, U+2605-2606, U+260E, U+2610-2612, U+2630, U+263D-263E, U+2660-2661, U+2663, U+2665-2666, U+266A-266B, U+2691, U+2699, U+26A0-26A1, U+2709, U+270E, U+2713-2718, U+271A, U+2726, U+2731, U+2776-277F, U+2912-2913, U+2921-2922",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 14,
+            "max": 32,
+            "default": 14
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "draft-grotesk-extra-standard-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "300 900",
         "style": "normal",
-        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
         "sliceIndex": 0,
         "isVariable": true,
         "axisKey": "standard",
@@ -116,10 +328,40 @@
         ]
       },
       {
+        "subset": "cyrillic",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "standard",
+        "axes": [
+          {
+            "tag": "opsz",
+            "min": 14,
+            "max": 32,
+            "default": 14
+          },
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "draft-grotesk-cyrillic-standard-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
         "subset": "extra",
         "weight": "300 900",
         "style": "normal",
-        "unicodeRange": "U+100-130, U+132-137, U+139-148, U+14A-151, U+154-17E, U+1E6-1E7, U+218-21B, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2010-2011, U+2020-2021, U+2030, U+2070, U+2074-207E, U+2080-208E, U+20A9, U+20B1, U+20B9-20BA, U+20BF, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21E7, U+2248, U+2260, U+2264-2265, U+2303, U+2318, U+2325, U+2713, U+2715",
+        "unicodeRange": "U+100-130, U+132-137, U+139-148, U+14A-151, U+154-17E, U+1A0-1A1, U+1AF-1B0, U+1E6-1E7, U+218-21B, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+394, U+3A9, U+3C0, U+492-493, U+496-49B, U+4A0-4A3, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2010-2011, U+2020-2021, U+2023, U+2030, U+2070, U+2074-207E, U+2080-208E, U+20A9, U+20AB, U+20B1, U+20B9-20BA, U+20BF, U+20DD, U+2103, U+2109, U+2117, U+2120, U+2126, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B1, U+21B3-21B7, U+21BA-21BB, U+21C4-21C6, U+21D0-21D4, U+21E4-21E5, U+21E7, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+22EE-22EF, U+2300, U+2302-2303, U+2315, U+2318, U+2325, U+232B, U+238B, U+23CE-23CF, U+23ED-23EE, U+23F4-23FA, U+2423, U+2460-2469, U+24D8, U+24EA, U+24FF, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25C9-25CB, U+25CF, U+25E6, U+2600-2601, U+2605-2606, U+260E, U+2610-2612, U+2630, U+263D-263E, U+2660-2661, U+2663, U+2665-2666, U+266A-266B, U+2691, U+2699, U+26A0-26A1, U+2709, U+270E, U+2713-2718, U+271A, U+2726, U+2731, U+2776-277F, U+2912-2913, U+2921-2922",
         "sliceIndex": 0,
         "isVariable": true,
         "axisKey": "standard",
@@ -148,8 +390,80 @@
       {
         "subset": "latin",
         "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "draft-grotesk-latin-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+20, U+A0, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "draft-grotesk-cyrillic-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "300 900",
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-137, U+139-148, U+14A-151, U+154-17E, U+1A0-1A1, U+1AF-1B0, U+1E6-1E7, U+218-21B, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+394, U+3A9, U+3C0, U+492-493, U+496-49B, U+4A0-4A3, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2010-2011, U+2020-2021, U+2023, U+2030, U+2070, U+2074-207E, U+2080-208E, U+20A9, U+20AB, U+20B1, U+20B9-20BA, U+20BF, U+20DD, U+2103, U+2109, U+2117, U+2120, U+2126, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B1, U+21B3-21B7, U+21BA-21BB, U+21C4-21C6, U+21D0-21D4, U+21E4-21E5, U+21E7, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+22EE-22EF, U+2300, U+2302-2303, U+2315, U+2318, U+2325, U+232B, U+238B, U+23CE-23CF, U+23ED-23EE, U+23F4-23FA, U+2423, U+2460-2469, U+24D8, U+24EA, U+24FF, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25C9-25CB, U+25CF, U+25E6, U+2600-2601, U+2605-2606, U+260E, U+2610-2612, U+2630, U+263D-263E, U+2660-2661, U+2663, U+2665-2666, U+266A-266B, U+2691, U+2699, U+26A0-26A1, U+2709, U+270E, U+2713-2718, U+271A, U+2726, U+2731, U+2776-277F, U+2912-2913, U+2921-2922",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "draft-grotesk-extra-wght-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": "300 900",
         "style": "normal",
-        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
+        "unicodeRange": "U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212",
         "sliceIndex": 0,
         "isVariable": true,
         "axisKey": "wght",
@@ -170,10 +484,34 @@
         ]
       },
       {
+        "subset": "cyrillic",
+        "weight": "300 900",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+400-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "draft-grotesk-cyrillic-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
         "subset": "extra",
         "weight": "300 900",
         "style": "normal",
-        "unicodeRange": "U+100-130, U+132-137, U+139-148, U+14A-151, U+154-17E, U+1E6-1E7, U+218-21B, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+2010-2011, U+2020-2021, U+2030, U+2070, U+2074-207E, U+2080-208E, U+20A9, U+20B1, U+20B9-20BA, U+20BF, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21E7, U+2248, U+2260, U+2264-2265, U+2303, U+2318, U+2325, U+2713, U+2715",
+        "unicodeRange": "U+100-130, U+132-137, U+139-148, U+14A-151, U+154-17E, U+1A0-1A1, U+1AF-1B0, U+1E6-1E7, U+218-21B, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+394, U+3A9, U+3C0, U+492-493, U+496-49B, U+4A0-4A3, U+4AA-4AB, U+4AE-4AF, U+4B2-4B3, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4E2-4E3, U+4E8-4E9, U+4EE-4EF, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2010-2011, U+2020-2021, U+2023, U+2030, U+2070, U+2074-207E, U+2080-208E, U+20A9, U+20AB, U+20B1, U+20B9-20BA, U+20BF, U+20DD, U+2103, U+2109, U+2117, U+2120, U+2126, U+2153-215E, U+2190, U+2192, U+2194-2199, U+21A9-21AA, U+21B0-21B1, U+21B3-21B7, U+21BA-21BB, U+21C4-21C6, U+21D0-21D4, U+21E4-21E5, U+21E7, U+2202, U+2206, U+220F, U+2211, U+221A, U+221E, U+222B, U+2248, U+2260, U+2264-2265, U+22EE-22EF, U+2300, U+2302-2303, U+2315, U+2318, U+2325, U+232B, U+238B, U+23CE-23CF, U+23ED-23EE, U+23F4-23FA, U+2423, U+2460-2469, U+24D8, U+24EA, U+24FF, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25C6-25C7, U+25C9-25CB, U+25CF, U+25E6, U+2600-2601, U+2605-2606, U+260E, U+2610-2612, U+2630, U+263D-263E, U+2660-2661, U+2663, U+2665-2666, U+266A-266B, U+2691, U+2699, U+26A0-26A1, U+2709, U+270E, U+2713-2718, U+271A, U+2726, U+2731, U+2776-277F, U+2912-2913, U+2921-2922",
         "sliceIndex": 0,
         "isVariable": true,
         "axisKey": "wght",
@@ -195,48 +533,115 @@
       }
     ],
     "entrypoints": {
-      "opsz.css": [
+      "opsz-italic.css": [
+        1,
         0,
-        1
+        2
+      ],
+      "opsz.css": [
+        4,
+        3,
+        5
+      ],
+      "standard-italic.css": [
+        7,
+        6,
+        8
       ],
       "standard.css": [
-        2,
-        3
+        10,
+        9,
+        11
+      ],
+      "wght-italic.css": [
+        13,
+        12,
+        14
       ],
       "wght.css": [
-        4,
-        5
+        16,
+        15,
+        17
       ],
       "index.css": [
-        4,
-        5
+        16,
+        15,
+        17
       ]
     }
   },
   "files": {
+    "files/draft-grotesk-cyrillic-opsz-italic.woff2": {
+      "sha256": "1f04c24d8841ac1201405455de4823e09c653431143834cf4a77d0ab6fef411d",
+      "size": 49804
+    },
+    "files/draft-grotesk-cyrillic-opsz-normal.woff2": {
+      "sha256": "80447bb0018a63b5a31e6c5c013fa92dff70e2028f4d50bebfb413444ab534a0",
+      "size": 46604
+    },
+    "files/draft-grotesk-cyrillic-standard-italic.woff2": {
+      "sha256": "1f04c24d8841ac1201405455de4823e09c653431143834cf4a77d0ab6fef411d",
+      "size": 49804
+    },
+    "files/draft-grotesk-cyrillic-standard-normal.woff2": {
+      "sha256": "80447bb0018a63b5a31e6c5c013fa92dff70e2028f4d50bebfb413444ab534a0",
+      "size": 46604
+    },
+    "files/draft-grotesk-cyrillic-wght-italic.woff2": {
+      "sha256": "35e3824ff791d10cac718425f1bcbe22138f124c2f2cb24956095b98b1a9d12b",
+      "size": 27960
+    },
+    "files/draft-grotesk-cyrillic-wght-normal.woff2": {
+      "sha256": "50d86252dd0c8d22499b174f7ef15cee2c4e2a2634597e0bdfb83f76ac9423af",
+      "size": 25948
+    },
+    "files/draft-grotesk-extra-opsz-italic.woff2": {
+      "sha256": "74d6bc8ee6e5ce0e926817251aeb3b1a7a47409072b2174114feff7d9f14a9ec",
+      "size": 108412
+    },
     "files/draft-grotesk-extra-opsz-normal.woff2": {
-      "sha256": "ed48489a1df0a8ffbd6bb884563fa07dbc4ab27e6db9078a416c5fc504ff7ed7",
-      "size": 47052
+      "sha256": "7c8465b46d27e036d651767f0328f1be5f683b40ae211ac3b05027d4c1021db2",
+      "size": 97928
+    },
+    "files/draft-grotesk-extra-standard-italic.woff2": {
+      "sha256": "74d6bc8ee6e5ce0e926817251aeb3b1a7a47409072b2174114feff7d9f14a9ec",
+      "size": 108412
     },
     "files/draft-grotesk-extra-standard-normal.woff2": {
-      "sha256": "ed48489a1df0a8ffbd6bb884563fa07dbc4ab27e6db9078a416c5fc504ff7ed7",
-      "size": 47052
+      "sha256": "7c8465b46d27e036d651767f0328f1be5f683b40ae211ac3b05027d4c1021db2",
+      "size": 97928
+    },
+    "files/draft-grotesk-extra-wght-italic.woff2": {
+      "sha256": "9fc1316ebea138b2a499fa34994284aa1b2d7c608dfdff39f0ba1d27baa1344b",
+      "size": 63216
     },
     "files/draft-grotesk-extra-wght-normal.woff2": {
-      "sha256": "c356999489a0484ea1ddfdf6a06d5075f01038a59eace7d06384515956fa9e9a",
-      "size": 27016
+      "sha256": "7f1176dfc2d156e464634b20e778fe5110d3a0386d9ec411aedb9707289224cd",
+      "size": 56728
+    },
+    "files/draft-grotesk-latin-opsz-italic.woff2": {
+      "sha256": "3db7e874da9939710654d6a433ef4f929b39e0d9ad0ee8552a2232c68d0aad0b",
+      "size": 99440
     },
     "files/draft-grotesk-latin-opsz-normal.woff2": {
-      "sha256": "254e97b87b7cd306ecc127b1ded9c8b94c0fb7a4f2f905311a8557ace3562435",
-      "size": 85708
+      "sha256": "f6a06fa9d5abfc088d5e0849ce76edc63ec40c43ee3ae0ce259479f4022b5ad9",
+      "size": 90556
+    },
+    "files/draft-grotesk-latin-standard-italic.woff2": {
+      "sha256": "3db7e874da9939710654d6a433ef4f929b39e0d9ad0ee8552a2232c68d0aad0b",
+      "size": 99440
     },
     "files/draft-grotesk-latin-standard-normal.woff2": {
-      "sha256": "254e97b87b7cd306ecc127b1ded9c8b94c0fb7a4f2f905311a8557ace3562435",
-      "size": 85708
+      "sha256": "f6a06fa9d5abfc088d5e0849ce76edc63ec40c43ee3ae0ce259479f4022b5ad9",
+      "size": 90556
+    },
+    "files/draft-grotesk-latin-wght-italic.woff2": {
+      "sha256": "ef556893c4b100057997e2755d62b3f8ba1c6e81b32ebbdb273764b8d6def795",
+      "size": 56512
     },
     "files/draft-grotesk-latin-wght-normal.woff2": {
-      "sha256": "55276fcb13f75434af6ab53d7117df9cd3b72f0fb487133d88a8b431fbba9271",
-      "size": 47352
+      "sha256": "50a9c456035d791146b0ca408cf87c437ff7a042b62fa953064cf9b4f39fd262",
+      "size": 51716
     }
   }
 }

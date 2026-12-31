@@ -34,7 +34,7 @@ body {
 
 - Weights: 400
 - Styles: normal
-- Subsets: extra, latin
+- Subsets: cyrillic, extra, latin
 
 See [all available variants](https://fontsource.org/fonts/round-pegs) or read the [installation guide](https://fontsource.org/docs/getting-started/install).
 

@@ -20,6 +20,7 @@ To choose a specific axis bundle or style instead, import the stylesheet you nee
 
 ```js
 import '@fontsource-variable/draft-grotesk/wght.css';
+import '@fontsource-variable/draft-grotesk/wght-italic.css';
 ```
 
 Then use the font in your CSS:
@@ -33,8 +34,8 @@ body {
 ## Supported variants
 
 - Weights: 300–900
-- Styles: normal
-- Subsets: extra, latin
+- Styles: italic, normal
+- Subsets: cyrillic, extra, latin
 - Axes: opsz, wght
 
 See [all available variants](https://fontsource.org/fonts/draft-grotesk) or read the [installation guide](https://fontsource.org/docs/getting-started/install).

@@ -1,6 +1,6 @@
 {
   "name": "@fontsource-variable/draft-grotesk",
-  "version": "6.0.1",
+  "version": "6.0.2",
   "description": "Self-host the Draft Grotesk font.",
   "license": "OFL-1.1",
   "keywords": [
@@ -26,8 +26,8 @@
     "directory": "fonts/fontsource/variable/draft-grotesk"
   },
   "funding": "https://github.com/sponsors/ayuhito",
-  "fontsource": "bc3bb0ac46fa3a46d41305d93dbb99ffcf5c368b45e2db0ace65f0cbabc1827a",
-  "publishHash": "bf5a0b9354fdf31255e8cb07d5091cfc0216ccb094b46d827baed0938ce99a48",
+  "fontsource": "e9fcdd72276d26ee14258e26cddcf34059e5743f00f1e0cd6051829da7e31ef0",
+  "publishHash": "d0bd4a9646c2188ec5fd133d61458868fb9c7522855cad391a9ac549a360f213",
   "main": "index.css",
   "types": "index.d.css.ts",
   "exports": {
@@ -43,6 +43,14 @@
       "types": "./index.d.css.ts",
       "default": "./index.css"
     },
+    "./opsz-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./opsz-italic.css"
+    },
+    "./opsz-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./opsz-italic.css"
+    },
     "./opsz.css": {
       "types": "./index.d.css.ts",
       "default": "./opsz.css"
@@ -51,6 +59,14 @@
       "types": "./index.d.css.ts",
       "default": "./opsz.css"
     },
+    "./standard-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./standard-italic.css"
+    },
+    "./standard-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./standard-italic.css"
+    },
     "./standard.css": {
       "types": "./index.d.css.ts",
       "default": "./standard.css"
@@ -58,6 +74,14 @@
     "./standard": {
       "types": "./index.d.css.ts",
       "default": "./standard.css"
+    },
+    "./wght-italic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./wght-italic.css"
+    },
+    "./wght-italic": {
+      "types": "./index.d.css.ts",
+      "default": "./wght-italic.css"
     },
     "./wght.css": {
       "types": "./index.d.css.ts",

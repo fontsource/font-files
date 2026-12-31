@@ -1,6 +1,6 @@
 {
   "name": "@fontsource/round-pegs",
-  "version": "6.0.0",
+  "version": "6.0.1",
   "description": "Self-host the Round Pegs font.",
   "license": "OFL-1.1",
   "keywords": [
@@ -25,8 +25,8 @@
     "directory": "fonts/fontsource/static/round-pegs"
   },
   "funding": "https://github.com/sponsors/ayuhito",
-  "fontsource": "362eca33cc3f14004aca40d215b0d1efab85b7e24c301d86be031a066db1541b",
-  "publishHash": "dfc0d246ac2741a7a2bf27af63d6e4c2c8ad63610bc80e525aa088cca15f2984",
+  "fontsource": "4e2c8d814c996d2a2262affe4d27a944ea654a7e9182ec87b162c9855c37dbc7",
+  "publishHash": "bf225d6c7850f5effd37e1b56e236af52cf56d8512c0d4dcde4c52d73b72d430",
   "main": "index.css",
   "types": "index.d.css.ts",
   "exports": {
@@ -41,6 +41,22 @@
     "./400": {
       "types": "./index.d.css.ts",
       "default": "./400.css"
+    },
+    "./cyrillic-400.css": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-400.css"
+    },
+    "./cyrillic-400": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic-400.css"
+    },
+    "./cyrillic.css": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic.css"
+    },
+    "./cyrillic": {
+      "types": "./index.d.css.ts",
+      "default": "./cyrillic.css"
     },
     "./extra-400.css": {
       "types": "./index.d.css.ts",
