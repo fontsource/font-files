@@ -1,52 +1,20 @@
-# Reserved Font Name requests and agreements
+# Reserved Font Names
 
-Track each request in one `rfn/RFN-####.toml` file. **Only an approved
-agreement grants permission.** Keep contact details, messages and written
-permission in the shared inbox at `hello@fontsource.org`, not in Git.
+Keep correspondence and written permission in the shared inbox, not in Git.
+Check the inbox, record IDs and aliases before contacting anyone.
 
-## Track a request
+Use one `RFN-####.toml` per request. Keep old IDs as `aliases`; never reuse them.
 
-Check filenames, aliases and the shared mailbox before assigning the next
-unused ID. Use one ID for all families in a request. Keep unsent messages
-private. Once sent, record the request as pending:
-
-```toml
-status = "pending"
-sent = "2026-06-01"
-families = ["fontsource/example-sans", "fontsource/example-mono"]
-```
-
-Only two statuses are valid. Keep the request `pending` until written
-permission covers the requested use. Then update the same file to
-`approved` and add `holder`, `granted` and `reservedNames` as shown in
-[the example](_example.toml). Keep the original `sent` date if known.
-
-If several IDs refer to one request, list the other IDs on that record,
-for example `aliases = ["RFN-0042"]`. Never reuse an ID or give an alias
-its own file. An alias reserves a reference, not additional rights.
-Check the shared mailbox before following up; a pending record alone
-does not mean another email is appropriate.
-
-From an installed [Fontsource](https://github.com/fontsource/fontsource)
-checkout, list committed requests, including families not yet in the catalog:
-
-```sh
-mise run audit-rfn /absolute/path/to/font-files --requests
-```
-
-To list pending requests, pipe the output through
-`awk -F '\t' '$2 == "pending"'`. The report reads Git, not Gmail.
+- `pending`: Record the families after sending. Include `sent` if known.
+- `approved`: Only after written permission covers the full request, update
+  the same record with the holder, reply date and exact names and families.
+  See [the example](_example.toml).
 
 ## Email template
 
-Send as **Ayu at Fontsource** using the shared inbox for both From and Reply-To.
-Replace `RFN-0000` with the request ID. Keep the reference on its own line
-and use the same ID for follow-ups.
-
-Address the person or team by name. Use the family name in the subject and
-copy the reserved name exactly from the license. They can differ. If the
-recipient holds the rights personally, use “If you are happy to grant this
-permission and are authorized to do so” and start the reply with “I authorize”.
+Send as Ayu at Fontsource using
+`hello@fontsource.org` for From and Reply-To. Copy the reserved name from
+the license and use the same reference for follow-ups.
 
 ```text
 Subject: Fontsource: Reserved Font Name Request for [Family]
@@ -96,24 +64,7 @@ Ayu
 Reference: RFN-0000
 ```
 
-## Backfill or review a family
+## Audit
 
-After confirming written approval, update the request to match
-[the example](_example.toml). Record the public holder name, reply date,
-exact reserved names and only the approved provider/family IDs. For a
-backfill, use the reference from the original request.
-
-Only record permissions that cover the standard request above. If a reply
-limits permission to a particular release or omits requested rights, confirm
-the terms with the holder before marking the request approved.
-
-Commit the record before auditing. Review any `recheck` or `unlisted` result
-against the written permission. An audit is not a substitute for that review.
-
-From the same Fontsource checkout, run:
-
-```sh
-mise run audit-rfn /absolute/path/to/font-files
-mise run audit-rfn /absolute/path/to/font-files google/abel
-mise run audit-rfn /absolute/path/to/font-files --source 0xproto
-```
+From the Fontsource checkout, run `mise run audit-rfn /path/to/font-files`
+against committed records. Add `--requests` to list requests.
