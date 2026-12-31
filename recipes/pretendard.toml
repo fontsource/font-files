@@ -1,0 +1,14 @@
+repository = "orioncactus/pretendard"
+
+[fonts.pretendard]
+asset = "Pretendard-*.zip"
+license = { release = "LICENSE.txt", repository = "LICENSE" }
+files = [
+  "public/variable/PretendardVariable*.ttf",
+  "public/static/alternative/Pretendard-*.ttf",
+]
+
+[fonts.pretendard-gov]
+asset = "PretendardGOV-*.zip"
+license = { release = "LICENSE.txt", repository = "LICENSE" }
+files = ["public/variable/PretendardGOV*Variable.ttf"]
