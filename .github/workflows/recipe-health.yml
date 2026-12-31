@@ -43,12 +43,21 @@ jobs:
           cache: false
 
       - uses: ./.github/actions/setup-tooling
+        with:
+          # Keep existing recipes readable until the CLI migration.
+          ref: 865fcb861ae04d4003afd31352c7e5f07d662b88
 
       - name: Build the reviewed CLI and install recipe dependencies
         working-directory: .fontsource/tooling
         run: |
           pnpm --filter '@fontsource-utils/cli...' --filter '@fontsource-utils/recipes...' install --frozen-lockfile --ignore-scripts
           pnpm --filter '@fontsource-utils/cli' build
+
+      - name: Refresh family ownership and sanitizer exceptions from main
+        working-directory: .fontsource/tooling
+        run: |
+          git fetch --depth=1 origin main
+          git restore --source=FETCH_HEAD -- registry/data packages/registry/src/font-check.json
 
       - name: Create a read-only release token
         id: reader

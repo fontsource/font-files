@@ -38,9 +38,16 @@ a font. If the designer only publishes loose files, for example, say so in the P
 ## Track an existing GitHub release
 
 From this checkout, run `mise install` and set `FONTSOURCE_TOOLING` to the
-absolute path of a reviewed Fontsource checkout. In that checkout, run
+absolute path of a Fontsource checkout at `865fcb861ae04d4003afd31352c7e5f07d662b88`,
+the revision used by Recipe health until the CLI migration. In that checkout, run
 `pnpm install --frozen-lockfile` and `pnpm --filter '@fontsource-utils/cli...' build`.
-The task uses the private recipes workspace and that CLI build.
+The task uses the private recipes workspace and that CLI build. Before a scan,
+refresh only the policy files in that dedicated tooling checkout:
+
+```sh
+git fetch --depth=1 origin main
+git restore --source=FETCH_HEAD -- registry/data packages/registry/src/font-check.json
+```
 
 Look in `recipes/` for the family ID and repository first. Replay an existing
 recipe for the family, or [extend a shared recipe](#extend-a-shared-recipe)

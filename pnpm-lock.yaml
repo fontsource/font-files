@@ -185,12 +185,18 @@ importers:
 
   .:
     dependencies:
-      '@fontsource-utils/cli':
-        specifier: 0.7.3
-        version: 0.7.3(google-font-metadata@6.0.8)
+      '@fontsource-utils/legacy-verifier':
+        specifier: workspace:*
+        version: link:scripts/legacy
       '@types/node':
         specifier: ^26.1.1
         version: 26.6.12
+
+  scripts/legacy:
+    dependencies:
+      '@fontsource-utils/cli':
+        specifier: 0.7.3
+        version: 0.7.3(google-font-metadata@6.0.8)
 
 packages:
 
