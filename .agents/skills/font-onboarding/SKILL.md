@@ -37,11 +37,12 @@ Use only the steps the request needs. For a font request audit, stop after step 
   [email template](../../../rfn/README.md#email-template) and adapt the
   greeting and family list. Include only the reserved names actually used.
 - [ ] Check Sent and Drafts for the standalone `Reference: RFN-####` line,
-  including references merged into a group. Skip matches. For a related
+  including each alias listed on the request. Skip matches. For a related
   request, review the thread for uncovered families before following up.
   Check the same ID in `rfn/` and update its status rather than assigning
-  another ID. Only mark it pending after confirming the send date. Flag
-  any mailbox checks you couldn’t perform.
+  another ID. Keep unsent requests out of Git. Record sent requests as
+  `pending`, including the original send date when known. Flag any mailbox
+  checks you couldn’t perform.
 
 ## 2. Package the family
 
