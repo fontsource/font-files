@@ -49,7 +49,9 @@ jobs:
         run: pnpm install --frozen-lockfile --ignore-scripts
 
       - name: Check that the installed CLI supports recipe reviews
-        run: pnpm exec fontsource recipes update --help | grep -F -- '--discover'
+        run: |
+          pnpm exec fontsource recipes plan --help | grep -F -- '--full'
+          pnpm exec fontsource recipes update --help | grep -F -- '--batch'
 
       - uses: ./.github/actions/setup-tooling
         if: ${{ hashFiles('metadata/artifacts/**/*.json') != '' }}

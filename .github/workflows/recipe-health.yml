@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: '23 5 * * 3'
   workflow_dispatch:
+    inputs:
+      full:
+        description: Replay every accepted release and rebuild all packages
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -21,9 +26,12 @@ jobs:
     if: ${{ github.repository == 'fontsource/font-files' && github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-24.04
     timeout-minutes: 20
+    environment: release
+    permissions:
+      contents: read
+      actions: read # Retrieve input fingerprints from the previous main run.
     outputs:
-      batches: ${{ steps.plan.outputs.batches }}
-      discover: ${{ steps.plan.outputs.discover }}
+      plan: ${{ steps.plan.outputs.plan }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -31,26 +39,64 @@ jobs:
           sparse-checkout: |
             .github
             recipes
+            scripts/legacy
+      - &mise
+        uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
+        with:
+          version: '2026.12.16'
+          sha256: 18b1203efc742337a38bac69d0ad0e083ac1209c1f0f5ba63d69cce79d5cc3c5
+          cache: false
+
+      - &install
+        name: Install the pinned Fontsource CLI
+        run: pnpm install --frozen-lockfile --ignore-scripts
+
+      - &reader
+        name: Create a read-only release token
+        id: reader
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
+        with:
+          client-id: ${{ secrets.RELEASE_APP_CLIENT_ID }}
+          private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
+          permission-contents: read
+
       - id: plan
         env:
           GH_TOKEN: ${{ github.token }}
+          FONTSOURCE_GITHUB_TOKEN: ${{ steps.reader.outputs.token }}
+          FULL: ${{ inputs.full }}
         run: |
-          # Read blob sizes at the checkout revision without downloading the fonts.
-          batches=$(gh api "repos/$GITHUB_REPOSITORY/git/trees/$GITHUB_SHA:sources?recursive=1" |
-            python3 .github/recipe-batches.py)
-          echo "batches=$batches" >> "$GITHUB_OUTPUT"
-          # Manual runs and the first Wednesday replay every lock.
-          if [[ "$GITHUB_EVENT_NAME" == schedule && $(date -u +%-d) -gt 7 ]]; then
-            echo 'discover=true' >> "$GITHUB_OUTPUT"
+          baseline="$RUNNER_TEMP/inputs.json"
+          # Only compare against a completed run of this workflow on main.
+          if [[ "$FULL" != true && ( "$GITHUB_EVENT_NAME" != schedule || $(date -u +%-d) -gt 7 ) ]]; then
+            previous=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/recipe-health.yml/runs?branch=main&status=completed" \
+              --jq '[.workflow_runs[] | select((.event == "schedule" or .event == "workflow_dispatch") and .head_repository.id == .repository.id)][0].id // empty')
+            if [[ -n "$previous" ]]; then
+              if ! gh run download "$previous" -n recipe-inputs -D "$RUNNER_TEMP/previous"; then
+                echo '::notice::No previous input list. Running a full audit.'
+              else
+                mv "$RUNNER_TEMP/previous/inputs.json" "$baseline"
+              fi
+            fi
           fi
+          options=()
+          if [[ ! -s "$baseline" ]]; then
+            options+=(--full)
+          fi
+          pnpm --silent exec fontsource recipes plan "${options[@]}" > "$RUNNER_TEMP/plan.json"
+          plan=$(gh api "repos/$GITHUB_REPOSITORY/git/trees/$GITHUB_SHA:sources?recursive=1" |
+            python3 .github/recipe-batches.py "$RUNNER_TEMP/plan.json" "$baseline")
+          echo "plan=$plan" >> "$GITHUB_OUTPUT"
 
   check:
     name: Replay recipe batch ${{ matrix.batch.id }}
     needs: plan
+    if: ${{ fromJSON(needs.plan.outputs.plan).selected > 0 }}
     strategy:
+      max-parallel: 10
       fail-fast: false
       matrix:
-        batch: ${{ fromJSON(needs.plan.outputs.batches) }}
+        batch: ${{ fromJSON(needs.plan.outputs.plan).batches }}
     runs-on: ubuntu-24.04
     environment: release
     timeout-minutes: 90
@@ -65,42 +111,24 @@ jobs:
             /scripts/legacy/
             ${{ matrix.batch.paths }}
 
-      - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
-        with:
-          version: '2026.12.16'
-          sha256: 18b1203efc742337a38bac69d0ad0e083ac1209c1f0f5ba63d69cce79d5cc3c5
-          cache: false
-
-      - name: Install the pinned Fontsource CLI
-        run: pnpm install --frozen-lockfile --ignore-scripts
-
-      - name: Create a read-only release token
-        id: reader
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
-        with:
-          client-id: ${{ secrets.RELEASE_APP_CLIENT_ID }}
-          private-key: ${{ secrets.RELEASE_APP_PRIVATE_KEY }}
-          permission-contents: read
-
-      - name: Discover updates or replay all locks
+      - *mise
+      - *install
+      - *reader
+      - name: Replay selected releases
         timeout-minutes: 57 # Installation tokens expire after one hour.
         env:
           FONTSOURCE_GITHUB_TOKEN: ${{ steps.reader.outputs.token }}
-          DISCOVER: ${{ needs.plan.outputs.discover }}
+          BATCH: ${{ toJSON(matrix.batch.recipes) }}
         run: |
           result="$RUNNER_TEMP/recipe-result"
           review="$RUNNER_TEMP/recipe-review"
           mkdir "$review"
-          options=()
-          if [[ "$DISCOVER" == true ]]; then
-            options+=(--discover)
-          fi
-          if ! pnpm exec fontsource recipes update --all --out "$result" "${options[@]}"; then
+          printf '%s\n' "$BATCH" > "$RUNNER_TEMP/recipes.json"
+          if ! pnpm exec fontsource recipes update --all --out "$result" --batch "$RUNNER_TEMP/recipes.json"; then
             # A complete report distinguishes individual failures from an interrupted scan.
-            test -f "$result/report.md" || exit 1
-            touch "$review/failed"
+            test -s "$result/report.md" && jq -e '.failed | length > 0' "$result/review.json" || exit 1
           fi
-          cp "$result/report.md" "$review/"
+          cp "$result/report.md" "$result/review.json" "$review/"
           if [[ -d "$result/updates" ]]; then
             # Each staged files/ is a complete replacement, not an overlay.
             for family in "$result/updates/sources/"*; do
@@ -123,40 +151,34 @@ jobs:
   combine:
     name: Combine completed recipe checks
     needs: [plan, check]
+    if: >-
+      ${{ !cancelled() && needs.plan.result == 'success' &&
+      (needs.check.result == 'success' || (needs.check.result == 'skipped' && fromJSON(needs.plan.outputs.plan).selected == 0)) }}
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     outputs:
       review: ${{ steps.upload.outputs.artifact-id }}
     steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: .github
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        if: ${{ fromJSON(needs.plan.outputs.plan).selected > 0 }}
         with:
           pattern: recipe-batch-${{ github.run_attempt }}-*
           path: ${{ runner.temp }}/batches
       - name: Require a complete report for every batch
         env:
-          BATCHES: ${{ needs.plan.outputs.batches }}
-        run: |
-          review="$RUNNER_TEMP/recipe-review"
-          mkdir "$review"
-          ids=$(jq -er '.[].id' <<< "$BATCHES")
-          while read -r i; do
-            batch="$RUNNER_TEMP/batches/recipe-batch-$GITHUB_RUN_ATTEMPT-$i"
-            test -s "$batch/report.md"
-            {
-              echo "## Batch $i"
-              echo
-              cat "$batch/report.md"
-              echo
-            } >> "$review/report.md"
-            if [[ -f "$batch/updates.patch" ]]; then
-              test -s "$batch/updates.patch"
-              cat "$batch/updates.patch" >> "$review/updates.patch"
-            fi
-            if [[ -f "$batch/failed" ]]; then
-              touch "$review/failed"
-            fi
-          done <<< "$ids"
-          cat "$review/report.md" >> "$GITHUB_STEP_SUMMARY"
+          PLAN: ${{ needs.plan.outputs.plan }}
+        run: python3 .github/recipe-review.py >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: recipe-inputs
+          path: ${{ runner.temp }}/inputs.json
+          if-no-files-found: error
+          overwrite: true
+          retention-days: 14
       - id: upload
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
@@ -168,6 +190,7 @@ jobs:
   review:
     name: Refresh the recipe PR
     needs: combine
+    if: ${{ !cancelled() && needs.combine.result == 'success' }}
     environment: release
     runs-on: ubuntu-24.04
     timeout-minutes: 10

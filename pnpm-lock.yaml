@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@fontsource-utils/cli':
-        specifier: 0.12.0
-        version: 0.12.0
+        specifier: 0.13.0
+        version: 0.13.0
       '@fontsource-utils/legacy-verifier':
         specifier: workspace:*
         version: link:scripts/legacy
@@ -217,8 +217,8 @@ packages:
   '@evan/concurrency@0.0.3':
     resolution: {integrity: sha512-vjhkm2nrXoM39G4aP/U4CC5vFv/ZlMRSjbTII0N65J9R0EpgjdGswnHKS1KSjfGAp/9zKSNaojBgi0SxKnGapw==}
 
-  '@fontsource-utils/cli@0.12.0':
-    resolution: {integrity: sha512-yL2ljeeBVpdFxYu/h5Wp9TqP0qAh4rwAKJBlF6M0lw9x8/1deF+q8PMtC64LVG6NG6IPIguoTCYUEuNMHq4bmw==}
+  '@fontsource-utils/cli@0.13.0':
+    resolution: {integrity: sha512-/r87IhrooTfVUooeBlhMVxT65JilMADwGT+0kdYNd65Dmh4SBc3JVPW2F7Oc7kTiwGV2cn9UalX045VaIEqPAg==}
     engines: {node: '>=24.24.0'}
     hasBin: true
 
@@ -484,7 +484,7 @@ snapshots:
 
   '@evan/concurrency@0.0.3': {}
 
-  '@fontsource-utils/cli@0.12.0':
+  '@fontsource-utils/cli@0.13.0':
     dependencies:
       '@ayuhito/unicode-set': 0.1.0
       '@fontsource-utils/core': 0.10.2

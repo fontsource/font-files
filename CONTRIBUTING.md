@@ -125,24 +125,32 @@ GitHub token for a full run to avoid the anonymous API limit.
 
 ### Review automated updates
 
-**Recipe health** runs weekly from `main`. The first Wednesday of the month
-and manual runs replay every lock. Other Wednesdays add `--discover` to `recipes update --all`
-to compare the latest release, tag commit, publication time and ZIP digest
-in GraphQL batches of up to 25 repositories. Changed or incomplete results
-still require a full replay. Matching metadata does not verify the actual
-bytes or local files; those checks wait for the next audit.
+**Recipe health** checks GitHub weekly. A manual run also looks for changes
+by default. Select **Replay every accepted release and rebuild all packages**
+for a full audit, which also runs on the first Wednesday of each month.
 
-Recipe health groups whole recipes by font size and family count. Each
-parallel batch gets its own read-only token. If a batch times out or has
-no report, the PR stays untouched. Rerun **all jobs** so the reports come
-from the same attempt.
+Use `pnpm exec fontsource recipes plan` with a read-only `FONTSOURCE_GITHUB_TOKEN`
+to see which releases match the locks without downloading fonts. The plan
+compares release tags, dates and commits. It also checks ZIP digests or the
+set of selected individual files and their digests. For repository fonts the
+tag commit identifies the tree. Missing or ambiguous evidence requires replay.
 
-The Release App uses a separate token for the branch and PR. It opens one ready-for-review PR titled `chore(fonts): update recipes`
-on `automation/font-recipes` with verified updates, links to the releases
-and a summary of selected and upstream file changes. Families that fail verification keep their previous pins. A failed check still fails the workflow. If
-nothing verified, check the run summary: an existing PR keeps its old diff
-with a warning, but no empty PR is opened. A clean scan with no updates
-closes the PR.
+Before checking out fonts, the workflow compares the recipes, locks, source
+trees, eligible families and build tools with the previous completed scan.
+New or changed inputs, failed checks and missing history get a full check.
+Otherwise we can skip matching releases. When replay is needed we still check
+accepted files and notices, but build only proposed packages. The workflow
+retains input fingerprints for 14 days, not font downloads or built packages.
+
+Each batch gets its own read-only token. A timeout or incomplete report leaves
+the PR untouched. Rerun **all jobs** so every report comes from the same attempt.
+
+The Release App uses a separate token to open or refresh one PR on
+`automation/font-recipes`. The PR lists verified families, release links and
+file changes. The linked Actions report includes upstream inventories and
+failed checks. Failed families keep their pins and the workflow reports a
+failure. If nothing verified, an existing PR keeps its old diff with a warning.
+A clean scan with no updates closes the PR.
 
 Review the files and notices as for a manual update. Convert the PR to a
 draft or push your own changes to take over:
