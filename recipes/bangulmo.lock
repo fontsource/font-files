@@ -1,9 +1,12 @@
 repository = "foldedpress/bangulmo"
+
+[fonts.bangulmo]
 tag = "v1.101"
 published = "2026-12-25T10:17:30Z"
 revision = "98a91d984f9f38c94e2015745706fb5754458dc1"
 asset = "Bangulmo.zip"
 sha256 = "a418348ac19183f4efafea3012abd05bc5a8760313045f55d5b12834abfd660b"
+selectors = [ "Bangulmo-*.otf" ]
 
-[originals.bangulmo]
+[fonts.bangulmo.originals]
 "files/Bangulmo-Regular.otf" = "597611ff5766712eb4078e462ac7307f3c56b37d0762377d1aab6934c68886c3"

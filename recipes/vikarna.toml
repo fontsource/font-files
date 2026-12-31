@@ -1,3 +1,11 @@
 repository = "piyush9801/vikarna"
-families = ["vikarna"]
+
+[fonts.vikarna-title]
+asset = "VikarnaTitle-*.zip"
+license = "OFL.txt"
+files = ["variable/VikarnaTitle*.ttf"]
+
+[fonts.vikarna]
 asset = "Vikarna-*.zip"
+license = "OFL.txt"
+files = ["variable/Vikarna[opsz,wght].ttf", "variable/Vikarna-*.ttf"]

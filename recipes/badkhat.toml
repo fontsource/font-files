@@ -1,2 +1,13 @@
 repository = "Mmd32/badkhat"
-families = ["badkhat", "badkhat-fanum", "badkhat-noen"]
+
+[fonts.badkhat]
+license = "OFL.txt"
+files = ["fonts/Main/Badkhat/Variable/Badkhat*.ttf"]
+
+[fonts.badkhat-fanum]
+license = "OFL.txt"
+files = ["fonts/FaNum/BadkhatFaNum/Variable/BadkhatFaNum*.ttf"]
+
+[fonts.badkhat-noen]
+license = "OFL.txt"
+files = ["fonts/NoEn/BadkhatNoEn/Variable/BadkhatNoEn*.ttf"]

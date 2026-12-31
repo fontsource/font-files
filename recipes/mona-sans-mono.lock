@@ -1,11 +1,14 @@
 repository = "github/mona-sans"
+
+[fonts.mona-sans-mono]
 tag = "v2.0.27"
 published = "2026-05-19T18:12:43Z"
 revision = "0f7dc66ddd766605eb0e75c3f47bf9d1dd38ceca"
 asset = "mona-sans-static-v2.0.27.zip"
 sha256 = "aa44edb86d4848f071ff0b36bbb79041eacf23f5b6ea9b2ff65463e35281b4c3"
+selectors = [ "fonts/static/ttf/MonaSansMono-*.ttf" ]
 
-[originals.mona-sans-mono]
+[fonts.mona-sans-mono.originals]
 "files/MonaSansMono-Black.ttf" = "5442538f9521d0a6e4c1f56c86be4c0811677a12b285e7c03091abd2c4d256a6"
 "files/MonaSansMono-Bold.ttf" = "c96eae6f48aad8a5f230b503a9f6834f578fd0af0fff47631724db8f531c9e33"
 "files/MonaSansMono-ExtraBold.ttf" = "05e7a32827227f36a1775f388aa899b08fabf9d5fb65915e8832c09355d2a8af"
@@ -15,7 +18,15 @@ sha256 = "aa44edb86d4848f071ff0b36bbb79041eacf23f5b6ea9b2ff65463e35281b4c3"
 "files/MonaSansMono-Regular.ttf" = "d809604dcbd9765ebf904b1fd707ecb9aad1656aeb79eac37c015435b0ebc11e"
 "files/MonaSansMono-SemiBold.ttf" = "96ce7377604c08812d999d0f8fb4f431d32565af8c6eb372409b835fd0789fe8"
 
-[originals.mona-sans-mono-condensed]
+[fonts.mona-sans-mono-condensed]
+tag = "v2.0.27"
+published = "2026-05-19T18:12:43Z"
+revision = "0f7dc66ddd766605eb0e75c3f47bf9d1dd38ceca"
+asset = "mona-sans-static-v2.0.27.zip"
+sha256 = "aa44edb86d4848f071ff0b36bbb79041eacf23f5b6ea9b2ff65463e35281b4c3"
+selectors = [ "fonts/static/ttf/MonaSansMonoCondensed-*.ttf" ]
+
+[fonts.mona-sans-mono-condensed.originals]
 "files/MonaSansMonoCondensed-Black.ttf" = "d2d102721b25b6bfd2e67b1d97321bd28ab2df5cc41590da4d011cb6dd981867"
 "files/MonaSansMonoCondensed-Bold.ttf" = "7c52ba6c0f47dbbea4274afc8e8c10bc2068ca13d85c5056589c8f9d5d883161"
 "files/MonaSansMonoCondensed-ExtraBold.ttf" = "64ae46aa21ec23a1bc21723b628354620dd40082ce755525487334f83ae3b385"
@@ -25,7 +36,15 @@ sha256 = "aa44edb86d4848f071ff0b36bbb79041eacf23f5b6ea9b2ff65463e35281b4c3"
 "files/MonaSansMonoCondensed-Regular.ttf" = "a73b5fce520c933b5ab162f0b3e2ba43d86eece25bcf87ac4b81d09861a8ae7b"
 "files/MonaSansMonoCondensed-SemiBold.ttf" = "c058ea80f0a0910c509117a30e3589ccae35cfa0560e876de7b21bc159c34cc6"
 
-[originals.mona-sans-mono-expanded]
+[fonts.mona-sans-mono-expanded]
+tag = "v2.0.27"
+published = "2026-05-19T18:12:43Z"
+revision = "0f7dc66ddd766605eb0e75c3f47bf9d1dd38ceca"
+asset = "mona-sans-static-v2.0.27.zip"
+sha256 = "aa44edb86d4848f071ff0b36bbb79041eacf23f5b6ea9b2ff65463e35281b4c3"
+selectors = [ "fonts/static/ttf/MonaSansMonoExpanded-*.ttf" ]
+
+[fonts.mona-sans-mono-expanded.originals]
 "files/MonaSansMonoExpanded-Black.ttf" = "0db6bb64e1f0ba1df83dd480511e5363ec9fce1335291563d6720a84945b88b8"
 "files/MonaSansMonoExpanded-Bold.ttf" = "b2d1d2bf88c2d94c17eb1c0349e3b0d8ed2e809ba4404a613e5b37c410f69ea7"
 "files/MonaSansMonoExpanded-ExtraBold.ttf" = "b3f6cb8234250b981dcdc7341a3be378d8a36ff87e0d05f457e242cb412c55b1"

@@ -1,2 +1,12 @@
 repository = "jrgdrs/Kierkegaard"
-families = ["kierkegaard", "kierkegaard-sc"]
+
+[fonts.kierkegaard]
+license = "OFL.txt"
+files = [
+  "fonts/variable/Kierkegaard[opsz,wght].ttf",
+  "fonts/variable/Kierkegaard-*.ttf",
+]
+
+[fonts.kierkegaard-sc]
+license = "OFL.txt"
+files = ["fonts/variable/KierkegaardSC*.ttf"]

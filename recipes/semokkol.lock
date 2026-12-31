@@ -1,10 +1,13 @@
 repository = "foldedpress/semokkol"
+
+[fonts.semokkol]
 tag = "v1.001"
 published = "2026-12-26T01:44:57Z"
 revision = "5f3199ac8cbc49ea04a7ff8c8b49f0f94c1a6961"
 asset = "Semokkol.zip"
 sha256 = "e1da3d5e2e0a2e334ce65ebe2e1fd92b15ee3c570fe86e8d10283938da2209e0"
+selectors = [ "Semokkol-*.otf" ]
 
-[originals.semokkol]
+[fonts.semokkol.originals]
 "files/Semokkol-Bold.otf" = "de795a6c80283b1215c5d5184010659db633a64869a85f4b5f5a6194c17850d8"
 "files/Semokkol-Light.otf" = "b80068d3dc949c21b8892f864edd8b0c673093aa3f2a44c044a5038924691109"

@@ -1,11 +1,14 @@
 repository = "Tuki-We-ve-Got-Your-Back/tuki-sans"
+
+[fonts.tuki-sans-text]
 tag = "v0.9"
 published = "2026-12-29T11:40:29Z"
 revision = "5b6a1abfa020569197da26f2b22a905adbf0ac1f"
 asset = "Tuki-Sans-0.9.zip"
 sha256 = "184407992a4234f859359576f80966f0d5914b7f54592415a1b37a1714e451b0"
+selectors = [ "TukiSansText-*.ttf" ]
 
-[originals.tuki-sans-text]
+[fonts.tuki-sans-text.originals]
 "files/TukiSansText-Bold.ttf" = "98c22b67d68b53f89b48ee630c26011d5919fe1a62b00636a7598c27267c596a"
 "files/TukiSansText-BoldItalic.ttf" = "6c2c39c82729476910a07cd4621c5f036675a7ee82fdc841b32a2a5fd4e1ad95"
 "files/TukiSansText-Italic.ttf" = "55b8e23672ddd18758b4f084d4ed24818bd6e041d502195a05706341b4fe01cf"
@@ -17,7 +20,15 @@ sha256 = "184407992a4234f859359576f80966f0d5914b7f54592415a1b37a1714e451b0"
 "files/TukiSansText-SemiBold.ttf" = "ecc60bdc76ac052fa7367c8a1846d8e965094244b1374e5daf8943140ae13bc3"
 "files/TukiSansText-SemiBoldItalic.ttf" = "9a6c36004deb9b7ab6dc279cb31d885798afc7c6e40cbf6eaf53b2f25ee2d6e1"
 
-[originals.tuki-sans-display]
+[fonts.tuki-sans-display]
+tag = "v0.9"
+published = "2026-12-29T11:40:29Z"
+revision = "5b6a1abfa020569197da26f2b22a905adbf0ac1f"
+asset = "Tuki-Sans-0.9.zip"
+sha256 = "184407992a4234f859359576f80966f0d5914b7f54592415a1b37a1714e451b0"
+selectors = [ "TukiSansDisplay-*.ttf" ]
+
+[fonts.tuki-sans-display.originals]
 "files/TukiSansDisplay-Black.ttf" = "dec99d0136373b13879580c4f3f2f0347e8bd42a37727ad5835675fde0d08a0c"
 "files/TukiSansDisplay-BlackItalic.ttf" = "4c2cb8b366c144d9fb193c96e3b4f44e1c7a782cbda5e672163f7c22321ee29f"
 "files/TukiSansDisplay-Bold.ttf" = "a94a368ca1880d2bc1789630be21fae5b79c9bf30ee56dc88be5544120bc24f1"

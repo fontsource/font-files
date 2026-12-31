@@ -1,11 +1,14 @@
 repository = "cormullion/juliamono"
+
+[fonts.juliamono]
 tag = "v0.63.2"
 published = "2026-07-18T11:18:41Z"
 revision = "0dfc749503778730d6af79183a17fcde668ae626"
 asset = "JuliaMono-ttf.zip"
 sha256 = "bc7140ccf1cbd84ee66a4c00a41628ee0a531a241e521773bad25a10c5066795"
+selectors = [ "JuliaMono-*.ttf" ]
 
-[originals.juliamono]
+[fonts.juliamono.originals]
 "files/JuliaMono-Black.ttf" = "02c4fab01eaae8753b403c4ec2ba2b970fd8559fa29a08f7e9a0ccbff6a14e59"
 "files/JuliaMono-BlackItalic.ttf" = "c8d7209e02f5c821a2b7fd27d4418c142defd44887d6f86123fc083487d8ebc7"
 "files/JuliaMono-Bold.ttf" = "a886d817cbd02fb7b646c3eb722de572bf6819ad223d66d64dbef33207964fea"

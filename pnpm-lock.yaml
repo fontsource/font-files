@@ -185,6 +185,9 @@ importers:
 
   .:
     dependencies:
+      '@fontsource-utils/cli':
+        specifier: 0.12.0
+        version: 0.12.0
       '@fontsource-utils/legacy-verifier':
         specifier: workspace:*
         version: link:scripts/legacy
@@ -200,6 +203,9 @@ importers:
 
 packages:
 
+  '@ayuhito/unicode-set@0.1.0':
+    resolution: {integrity: sha512-4Y9hQfamQM4S8xxrSlZZl4xAqUaewR2NmRLtyykgY/Gfug0mVK4Z202k1kicYV2ScpUz18RoyBc0NmVbc4hiKw==}
+
   '@clack/core@1.6.0':
     resolution: {integrity: sha512-4GZynIB2IIe431odxesswvWTCP6orvqd6e2b07b3VFWBQRqUqIHc/EPIZwFoKS692QBp+ooPuXKaJV8g4kXuYA==}
     engines: {node: '>= 20.12.0'}
@@ -211,6 +217,11 @@ packages:
   '@evan/concurrency@0.0.3':
     resolution: {integrity: sha512-vjhkm2nrXoM39G4aP/U4CC5vFv/ZlMRSjbTII0N65J9R0EpgjdGswnHKS1KSjfGAp/9zKSNaojBgi0SxKnGapw==}
 
+  '@fontsource-utils/cli@0.12.0':
+    resolution: {integrity: sha512-yL2ljeeBVpdFxYu/h5Wp9TqP0qAh4rwAKJBlF6M0lw9x8/1deF+q8PMtC64LVG6NG6IPIguoTCYUEuNMHq4bmw==}
+    engines: {node: '>=24.24.0'}
+    hasBin: true
+
   '@fontsource-utils/cli@0.7.3':
     resolution: {integrity: sha512-i0tUvofemvhflxTmg0Drr4L3a5sdd+qZNtKmnnkWMapkHv8+OCkMMQ/GV87rNyZDl9/F0yr6vzrl0nepsUmNIg==}
     engines: {node: '>=20.19.0'}
@@ -218,8 +229,21 @@ packages:
     peerDependencies:
       google-font-metadata: ^6.0.4
 
+  '@fontsource-utils/core@0.10.2':
+    resolution: {integrity: sha512-pNscVNyQ+QP3TwqM5FuX3oSKHyqv8cgN3r2L18rxK+MjWvCrPi8eBae6eC3IccAeoSybWode/ZCQIj7sAseOww==}
+    engines: {node: '>=24.24.0'}
+
   '@fontsource-utils/generate@0.4.2':
     resolution: {integrity: sha512-kGZohdvXiJyVXlF33lyD6MHuXh9Z4sWY0UZtBlY/cPGVh6HvYLEyrkNSgqEjAOp9ZpwA7spoK+HjPmB1xhXceA==}
+
+  '@glypht/bundler-utils@1.1.0':
+    resolution: {integrity: sha512-71Hpt/KXInD2eYken2HfMuhtoam3Sw/S9kxdLNtUJUkF031hZVKrxAg9ZBlekw7J4gstE4FX5kIUdP/W+aZWzw==}
+
+  '@glypht/core@1.1.0':
+    resolution: {integrity: sha512-rUA4L6PF+MOwuRtZ0rGK9CEfc5ffIuPARzNGOFBc+O7Xu/HC7GnIG0QopKLzGudgz2YR5RykK+3FJUm3v+5w9A==}
+
+  '@glypht/web-worker@1.7.1':
+    resolution: {integrity: sha512-YBtQBbkUgfo6S2280jPn5O8iJpZ6UeogV8TxiLxgzXe1sQfg4Yam0eQeZZiYvFbZE755ym6c4Et+Mk87ViZS1w==}
 
   '@octokit/auth-token@5.1.2':
     resolution: {integrity: sha512-JcQDsBdg49Yky2w2ld20IHAlwr8d/d8N6NiOXbtuoPCqzbsiJgF633mVUw3x4mo0H5ypataQIX7SFu3yy44Mpw==}
@@ -250,6 +274,9 @@ packages:
 
   '@octokit/types@14.1.0':
     resolution: {integrity: sha512-1y6DgTy8Jomcpu33N+p5w58l6xyt55Ar2I91RPiIA0xCJBXyUAhXCcmZaDWSANiha7R9a6qJJ2CRomGPZ6f46g==}
+
+  '@smol-range/decompress@0.1.0':
+    resolution: {integrity: sha512-I+BaXBb2BeR5Dj+ntqy9+DOXex5FrvzPLQBxx7SDstJAcxFN2AIL2V5HCf9UqW7urJkeEOhy7agN4FWfzFJ7fA==}
 
   '@types/node@26.6.12':
     resolution: {integrity: sha512-h66s0eBOU3ft10iH445vz5xkINr7pxStqYUwrKDsTPlSFX8cpr95NvPL7//EXRZSWHAS5lhQMp+sRWO5a3teXg==}
@@ -435,7 +462,12 @@ packages:
   zod@3.25.76:
     resolution: {integrity: sha512-gzUt/qt81nXsFGKIFcC3YnfEAx5NkunCfnDlvuBSSFS02bcXu4Lmea0AFIUwbLWxWPx3d9p8S5QoaujKcNQxcQ==}
 
+  zod@4.6.7:
+    resolution: {integrity: sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==}
+
 snapshots:
+
+  '@ayuhito/unicode-set@0.1.0': {}
 
   '@clack/core@1.6.0':
     dependencies:
@@ -452,6 +484,12 @@ snapshots:
 
   '@evan/concurrency@0.0.3': {}
 
+  '@fontsource-utils/cli@0.12.0':
+    dependencies:
+      '@ayuhito/unicode-set': 0.1.0
+      '@fontsource-utils/core': 0.10.2
+      zod: 4.6.7
+
   '@fontsource-utils/cli@0.7.3(google-font-metadata@6.0.8)':
     dependencies:
       '@clack/prompts': 1.9.0
@@ -466,7 +504,24 @@ snapshots:
       pathe: 2.0.3
       picocolors: 1.1.1
 
+  '@fontsource-utils/core@0.10.2':
+    dependencies:
+      '@ayuhito/unicode-set': 0.1.0
+      '@glypht/bundler-utils': 1.1.0
+      '@glypht/core': 1.1.0
+
   '@fontsource-utils/generate@0.4.2': {}
+
+  '@glypht/bundler-utils@1.1.0':
+    dependencies:
+      '@glypht/core': 1.1.0
+
+  '@glypht/core@1.1.0':
+    dependencies:
+      '@glypht/web-worker': 1.7.1
+      '@smol-range/decompress': 0.1.0
+
+  '@glypht/web-worker@1.7.1': {}
 
   '@octokit/auth-token@5.1.2': {}
 
@@ -508,6 +563,8 @@ snapshots:
   '@octokit/types@14.1.0':
     dependencies:
       '@octokit/openapi-types': 25.1.0
+
+  '@smol-range/decompress@0.1.0': {}
 
   '@types/node@26.6.12':
     dependencies:
@@ -681,3 +738,5 @@ snapshots:
   universalify@2.0.1: {}
 
   zod@3.25.76: {}
+
+  zod@4.6.7: {}

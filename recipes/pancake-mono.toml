@@ -1,3 +1,11 @@
 repository = "haru0416-dev/pancake-mono"
-families = ["pancake-mono"]
+
+[fonts.pancake-mono]
 asset = "PancakeMono-+([0-9.]).zip"
+license = "OFL.txt"
+files = ["PancakeMono-*.ttf"]
+
+[fonts.pancake-sans]
+asset = "PancakeSans-+([0-9.]).zip"
+license = "OFL.txt"
+files = ["PancakeSans-*.ttf"]

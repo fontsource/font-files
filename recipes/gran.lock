@@ -1,11 +1,14 @@
 repository = "ungurenko/gran-font"
+
+[fonts.gran]
 tag = "v0.3"
 published = "2026-11-13T19:19:28Z"
 revision = "94197699361fe52edc97e564041a0d099e27f9bf"
 asset = "Gran-0.3.zip"
 sha256 = "7889c02c12f9e2a1760a0d32050013bf41a750b77fb0a22978f45b05b80d49e4"
+selectors = [ "Gran-*.ttf" ]
 
-[originals.gran]
+[fonts.gran.originals]
 "files/Gran-Black.ttf" = "79b34f36e8dbd94f597c5084db2d3dd2086c502d1f3a62cc303a35f9328bc39b"
 "files/Gran-BlackItalic.ttf" = "b6d86ad74cbedfcc791d7e9b36e21ef502fef1155b32286be20a1c855dbf173e"
 "files/Gran-Bold.ttf" = "60135eb94170302bedd4bb98aadcf4b20f58d60e7f8d4f1e762621871e9387c2"

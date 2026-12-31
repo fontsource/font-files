@@ -1,11 +1,14 @@
 repository = "ButTaiwan/genwan-font"
+
+[fonts.genwanmin2-jp]
 tag = "v2.100"
 published = "2024-08-22T13:44:20Z"
 revision = "9c47ad1c99e0c1ec335c2aab46941d8eaf1418ce"
 asset = "GenWanMin2JP-otf.zip"
 sha256 = "635ca2573995602e211da7ceda4a05d5d456defc0461ce005b958fc210507116"
+selectors = [ "GenWanMin2JP-*.otf" ]
 
-[originals.genwanmin2-jp]
+[fonts.genwanmin2-jp.originals]
 "files/GenWanMin2JP-EL.otf" = "3833bdbc7d42d30cc04d1c324902febaea83fb535cdf1ce41c65e865a1536e04"
 "files/GenWanMin2JP-L.otf" = "d1b3eee6f680b119e0b41a13ac5d53db3718d88d51bb28e9931dbc0d9b5efe36"
 "files/GenWanMin2JP-M.otf" = "2188de838954c1b9d7d91ba91335d040c04a9e0e8e8a545928b7175e81ab7311"

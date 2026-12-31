@@ -1,11 +1,14 @@
 repository = "petolofsson/vibes-mono"
+
+[fonts.vibes-mono]
 tag = "v1.02"
 published = "2026-12-23T20:25:30Z"
 revision = "a7ea23c1983a47f9d5b8c84a2a2067df341ea2c6"
 asset = "VibesMono.zip"
 sha256 = "c542327d6fae080257ec70ba9e38f153b7d0b3dec0de7e264e25943ea360c3bf"
+selectors = [ "VibesMono-*.ttf" ]
 
-[originals.vibes-mono]
+[fonts.vibes-mono.originals]
 "files/VibesMono-Bold.ttf" = "c2ef61dd32e3fe3a3a2f00d9f9bc9ca6f542ba4639d3c1d9a264c6f74b1f6de7"
 "files/VibesMono-ExtraBold.ttf" = "0d779d212f2c56ce8acf226b2c097782795a9d620075343c9e8b700234f25d74"
 "files/VibesMono-ExtraLight.ttf" = "547406523fba626574a7445de5bccd02778679f80aa3b4441f92d5098a4c4a11"

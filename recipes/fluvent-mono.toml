@@ -1,3 +1,14 @@
 repository = "LubrieDev/Fluvent"
-families = ["fluvent-mono", "fluvent-sans-serif", "fluvent-serif"]
 asset = "Fluvent-*.zip"
+
+[fonts.fluvent-mono]
+license = "OFL.txt"
+files = ["fonts/ttf/FluventMono-*.ttf", "fonts/variable/FluventMono*.ttf"]
+
+[fonts.fluvent-sans-serif]
+license = "OFL.txt"
+files = ["fonts/ttf/FluventSansSerif-*.ttf", "fonts/variable/FluventSansSerif*.ttf"]
+
+[fonts.fluvent-serif]
+license = "OFL.txt"
+files = ["fonts/ttf/FluventSerif-*.ttf", "fonts/variable/FluventSerif*.ttf"]

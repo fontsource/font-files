@@ -1,9 +1,12 @@
 repository = "joshpuckett/allo"
+
+[fonts.allo]
 tag = "v1.2.5"
 published = "2026-12-12T21:37:30Z"
 revision = "966975b4ea954dcdbb8eabd15e4fbfa313433775"
 asset = "Allo-1.2.5.zip"
 sha256 = "301c3bb758b13d5c4f1031a8f41642d2cd3132ec10540f6df68cc80afa5eb5a5"
+selectors = [ "fonts/variable/Allo*Variable.ttf" ]
 
-[originals.allo]
+[fonts.allo.originals]
 "files/AlloVariable.ttf" = "57288cb3d84ea5646abbe4b0402baa81bfab62f83b41dfd9819e0b8b4746bb0e"

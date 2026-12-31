@@ -1,10 +1,13 @@
 repository = "loveconnor/Ternive"
+
+[fonts.ternive]
 tag = "v1.921"
 published = "2026-12-28T00:52:47Z"
 revision = "add12ac4ac34dddca720513269ee0c77abf1f3d4"
 asset = "Ternive-1.921.zip"
 sha256 = "ea14dc562e46acc6a45896459b2d68a831af9fe1f36be8d2593f56c1e70687b2"
+selectors = [ "fonts/variable/Ternive*.ttf" ]
 
-[originals.ternive]
+[fonts.ternive.originals]
 "files/Ternive-Italic[opsz,wght].ttf" = "ee64082c82e621971e63d5ecae594103bb12c76e9ba998c26c41adf21f72a2b6"
 "files/Ternive[opsz,wght].ttf" = "ad515dbc4fbbfb8dc8d20cdf0e7b546d9e75a76823b2f90a9e1fe7f0d13ad4ee"

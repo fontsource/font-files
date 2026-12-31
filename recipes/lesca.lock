@@ -1,11 +1,14 @@
 repository = "ballmax/lesca"
+
+[fonts.lesca]
 tag = "v1.0"
 published = "2026-10-26T16:56:43Z"
 revision = "de57a77c68034a2175f05fcc5bc84cec90fbc4a8"
 asset = "Lesca-1.0.zip"
 sha256 = "ecf556eea26bfe6a42f76f4be496c85003047d183269cd3eb19a180ee56cf0b5"
+selectors = [ "ttf/Lesca-*.ttf" ]
 
-[originals.lesca]
+[fonts.lesca.originals]
 "files/Lesca-Bold.ttf" = "68af9d6ff5179c1125978a98fe6f52f2028eba2d708885adf3787f175cf4c6d5"
 "files/Lesca-BoldItalic.ttf" = "74a24fc92b9d370e2cbfab46205c03c9c368df5ffeac3e0af3b5004f51ef7e9c"
 "files/Lesca-Italic.ttf" = "758b13bfdc051b2d8d383996aac34b095282a9e0b9c642e15de5b8004f588160"

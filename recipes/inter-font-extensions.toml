@@ -1,2 +1,21 @@
 repository = "grab/inter-font-extensions"
-families = ["inter-khmer-looped", "inter-khmer-loopless", "inter-myanmar", "inter-thai-looped", "inter-thai-loopless"]
+
+[fonts.inter-khmer-looped]
+license = "OFL.txt"
+files = ["fonts/Khmer/variable/InterKhmerLooped*.ttf"]
+
+[fonts.inter-khmer-loopless]
+license = "OFL.txt"
+files = ["fonts/Khmer/variable/InterKhmerLoopless*.ttf"]
+
+[fonts.inter-myanmar]
+license = "OFL.txt"
+files = ["fonts/Myanmar/variable/InterMyanmar*.ttf"]
+
+[fonts.inter-thai-looped]
+license = "OFL.txt"
+files = ["fonts/Thai/variable/InterThaiLooped*.ttf"]
+
+[fonts.inter-thai-loopless]
+license = "OFL.txt"
+files = ["fonts/Thai/variable/InterThaiLoopless*.ttf"]

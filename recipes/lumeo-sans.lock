@@ -1,10 +1,13 @@
 repository = "Dyseugenian/lumeo-sans-font"
+
+[fonts.lumeo-sans]
 tag = "v1.021"
 published = "2026-12-29T07:46:44Z"
 revision = "bbb42da76b95de7b7a913b9aa219c1ec817ecb66"
 asset = "LumeoSans-Complete.zip"
 sha256 = "2f6a4e9baaba865c8f264fd3b56e173dcb17893d3689a0c3ed74869ca15807be"
+selectors = [ "fonts/variable/LumeoSansVariable-*.ttf" ]
 
-[originals.lumeo-sans]
+[fonts.lumeo-sans.originals]
 "files/LumeoSansVariable-Italic.ttf" = "ce2c2c3c61621fd8f502a6654fe0927921fbea0ed5e224b90af230da59e61aac"
 "files/LumeoSansVariable-Regular.ttf" = "d7187c79cadc51b567122705f5df733c6c0521ed58e0178cc90370846bf019fa"

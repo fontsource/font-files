@@ -1,12 +1,23 @@
 repository = "worachetdee/OpenEkkamai"
+
+[fonts.openekkamai]
 tag = "v1.001"
 published = "2026-12-27T08:44:18Z"
 revision = "8f714e158583fb66c42a300164a7912a756a58a2"
 asset = "OpenEkkamai-1.001.zip"
 sha256 = "3c96c12d0cb8205f7f85b51120342aa1a0bff8c235d297c10f8d7b34cd378298"
+selectors = [ "OpenEkkamai-*.ttf" ]
 
-[originals.openekkamai]
+[fonts.openekkamai.originals]
 "files/OpenEkkamai-Regular.ttf" = "d6765757620eba69b04049aa8bbf9fe3549266c941aecac86174e04a116a908f"
 
-[originals.openekkamai-looped]
+[fonts.openekkamai-looped]
+tag = "v1.001"
+published = "2026-12-27T08:44:18Z"
+revision = "8f714e158583fb66c42a300164a7912a756a58a2"
+asset = "OpenEkkamai-1.001.zip"
+sha256 = "3c96c12d0cb8205f7f85b51120342aa1a0bff8c235d297c10f8d7b34cd378298"
+selectors = [ "OpenEkkamaiLooped-*.ttf" ]
+
+[fonts.openekkamai-looped.originals]
 "files/OpenEkkamaiLooped-Regular.ttf" = "52de561d42f4bc1565dba16485d91e3bb68308dcdf76f4b921bdd91e74c37de6"

@@ -1,11 +1,14 @@
 repository = "johnmorrisdotca/dotastra"
+
+[fonts.dotastra-nova]
 tag = "v0.3.0"
 published = "2026-12-28T05:01:50Z"
 revision = "e6e5e6e55e37a0c233446e54945f23d229db1b4f"
 asset = "Dotastra-0.3.0.zip"
 sha256 = "cf4ad2d83f33096e2fb21be934cfe1fa3fd9d478d0b8defd94507bddf217b0b6"
+selectors = [ "fonts/DotastraNova-*.ttf" ]
 
-[originals.dotastra-nova]
+[fonts.dotastra-nova.originals]
 "files/DotastraNova-Black.ttf" = "c0b2f2c56bd22fd8ade2b93ce2addde367e7a7cad68e0a893251965d0f2bba3e"
 "files/DotastraNova-Bold.ttf" = "ca211ca00a31bbaf817012eb5605afb40952a8a3afee41d40803692acb001e76"
 "files/DotastraNova-ExtraBold.ttf" = "1e1fa7c61977840dc558cc2a62fbdffcdfca574057ce0bdc5fc0c97aee8a9ab1"
@@ -16,7 +19,15 @@ sha256 = "cf4ad2d83f33096e2fb21be934cfe1fa3fd9d478d0b8defd94507bddf217b0b6"
 "files/DotastraNova-SemiBold.ttf" = "f2981f4d911ecf9e30e3a7e99ee2b3c444115b330235ad04e5b9db2f1cf2f892"
 "files/DotastraNova-Thin.ttf" = "f7481d8eee724a309261a6dfbcb9fa8c27aba4a1fb3ec19d7eae76dd4f2cc926"
 
-[originals.dotastra-roma]
+[fonts.dotastra-roma]
+tag = "v0.3.0"
+published = "2026-12-28T05:01:50Z"
+revision = "e6e5e6e55e37a0c233446e54945f23d229db1b4f"
+asset = "Dotastra-0.3.0.zip"
+sha256 = "cf4ad2d83f33096e2fb21be934cfe1fa3fd9d478d0b8defd94507bddf217b0b6"
+selectors = [ "fonts/DotastraRoma-*.ttf" ]
+
+[fonts.dotastra-roma.originals]
 "files/DotastraRoma-Black.ttf" = "a609baad5a6a5091a30f25728f075d3e4dc681516f6e1433d2a1a3ade5add995"
 "files/DotastraRoma-Bold.ttf" = "5d6a170bc9a16527b82cc08c62bc7c050d925860f6dce30345edc733171ae466"
 "files/DotastraRoma-ExtraBold.ttf" = "97eb47d4950d54766fc4295ecb22f65b33dad82672f7ad53723bf90ebb8661ea"

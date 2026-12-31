@@ -1,2 +1,9 @@
 repository = "alukovenko/aluck-ultralegible"
-families = ["aluck-ultralegible", "aluck-ultralegible-mono"]
+
+[fonts.aluck-ultralegible]
+license = "OFL.txt"
+files = ["ttf/aluckUltralegible-*.ttf"]
+
+[fonts.aluck-ultralegible-mono]
+license = "OFL.txt"
+files = ["ttf/aluckUltralegibleMono-*.ttf"]

@@ -1,11 +1,14 @@
 repository = "aredebr/arede-sans"
+
+[fonts.arede-sans]
 tag = "v1.000"
 published = "2026-12-16T22:43:35Z"
 revision = "c3f3530e687e6914476d07fc7429a44a32d22b72"
 asset = "AredeSans-1.000.zip"
 sha256 = "42f018e24ac11263a608dda378d20006bdc9149f7db1e8ec9b7cc18f03266d03"
+selectors = [ "ttf/AredeSans-*.ttf", "variable/AredeSans*.ttf" ]
 
-[originals.arede-sans]
+[fonts.arede-sans.originals]
 "files/AredeSans-Black.ttf" = "9d303c860bffe561e2afb657f8011965ecb2b1aef0d66be2604480d784c7c193"
 "files/AredeSans-BlackItalic.ttf" = "25536a16eaa1984e1e3dd543600f7a947122581f7fc0189cbb925475f5231c57"
 "files/AredeSans-Bold.ttf" = "ab821a12e58768dbdb78b55bfe1df45eaf667c7d4454429918afc3f9f7159f93"

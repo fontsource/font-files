@@ -1,2 +1,9 @@
 repository = "chaosmos-studio/darn"
-families = ["darn-display", "darn-text"]
+
+[fonts.darn-display]
+license = "OFL.txt"
+files = ["DarnDisplay-*.ttf"]
+
+[fonts.darn-text]
+license = "OFL.txt"
+files = ["DarnText-*.ttf"]

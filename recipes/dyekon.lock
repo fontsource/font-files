@@ -1,11 +1,13 @@
 repository = "yepjules/dyekon-fonts"
+
+[fonts.dyekon]
 tag = "v27"
 published = "2026-12-26T14:26:48Z"
 revision = "b42e9af95db9b3cdafb402d13681ca9b2f637ca3"
 asset = "Dyekon-OFL-27.zip"
 sha256 = "348b7f4671d6612f812e2f8c0be62e9de0f40411e872795998fe9344cf752748"
 
-[originals.dyekon]
+[fonts.dyekon.originals]
 "files/Dyekon-Black.ttf" = "75ce6675dc4b674c9370ba2431e1b7c2afcff8d7f3adbd092418817e431cb8bf"
 "files/Dyekon-BlackItalic.ttf" = "9d074257f4a3f49bee9f7b4699e155d6c44ee27111ac5a73263d9a7f1bbc3e4d"
 "files/Dyekon-Bold.ttf" = "e5cd35f584177cecd33c10a6df287915406f0c66e3c173843ca62433cb6e855a"
@@ -17,13 +19,29 @@ sha256 = "348b7f4671d6612f812e2f8c0be62e9de0f40411e872795998fe9344cf752748"
 "files/Dyekon-Semibold.ttf" = "a6494d1a272499f05923915b6885e0c2da57e4916594dff2ca1d999d5fb62693"
 "files/Dyekon-SemiboldItalic.ttf" = "9010afe3c530f3057004e974fc0202e06eb6787f0f047b930eafac7f7ab373f5"
 
-[originals.dyekon-mono]
+[fonts.dyekon-mono]
+tag = "v27"
+published = "2026-12-26T14:26:48Z"
+revision = "b42e9af95db9b3cdafb402d13681ca9b2f637ca3"
+asset = "Dyekon-OFL-27.zip"
+sha256 = "348b7f4671d6612f812e2f8c0be62e9de0f40411e872795998fe9344cf752748"
+selectors = [ "ttf/DyekonMono-*.ttf" ]
+
+[fonts.dyekon-mono.originals]
 "files/DyekonMono-Bold.ttf" = "7b427723915cf07051f8528e0655593a71162b47c01c852a4c5ed8609590bb83"
 "files/DyekonMono-BoldItalic.ttf" = "f5148c9e183629768caaa41525e4d76bd0d014346fe905776b387dae3e73de85"
 "files/DyekonMono-Italic.ttf" = "f1281e42562074d91c29ec3bd5525152276137345957bf7e479c33655c130e80"
 "files/DyekonMono-Regular.ttf" = "70d7d8cd77eaa827a94b3f6111ae01a4db4e012347fac450887d4af17a194d22"
 
-[originals.dyekon-text]
+[fonts.dyekon-text]
+tag = "v27"
+published = "2026-12-26T14:26:48Z"
+revision = "b42e9af95db9b3cdafb402d13681ca9b2f637ca3"
+asset = "Dyekon-OFL-27.zip"
+sha256 = "348b7f4671d6612f812e2f8c0be62e9de0f40411e872795998fe9344cf752748"
+selectors = [ "ttf/DyekonText-*.ttf" ]
+
+[fonts.dyekon-text.originals]
 "files/DyekonText-Bold.ttf" = "d23d60fc13f1a11e9bd93fca76036debbf9173288f36dfe295ca540301cabbc5"
 "files/DyekonText-BoldItalic.ttf" = "06e14e215b0ce6e4ab5f1fa8d7db899c2504ef31b5ea2c671489ac95db71e9ad"
 "files/DyekonText-Italic.ttf" = "5e6978d575fa99b75f25d84278db4e8ea38b4dd10d34a0a37d4e1ffa8fc5d649"

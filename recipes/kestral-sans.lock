@@ -1,11 +1,14 @@
 repository = "omrajguru/kestral-sans"
+
+[fonts.kestral-sans]
 tag = "v3.000"
 published = "2026-12-16T05:59:21Z"
 revision = "6c8b195ac9c19cc89c0a895160614f946f048f51"
 asset = "KestralSans-3.000.zip"
 sha256 = "15b437e0e0a15aafef344b2a37502f2f7ce8cff5534c89ca7db9e9363571cf5a"
+selectors = [ "fonts/static/KestralSans-*.ttf", "fonts/variable/KestralSans*.ttf" ]
 
-[originals.kestral-sans]
+[fonts.kestral-sans.originals]
 "files/KestralSans-Black.ttf" = "1a99ade9b074abef7c4936ee60f9814acf29413b1af65f25dcf553305533e8e5"
 "files/KestralSans-BlackItalic.ttf" = "395f43f1bcd8c0f59272d0ef91a84678bee1d8187eaf0c2dfbf9aa4cff0aa44a"
 "files/KestralSans-Bold.ttf" = "72451dcfc1b184d21a9180f64fc9ba60eec7a333b9cd1ecd4968e90850672900"

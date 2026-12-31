@@ -1,7 +1,5 @@
 import { execFileSync } from "node:child_process";
 import { lstatSync } from "node:fs";
-import { checkFamily } from "./check-family.ts";
-import { toolingRoot } from "./tooling.ts";
 
 const base = process.argv[2];
 if (!base) throw new Error("Usage: mise run check-sources <base>");
@@ -31,10 +29,6 @@ if (git("config", "--bool", "--default", "false", "core.sparseCheckout").trim() 
 const sources = [...families].filter(path => lstatSync(path, { throwIfNoEntry: false }));
 if (!sources.length) process.exit(0);
 
-const tooling = toolingRoot();
-const pnpm = (...args: string[]) =>
-	execFileSync("pnpm", args, { cwd: tooling, stdio: "inherit" });
-pnpm("--filter", "@fontsource-utils/cli...", "install", "--frozen-lockfile", "--ignore-scripts");
-pnpm("--filter", "@fontsource-utils/cli", "build");
-
-for (const source of sources) await checkFamily(source);
+for (const source of sources) {
+	execFileSync("pnpm", ["exec", "fontsource", "verify", source, "--build"], { stdio: "inherit" });
+}

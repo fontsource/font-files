@@ -1,9 +1,12 @@
 repository = "foldedpress/taengja"
+
+[fonts.taengja]
 tag = "v1.000"
 published = "2026-12-26T07:20:43Z"
 revision = "c6adcc989faaeffdff39e952b9fb4844c2058053"
 asset = "Taengja.zip"
 sha256 = "7fd29471f21b7546790ab133e68f874f04847054b5d68866bd491db3d1a5c0e9"
+selectors = [ "Taengja-*.otf" ]
 
-[originals.taengja]
+[fonts.taengja.originals]
 "files/Taengja-Regular.otf" = "7d67fa3ea63c8552c46a95c3319e8c285181aaff5e52037610532817971d2f01"
