@@ -8,7 +8,8 @@ Use one `RFN-####.toml` per request. Keep old IDs as `aliases`; never reuse them
 - `pending`: Record the families after sending. Include `sent` if known.
 - `approved`: Only after written permission covers the full request, update
   the same record with the holder, reply date and exact names and families.
-  See [the example](_example.toml).
+  If a maintainer supplies an undated approval, use the local date they
+  asked to record it. See [the example](_example.toml).
 
 ## Email template
 
