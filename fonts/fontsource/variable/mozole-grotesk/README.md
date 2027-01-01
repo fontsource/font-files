@@ -20,6 +20,7 @@ To choose a specific axis bundle or style instead, import the stylesheet you nee
 
 ```js
 import '@fontsource-variable/mozole-grotesk/wght.css';
+import '@fontsource-variable/mozole-grotesk/wght-italic.css';
 ```
 
 Then use the font in your CSS:
@@ -33,9 +34,9 @@ body {
 ## Supported variants
 
 - Weights: 200–900
-- Styles: normal, oblique 0deg 12deg
+- Styles: italic, normal
 - Subsets: extra, latin
-- Axes: slnt, wght
+- Axes: wght
 
 See [all available variants](https://fontsource.org/fonts/mozole-grotesk) or read the [installation guide](https://fontsource.org/docs/getting-started/install).
 

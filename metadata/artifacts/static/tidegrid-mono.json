@@ -1,0 +1,1634 @@
+{
+  "artifact": "241df938cb8c6b02c5cf869ca9042747da4db8d58840e59766e2a11ed291a97b",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "tidegrid-mono",
+    "family": "Tidegrid Mono",
+    "provider": "fontsource",
+    "attribution": "Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)\nCopyright (c) 2023, GitHub https://github.com/githubnext/monaspace\nwith Reserved Font Name \"Monaspace\", including subfamilies: \"Argon\", \"Neon\", \"Xenon\", \"Radon\", and \"Krypton\"",
+    "category": "monospace",
+    "variable": false,
+    "weights": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800
+    ],
+    "styles": [
+      "italic",
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "extra",
+      "greek",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Tidegrid Mono",
+    "sourceModified": "2027-01-01",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-latin-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-cyrillic-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-greek-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 100,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2010, U+2016, U+201B, U+201F-2021, U+2024, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CC, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-extra-100-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-latin-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-cyrillic-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-greek-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 100,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2010, U+2016, U+201B, U+201F-2021, U+2024, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CC, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-extra-100-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-latin-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-cyrillic-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-greek-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2010, U+2016, U+201B, U+201F-2021, U+2024, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CC, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-extra-200-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-latin-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-cyrillic-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-greek-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 200,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2010, U+2016, U+201B, U+201F-2021, U+2024, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CC, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-extra-200-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-latin-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-cyrillic-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-greek-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2010, U+2016, U+201B, U+201F-2021, U+2024, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CC, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-extra-300-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-latin-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-cyrillic-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-greek-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 300,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2010, U+2016, U+201B, U+201F-2021, U+2024, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CC, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-extra-300-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-latin-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-cyrillic-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-greek-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2010, U+2016, U+201B, U+201F-2021, U+2024, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CC, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-extra-400-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-greek-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2010, U+2016, U+201B, U+201F-2021, U+2024, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CC, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-latin-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-cyrillic-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-greek-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2010, U+2016, U+201B, U+201F-2021, U+2024, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CC, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-extra-500-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-latin-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-cyrillic-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-greek-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 500,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2010, U+2016, U+201B, U+201F-2021, U+2024, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CC, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-extra-500-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-latin-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-cyrillic-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-greek-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2010, U+2016, U+201B, U+201F-2021, U+2024, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CC, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-extra-600-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-latin-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-cyrillic-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-greek-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 600,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2010, U+2016, U+201B, U+201F-2021, U+2024, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CC, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-extra-600-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-latin-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-cyrillic-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-greek-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2010, U+2016, U+201B, U+201F-2021, U+2024, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CC, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-extra-700-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-latin-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-cyrillic-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-greek-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2010, U+2016, U+201B, U+201F-2021, U+2024, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CC, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-latin-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-cyrillic-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-greek-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 800,
+        "style": "italic",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2010, U+2016, U+201B, U+201F-2021, U+2024, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CC, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-extra-800-italic.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "latin",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-AC, U+AE-FF, U+131, U+152-153, U+2BC, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308-309, U+323, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-latin-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "cyrillic",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+301, U+401-40C, U+40E-44F, U+451-45C, U+45E-45F, U+490-491, U+4B0-4B1, U+2116",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-cyrillic-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "greek",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+A0, U+374-375, U+37E, U+384-38A, U+38C, U+38E-3A1, U+3A3-3CF, U+3D5-3D7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-greek-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 800,
+        "style": "normal",
+        "unicodeRange": "U+100-130, U+132-151, U+154-17F, U+18F-190, U+192, U+19B, U+1A0-1A1, U+1AF-1B0, U+1CD-1DC, U+1E6-1E7, U+1EA-1EB, U+1F4-1F5, U+1FC-1FF, U+218-21B, U+232-233, U+237, U+259, U+25B, U+2B9-2BA, U+2C7, U+2C9, U+2D8-2D9, U+2DB, U+2DD, U+2F3, U+2F7, U+302, U+306-307, U+30A-30C, U+30F, U+312, U+31B, U+325-328, U+336-338, U+492-493, U+49A-49B, U+4A2-4A3, U+4AE-4AF, U+4B6-4B7, U+4BA-4BB, U+4D8-4D9, U+4DC-4DF, U+4E4-4E9, U+4F4-4F5, U+AEA, U+1E80-1E85, U+1E9E, U+1EA0-1EF9, U+2001, U+2010, U+2016, U+201B, U+201F-2021, U+2024, U+2030, U+2034, U+203C-203F, U+2045-2046, U+2070, U+2074-207A, U+207C, U+2080-2089, U+20AB, U+20AE, U+20B4, U+20BD, U+20BF, U+2102, U+210D, U+2113, U+2115, U+2119-211A, U+211D, U+2124, U+212E, U+2140, U+218A-218B, U+2190, U+2192, U+2194-2199, U+219D-219E, U+21A0, U+21A2-21A3, U+21A5-21A7, U+21A9-21AA, U+21AD, U+21BE, U+21C9, U+21D0-21D4, U+21DB, U+21DE-21DF, U+21E5, U+21E7-21E8, U+21EA, U+2200-220C, U+220E-2211, U+2213, U+2218-221A, U+221E, U+2223-2225, U+2227-222B, U+2234-2239, U+223C, U+223E, U+2243, U+2245, U+2247-2249, U+224B, U+224D, U+2254, U+2257, U+225F-2265, U+226A-2273, U+227A-227C, U+2282-2289, U+228E-2299, U+229B-22A5, U+22B4, U+22B8, U+22BB-22BD, U+22C2-22C4, U+22C6, U+22C8-22CA, U+22CE, U+22D0, U+22E2, U+22EE-22F1, U+2302-2305, U+2308-230B, U+2318, U+231C-231F, U+2324-2326, U+2328, U+232B, U+2336-237A, U+2389-238B, U+2395, U+239B-23AD, U+23CE, U+23FB-23FE, U+2400-2421, U+2423-2424, U+2500-25A1, U+25AA-25AB, U+25B2-25CC, U+25CE-25CF, U+25D4-25D5, U+25E6-25EB, U+25EF, U+25F6, U+266D, U+266F, U+2687, U+26A0-26A1, U+2713, U+2715, U+2717, U+2736, U+276E-2771, U+2794, U+279C-279E, U+27C5-27C6, U+27DC, U+27E6-27EB, U+27F5-27F7, U+2916, U+294A, U+2987-2988, U+2A00, U+2A05-2A06, U+2B58, U+E0A0-E0A2, U+E0B0-E0B3, U+FE62, U+FF5B, U+FF5D, U+16910, U+1D538-1D539, U+1D53B-1D53E, U+1D540-1D544, U+1D546, U+1D54A-1D550, U+1D552-1D56B",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "tidegrid-mono-extra-800-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "100-italic.css": [
+        1,
+        2,
+        0,
+        3
+      ],
+      "latin-italic.css": [
+        0,
+        8,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56
+      ],
+      "latin-100-italic.css": [
+        0
+      ],
+      "cyrillic-italic.css": [
+        1,
+        9,
+        17,
+        25,
+        33,
+        41,
+        49,
+        57
+      ],
+      "cyrillic-100-italic.css": [
+        1
+      ],
+      "greek-italic.css": [
+        2,
+        10,
+        18,
+        26,
+        34,
+        42,
+        50,
+        58
+      ],
+      "greek-100-italic.css": [
+        2
+      ],
+      "extra-italic.css": [
+        3,
+        11,
+        19,
+        27,
+        35,
+        43,
+        51,
+        59
+      ],
+      "extra-100-italic.css": [
+        3
+      ],
+      "100.css": [
+        5,
+        6,
+        4,
+        7
+      ],
+      "latin.css": [
+        4,
+        12,
+        20,
+        28,
+        36,
+        44,
+        52,
+        60
+      ],
+      "latin-100.css": [
+        4
+      ],
+      "cyrillic.css": [
+        5,
+        13,
+        21,
+        29,
+        37,
+        45,
+        53,
+        61
+      ],
+      "cyrillic-100.css": [
+        5
+      ],
+      "greek.css": [
+        6,
+        14,
+        22,
+        30,
+        38,
+        46,
+        54,
+        62
+      ],
+      "greek-100.css": [
+        6
+      ],
+      "extra.css": [
+        7,
+        15,
+        23,
+        31,
+        39,
+        47,
+        55,
+        63
+      ],
+      "extra-100.css": [
+        7
+      ],
+      "200-italic.css": [
+        9,
+        10,
+        8,
+        11
+      ],
+      "latin-200-italic.css": [
+        8
+      ],
+      "cyrillic-200-italic.css": [
+        9
+      ],
+      "greek-200-italic.css": [
+        10
+      ],
+      "extra-200-italic.css": [
+        11
+      ],
+      "200.css": [
+        13,
+        14,
+        12,
+        15
+      ],
+      "latin-200.css": [
+        12
+      ],
+      "cyrillic-200.css": [
+        13
+      ],
+      "greek-200.css": [
+        14
+      ],
+      "extra-200.css": [
+        15
+      ],
+      "300-italic.css": [
+        17,
+        18,
+        16,
+        19
+      ],
+      "latin-300-italic.css": [
+        16
+      ],
+      "cyrillic-300-italic.css": [
+        17
+      ],
+      "greek-300-italic.css": [
+        18
+      ],
+      "extra-300-italic.css": [
+        19
+      ],
+      "300.css": [
+        21,
+        22,
+        20,
+        23
+      ],
+      "latin-300.css": [
+        20
+      ],
+      "cyrillic-300.css": [
+        21
+      ],
+      "greek-300.css": [
+        22
+      ],
+      "extra-300.css": [
+        23
+      ],
+      "400-italic.css": [
+        25,
+        26,
+        24,
+        27
+      ],
+      "latin-400-italic.css": [
+        24
+      ],
+      "cyrillic-400-italic.css": [
+        25
+      ],
+      "greek-400-italic.css": [
+        26
+      ],
+      "extra-400-italic.css": [
+        27
+      ],
+      "400.css": [
+        29,
+        30,
+        28,
+        31
+      ],
+      "latin-400.css": [
+        28
+      ],
+      "cyrillic-400.css": [
+        29
+      ],
+      "greek-400.css": [
+        30
+      ],
+      "extra-400.css": [
+        31
+      ],
+      "500-italic.css": [
+        33,
+        34,
+        32,
+        35
+      ],
+      "latin-500-italic.css": [
+        32
+      ],
+      "cyrillic-500-italic.css": [
+        33
+      ],
+      "greek-500-italic.css": [
+        34
+      ],
+      "extra-500-italic.css": [
+        35
+      ],
+      "500.css": [
+        37,
+        38,
+        36,
+        39
+      ],
+      "latin-500.css": [
+        36
+      ],
+      "cyrillic-500.css": [
+        37
+      ],
+      "greek-500.css": [
+        38
+      ],
+      "extra-500.css": [
+        39
+      ],
+      "600-italic.css": [
+        41,
+        42,
+        40,
+        43
+      ],
+      "latin-600-italic.css": [
+        40
+      ],
+      "cyrillic-600-italic.css": [
+        41
+      ],
+      "greek-600-italic.css": [
+        42
+      ],
+      "extra-600-italic.css": [
+        43
+      ],
+      "600.css": [
+        45,
+        46,
+        44,
+        47
+      ],
+      "latin-600.css": [
+        44
+      ],
+      "cyrillic-600.css": [
+        45
+      ],
+      "greek-600.css": [
+        46
+      ],
+      "extra-600.css": [
+        47
+      ],
+      "700-italic.css": [
+        49,
+        50,
+        48,
+        51
+      ],
+      "latin-700-italic.css": [
+        48
+      ],
+      "cyrillic-700-italic.css": [
+        49
+      ],
+      "greek-700-italic.css": [
+        50
+      ],
+      "extra-700-italic.css": [
+        51
+      ],
+      "700.css": [
+        53,
+        54,
+        52,
+        55
+      ],
+      "latin-700.css": [
+        52
+      ],
+      "cyrillic-700.css": [
+        53
+      ],
+      "greek-700.css": [
+        54
+      ],
+      "extra-700.css": [
+        55
+      ],
+      "800-italic.css": [
+        57,
+        58,
+        56,
+        59
+      ],
+      "latin-800-italic.css": [
+        56
+      ],
+      "cyrillic-800-italic.css": [
+        57
+      ],
+      "greek-800-italic.css": [
+        58
+      ],
+      "extra-800-italic.css": [
+        59
+      ],
+      "800.css": [
+        61,
+        62,
+        60,
+        63
+      ],
+      "latin-800.css": [
+        60
+      ],
+      "cyrillic-800.css": [
+        61
+      ],
+      "greek-800.css": [
+        62
+      ],
+      "extra-800.css": [
+        63
+      ],
+      "index.css": [
+        29,
+        30,
+        28,
+        31
+      ]
+    }
+  },
+  "files": {
+    "files/tidegrid-mono-cyrillic-100-italic.woff2": {
+      "sha256": "3df07e799493ae3800b1ece2d7849dcf48a49777de0207c1288cf4337d40a49d",
+      "size": 8684
+    },
+    "files/tidegrid-mono-cyrillic-100-normal.woff2": {
+      "sha256": "c7be3882f257a2cfe9d20ce3215593e3aba4e6f11c0ee315e6d6c6dcfcfb52d5",
+      "size": 7872
+    },
+    "files/tidegrid-mono-cyrillic-200-italic.woff2": {
+      "sha256": "6b13b8452b29996c21e7e74e41e3eb69e6482c32d397a1bef420fd035f34a6b7",
+      "size": 8864
+    },
+    "files/tidegrid-mono-cyrillic-200-normal.woff2": {
+      "sha256": "e9fdd11378b6a549cf01a7fb65f7de76ba08dd681015e0689665db1ad2f45dc0",
+      "size": 8024
+    },
+    "files/tidegrid-mono-cyrillic-300-italic.woff2": {
+      "sha256": "4c8dc32b4b6da3f645b93dbe5f430c16ffc62ea61ec342e4a9070af1e500de92",
+      "size": 8864
+    },
+    "files/tidegrid-mono-cyrillic-300-normal.woff2": {
+      "sha256": "35c395c94b240c7adc1606227ae8b120a169dbde8c291506f2778fb258e26bc5",
+      "size": 8020
+    },
+    "files/tidegrid-mono-cyrillic-400-italic.woff2": {
+      "sha256": "9923560bab39591076cbd91d4ac1070dc77328fc0fd3e7f96a09e6bda787c4b4",
+      "size": 8772
+    },
+    "files/tidegrid-mono-cyrillic-400-normal.woff2": {
+      "sha256": "2e9bbf80c015a3ce711edfde403bdec8b930de8b2d795794ff15e636dbf9f39c",
+      "size": 7960
+    },
+    "files/tidegrid-mono-cyrillic-500-italic.woff2": {
+      "sha256": "0d02dfcaee030bbd1ecdcf65e029c1a9ee5fa85616d39a7dd5a6e91f85d877ca",
+      "size": 8852
+    },
+    "files/tidegrid-mono-cyrillic-500-normal.woff2": {
+      "sha256": "39d0035dba8c9833cc81c0c6c40267b83dc776c9c2768e89ad3a53a6434e9a85",
+      "size": 8128
+    },
+    "files/tidegrid-mono-cyrillic-600-italic.woff2": {
+      "sha256": "152436adf09cd61df6f625664fd67d14a1f2845bd8c95d09ed66800ea5568f4f",
+      "size": 8844
+    },
+    "files/tidegrid-mono-cyrillic-600-normal.woff2": {
+      "sha256": "be618472aa41b23facb61b32869f331a02bc98daf5136e0a2d43763a1628f676",
+      "size": 8088
+    },
+    "files/tidegrid-mono-cyrillic-700-italic.woff2": {
+      "sha256": "99ed4559816cab1395ac9f229f8953e498c7b58ee604137b54848a727b2a441c",
+      "size": 8832
+    },
+    "files/tidegrid-mono-cyrillic-700-normal.woff2": {
+      "sha256": "88e84d37d4101b24bc88f68ff8f0dc5fc2e515f18c5cc80b0b73fc06e93d37a3",
+      "size": 7976
+    },
+    "files/tidegrid-mono-cyrillic-800-italic.woff2": {
+      "sha256": "553836b107cbef4ba15c403c0883a2dffd135d47a2deefc2faf062c382ff887d",
+      "size": 8736
+    },
+    "files/tidegrid-mono-cyrillic-800-normal.woff2": {
+      "sha256": "0513e3aeaec6f698bf3d10f33fd3af991ba1ff4f888f7ae5896e75f892c16940",
+      "size": 7932
+    },
+    "files/tidegrid-mono-extra-100-italic.woff2": {
+      "sha256": "ab91721678f127201858ac64178ec5a2c6280bb27724fe3b011644c12d6abe1e",
+      "size": 39508
+    },
+    "files/tidegrid-mono-extra-100-normal.woff2": {
+      "sha256": "b0b4307275260c7fca4e2949a07771c1d1f7f299d9ae405ae3f44a2e9a9df1b5",
+      "size": 36816
+    },
+    "files/tidegrid-mono-extra-200-italic.woff2": {
+      "sha256": "b1702eb08870555f2f858666a7601fd8c74dc540e31b17d530f929a4791b3a4b",
+      "size": 40440
+    },
+    "files/tidegrid-mono-extra-200-normal.woff2": {
+      "sha256": "3a177e60f43d3e4a9a9bccac151ff989d9f0b45783eef823b51efd936da67d93",
+      "size": 37760
+    },
+    "files/tidegrid-mono-extra-300-italic.woff2": {
+      "sha256": "e83eaa0f48e3de96c4291ab83ba3518f540137f2485130240ef21cd84f1736aa",
+      "size": 40456
+    },
+    "files/tidegrid-mono-extra-300-normal.woff2": {
+      "sha256": "7f2d880b205c0f11fb6d3ab3d0f8b61899ece4c0b233664a1ce2cc74286d2a7d",
+      "size": 37608
+    },
+    "files/tidegrid-mono-extra-400-italic.woff2": {
+      "sha256": "22b4af418c19d2a6d01cd350f908f2d7bcb905b2afa544f4065be326188c60f0",
+      "size": 39676
+    },
+    "files/tidegrid-mono-extra-400-normal.woff2": {
+      "sha256": "131a3f2fa97d2c50ba51b30513af707c0cf443ffcd4e7f7a6f11608609e6f962",
+      "size": 37268
+    },
+    "files/tidegrid-mono-extra-500-italic.woff2": {
+      "sha256": "45063f6dee99fe2b96125d906731669355cdd71258fa1432ba302930f2171278",
+      "size": 40688
+    },
+    "files/tidegrid-mono-extra-500-normal.woff2": {
+      "sha256": "70ac997d967df8fad5f0d6c924a2267725edac42a3bee04d5fd0356515793532",
+      "size": 37916
+    },
+    "files/tidegrid-mono-extra-600-italic.woff2": {
+      "sha256": "ab09c1e8aa097831c36b5927e86ea23a3479bddea3c5ea81a0e0aa898feed34e",
+      "size": 40676
+    },
+    "files/tidegrid-mono-extra-600-normal.woff2": {
+      "sha256": "cc8e33dbc7a77412b17c7f8e01f2598eff4f5f0c1a65bf0b9355ab12dabfe092",
+      "size": 37884
+    },
+    "files/tidegrid-mono-extra-700-italic.woff2": {
+      "sha256": "eed2813b1d793cbf4aad98ae0649a668ac52b4854c6ec0395728db7063504231",
+      "size": 40708
+    },
+    "files/tidegrid-mono-extra-700-normal.woff2": {
+      "sha256": "b7bcbf2e2dbe1c90e1731321ec5e88cfeb19e6431576a0992f205a8e2bb5d818",
+      "size": 37920
+    },
+    "files/tidegrid-mono-extra-800-italic.woff2": {
+      "sha256": "b37a7626897d1c188fa0c439c822afe9465a664d9491893f22c8e66eef4c9e61",
+      "size": 39764
+    },
+    "files/tidegrid-mono-extra-800-normal.woff2": {
+      "sha256": "7562fff1175191c416cee7ecfa457296a80a041587e2dd2859195c2d162b88e3",
+      "size": 37092
+    },
+    "files/tidegrid-mono-greek-100-italic.woff2": {
+      "sha256": "2bfac685f7fc1a76bfcc51c993b6dd7c954c311ca726491eb55a710cadce132e",
+      "size": 6484
+    },
+    "files/tidegrid-mono-greek-100-normal.woff2": {
+      "sha256": "be1e50c6c17d1b4f4b65a63f63bb0d9bd1f138a663ff785af3f3e70672f499f1",
+      "size": 6064
+    },
+    "files/tidegrid-mono-greek-200-italic.woff2": {
+      "sha256": "a726a075b1c2ab771af7e81166d26a56b90a56063876a94157b39726eb5a7836",
+      "size": 6588
+    },
+    "files/tidegrid-mono-greek-200-normal.woff2": {
+      "sha256": "95068b659ba9c5d6eb67db7d873693ae64790ff3719f3659f5159690d567dc9e",
+      "size": 6224
+    },
+    "files/tidegrid-mono-greek-300-italic.woff2": {
+      "sha256": "c6e6f9adfa56162f1616155782a3039b2f7fcf316988666b8635a4510f59c3f2",
+      "size": 6560
+    },
+    "files/tidegrid-mono-greek-300-normal.woff2": {
+      "sha256": "4faa14c74c4ffc7394927589cdf22b80b8e678014c6fb65913ad81f3ca89afad",
+      "size": 6216
+    },
+    "files/tidegrid-mono-greek-400-italic.woff2": {
+      "sha256": "9682d4dffd6bab75a971f769b8c1f260a9c6b02884a64dc87f988a24da8873d5",
+      "size": 6540
+    },
+    "files/tidegrid-mono-greek-400-normal.woff2": {
+      "sha256": "839dff9c271f7b6712ab15676122ac11c699447fa5052892d6c6f9233345521b",
+      "size": 6140
+    },
+    "files/tidegrid-mono-greek-500-italic.woff2": {
+      "sha256": "29cd4263757b8e90ab516de5a58f2c6c8fb4154a9911f630050782995dc4881a",
+      "size": 6644
+    },
+    "files/tidegrid-mono-greek-500-normal.woff2": {
+      "sha256": "f54de78cc5eb721fa3b442f48a78efe1b9d7189ece3da487e64cf9fb5b44d8d9",
+      "size": 6232
+    },
+    "files/tidegrid-mono-greek-600-italic.woff2": {
+      "sha256": "5c42b139e35545df7f14853dfa944fbbe67c2e06d6d8afa847f1b41613394421",
+      "size": 6628
+    },
+    "files/tidegrid-mono-greek-600-normal.woff2": {
+      "sha256": "6c7ae34e6a825a2d4d699cfc87c19fcb8adb32ce077edaff013688f4caca2f29",
+      "size": 6216
+    },
+    "files/tidegrid-mono-greek-700-italic.woff2": {
+      "sha256": "8b3c04b25c5e5a9e7ff8b6fd59c0863aa1fd161bb0e9e3b57bb0e02ef49ec68a",
+      "size": 6576
+    },
+    "files/tidegrid-mono-greek-700-normal.woff2": {
+      "sha256": "2db7d1a8053f11135c501b05566a70f2ad727b2e8fb7c32ebe93b88862960bd5",
+      "size": 6192
+    },
+    "files/tidegrid-mono-greek-800-italic.woff2": {
+      "sha256": "cf5aa02eec95d2e9b84a881ad612161d5f460639e58dd7a0e9ecfd3be6def3ec",
+      "size": 6528
+    },
+    "files/tidegrid-mono-greek-800-normal.woff2": {
+      "sha256": "6f820b96df575507bc709514e1d3efa2fbc35a053007f9efe32a9958f72743ff",
+      "size": 6168
+    },
+    "files/tidegrid-mono-latin-100-italic.woff2": {
+      "sha256": "df9bed0670868b4851aed2d3c5cee613fdba4110705660f9b8870a83a22f2798",
+      "size": 25052
+    },
+    "files/tidegrid-mono-latin-100-normal.woff2": {
+      "sha256": "5232448a3523b364624396f3b4796f6f043ae0e7960bd70e1c7ba38734dad0e9",
+      "size": 24036
+    },
+    "files/tidegrid-mono-latin-200-italic.woff2": {
+      "sha256": "10b122df6efb5278bfb37ced3c3cd30326fae2e18fc203fc1498c97cd12f3301",
+      "size": 25800
+    },
+    "files/tidegrid-mono-latin-200-normal.woff2": {
+      "sha256": "3275bdb260dc6f78b170e9bede4f861c38d3598fa2d78b4e0d9015c3d47559ee",
+      "size": 24696
+    },
+    "files/tidegrid-mono-latin-300-italic.woff2": {
+      "sha256": "8aae57e822b6670e2ccf438c039c578f8c5cb84b655caf66e6cd5187a7ae16bd",
+      "size": 25552
+    },
+    "files/tidegrid-mono-latin-300-normal.woff2": {
+      "sha256": "81416d570dc750f3348c8bb3d0a935063d943412b9a63e09ac9bcf40f48d9a8f",
+      "size": 24416
+    },
+    "files/tidegrid-mono-latin-400-italic.woff2": {
+      "sha256": "73b796566162ae8c8b358db0a1c04a0550206bee27eb833cc6aa59cdbd5bd545",
+      "size": 24820
+    },
+    "files/tidegrid-mono-latin-400-normal.woff2": {
+      "sha256": "21beb66980e24cef80bcbfe17453157afe8a9fcf8841268ab3284bcc60c5ce86",
+      "size": 23876
+    },
+    "files/tidegrid-mono-latin-500-italic.woff2": {
+      "sha256": "f8dc147f2a14045c121c5baf65da5d252d0b6cdc695c2d53d67f677c32f214b7",
+      "size": 25952
+    },
+    "files/tidegrid-mono-latin-500-normal.woff2": {
+      "sha256": "a6c93a9aa060685cc03471c4dab4b991ef395e4d3ffe05e11dcff243a15b4fbf",
+      "size": 24728
+    },
+    "files/tidegrid-mono-latin-600-italic.woff2": {
+      "sha256": "e61f0a7b76882cd72eb633386aebc2a0da49e64131f471c59ddc7d5afaca9a37",
+      "size": 25856
+    },
+    "files/tidegrid-mono-latin-600-normal.woff2": {
+      "sha256": "a1fc6a236e74ecff93bb9f62c89aec06d1fffb6d29e92294021cbdbd519acde1",
+      "size": 24840
+    },
+    "files/tidegrid-mono-latin-700-italic.woff2": {
+      "sha256": "714d948ff527f15dfa5a33fabb13c3611fd327682cfd5fd524d505f87c6e8767",
+      "size": 25860
+    },
+    "files/tidegrid-mono-latin-700-normal.woff2": {
+      "sha256": "ce07531b6b8ea9721a16e055d354d7ee648966e2078410bd7a49bb2c8db07c1b",
+      "size": 24928
+    },
+    "files/tidegrid-mono-latin-800-italic.woff2": {
+      "sha256": "5eb5e2cfd2b4aace751ae8339a9b9807c95c605ecf842065fdcad611409eadce",
+      "size": 24964
+    },
+    "files/tidegrid-mono-latin-800-normal.woff2": {
+      "sha256": "735db0a713f69bfd32effa25724449184389fde76d5b31c291690497f60abca5",
+      "size": 24040
+    }
+  }
+}
