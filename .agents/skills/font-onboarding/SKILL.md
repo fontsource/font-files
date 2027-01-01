@@ -33,6 +33,9 @@ Use only the steps the request needs. For a font request audit, stop after step 
   issue or PR for written permission covering the names and changes we need.
   Only `approved` records count. A request, email address or draft is not
   permission.
+- [ ] For written approval, use the reply date for `granted`. If the user
+  supplies an undated approval, use the local date when they asked to
+  record it without asking them for the date.
 - [ ] When asked for outreach, prepare private drafts only. Use the
   [email template](../../../rfn/README.md#email-template) and adapt the
   greeting and family list. Include only the reserved names actually used.
