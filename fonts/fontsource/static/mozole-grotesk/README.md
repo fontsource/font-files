@@ -20,6 +20,7 @@ To choose a specific weight or style instead, import the stylesheet you need:
 
 ```js
 import '@fontsource/mozole-grotesk/400.css';
+import '@fontsource/mozole-grotesk/400-italic.css';
 ```
 
 Then use the font in your CSS:
@@ -33,7 +34,7 @@ body {
 ## Supported variants
 
 - Weights: 200, 300, 400, 500, 600, 700, 800, 900
-- Styles: normal
+- Styles: italic, normal
 - Subsets: extra, latin
 
 See [all available variants](https://fontsource.org/fonts/mozole-grotesk) or read the [installation guide](https://fontsource.org/docs/getting-started/install).
