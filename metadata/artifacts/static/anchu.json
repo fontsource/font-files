@@ -1,0 +1,120 @@
+{
+  "artifact": "82e43722648649614b7d2c20a4ca935e3bc1a8d3ab3d6729c208410d0df23e53",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "anchu",
+    "family": "Anchu",
+    "provider": "fontsource",
+    "attribution": "Copyright 2023 The Anchu Project Authors (https://github.com/imarunck/Anchu)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "kannada",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Anchu",
+    "sourceModified": "2027-01-01",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anchu-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "kannada",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+C80-C8C, U+C8E-C90, U+C92-CA8, U+CAA-CB3, U+CB5-CB9, U+CBC-CC4, U+CC6-CC8, U+CCA-CCD, U+CD5-CD6, U+CDE, U+CE0-CE3, U+CE6-CEF, U+CF1-CF2",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anchu-kannada-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+9",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "anchu-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        1,
+        0,
+        2
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "kannada.css": [
+        1
+      ],
+      "kannada-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        1,
+        0,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/anchu-extra-400-normal.woff2": {
+      "sha256": "744315375847b897752f2b18d87c09b09bbf41d26308b933f5c210fd186679e9",
+      "size": 644
+    },
+    "files/anchu-kannada-400-normal.woff2": {
+      "sha256": "895965b0ecc2db486aeb49332fbe582a7ea1dfa60c109a286e14dcb00fbcfc8c",
+      "size": 12364
+    },
+    "files/anchu-latin-400-normal.woff2": {
+      "sha256": "c17e8fb31cd2d088cf9ecbfeee23ee7029a3a2ae20662d6f4684d3eeedc260d6",
+      "size": 2104
+    }
+  }
+}

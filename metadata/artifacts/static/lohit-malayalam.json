@@ -1,0 +1,92 @@
+{
+  "artifact": "950c4154f6874fa36db133c385a600ab07b2a9e7463c2cdc2ddb0b7f5fe9c311",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "lohit-malayalam",
+    "family": "Lohit Malayalam",
+    "provider": "fontsource",
+    "attribution": "Copyright 2011-13 Lohit Fonts Project contributors <http://fedorahosted.org/lohit>",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "malayalam"
+    ],
+    "defaultSubset": "malayalam"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Lohit Malayalam",
+    "sourceModified": "2027-01-01",
+    "faces": [
+      {
+        "subset": "malayalam",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+964-965, U+D02-D03, U+D05-D0C, U+D0E-D10, U+D12-D3A, U+D3D-D44, U+D46-D48, U+D4A-D4E, U+D57, U+D60-D63, U+D66-D75, U+D79-D7F, U+200C-200D, U+20B9, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lohit-malayalam-malayalam-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+C, U+30-39",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lohit-malayalam-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "malayalam.css": [
+        0
+      ],
+      "malayalam-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/lohit-malayalam-extra-400-normal.woff2": {
+      "sha256": "62aaf9d4de6ced816849314ccfa1e5b81b8362f0b9c7d49a48c2858a890cd60a",
+      "size": 1532
+    },
+    "files/lohit-malayalam-malayalam-400-normal.woff2": {
+      "sha256": "a475c768e287ee46fffb3a5c6d01df31b8c1ad46b298e26b1fede31162929150",
+      "size": 20356
+    }
+  }
+}

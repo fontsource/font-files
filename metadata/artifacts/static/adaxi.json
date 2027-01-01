@@ -1,0 +1,92 @@
+{
+  "artifact": "6e7f86e2d782f797ebbf139ec67a23a4cb3c764022ced6e04492b66a3c3cb420",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "adaxi",
+    "family": "Adaxi",
+    "provider": "fontsource",
+    "attribution": "Copyright 2025 La Scuola Open Source (https://lascuolaopensource.xyz)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Adaxi",
+    "sourceModified": "2027-01-01",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-22, U+26-2A, U+2C-2E, U+30-3B, U+3F-5A, U+5C, U+60-7A, U+A0, U+B4, U+C0-C1, U+C8-C9, U+CC-CD, U+D9-DA, U+E0-E1, U+E8-E9, U+EC-ED, U+F9-FA, U+131",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "adaxi-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+259, U+2042, U+1F480, U+1F52A",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "adaxi-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/adaxi-extra-400-normal.woff2": {
+      "sha256": "1af4de09222086243589d461b4e865fb00f5812bdd394fe4976dc2a07badf5d5",
+      "size": 920
+    },
+    "files/adaxi-latin-400-normal.woff2": {
+      "sha256": "3e5eb0ebc8ab3baa5f5b7d02f58a0ae7738522326213641787c031597f72a2a2",
+      "size": 3420
+    }
+  }
+}

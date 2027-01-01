@@ -1,0 +1,92 @@
+{
+  "artifact": "2559b702b79d016763d03221f10201e726ebab0b36b36936a5d3d0ecfead0a91",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "lohit-assamese",
+    "family": "Lohit Assamese",
+    "provider": "fontsource",
+    "attribution": "Copyright 2011-13 Lohit Fonts Project contributors <http://fedorahosted.org/lohit>",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "bengali",
+      "extra"
+    ],
+    "defaultSubset": "bengali"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Lohit Assamese",
+    "sourceModified": "2027-01-01",
+    "faces": [
+      {
+        "subset": "bengali",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+964-965, U+980-983, U+985-98C, U+98F-990, U+993-9A8, U+9AA-9B0, U+9B2, U+9B6-9B9, U+9BC-9C4, U+9C7-9C8, U+9CB-9CE, U+9D7, U+9DC-9DD, U+9DF-9E3, U+9E6-9FB, U+200C-200D, U+20B9, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lohit-assamese-bengali-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+21-40, U+5B-60, U+7B-7E, U+A2, U+D7, U+F7, U+2013-2014, U+2018-2019, U+201C-201D, U+2026, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lohit-assamese-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "bengali.css": [
+        0
+      ],
+      "bengali-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/lohit-assamese-bengali-400-normal.woff2": {
+      "sha256": "267461425f1c7bac8392e91996c4846b4cc9dadad47210bf701b735b8818f3f8",
+      "size": 46336
+    },
+    "files/lohit-assamese-extra-400-normal.woff2": {
+      "sha256": "5b83dbffe0dc22e924ad645c9569c573d2fefef72e9f18ed6f3141d6039f7e76",
+      "size": 3876
+    }
+  }
+}

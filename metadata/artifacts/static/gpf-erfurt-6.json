@@ -1,0 +1,92 @@
+{
+  "artifact": "b31faca9b692d1544448d6c620d106e460610b255089ac2e6e4c9939510f7ebe",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "gpf-erfurt-6",
+    "family": "GPF Erfurt 6",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 Tomáš Kříha Goldstein, Goldstein Press (goldsteinpress.com)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      700
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "hebrew"
+    ],
+    "defaultSubset": "hebrew"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "GPF Erfurt 6",
+    "sourceModified": "2027-01-01",
+    "faces": [
+      {
+        "subset": "hebrew",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+20, U+2D, U+A0, U+591-5C7, U+5D0-5EA, U+5F3-5F4, U+200B-200F, U+25CC, U+FB1D, U+FB21-FB28, U+FB2A-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4E",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gpf-erfurt-6-hebrew-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": "U+22, U+27, U+2C, U+2E, U+3A, U+34F, U+202A-202E, U+2060, U+2066-2069, U+FEFF",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "gpf-erfurt-6-extra-700-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "700.css": [
+        0,
+        1
+      ],
+      "hebrew.css": [
+        0
+      ],
+      "hebrew-700.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-700.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/gpf-erfurt-6-extra-700-normal.woff2": {
+      "sha256": "2f67ac1f20de8ef2ce3e41017d0f6aaf3a127d237ad746bbabcc1394a4a5dc9c",
+      "size": 616
+    },
+    "files/gpf-erfurt-6-hebrew-700-normal.woff2": {
+      "sha256": "e5459c29f4a645bbfe356b2ace9dac0f54212f2434e30245fe920f9df7ae8789",
+      "size": 5996
+    }
+  }
+}

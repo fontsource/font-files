@@ -1,0 +1,92 @@
+{
+  "artifact": "adadcf471f85e9acf98ed2f5afc7329c02a1eca6d117079b8f56e89f80eaf988",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "compyx",
+    "family": "Compyx",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2014, Roel Nieskens (roel@pixelambacht.nl).",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Compyx",
+    "sourceModified": "2027-01-01",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+20-22, U+27, U+2C, U+2E-39, U+3F, U+61-7A",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "compyx-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+1",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "compyx-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/compyx-extra-400-normal.woff2": {
+      "sha256": "3c38fee77eacd068fba9858c0f9ed628a40746527bc1aba71d91264ad4daf47b",
+      "size": 680
+    },
+    "files/compyx-latin-400-normal.woff2": {
+      "sha256": "fc81f8739fd3b938158fac8fcae5b9d42c5ebcb7111f0e6e3d8131fa549c994b",
+      "size": 23100
+    }
+  }
+}

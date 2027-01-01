@@ -1,0 +1,92 @@
+{
+  "artifact": "a1e016f6cf0d23f396f520a2d8e82a52f207f6bff424e49e954d985eb22d56a2",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "first-orc-tall",
+    "family": "First Orc Tall",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2017 Dan Cecile",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "First Orc Tall",
+    "sourceModified": "2027-01-01",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+2009, U+2018-2019, U+201C-201D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "first-orc-tall-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+3000",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "first-orc-tall-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/first-orc-tall-extra-400-normal.woff2": {
+      "sha256": "257a691a2f924be2cf52cf4b78069e21de77c3405430e5668704084c8c706244",
+      "size": 460
+    },
+    "files/first-orc-tall-latin-400-normal.woff2": {
+      "sha256": "cafe95be42d60942713fe255b4d0525c1f6c79e33a467ff2018832bf25fba647",
+      "size": 2048
+    }
+  }
+}

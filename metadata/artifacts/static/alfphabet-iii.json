@@ -1,0 +1,92 @@
+{
+  "artifact": "06b51ab66269fa069382e127281b7f2165918d9f915481ec636cd1fbb32473d7",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "alfphabet-iii",
+    "family": "Alfphabet III",
+    "provider": "fontsource",
+    "attribution": "Copyright 1992-2014 Hammerfonts and OSP (Karl Bassil, Nadim Zablit, Pierre Huyghebaert, Ludivine Loiseau).",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Alfphabet III",
+    "sourceModified": "2027-01-01",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-B4, U+B6-FF, U+152-153, U+2C6, U+2DC, U+2002, U+2009, U+2010-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+202F, U+2039-203A, U+20AC, U+2122",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alfphabet-iii-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+178, U+2000-2001, U+2003-2008, U+200A, U+205F, U+25FC, U+FB01-FB02",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "alfphabet-iii-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/alfphabet-iii-extra-400-normal.woff2": {
+      "sha256": "d83713aedec2aae21f8f064177d5b5a4009f2beb761bd6303ec72d6ffef86b5c",
+      "size": 1176
+    },
+    "files/alfphabet-iii-latin-400-normal.woff2": {
+      "sha256": "211edbd5453cab73eb18c9226090551c3cdcc8b55ff20081d9d1813080c80001",
+      "size": 18800
+    }
+  }
+}

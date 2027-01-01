@@ -1,0 +1,92 @@
+{
+  "artifact": "955a3038fab705b1a880b4483319da8f7c115de5decb9de33cb3346b11f1d068",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "lohit-odia",
+    "family": "Lohit Odia",
+    "provider": "fontsource",
+    "attribution": "Copyright 2011-13 Lohit Fonts Project contributors <http://fedorahosted.org/lohit>",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Lohit Odia",
+    "sourceModified": "2027-01-01",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lohit-odia-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+964-965, U+B01-B03, U+B05-B0C, U+B0F-B10, U+B13-B28, U+B2A-B30, U+B32-B33, U+B35-B39, U+B3C-B44, U+B47-B48, U+B4B-B4D, U+B56-B57, U+B5C-B5D, U+B5F-B63, U+B66-B77, U+200C-200D, U+20B9, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lohit-odia-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/lohit-odia-extra-400-normal.woff2": {
+      "sha256": "ff117a404c47502b4d75c2b5c31e7f61b9531045918fcf2cd73bde44b0eada84",
+      "size": 33724
+    },
+    "files/lohit-odia-latin-400-normal.woff2": {
+      "sha256": "950d95f4df0727b64b68c5d2f66f35e0fd4f2e8fc206b150298f518ce72c233f",
+      "size": 1004
+    }
+  }
+}

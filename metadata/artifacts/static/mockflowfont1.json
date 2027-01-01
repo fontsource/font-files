@@ -1,0 +1,92 @@
+{
+  "artifact": "6893763b2afe56d261ed49ef1ef4e5eb306a2b2173d6fefdee0c0c5fabe8a651",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "mockflowfont1",
+    "family": "MockFlowFont1",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2017 \"A Produle Systems Pvt Ltd\" (mockflow@produle.com)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "MockFlowFont1",
+    "sourceModified": "2027-01-01",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A1-AC, U+AE-B4, U+B6-FF, U+131, U+2C6, U+2DA, U+2DC, U+2018-2019, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mockflowfont1-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+3BC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "mockflowfont1-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/mockflowfont1-extra-400-normal.woff2": {
+      "sha256": "45f87c7c640856330834e839232c7bb322f2b535a0070c754ec2b2a571d4f5b8",
+      "size": 592
+    },
+    "files/mockflowfont1-latin-400-normal.woff2": {
+      "sha256": "0db548aca7a632deb622203d7aa02456676cd15f99640b4c21663d02e54fd2dc",
+      "size": 1284
+    }
+  }
+}

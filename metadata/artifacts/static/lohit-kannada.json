@@ -1,0 +1,92 @@
+{
+  "artifact": "42bb91da198a3568d219da0e32f61b2c0f9164c112de2a3d63ebf9239983acdd",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "lohit-kannada",
+    "family": "Lohit Kannada",
+    "provider": "fontsource",
+    "attribution": "Copyright 2011-13 Lohit Fonts Project contributors <http://fedorahosted.org/lohit>",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "kannada"
+    ],
+    "defaultSubset": "kannada"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Lohit Kannada",
+    "sourceModified": "2027-01-01",
+    "faces": [
+      {
+        "subset": "kannada",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+20, U+964-965, U+C82-C83, U+C85-C8C, U+C8E-C90, U+C92-CA8, U+CAA-CB3, U+CB5-CB9, U+CBC-CC4, U+CC6-CC8, U+CCA-CCD, U+CD5-CD6, U+CDE, U+CE0-CE3, U+CE6-CEF, U+CF1-CF2, U+200C-200D, U+20B9, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lohit-kannada-kannada-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+C, U+21-40, U+5B-60, U+7B-7E, U+A2, U+D7, U+F7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lohit-kannada-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "kannada.css": [
+        0
+      ],
+      "kannada-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/lohit-kannada-extra-400-normal.woff2": {
+      "sha256": "9a7831e69a2f9760e0ef5d93c2360c909f8d523e146e296194b67f0716169f5b",
+      "size": 2912
+    },
+    "files/lohit-kannada-kannada-400-normal.woff2": {
+      "sha256": "006384b6194b30ff0b2e1f2031e9dd905c6d6f9cae00b43d5ec193cb15169d4d",
+      "size": 27868
+    }
+  }
+}

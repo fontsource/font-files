@@ -1,0 +1,21 @@
+$metadata: (
+  'id': 'labscfi-monospace',
+  'family': 'LabScFi-Monospace',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('latin', 'extra',),
+  'styles': ('normal',),
+  'weights': (400,),
+  'faces': (
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-21, U+23-24, U+26, U+28-3B, U+3D, U+3F-5D, U+5F, U+61-7D, U+A0-A3, U+A7, U+B6-B7, U+BF-C4, U+C6-DC, U+DE-E4, U+E6-FC, U+FE, U+131, U+152-153, U+300-301, U+303-304, U+308, U+2013-2014, U+2022, U+2026, U+20AC, U+2212', 'sources': (('filename': 'labscfi-monospace-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+128-129, U+132-133, U+168-169, U+237, U+302, U+306-307, U+30A-30C, U+327-328, U+1E9E, U+1EBC-1EBD, U+1EF8-1EF9, U+2020-2021, U+A78B-A78C, U+FF03, U+FF08-FF0A, U+FF0C-FF0F, U+FF1A-FF1B, U+FF1F, U+FF3B-FF3D', 'sources': (('filename': 'labscfi-monospace-extra-400-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1,),
+    'latin.css': (0,),
+    'latin-400.css': (0,),
+    'extra.css': (1,),
+    'extra-400.css': (1,),
+    'index.css': (0, 1,),
+  ),
+) !default;

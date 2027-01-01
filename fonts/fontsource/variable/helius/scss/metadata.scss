@@ -1,0 +1,19 @@
+$metadata: (
+  'id': 'helius',
+  'family': 'Helius',
+  'variable': true,
+  'defaults': ('weight': 300 700, 'style': 'normal', 'axis': 'wght'),
+  'subsets': ('latin', 'hebrew', 'extra',),
+  'styles': ('normal',),
+  'weights': ('300 700',),
+  'axisTags': ('wght.css': ('wght',), 'index.css': ('wght',)),
+  'faces': (
+    ('subset': 'latin', 'axisKey': 'wght', 'weight': 300 700, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2212, U+2215', 'sources': (('filename': 'helius-latin-wght-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'hebrew', 'axisKey': 'wght', 'weight': 300 700, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+D, U+20, U+2D, U+A0, U+308, U+5D0-5EA, U+20AA', 'sources': (('filename': 'helius-hebrew-wght-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'axisKey': 'wght', 'weight': 300 700, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+302, U+30A, U+327, U+2074', 'sources': (('filename': 'helius-extra-wght-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    'wght.css': (1, 0, 2,),
+    'index.css': (1, 0, 2,),
+  ),
+) !default;

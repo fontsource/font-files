@@ -1,0 +1,120 @@
+{
+  "artifact": "f9e378dfd3c614ae46b2f1796d5f2d434af80357875b9911aeff8ab3d17be32d",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "abu-sayed",
+    "family": "Abu Sayed",
+    "provider": "fontsource",
+    "attribution": "Copyright © Codepotro. All Rights Reserved.",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "bengali",
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Abu Sayed",
+    "sourceModified": "2027-01-01",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A2, U+A8, U+B4, U+B7-B8, U+BF, U+D7, U+F7, U+2C6, U+2DA, U+2013-2014, U+2018-2019, U+201C-201D, U+2026, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "abu-sayed-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "bengali",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+964-965, U+981-983, U+985-98C, U+98F-990, U+993-9A8, U+9AA-9B0, U+9B2, U+9B6-9B9, U+9BC-9C4, U+9C7-9C8, U+9CB-9CE, U+9D7, U+9DC-9DD, U+9DF-9E3, U+9E6-9FA, U+200C-200D, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "abu-sayed-bengali-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+2C7",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "abu-sayed-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        1,
+        0,
+        2
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "bengali.css": [
+        1
+      ],
+      "bengali-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        1,
+        0,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/abu-sayed-bengali-400-normal.woff2": {
+      "sha256": "897763a42305bb6b261884a31ff4d3e702003fd40acae3914447c3a19e98ce65",
+      "size": 36548
+    },
+    "files/abu-sayed-extra-400-normal.woff2": {
+      "sha256": "3f1014d964b892cc3bd43afbec2baf1b1311bb04a8967b38a81bbcb4ce8b9c75",
+      "size": 1024
+    },
+    "files/abu-sayed-latin-400-normal.woff2": {
+      "sha256": "a3b3617be1060f4c0c3a60cba80cb5caa16b8b526dfafb733ccd40e69658bc3c",
+      "size": 11340
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "artifact": "70ce32224ec23f4bfba3f757fc3d7459d6bb02d5a764676c305b6948502da444",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "begit",
+    "family": "Begit",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2024, Vladimir Zhuravlev (https://github.com/private-face),",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "cyrillic",
+      "extra"
+    ],
+    "defaultSubset": "cyrillic"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Begit",
+    "sourceModified": "2027-01-01",
+    "faces": [
+      {
+        "subset": "cyrillic",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+401, U+410-44F, U+451",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "begit-cyrillic-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+21, U+28-29, U+2C-2E, U+30-39, U+3F, U+41",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "begit-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "cyrillic.css": [
+        0
+      ],
+      "cyrillic-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/begit-cyrillic-400-normal.woff2": {
+      "sha256": "9d50c7a87e1d2ac4931ac4fa2a5bb83885ac6a9621e6c7c1f60f840004e673a5",
+      "size": 9244
+    },
+    "files/begit-extra-400-normal.woff2": {
+      "sha256": "6377fda49ec6dd19101fd28bce14642a9f07ad2662f34f01dce5c5d32ecf80ee",
+      "size": 2976
+    }
+  }
+}

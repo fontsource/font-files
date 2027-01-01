@@ -1,0 +1,92 @@
+{
+  "artifact": "d994d187253b80e4ab7746f4d773032599b05a392706c790ba07746081d65b61",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "labscfi-monospace",
+    "family": "LabScFi-Monospace",
+    "provider": "fontsource",
+    "attribution": "Copyright 2023 The Lab-8-ScFi Authors",
+    "category": "monospace",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "LabScFi-Monospace",
+    "sourceModified": "2027-01-01",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-21, U+23-24, U+26, U+28-3B, U+3D, U+3F-5D, U+5F, U+61-7D, U+A0-A3, U+A7, U+B6-B7, U+BF-C4, U+C6-DC, U+DE-E4, U+E6-FC, U+FE, U+131, U+152-153, U+300-301, U+303-304, U+308, U+2013-2014, U+2022, U+2026, U+20AC, U+2212",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "labscfi-monospace-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+128-129, U+132-133, U+168-169, U+237, U+302, U+306-307, U+30A-30C, U+327-328, U+1E9E, U+1EBC-1EBD, U+1EF8-1EF9, U+2020-2021, U+A78B-A78C, U+FF03, U+FF08-FF0A, U+FF0C-FF0F, U+FF1A-FF1B, U+FF1F, U+FF3B-FF3D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "labscfi-monospace-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/labscfi-monospace-extra-400-normal.woff2": {
+      "sha256": "9267620bc5b30c2357f2c984841b20d98a8cd4d411fc150b696d14fb7be1902c",
+      "size": 2812
+    },
+    "files/labscfi-monospace-latin-400-normal.woff2": {
+      "sha256": "91d490883d4bafafebdca2456594f568bfceb7b64f30b449bea9dd703ff7ecd1",
+      "size": 7272
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "artifact": "058e4048c5ca1553e8bfa0253f30a201ce3e40247d638503a109d22a896c859a",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "cocolata",
+    "family": "Cocolata",
+    "provider": "fontsource",
+    "attribution": "Copyright 2026 The Cocolata Project Authors (https://gitlab.com/smc/fonts/Cocolata)",
+    "category": "handwriting",
+    "variable": true,
+    "weights": [
+      "100 900"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "malayalam"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Cocolata",
+    "sourceModified": "2027-01-01",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0-A3, U+A5-AC, U+AE-B1, U+B4-B8, U+BA-BB, U+BF-FF, U+131, U+152-153, U+2BB, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2122, U+2212",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocolata-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "malayalam",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+20, U+A0, U+307, U+951-952, U+D00-D0C, U+D0E-D10, U+D12-D44, U+D46-D48, U+D4A-D4F, U+D54-D63, U+D66-D7F, U+200C-200D, U+20B9, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocolata-malayalam-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "100 900",
+        "style": "normal",
+        "unicodeRange": "U+100-113, U+116-12B, U+12E-130, U+132-137, U+139-13E, U+141-148, U+14A-14D, U+150-151, U+154-161, U+164-165, U+168-17E, U+1CD-1CE, U+1F0, U+218-21B, U+237, U+2C7, U+2D8-2D9, U+2DB, U+2DD, U+302, U+306, U+30A-30C, U+312, U+326-328, U+3C0, U+1E80-1E85, U+1E9E, U+1EF2-1EF3, U+20A9, U+2665, U+2E42",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 100,
+            "max": 900,
+            "default": 400
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "cocolata-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        1,
+        0,
+        2
+      ],
+      "index.css": [
+        1,
+        0,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/cocolata-extra-wght-normal.woff2": {
+      "sha256": "3a5c3df3536f2c10dcc3f76a889af580bb14ef25b63a43a842f88ddd13f0f45b",
+      "size": 38712
+    },
+    "files/cocolata-latin-wght-normal.woff2": {
+      "sha256": "f524067f4a624cb22d5bbd01a6a597ecbc32bcf5ea6683d88571ce1797a8686f",
+      "size": 85164
+    },
+    "files/cocolata-malayalam-wght-normal.woff2": {
+      "sha256": "863223a369ed87fd7550a6de85b91875c95beb8d4365cfef9ea6988b8dbfe9ae",
+      "size": 245808
+    }
+  }
+}

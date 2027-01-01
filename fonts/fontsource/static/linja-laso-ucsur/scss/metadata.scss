@@ -1,0 +1,26 @@
+$metadata: (
+  'id': 'linja-laso-ucsur',
+  'family': 'linja laso UCSUR',
+  'variable': false,
+  'defaults': ('weight': 400, 'style': 'normal', 'axis': null),
+  'subsets': ('latin', 'extra',),
+  'styles': ('normal',),
+  'weights': (400, 500,),
+  'faces': (
+    ('subset': 'latin', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+B7, U+200B', 'sources': (('filename': 'linja-laso-ucsur-latin-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 400, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+3000, U+300C-300D, U+FF1A, U+F1900-F198C, U+F1990-F1992, U+F1995-F1998, U+F199C-F199E, U+F19A0-F19BA', 'sources': (('filename': 'linja-laso-ucsur-extra-400-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'latin', 'weight': 500, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20-7E, U+B7, U+200B', 'sources': (('filename': 'linja-laso-ucsur-latin-500-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 500, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+3000, U+300C-300D, U+FF1A, U+F1900-F198C, U+F1990-F1992, U+F1995-F1998, U+F199C-F199E, U+F19A0-F19BA', 'sources': (('filename': 'linja-laso-ucsur-extra-500-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '400.css': (0, 1,),
+    'latin.css': (0, 2,),
+    'latin-400.css': (0,),
+    'extra.css': (1, 3,),
+    'extra-400.css': (1,),
+    '500.css': (2, 3,),
+    'latin-500.css': (2,),
+    'extra-500.css': (3,),
+    'index.css': (0, 1,),
+  ),
+) !default;

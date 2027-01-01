@@ -1,0 +1,129 @@
+{
+  "artifact": "5ec9e59a2569a339e27b17189c746202edbe92a9854add8c98f9020872a1d691",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "helius",
+    "family": "Helius",
+    "provider": "fontsource",
+    "attribution": "Copyright 2019 The Helius Project Authors (https://github.com/IdanS01/Helius-Font)",
+    "category": "sans-serif",
+    "variable": true,
+    "weights": [
+      "300 700"
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "hebrew",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Helius",
+    "sourceModified": "2027-01-01",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": "300 700",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20-7E, U+A0-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+300-301, U+303-304, U+308, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 700,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "helius-latin-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "hebrew",
+        "weight": "300 700",
+        "style": "normal",
+        "unicodeRange": "U+D, U+20, U+2D, U+A0, U+308, U+5D0-5EA, U+20AA",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 700,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "helius-hebrew-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": "300 700",
+        "style": "normal",
+        "unicodeRange": "U+302, U+30A, U+327, U+2074",
+        "sliceIndex": 0,
+        "isVariable": true,
+        "axisKey": "wght",
+        "axes": [
+          {
+            "tag": "wght",
+            "min": 300,
+            "max": 700,
+            "default": 300
+          }
+        ],
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "helius-extra-wght-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "wght.css": [
+        1,
+        0,
+        2
+      ],
+      "index.css": [
+        1,
+        0,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/helius-extra-wght-normal.woff2": {
+      "sha256": "231f441e0629716ea54b44bd5f7f7a24e18dc8568d7158239ac954f06737da36",
+      "size": 1208
+    },
+    "files/helius-hebrew-wght-normal.woff2": {
+      "sha256": "ad5c6a2acaf91d9d8968e5ef2301e671a2314b008dbb2a0ddcd14d98cc780933",
+      "size": 3232
+    },
+    "files/helius-latin-wght-normal.woff2": {
+      "sha256": "03b55443adbe11ea50339dd0434b015a48be278cc2f6eaca818a8923d10d300f",
+      "size": 15152
+    }
+  }
+}

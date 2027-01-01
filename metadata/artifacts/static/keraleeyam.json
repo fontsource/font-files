@@ -1,0 +1,120 @@
+{
+  "artifact": "f828c8eef93c3d834497f67a708927008ef9e2676acc344fa46c3797be8fcc0a",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "keraleeyam",
+    "family": "Keraleeyam",
+    "provider": "fontsource",
+    "attribution": "Digitized data copyright (c) 2015-2016 by Hussain KH, Kavya Manohar, Rajeesh K Nambiar, Santhosh Thottingal, Swathanthra Malayalam Computing (http://smc.org.in)",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin",
+      "malayalam"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Keraleeyam",
+    "sourceModified": "2027-01-01",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20-7E, U+A1-FF, U+131, U+152-153, U+2C6, U+2DA, U+2DC, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2039-203A, U+2044, U+20AC, U+2212, U+2215",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "keraleeyam-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "malayalam",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+0, U+D, U+20, U+D02-D03, U+D05-D0C, U+D0E-D10, U+D12-D28, U+D2A-D39, U+D3D-D43, U+D46-D48, U+D4A-D4E, U+D57, U+D60-D61, U+D66-D6F, U+D73, U+D79-D7F, U+200C-200D, U+20B9, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "keraleeyam-malayalam-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+C, U+2074, U+E0FF, U+EFFD, U+F000",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "keraleeyam-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        1,
+        0,
+        2
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "malayalam.css": [
+        1
+      ],
+      "malayalam-400.css": [
+        1
+      ],
+      "extra.css": [
+        2
+      ],
+      "extra-400.css": [
+        2
+      ],
+      "index.css": [
+        1,
+        0,
+        2
+      ]
+    }
+  },
+  "files": {
+    "files/keraleeyam-extra-400-normal.woff2": {
+      "sha256": "645e8494a4b5d78f3e3d2ca081ad1e96f5906655a379eff0f45ed3a852156fee",
+      "size": 712
+    },
+    "files/keraleeyam-latin-400-normal.woff2": {
+      "sha256": "dc584f78855c6f564f05050f3249a137e97566faf662ed2b165aaf26ec82485e",
+      "size": 9300
+    },
+    "files/keraleeyam-malayalam-400-normal.woff2": {
+      "sha256": "92e59354a52c22ae8b541172c004f962cf2e9834041d9ace7a7416d69a5bbef4",
+      "size": 65216
+    }
+  }
+}

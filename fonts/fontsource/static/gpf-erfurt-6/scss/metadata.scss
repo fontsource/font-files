@@ -1,0 +1,21 @@
+$metadata: (
+  'id': 'gpf-erfurt-6',
+  'family': 'GPF Erfurt 6',
+  'variable': false,
+  'defaults': ('weight': 700, 'style': 'normal', 'axis': null),
+  'subsets': ('hebrew', 'extra',),
+  'styles': ('normal',),
+  'weights': (700,),
+  'faces': (
+    ('subset': 'hebrew', 'weight': 700, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+20, U+2D, U+A0, U+591-5C7, U+5D0-5EA, U+5F3-5F4, U+200B-200F, U+25CC, U+FB1D, U+FB21-FB28, U+FB2A-FB36, U+FB38-FB3C, U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4E', 'sources': (('filename': 'gpf-erfurt-6-hebrew-700-normal.woff2', 'format': 'woff2'),)),
+    ('subset': 'extra', 'weight': 700, 'style': 'normal', 'stretch': null, 'unicodeRange': 'U+22, U+27, U+2C, U+2E, U+3A, U+34F, U+202A-202E, U+2060, U+2066-2069, U+FEFF', 'sources': (('filename': 'gpf-erfurt-6-extra-700-normal.woff2', 'format': 'woff2'),)),
+  ),
+  'entrypoints': (
+    '700.css': (0, 1,),
+    'hebrew.css': (0,),
+    'hebrew-700.css': (0,),
+    'extra.css': (1,),
+    'extra-700.css': (1,),
+    'index.css': (0, 1,),
+  ),
+) !default;

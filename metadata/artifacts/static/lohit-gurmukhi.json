@@ -1,0 +1,92 @@
+{
+  "artifact": "97ae267baf41afa5cc5ff01482ed8dffce3eb4cfde5a9193e80807b1e58c8102",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "lohit-gurmukhi",
+    "family": "Lohit Gurmukhi",
+    "provider": "fontsource",
+    "attribution": "Copyright 2011-13 Lohit Fonts Project contributors <http://fedorahosted.org/lohit>",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "gurmukhi"
+    ],
+    "defaultSubset": "gurmukhi"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Lohit Gurmukhi",
+    "sourceModified": "2027-01-01",
+    "faces": [
+      {
+        "subset": "gurmukhi",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+964-965, U+A01-A03, U+A05-A0A, U+A0F-A10, U+A13-A28, U+A2A-A30, U+A32-A33, U+A35-A36, U+A38-A39, U+A3C, U+A3E-A42, U+A47-A48, U+A4B-A4D, U+A51, U+A59-A5C, U+A5E, U+A66-A75, U+200C-200D, U+20B9, U+25CC",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lohit-gurmukhi-gurmukhi-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+C, U+21-40, U+5B-60, U+7B-7E, U+D7, U+F7, U+2013-2014, U+2018-2019, U+201C-201D, U+2026, U+2212, U+FFF4-FFFB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lohit-gurmukhi-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "gurmukhi.css": [
+        0
+      ],
+      "gurmukhi-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/lohit-gurmukhi-extra-400-normal.woff2": {
+      "sha256": "a993157679318537df0f12adf88116182ec450be7a4173a6814d44df6237dd6e",
+      "size": 3800
+    },
+    "files/lohit-gurmukhi-gurmukhi-400-normal.woff2": {
+      "sha256": "941f6f2ed5d80a2a2831bbdd1947bbe3424b14c59037a81fd09bc357bf19c3b0",
+      "size": 7424
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "artifact": "e0f923fa272ba35cd9b181789020061f0b182f33a4c604a38d1c218ef8014dd7",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "lohit-marathi",
+    "family": "Lohit Marathi",
+    "provider": "fontsource",
+    "attribution": "Copyright 2011-13 Lohit Fonts Project contributors <http://fedorahosted.org/lohit>",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "devanagari",
+      "extra"
+    ],
+    "defaultSubset": "devanagari"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Lohit Marathi",
+    "sourceModified": "2027-01-01",
+    "faces": [
+      {
+        "subset": "devanagari",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+2BC, U+900-977, U+979-97F, U+200C-200D, U+20B9, U+25CC, U+A8E0-A8FB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lohit-marathi-devanagari-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+C, U+21-40, U+5B-60, U+7B-7E, U+A2, U+D7, U+F7, U+2013-2014, U+2018-2019, U+201C-201D, U+2026, U+2212, U+FFEA-FFF8, U+FFFB, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lohit-marathi-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "devanagari.css": [
+        0
+      ],
+      "devanagari-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/lohit-marathi-devanagari-400-normal.woff2": {
+      "sha256": "4c3303e3e324e4bf4b3064fc624708872ac5db6c39921a7f1a44f06f8f15605a",
+      "size": 25444
+    },
+    "files/lohit-marathi-extra-400-normal.woff2": {
+      "sha256": "c3f8b6b1fc4e781999f24283c36280a9b1e72d6a302461ec31b762eefdb7acf7",
+      "size": 3916
+    }
+  }
+}

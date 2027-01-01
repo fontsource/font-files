@@ -1,0 +1,92 @@
+{
+  "artifact": "cc62cee328f1490eb0e6cd7d33554bcbfec643780473c68c2c4f4ccfec222c70",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "first-orc-short",
+    "family": "First Orc Short",
+    "provider": "fontsource",
+    "attribution": "Copyright (c) 2017 Dan Cecile",
+    "category": "display",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "extra",
+      "latin"
+    ],
+    "defaultSubset": "latin"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "First Orc Short",
+    "sourceModified": "2027-01-01",
+    "faces": [
+      {
+        "subset": "latin",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20-7E, U+A0, U+2009, U+2018-2019, U+201C-201D",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "first-orc-short-latin-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+3000",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "first-orc-short-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "latin.css": [
+        0
+      ],
+      "latin-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/first-orc-short-extra-400-normal.woff2": {
+      "sha256": "586a201859352698ae2d9ca89e652d1e90c4007db10d4273ac8793071565962c",
+      "size": 436
+    },
+    "files/first-orc-short-latin-400-normal.woff2": {
+      "sha256": "03f982050e98d962caf127fdca18a30743cf92d149adef16000f82ca8ef83532",
+      "size": 1792
+    }
+  }
+}

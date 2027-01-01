@@ -1,0 +1,92 @@
+{
+  "artifact": "b640df34e88c6473a1dd64b349ef59c2c8432accb7f7fb2d053885c5ba7688c2",
+  "metadata": {
+    "schemaVersion": 1,
+    "id": "lohit-nepali",
+    "family": "Lohit Nepali",
+    "provider": "fontsource",
+    "attribution": "Copyright 2011-13 Lohit Fonts Project contributors <http://fedorahosted.org/lohit>",
+    "category": "sans-serif",
+    "variable": false,
+    "weights": [
+      400
+    ],
+    "styles": [
+      "normal"
+    ],
+    "subsets": [
+      "devanagari",
+      "extra"
+    ],
+    "defaultSubset": "devanagari"
+  },
+  "manifest": {
+    "schemaVersion": 1,
+    "family": "Lohit Nepali",
+    "sourceModified": "2027-01-01",
+    "faces": [
+      {
+        "subset": "devanagari",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+20, U+2BC, U+900-977, U+979-97F, U+200C-200D, U+20B9, U+25CC, U+A8E0-A8FB",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lohit-nepali-devanagari-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      },
+      {
+        "subset": "extra",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": "U+C, U+21-40, U+5B-60, U+7B-7E, U+A2, U+D7, U+F7, U+2013-2014, U+2018-2019, U+201C-201D, U+2026, U+2212, U+FFEA-FFF8, U+FFFB, U+FFFD",
+        "sliceIndex": 0,
+        "isVariable": false,
+        "stretch": null,
+        "sources": [
+          {
+            "filename": "lohit-nepali-extra-400-normal.woff2",
+            "format": "woff2"
+          }
+        ]
+      }
+    ],
+    "entrypoints": {
+      "400.css": [
+        0,
+        1
+      ],
+      "devanagari.css": [
+        0
+      ],
+      "devanagari-400.css": [
+        0
+      ],
+      "extra.css": [
+        1
+      ],
+      "extra-400.css": [
+        1
+      ],
+      "index.css": [
+        0,
+        1
+      ]
+    }
+  },
+  "files": {
+    "files/lohit-nepali-devanagari-400-normal.woff2": {
+      "sha256": "4534afbace6a681c3481335d586141e572b8b14dba2beab02fd370098d775912",
+      "size": 25444
+    },
+    "files/lohit-nepali-extra-400-normal.woff2": {
+      "sha256": "bbbfa45ac09bf29570607e2b03b91e0c038ea6abcdcbe7b70e2ae3b6481fd6a1",
+      "size": 3844
+    }
+  }
+}
